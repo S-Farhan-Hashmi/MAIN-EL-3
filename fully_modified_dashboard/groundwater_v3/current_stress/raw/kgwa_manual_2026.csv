@@ -1,0 +1,222 @@
+_id,Station Code,State,State Code,District,District Code,Block,Block Code,GP Name,GP Code,Basin,Basin Code,Sub Basin,Sub Basin Code,Latitude,Longitude,Monitoring Date,"Ground Water 
+Level"
+23,010105,Karnataka,10,Bengaluru Urban,166,Anekal,11,Bannerughatta,5582,Ponnaiyar,26,Ponnaiyar,238,12.80833,77.58333,01-01-2026,9.6
+24,010105,Karnataka,10,Bengaluru Urban,166,Anekal,11,Bannerughatta,5582,Ponnaiyar,26,Ponnaiyar,238,12.80833,77.58333,01-02-2026,10
+25,010105,Karnataka,10,Bengaluru Urban,166,Anekal,11,Bannerughatta,5582,Ponnaiyar,26,Ponnaiyar,238,12.80833,77.58333,01-03-2026,10.2
+26,010105,Karnataka,10,Bengaluru Urban,166,Anekal,11,Bannerughatta,5582,Ponnaiyar,26,Ponnaiyar,238,12.80833,77.58333,01-04-2026,10.5
+27,010105,Karnataka,10,Bengaluru Urban,166,Anekal,11,Bannerughatta,5582,Ponnaiyar,26,Ponnaiyar,238,12.80833,77.58333,01-05-2026,9.9
+28,010105,Karnataka,10,Bengaluru Urban,166,Anekal,11,Bannerughatta,5582,Ponnaiyar,26,Ponnaiyar,238,12.80833,77.58333,01-06-2026,10
+29,010105,Karnataka,10,Bengaluru Urban,166,Anekal,11,Bannerughatta,5582,Ponnaiyar,26,Ponnaiyar,238,12.80833,77.58333,01-07-2026,-0.05
+30,010105,Karnataka,10,Bengaluru Urban,166,Anekal,11,Bannerughatta,5582,Ponnaiyar,26,Ponnaiyar,238,12.80833,77.58333,01-08-2026,-0.05
+31,010105,Karnataka,10,Bengaluru Urban,166,Anekal,11,Bannerughatta,5582,Ponnaiyar,26,Ponnaiyar,238,12.80833,77.58333,01-09-2026,-0.05
+32,010105,Karnataka,10,Bengaluru Urban,166,Anekal,11,Bannerughatta,5582,Ponnaiyar,26,Ponnaiyar,238,12.80833,77.58333,01-10-2026,-0.05
+33,010105,Karnataka,10,Bengaluru Urban,166,Anekal,11,Bannerughatta,5582,Ponnaiyar,26,Ponnaiyar,238,12.80833,77.58333,01-11-2026,-0.05
+56,010201,Karnataka,10,Bengaluru Urban,166,Bengaluru North,12,ULB-Bbmp-CC,7230,Cauvery,9,Arkavati,232,12.97639,77.53611,01-01-2026,17.9
+57,010201,Karnataka,10,Bengaluru Urban,166,Bengaluru North,12,ULB-Bbmp-CC,7230,Cauvery,9,Arkavati,232,12.97639,77.53611,01-02-2026,18.2
+58,010201,Karnataka,10,Bengaluru Urban,166,Bengaluru North,12,ULB-Bbmp-CC,7230,Cauvery,9,Arkavati,232,12.97639,77.53611,01-03-2026,22.9
+59,010201,Karnataka,10,Bengaluru Urban,166,Bengaluru North,12,ULB-Bbmp-CC,7230,Cauvery,9,Arkavati,232,12.97639,77.53611,01-04-2026,23.1
+60,010201,Karnataka,10,Bengaluru Urban,166,Bengaluru North,12,ULB-Bbmp-CC,7230,Cauvery,9,Arkavati,232,12.97639,77.53611,01-05-2026,22.8
+61,010201,Karnataka,10,Bengaluru Urban,166,Bengaluru North,12,ULB-Bbmp-CC,7230,Cauvery,9,Arkavati,232,12.97639,77.53611,01-06-2026,22.9
+62,010201,Karnataka,10,Bengaluru Urban,166,Bengaluru North,12,ULB-Bbmp-CC,7230,Cauvery,9,Arkavati,232,12.97639,77.53611,01-07-2026,-0.05
+63,010201,Karnataka,10,Bengaluru Urban,166,Bengaluru North,12,ULB-Bbmp-CC,7230,Cauvery,9,Arkavati,232,12.97639,77.53611,01-08-2026,-0.05
+64,010201,Karnataka,10,Bengaluru Urban,166,Bengaluru North,12,ULB-Bbmp-CC,7230,Cauvery,9,Arkavati,232,12.97639,77.53611,01-09-2026,-0.05
+65,010201,Karnataka,10,Bengaluru Urban,166,Bengaluru North,12,ULB-Bbmp-CC,7230,Cauvery,9,Arkavati,232,12.97639,77.53611,01-10-2026,-0.05
+66,010201,Karnataka,10,Bengaluru Urban,166,Bengaluru North,12,ULB-Bbmp-CC,7230,Cauvery,9,Arkavati,232,12.97639,77.53611,01-11-2026,-0.05
+78,010204,Karnataka,10,Bengaluru Urban,166,Bengaluru North,12,ULB-Bbmp-CC,7230,Cauvery,9,Arkavati,232,12.98556,77.49861,01-01-2026,29.1
+79,010204,Karnataka,10,Bengaluru Urban,166,Bengaluru North,12,ULB-Bbmp-CC,7230,Cauvery,9,Arkavati,232,12.98556,77.49861,01-02-2026,33.7
+80,010204,Karnataka,10,Bengaluru Urban,166,Bengaluru North,12,ULB-Bbmp-CC,7230,Cauvery,9,Arkavati,232,12.98556,77.49861,01-03-2026,33.6
+81,010204,Karnataka,10,Bengaluru Urban,166,Bengaluru North,12,ULB-Bbmp-CC,7230,Cauvery,9,Arkavati,232,12.98556,77.49861,01-04-2026,36.8
+82,010204,Karnataka,10,Bengaluru Urban,166,Bengaluru North,12,ULB-Bbmp-CC,7230,Cauvery,9,Arkavati,232,12.98556,77.49861,01-05-2026,35.7
+83,010204,Karnataka,10,Bengaluru Urban,166,Bengaluru North,12,ULB-Bbmp-CC,7230,Cauvery,9,Arkavati,232,12.98556,77.49861,01-06-2026,32.5
+84,010204,Karnataka,10,Bengaluru Urban,166,Bengaluru North,12,ULB-Bbmp-CC,7230,Cauvery,9,Arkavati,232,12.98556,77.49861,01-07-2026,-0.05
+85,010204,Karnataka,10,Bengaluru Urban,166,Bengaluru North,12,ULB-Bbmp-CC,7230,Cauvery,9,Arkavati,232,12.98556,77.49861,01-08-2026,-0.05
+86,010204,Karnataka,10,Bengaluru Urban,166,Bengaluru North,12,ULB-Bbmp-CC,7230,Cauvery,9,Arkavati,232,12.98556,77.49861,01-09-2026,-0.05
+87,010204,Karnataka,10,Bengaluru Urban,166,Bengaluru North,12,ULB-Bbmp-CC,7230,Cauvery,9,Arkavati,232,12.98556,77.49861,01-10-2026,-0.05
+88,010204,Karnataka,10,Bengaluru Urban,166,Bengaluru North,12,ULB-Bbmp-CC,7230,Cauvery,9,Arkavati,232,12.98556,77.49861,01-11-2026,-0.05
+243,010311,Karnataka,10,Bengaluru Urban,166,Bengaluru South,13,Channena Halli,4928,Cauvery,9,Arkavati,232,12.9625,77.4125,01-01-2026,13.4
+244,010311,Karnataka,10,Bengaluru Urban,166,Bengaluru South,13,Channena Halli,4928,Cauvery,9,Arkavati,232,12.9625,77.4125,01-02-2026,16.8
+245,010311,Karnataka,10,Bengaluru Urban,166,Bengaluru South,13,Channena Halli,4928,Cauvery,9,Arkavati,232,12.9625,77.4125,01-03-2026,20.2
+246,010311,Karnataka,10,Bengaluru Urban,166,Bengaluru South,13,Channena Halli,4928,Cauvery,9,Arkavati,232,12.9625,77.4125,01-04-2026,21.3
+247,010311,Karnataka,10,Bengaluru Urban,166,Bengaluru South,13,Channena Halli,4928,Cauvery,9,Arkavati,232,12.9625,77.4125,01-05-2026,23.9
+248,010311,Karnataka,10,Bengaluru Urban,166,Bengaluru South,13,Channena Halli,4928,Cauvery,9,Arkavati,232,12.9625,77.4125,01-06-2026,22
+249,010311,Karnataka,10,Bengaluru Urban,166,Bengaluru South,13,Channena Halli,4928,Cauvery,9,Arkavati,232,12.9625,77.4125,01-07-2026,-0.05
+250,010311,Karnataka,10,Bengaluru Urban,166,Bengaluru South,13,Channena Halli,4928,Cauvery,9,Arkavati,232,12.9625,77.4125,01-08-2026,-0.05
+251,010311,Karnataka,10,Bengaluru Urban,166,Bengaluru South,13,Channena Halli,4928,Cauvery,9,Arkavati,232,12.9625,77.4125,01-09-2026,-0.05
+252,010311,Karnataka,10,Bengaluru Urban,166,Bengaluru South,13,Channena Halli,4928,Cauvery,9,Arkavati,232,12.9625,77.4125,01-10-2026,-0.05
+253,010311,Karnataka,10,Bengaluru Urban,166,Bengaluru South,13,Channena Halli,4928,Cauvery,9,Arkavati,232,12.9625,77.4125,01-11-2026,-0.05
+254,010314,Karnataka,10,Bengaluru Urban,166,Bengaluru South,13,Thavarekere,194,Cauvery,9,Arkavati,232,12.97222,77.36111,01-01-2026,17.9
+255,010314,Karnataka,10,Bengaluru Urban,166,Bengaluru South,13,Thavarekere,194,Cauvery,9,Arkavati,232,12.97222,77.36111,01-02-2026,17.1
+256,010314,Karnataka,10,Bengaluru Urban,166,Bengaluru South,13,Thavarekere,194,Cauvery,9,Arkavati,232,12.97222,77.36111,01-03-2026,17.5
+257,010314,Karnataka,10,Bengaluru Urban,166,Bengaluru South,13,Thavarekere,194,Cauvery,9,Arkavati,232,12.97222,77.36111,01-04-2026,17.9
+258,010314,Karnataka,10,Bengaluru Urban,166,Bengaluru South,13,Thavarekere,194,Cauvery,9,Arkavati,232,12.97222,77.36111,01-05-2026,18.9
+259,010314,Karnataka,10,Bengaluru Urban,166,Bengaluru South,13,Thavarekere,194,Cauvery,9,Arkavati,232,12.97222,77.36111,01-06-2026,17
+260,010314,Karnataka,10,Bengaluru Urban,166,Bengaluru South,13,Thavarekere,194,Cauvery,9,Arkavati,232,12.97222,77.36111,01-07-2026,-0.05
+261,010314,Karnataka,10,Bengaluru Urban,166,Bengaluru South,13,Thavarekere,194,Cauvery,9,Arkavati,232,12.97222,77.36111,01-08-2026,-0.05
+262,010314,Karnataka,10,Bengaluru Urban,166,Bengaluru South,13,Thavarekere,194,Cauvery,9,Arkavati,232,12.97222,77.36111,01-09-2026,-0.05
+263,010314,Karnataka,10,Bengaluru Urban,166,Bengaluru South,13,Thavarekere,194,Cauvery,9,Arkavati,232,12.97222,77.36111,01-10-2026,-0.05
+264,010314,Karnataka,10,Bengaluru Urban,166,Bengaluru South,13,Thavarekere,194,Cauvery,9,Arkavati,232,12.97222,77.36111,01-11-2026,-0.05
+265,010316,Karnataka,10,Bengaluru Urban,166,Bengaluru South,13,-,-,Cauvery,9,Arkavati,232,12.92915,77.51733,01-01-2026,17.9
+266,010316,Karnataka,10,Bengaluru Urban,166,Bengaluru South,13,-,-,Cauvery,9,Arkavati,232,12.92915,77.51733,01-02-2026,18.2
+267,010316,Karnataka,10,Bengaluru Urban,166,Bengaluru South,13,-,-,Cauvery,9,Arkavati,232,12.92915,77.51733,01-03-2026,18.3
+268,010316,Karnataka,10,Bengaluru Urban,166,Bengaluru South,13,-,-,Cauvery,9,Arkavati,232,12.92915,77.51733,01-04-2026,18.1
+269,010316,Karnataka,10,Bengaluru Urban,166,Bengaluru South,13,-,-,Cauvery,9,Arkavati,232,12.92915,77.51733,01-05-2026,18.5
+270,010316,Karnataka,10,Bengaluru Urban,166,Bengaluru South,13,-,-,Cauvery,9,Arkavati,232,12.92915,77.51733,01-06-2026,17.8
+271,010316,Karnataka,10,Bengaluru Urban,166,Bengaluru South,13,-,-,Cauvery,9,Arkavati,232,12.92915,77.51733,01-07-2026,-0.05
+272,010316,Karnataka,10,Bengaluru Urban,166,Bengaluru South,13,-,-,Cauvery,9,Arkavati,232,12.92915,77.51733,01-08-2026,-0.05
+273,010316,Karnataka,10,Bengaluru Urban,166,Bengaluru South,13,-,-,Cauvery,9,Arkavati,232,12.92915,77.51733,01-09-2026,-0.05
+274,010316,Karnataka,10,Bengaluru Urban,166,Bengaluru South,13,-,-,Cauvery,9,Arkavati,232,12.92915,77.51733,01-10-2026,-0.05
+275,010316,Karnataka,10,Bengaluru Urban,166,Bengaluru South,13,-,-,Cauvery,9,Arkavati,232,12.92915,77.51733,01-11-2026,-0.05
+276,010317,Karnataka,10,Bengaluru Urban,166,Bengaluru South,13,Chunchana Kuppe,5603,Cauvery,9,Arkavati,232,12.90694,77.40528,01-01-2026,13
+277,010317,Karnataka,10,Bengaluru Urban,166,Bengaluru South,13,Chunchana Kuppe,5603,Cauvery,9,Arkavati,232,12.90694,77.40528,01-02-2026,12.5
+278,010317,Karnataka,10,Bengaluru Urban,166,Bengaluru South,13,Chunchana Kuppe,5603,Cauvery,9,Arkavati,232,12.90694,77.40528,01-03-2026,13.6
+279,010317,Karnataka,10,Bengaluru Urban,166,Bengaluru South,13,Chunchana Kuppe,5603,Cauvery,9,Arkavati,232,12.90694,77.40528,01-04-2026,15.2
+280,010317,Karnataka,10,Bengaluru Urban,166,Bengaluru South,13,Chunchana Kuppe,5603,Cauvery,9,Arkavati,232,12.90694,77.40528,01-05-2026,18.6
+281,010317,Karnataka,10,Bengaluru Urban,166,Bengaluru South,13,Chunchana Kuppe,5603,Cauvery,9,Arkavati,232,12.90694,77.40528,01-06-2026,21
+282,010317,Karnataka,10,Bengaluru Urban,166,Bengaluru South,13,Chunchana Kuppe,5603,Cauvery,9,Arkavati,232,12.90694,77.40528,01-07-2026,-0.05
+283,010317,Karnataka,10,Bengaluru Urban,166,Bengaluru South,13,Chunchana Kuppe,5603,Cauvery,9,Arkavati,232,12.90694,77.40528,01-08-2026,-0.05
+284,010317,Karnataka,10,Bengaluru Urban,166,Bengaluru South,13,Chunchana Kuppe,5603,Cauvery,9,Arkavati,232,12.90694,77.40528,01-09-2026,-0.05
+285,010317,Karnataka,10,Bengaluru Urban,166,Bengaluru South,13,Chunchana Kuppe,5603,Cauvery,9,Arkavati,232,12.90694,77.40528,01-10-2026,-0.05
+286,010317,Karnataka,10,Bengaluru Urban,166,Bengaluru South,13,Chunchana Kuppe,5603,Cauvery,9,Arkavati,232,12.90694,77.40528,01-11-2026,-0.05
+309,010320,Karnataka,10,Bengaluru Urban,166,Bengaluru South,13,Agara,5600,Cauvery,9,Arkavati,232,12.84268,77.51216,01-01-2026,31.1
+310,010320,Karnataka,10,Bengaluru Urban,166,Bengaluru South,13,Agara,5600,Cauvery,9,Arkavati,232,12.84268,77.51216,01-02-2026,31.9
+311,010320,Karnataka,10,Bengaluru Urban,166,Bengaluru South,13,Agara,5600,Cauvery,9,Arkavati,232,12.84268,77.51216,01-03-2026,33
+312,010320,Karnataka,10,Bengaluru Urban,166,Bengaluru South,13,Agara,5600,Cauvery,9,Arkavati,232,12.84268,77.51216,01-04-2026,35.1
+313,010320,Karnataka,10,Bengaluru Urban,166,Bengaluru South,13,Agara,5600,Cauvery,9,Arkavati,232,12.84268,77.51216,01-05-2026,31.6
+314,010320,Karnataka,10,Bengaluru Urban,166,Bengaluru South,13,Agara,5600,Cauvery,9,Arkavati,232,12.84268,77.51216,01-06-2026,31.1
+315,010320,Karnataka,10,Bengaluru Urban,166,Bengaluru South,13,Agara,5600,Cauvery,9,Arkavati,232,12.84268,77.51216,01-07-2026,-0.05
+316,010320,Karnataka,10,Bengaluru Urban,166,Bengaluru South,13,Agara,5600,Cauvery,9,Arkavati,232,12.84268,77.51216,01-08-2026,-0.05
+317,010320,Karnataka,10,Bengaluru Urban,166,Bengaluru South,13,Agara,5600,Cauvery,9,Arkavati,232,12.84268,77.51216,01-09-2026,-0.05
+318,010320,Karnataka,10,Bengaluru Urban,166,Bengaluru South,13,Agara,5600,Cauvery,9,Arkavati,232,12.84268,77.51216,01-10-2026,-0.05
+319,010320,Karnataka,10,Bengaluru Urban,166,Bengaluru South,13,Agara,5600,Cauvery,9,Arkavati,232,12.84268,77.51216,01-11-2026,-0.05
+320,010321,Karnataka,10,Bengaluru Urban,166,Bengaluru South,13,Kumbalagodu,188,Cauvery,9,Arkavati,232,12.87872,77.45073,01-01-2026,58.9
+321,010321,Karnataka,10,Bengaluru Urban,166,Bengaluru South,13,Kumbalagodu,188,Cauvery,9,Arkavati,232,12.87872,77.45073,01-02-2026,60.8
+322,010321,Karnataka,10,Bengaluru Urban,166,Bengaluru South,13,Kumbalagodu,188,Cauvery,9,Arkavati,232,12.87872,77.45073,01-03-2026,61.7
+323,010321,Karnataka,10,Bengaluru Urban,166,Bengaluru South,13,Kumbalagodu,188,Cauvery,9,Arkavati,232,12.87872,77.45073,01-04-2026,63.2
+324,010321,Karnataka,10,Bengaluru Urban,166,Bengaluru South,13,Kumbalagodu,188,Cauvery,9,Arkavati,232,12.87872,77.45073,01-05-2026,64
+325,010321,Karnataka,10,Bengaluru Urban,166,Bengaluru South,13,Kumbalagodu,188,Cauvery,9,Arkavati,232,12.87872,77.45073,01-06-2026,63.5
+326,010321,Karnataka,10,Bengaluru Urban,166,Bengaluru South,13,Kumbalagodu,188,Cauvery,9,Arkavati,232,12.87872,77.45073,01-07-2026,-0.05
+327,010321,Karnataka,10,Bengaluru Urban,166,Bengaluru South,13,Kumbalagodu,188,Cauvery,9,Arkavati,232,12.87872,77.45073,01-08-2026,-0.05
+328,010321,Karnataka,10,Bengaluru Urban,166,Bengaluru South,13,Kumbalagodu,188,Cauvery,9,Arkavati,232,12.87872,77.45073,01-09-2026,-0.05
+329,010321,Karnataka,10,Bengaluru Urban,166,Bengaluru South,13,Kumbalagodu,188,Cauvery,9,Arkavati,232,12.87872,77.45073,01-10-2026,-0.05
+330,010321,Karnataka,10,Bengaluru Urban,166,Bengaluru South,13,Kumbalagodu,188,Cauvery,9,Arkavati,232,12.87872,77.45073,01-11-2026,-0.05
+1571,010846,Karnataka,10,Ramanagara,184,Kanakapura,114,Kaggalahalli,5686,Cauvery,9,Arkavati,232,12.728674,77.487281,01-01-2026,11.68
+1572,010846,Karnataka,10,Ramanagara,184,Kanakapura,114,Kaggalahalli,5686,Cauvery,9,Arkavati,232,12.728674,77.487281,01-02-2026,12.98
+1573,010846,Karnataka,10,Ramanagara,184,Kanakapura,114,Kaggalahalli,5686,Cauvery,9,Arkavati,232,12.728674,77.487281,01-03-2026,11.48
+1574,010846,Karnataka,10,Ramanagara,184,Kanakapura,114,Kaggalahalli,5686,Cauvery,9,Arkavati,232,12.728674,77.487281,01-04-2026,9.68
+1575,010846,Karnataka,10,Ramanagara,184,Kanakapura,114,Kaggalahalli,5686,Cauvery,9,Arkavati,232,12.728674,77.487281,01-05-2026,11.08
+1576,010846,Karnataka,10,Ramanagara,184,Kanakapura,114,Kaggalahalli,5686,Cauvery,9,Arkavati,232,12.728674,77.487281,01-06-2026,18.68
+1577,010846,Karnataka,10,Ramanagara,184,Kanakapura,114,Kaggalahalli,5686,Cauvery,9,Arkavati,232,12.728674,77.487281,01-07-2026,-0.05
+1578,010846,Karnataka,10,Ramanagara,184,Kanakapura,114,Kaggalahalli,5686,Cauvery,9,Arkavati,232,12.728674,77.487281,01-08-2026,-0.05
+1579,010846,Karnataka,10,Ramanagara,184,Kanakapura,114,Kaggalahalli,5686,Cauvery,9,Arkavati,232,12.728674,77.487281,01-09-2026,-0.05
+1580,010846,Karnataka,10,Ramanagara,184,Kanakapura,114,Kaggalahalli,5686,Cauvery,9,Arkavati,232,12.728674,77.487281,01-10-2026,-0.05
+1601,010903,Karnataka,10,Ramanagara,184,Magadi,115,Hanchikuppe,7053,Cauvery,9,Shimsha,231,12.89,77.28,01-01-2026,13.95
+1602,010903,Karnataka,10,Ramanagara,184,Magadi,115,Hanchikuppe,7053,Cauvery,9,Shimsha,231,12.89,77.28,01-02-2026,14.7
+1603,010903,Karnataka,10,Ramanagara,184,Magadi,115,Hanchikuppe,7053,Cauvery,9,Shimsha,231,12.89,77.28,01-03-2026,15.96
+1604,010903,Karnataka,10,Ramanagara,184,Magadi,115,Hanchikuppe,7053,Cauvery,9,Shimsha,231,12.89,77.28,01-04-2026,14.7
+1605,010903,Karnataka,10,Ramanagara,184,Magadi,115,Hanchikuppe,7053,Cauvery,9,Shimsha,231,12.89,77.28,01-05-2026,11.8
+1606,010903,Karnataka,10,Ramanagara,184,Magadi,115,Hanchikuppe,7053,Cauvery,9,Shimsha,231,12.89,77.28,01-06-2026,21.7
+1607,010903,Karnataka,10,Ramanagara,184,Magadi,115,Hanchikuppe,7053,Cauvery,9,Shimsha,231,12.89,77.28,01-07-2026,-0.05
+1608,010903,Karnataka,10,Ramanagara,184,Magadi,115,Hanchikuppe,7053,Cauvery,9,Shimsha,231,12.89,77.28,01-08-2026,-0.05
+1609,010903,Karnataka,10,Ramanagara,184,Magadi,115,Hanchikuppe,7053,Cauvery,9,Shimsha,231,12.89,77.28,01-09-2026,-0.05
+1610,010903,Karnataka,10,Ramanagara,184,Magadi,115,Hanchikuppe,7053,Cauvery,9,Shimsha,231,12.89,77.28,01-10-2026,-0.05
+1951,011105,Karnataka,10,Ramanagara,184,Ramanagaram,116,-,-,Cauvery,9,Arkavati,232,12.853175,77.299658,01-01-2026,23.1
+1952,011105,Karnataka,10,Ramanagara,184,Ramanagaram,116,-,-,Cauvery,9,Arkavati,232,12.853175,77.299658,01-02-2026,30
+1953,011105,Karnataka,10,Ramanagara,184,Ramanagaram,116,-,-,Cauvery,9,Arkavati,232,12.853175,77.299658,01-03-2026,34.62
+1954,011105,Karnataka,10,Ramanagara,184,Ramanagaram,116,-,-,Cauvery,9,Arkavati,232,12.853175,77.299658,01-04-2026,38.72
+1955,011105,Karnataka,10,Ramanagara,184,Ramanagaram,116,-,-,Cauvery,9,Arkavati,232,12.853175,77.299658,01-05-2026,44.5
+1956,011105,Karnataka,10,Ramanagara,184,Ramanagaram,116,-,-,Cauvery,9,Arkavati,232,12.853175,77.299658,01-06-2026,46.72
+1957,011105,Karnataka,10,Ramanagara,184,Ramanagaram,116,-,-,Cauvery,9,Arkavati,232,12.853175,77.299658,01-07-2026,-0.05
+1958,011105,Karnataka,10,Ramanagara,184,Ramanagaram,116,-,-,Cauvery,9,Arkavati,232,12.853175,77.299658,01-08-2026,-0.05
+1959,011105,Karnataka,10,Ramanagara,184,Ramanagaram,116,-,-,Cauvery,9,Arkavati,232,12.853175,77.299658,01-09-2026,-0.05
+1960,011105,Karnataka,10,Ramanagara,184,Ramanagaram,116,-,-,Cauvery,9,Arkavati,232,12.853175,77.299658,01-10-2026,-0.05
+1971,011108,Karnataka,10,Ramanagara,184,Ramanagaram,116,-,-,Cauvery,9,Arkavati,232,12.727012,77.285382,01-01-2026,14.9
+1972,011108,Karnataka,10,Ramanagara,184,Ramanagaram,116,-,-,Cauvery,9,Arkavati,232,12.727012,77.285382,01-02-2026,18.2
+1973,011108,Karnataka,10,Ramanagara,184,Ramanagaram,116,-,-,Cauvery,9,Arkavati,232,12.727012,77.285382,01-03-2026,18.1
+1974,011108,Karnataka,10,Ramanagara,184,Ramanagaram,116,-,-,Cauvery,9,Arkavati,232,12.727012,77.285382,01-04-2026,16.3
+1975,011108,Karnataka,10,Ramanagara,184,Ramanagaram,116,-,-,Cauvery,9,Arkavati,232,12.727012,77.285382,01-05-2026,15
+1976,011108,Karnataka,10,Ramanagara,184,Ramanagaram,116,-,-,Cauvery,9,Arkavati,232,12.727012,77.285382,01-06-2026,14.48
+1977,011108,Karnataka,10,Ramanagara,184,Ramanagaram,116,-,-,Cauvery,9,Arkavati,232,12.727012,77.285382,01-07-2026,-0.05
+1978,011108,Karnataka,10,Ramanagara,184,Ramanagaram,116,-,-,Cauvery,9,Arkavati,232,12.727012,77.285382,01-08-2026,-0.05
+1979,011108,Karnataka,10,Ramanagara,184,Ramanagaram,116,-,-,Cauvery,9,Arkavati,232,12.727012,77.285382,01-09-2026,-0.05
+1980,011108,Karnataka,10,Ramanagara,184,Ramanagaram,116,-,-,Cauvery,9,Arkavati,232,12.727012,77.285382,01-10-2026,-0.05
+1991,011111,Karnataka,10,Ramanagara,184,Ramanagaram,116,-,-,Cauvery,9,Arkavati,232,12.750951,77.422782,01-01-2026,42.2
+1992,011111,Karnataka,10,Ramanagara,184,Ramanagaram,116,-,-,Cauvery,9,Arkavati,232,12.750951,77.422782,01-02-2026,46.18
+1993,011111,Karnataka,10,Ramanagara,184,Ramanagaram,116,-,-,Cauvery,9,Arkavati,232,12.750951,77.422782,01-03-2026,75.03
+1994,011111,Karnataka,10,Ramanagara,184,Ramanagaram,116,-,-,Cauvery,9,Arkavati,232,12.750951,77.422782,01-04-2026,76.24
+1995,011111,Karnataka,10,Ramanagara,184,Ramanagaram,116,-,-,Cauvery,9,Arkavati,232,12.750951,77.422782,01-05-2026,74.06
+1996,011111,Karnataka,10,Ramanagara,184,Ramanagaram,116,-,-,Cauvery,9,Arkavati,232,12.750951,77.422782,01-06-2026,70.18
+1997,011111,Karnataka,10,Ramanagara,184,Ramanagaram,116,-,-,Cauvery,9,Arkavati,232,12.750951,77.422782,01-07-2026,-0.05
+1998,011111,Karnataka,10,Ramanagara,184,Ramanagaram,116,-,-,Cauvery,9,Arkavati,232,12.750951,77.422782,01-08-2026,-0.05
+1999,011111,Karnataka,10,Ramanagara,184,Ramanagaram,116,-,-,Cauvery,9,Arkavati,232,12.750951,77.422782,01-09-2026,-0.05
+2000,011111,Karnataka,10,Ramanagara,184,Ramanagaram,116,-,-,Cauvery,9,Arkavati,232,12.750951,77.422782,01-10-2026,-0.05
+2001,011112,Karnataka,10,Ramanagara,184,Ramanagaram,116,Harisandra,349,Cauvery,9,Shimsha,231,12.798469,77.293397,01-01-2026,28.09
+2002,011112,Karnataka,10,Ramanagara,184,Ramanagaram,116,Harisandra,349,Cauvery,9,Shimsha,231,12.798469,77.293397,01-02-2026,32.69
+2003,011112,Karnataka,10,Ramanagara,184,Ramanagaram,116,Harisandra,349,Cauvery,9,Shimsha,231,12.798469,77.293397,01-03-2026,53.16
+2004,011112,Karnataka,10,Ramanagara,184,Ramanagaram,116,Harisandra,349,Cauvery,9,Shimsha,231,12.798469,77.293397,01-04-2026,56.38
+2005,011112,Karnataka,10,Ramanagara,184,Ramanagaram,116,Harisandra,349,Cauvery,9,Shimsha,231,12.798469,77.293397,01-05-2026,62.19
+2006,011112,Karnataka,10,Ramanagara,184,Ramanagaram,116,Harisandra,349,Cauvery,9,Shimsha,231,12.798469,77.293397,01-06-2026,55.01
+2007,011112,Karnataka,10,Ramanagara,184,Ramanagaram,116,Harisandra,349,Cauvery,9,Shimsha,231,12.798469,77.293397,01-07-2026,-0.05
+2008,011112,Karnataka,10,Ramanagara,184,Ramanagaram,116,Harisandra,349,Cauvery,9,Shimsha,231,12.798469,77.293397,01-08-2026,-0.05
+2009,011112,Karnataka,10,Ramanagara,184,Ramanagaram,116,Harisandra,349,Cauvery,9,Shimsha,231,12.798469,77.293397,01-09-2026,-0.05
+2010,011112,Karnataka,10,Ramanagara,184,Ramanagaram,116,Harisandra,349,Cauvery,9,Shimsha,231,12.798469,77.293397,01-10-2026,-0.05
+2021,011114,Karnataka,10,Ramanagara,184,Ramanagaram,116,Kanchugarana Halli,7059,Cauvery,9,Arkavati,232,12.73326,77.45526,01-01-2026,11.38
+2022,011114,Karnataka,10,Ramanagara,184,Ramanagaram,116,Kanchugarana Halli,7059,Cauvery,9,Arkavati,232,12.73326,77.45526,01-02-2026,14.48
+2023,011114,Karnataka,10,Ramanagara,184,Ramanagaram,116,Kanchugarana Halli,7059,Cauvery,9,Arkavati,232,12.73326,77.45526,01-03-2026,16.7
+2024,011114,Karnataka,10,Ramanagara,184,Ramanagaram,116,Kanchugarana Halli,7059,Cauvery,9,Arkavati,232,12.73326,77.45526,01-04-2026,17.65
+2025,011114,Karnataka,10,Ramanagara,184,Ramanagaram,116,Kanchugarana Halli,7059,Cauvery,9,Arkavati,232,12.73326,77.45526,01-05-2026,18.28
+2026,011114,Karnataka,10,Ramanagara,184,Ramanagaram,116,Kanchugarana Halli,7059,Cauvery,9,Arkavati,232,12.73326,77.45526,01-06-2026,22.38
+2027,011114,Karnataka,10,Ramanagara,184,Ramanagaram,116,Kanchugarana Halli,7059,Cauvery,9,Arkavati,232,12.73326,77.45526,01-07-2026,-0.05
+2028,011114,Karnataka,10,Ramanagara,184,Ramanagaram,116,Kanchugarana Halli,7059,Cauvery,9,Arkavati,232,12.73326,77.45526,01-08-2026,-0.05
+2029,011114,Karnataka,10,Ramanagara,184,Ramanagaram,116,Kanchugarana Halli,7059,Cauvery,9,Arkavati,232,12.73326,77.45526,01-09-2026,-0.05
+2030,011114,Karnataka,10,Ramanagara,184,Ramanagaram,116,Kanchugarana Halli,7059,Cauvery,9,Arkavati,232,12.73326,77.45526,01-10-2026,-0.05
+2041,011116,Karnataka,10,Ramanagara,184,Ramanagaram,116,Manchanayakana Hally,354,Cauvery,9,Arkavati,232,12.80546,77.40537,01-01-2026,12.07
+2042,011116,Karnataka,10,Ramanagara,184,Ramanagaram,116,Manchanayakana Hally,354,Cauvery,9,Arkavati,232,12.80546,77.40537,01-02-2026,13.16
+2043,011116,Karnataka,10,Ramanagara,184,Ramanagaram,116,Manchanayakana Hally,354,Cauvery,9,Arkavati,232,12.80546,77.40537,01-03-2026,16.56
+2044,011116,Karnataka,10,Ramanagara,184,Ramanagaram,116,Manchanayakana Hally,354,Cauvery,9,Arkavati,232,12.80546,77.40537,01-04-2026,15.81
+2045,011116,Karnataka,10,Ramanagara,184,Ramanagaram,116,Manchanayakana Hally,354,Cauvery,9,Arkavati,232,12.80546,77.40537,01-05-2026,15.76
+2046,011116,Karnataka,10,Ramanagara,184,Ramanagaram,116,Manchanayakana Hally,354,Cauvery,9,Arkavati,232,12.80546,77.40537,01-06-2026,15.06
+2047,011116,Karnataka,10,Ramanagara,184,Ramanagaram,116,Manchanayakana Hally,354,Cauvery,9,Arkavati,232,12.80546,77.40537,01-07-2026,-0.05
+2048,011116,Karnataka,10,Ramanagara,184,Ramanagaram,116,Manchanayakana Hally,354,Cauvery,9,Arkavati,232,12.80546,77.40537,01-08-2026,-0.05
+2049,011116,Karnataka,10,Ramanagara,184,Ramanagaram,116,Manchanayakana Hally,354,Cauvery,9,Arkavati,232,12.80546,77.40537,01-09-2026,-0.05
+2050,011116,Karnataka,10,Ramanagara,184,Ramanagaram,116,Manchanayakana Hally,354,Cauvery,9,Arkavati,232,12.80546,77.40537,01-10-2026,-0.05
+2061,011118,Karnataka,10,Ramanagara,184,Ramanagaram,116,Mayaganahalli,355,Cauvery,9,Arkavati,232,12.775004,77.334962,01-01-2026,20.16
+2062,011118,Karnataka,10,Ramanagara,184,Ramanagaram,116,Mayaganahalli,355,Cauvery,9,Arkavati,232,12.775004,77.334962,01-02-2026,22.28
+2063,011118,Karnataka,10,Ramanagara,184,Ramanagaram,116,Mayaganahalli,355,Cauvery,9,Arkavati,232,12.775004,77.334962,01-03-2026,36.28
+2064,011118,Karnataka,10,Ramanagara,184,Ramanagaram,116,Mayaganahalli,355,Cauvery,9,Arkavati,232,12.775004,77.334962,01-04-2026,38.81
+2065,011118,Karnataka,10,Ramanagara,184,Ramanagaram,116,Mayaganahalli,355,Cauvery,9,Arkavati,232,12.775004,77.334962,01-05-2026,40.06
+2066,011118,Karnataka,10,Ramanagara,184,Ramanagaram,116,Mayaganahalli,355,Cauvery,9,Arkavati,232,12.775004,77.334962,01-06-2026,45.28
+2067,011118,Karnataka,10,Ramanagara,184,Ramanagaram,116,Mayaganahalli,355,Cauvery,9,Arkavati,232,12.775004,77.334962,01-07-2026,-0.05
+2068,011118,Karnataka,10,Ramanagara,184,Ramanagaram,116,Mayaganahalli,355,Cauvery,9,Arkavati,232,12.775004,77.334962,01-08-2026,-0.05
+2069,011118,Karnataka,10,Ramanagara,184,Ramanagaram,116,Mayaganahalli,355,Cauvery,9,Arkavati,232,12.775004,77.334962,01-09-2026,-0.05
+2070,011118,Karnataka,10,Ramanagara,184,Ramanagaram,116,Mayaganahalli,355,Cauvery,9,Arkavati,232,12.775004,77.334962,01-10-2026,-0.05
+2091,011121,Karnataka,10,Ramanagara,184,Ramanagaram,116,Gopahalli,7057,Cauvery,9,Arkavati,232,12.728081,77.399361,01-01-2026,83.14
+2092,011121,Karnataka,10,Ramanagara,184,Ramanagaram,116,Gopahalli,7057,Cauvery,9,Arkavati,232,12.728081,77.399361,01-02-2026,83.64
+2093,011121,Karnataka,10,Ramanagara,184,Ramanagaram,116,Gopahalli,7057,Cauvery,9,Arkavati,232,12.728081,77.399361,01-03-2026,71.94
+2094,011121,Karnataka,10,Ramanagara,184,Ramanagaram,116,Gopahalli,7057,Cauvery,9,Arkavati,232,12.728081,77.399361,01-04-2026,72.1
+2095,011121,Karnataka,10,Ramanagara,184,Ramanagaram,116,Gopahalli,7057,Cauvery,9,Arkavati,232,12.728081,77.399361,01-05-2026,70.84
+2096,011121,Karnataka,10,Ramanagara,184,Ramanagaram,116,Gopahalli,7057,Cauvery,9,Arkavati,232,12.728081,77.399361,01-06-2026,85.14
+2097,011121,Karnataka,10,Ramanagara,184,Ramanagaram,116,Gopahalli,7057,Cauvery,9,Arkavati,232,12.728081,77.399361,01-07-2026,-0.05
+2098,011121,Karnataka,10,Ramanagara,184,Ramanagaram,116,Gopahalli,7057,Cauvery,9,Arkavati,232,12.728081,77.399361,01-08-2026,-0.05
+2099,011121,Karnataka,10,Ramanagara,184,Ramanagaram,116,Gopahalli,7057,Cauvery,9,Arkavati,232,12.728081,77.399361,01-09-2026,-0.05
+2100,011121,Karnataka,10,Ramanagara,184,Ramanagaram,116,Gopahalli,7057,Cauvery,9,Arkavati,232,12.728081,77.399361,01-10-2026,-0.05
+2111,011123,Karnataka,10,Ramanagara,184,Ramanagaram,116,-,-,Cauvery,9,Arkavati,232,12.854516,77.364693,01-01-2026,11.5
+2112,011123,Karnataka,10,Ramanagara,184,Ramanagaram,116,-,-,Cauvery,9,Arkavati,232,12.854516,77.364693,01-02-2026,21.1
+2113,011123,Karnataka,10,Ramanagara,184,Ramanagaram,116,-,-,Cauvery,9,Arkavati,232,12.854516,77.364693,01-03-2026,17.12
+2114,011123,Karnataka,10,Ramanagara,184,Ramanagaram,116,-,-,Cauvery,9,Arkavati,232,12.854516,77.364693,01-04-2026,17.16
+2115,011123,Karnataka,10,Ramanagara,184,Ramanagaram,116,-,-,Cauvery,9,Arkavati,232,12.854516,77.364693,01-05-2026,19.9
+2116,011123,Karnataka,10,Ramanagara,184,Ramanagaram,116,-,-,Cauvery,9,Arkavati,232,12.854516,77.364693,01-06-2026,19.12
+2117,011123,Karnataka,10,Ramanagara,184,Ramanagaram,116,-,-,Cauvery,9,Arkavati,232,12.854516,77.364693,01-07-2026,-0.05
+2118,011123,Karnataka,10,Ramanagara,184,Ramanagaram,116,-,-,Cauvery,9,Arkavati,232,12.854516,77.364693,01-08-2026,-0.05
+2119,011123,Karnataka,10,Ramanagara,184,Ramanagaram,116,-,-,Cauvery,9,Arkavati,232,12.854516,77.364693,01-09-2026,-0.05
+2120,011123,Karnataka,10,Ramanagara,184,Ramanagaram,116,-,-,Cauvery,9,Arkavati,232,12.854516,77.364693,01-10-2026,-0.05
+2227,011233,Karnataka,10,Bengaluru Urban,166,Bengaluru South,13,Thavarekere,194,Cauvery,9,Arkavati,232,12.87354,77.54282,01-01-2026,28.6
+2228,011233,Karnataka,10,Bengaluru Urban,166,Bengaluru South,13,Thavarekere,194,Cauvery,9,Arkavati,232,12.87354,77.54282,01-02-2026,29.2
+2229,011233,Karnataka,10,Bengaluru Urban,166,Bengaluru South,13,Thavarekere,194,Cauvery,9,Arkavati,232,12.87354,77.54282,01-03-2026,30.2
+2230,011233,Karnataka,10,Bengaluru Urban,166,Bengaluru South,13,Thavarekere,194,Cauvery,9,Arkavati,232,12.87354,77.54282,01-04-2026,31.5
+2231,011233,Karnataka,10,Bengaluru Urban,166,Bengaluru South,13,Thavarekere,194,Cauvery,9,Arkavati,232,12.87354,77.54282,01-05-2026,28.8
+2232,011233,Karnataka,10,Bengaluru Urban,166,Bengaluru South,13,Thavarekere,194,Cauvery,9,Arkavati,232,12.87354,77.54282,01-06-2026,28.1
+2233,011233,Karnataka,10,Bengaluru Urban,166,Bengaluru South,13,Thavarekere,194,Cauvery,9,Arkavati,232,12.87354,77.54282,01-07-2026,-0.05
+2234,011233,Karnataka,10,Bengaluru Urban,166,Bengaluru South,13,Thavarekere,194,Cauvery,9,Arkavati,232,12.87354,77.54282,01-08-2026,-0.05
+2235,011233,Karnataka,10,Bengaluru Urban,166,Bengaluru South,13,Thavarekere,194,Cauvery,9,Arkavati,232,12.87354,77.54282,01-09-2026,-0.05
+2236,011233,Karnataka,10,Bengaluru Urban,166,Bengaluru South,13,Thavarekere,194,Cauvery,9,Arkavati,232,12.87354,77.54282,01-10-2026,-0.05
+2237,011233,Karnataka,10,Bengaluru Urban,166,Bengaluru South,13,Thavarekere,194,Cauvery,9,Arkavati,232,12.87354,77.54282,01-11-2026,-0.05

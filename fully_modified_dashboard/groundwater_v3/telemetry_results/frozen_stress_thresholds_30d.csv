@@ -1,0 +1,31 @@
+sensor,season,watch_threshold,critical_threshold,rule,history_days,season_days,threshold_cutoff
+010316,dry,17.743125,17.82945,limited_station_history_fallback,168,151,2025-06-30
+010316,monsoon,17.743125,17.82945,limited_station_history_fallback,168,17,2025-06-30
+010316,post_monsoon,17.743125,17.82945,limited_station_history_fallback,168,0,2025-06-30
+010317,dry,,,unknown_insufficient_history,2,2,2025-06-30
+010317,monsoon,,,unknown_insufficient_history,2,0,2025-06-30
+010317,post_monsoon,,,unknown_insufficient_history,2,0,2025-06-30
+010320,dry,27.985,28.081,limited_station_history_fallback,220,91,2025-06-30
+010320,monsoon,28.125,28.2555,station_season_training_only,220,74,2025-06-30
+010320,post_monsoon,27.985,28.081,limited_station_history_fallback,220,55,2025-06-30
+011111,dry,,,unknown_insufficient_history,83,63,2025-06-30
+011111,monsoon,,,unknown_insufficient_history,83,20,2025-06-30
+011111,post_monsoon,,,unknown_insufficient_history,83,0,2025-06-30
+011116,dry,15.461375,17.06985,station_season_training_only,168,148,2025-06-30
+011116,monsoon,15.29275,16.78565,limited_station_history_fallback,168,20,2025-06-30
+011116,post_monsoon,15.29275,16.78565,limited_station_history_fallback,168,0,2025-06-30
+011118,dry,25.918,32.0812,station_season_training_only,144,125,2025-06-30
+011118,monsoon,24.3975,31.9341,limited_station_history_fallback,144,19,2025-06-30
+011118,post_monsoon,24.3975,31.9341,limited_station_history_fallback,144,0,2025-06-30
+011123,dry,,,unknown_insufficient_history,6,5,2025-06-30
+011123,monsoon,,,unknown_insufficient_history,6,1,2025-06-30
+011123,post_monsoon,,,unknown_insufficient_history,6,0,2025-06-30
+011233,dry,46.065,48.84,station_season_training_only,326,179,2025-06-30
+011233,monsoon,41.72875,45.22300000000001,station_season_training_only,326,92,2025-06-30
+011233,post_monsoon,42.916250000000005,48.365,limited_station_history_fallback,326,55,2025-06-30
+Bang Uni Ars Ls_1,dry,27.015,33.52,station_season_training_only,606,287,2025-06-30
+Bang Uni Ars Ls_1,monsoon,33.53,33.53,station_season_training_only,606,148,2025-06-30
+Bang Uni Ars Ls_1,post_monsoon,21.127499999999998,24.96,station_season_training_only,606,171,2025-06-30
+Thalaghattapurapz_1,dry,8.76625,9.065,station_season_training_only,677,292,2025-06-30
+Thalaghattapurapz_1,monsoon,7.56,7.7405,station_season_training_only,677,210,2025-06-30
+Thalaghattapurapz_1,post_monsoon,6.217499999999999,6.516,station_season_training_only,677,175,2025-06-30

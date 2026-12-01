@@ -1,0 +1,500 @@
+{
+  "distance": {
+    "options": {
+      "kc": 1.02841,
+      "irrigated_share": 0.234286,
+      "efficiency": 0.75,
+      "effective_rain_fraction": 0.7,
+      "diversion_fraction": 0.25,
+      "max_distance_km": 30,
+      "month": 3,
+      "weather": "typical",
+      "mode": "conditional",
+      "policy": "distance",
+      "fairness_strength": 1.0,
+      "historical_stress_multiplier": 1.25,
+      "demand_profile": "manual"
+    },
+    "historical_weather_month": "2023-03",
+    "demands": [
+      {
+        "watershed_id": "05-ARK-AGR-01",
+        "cropland_ha": 958.863,
+        "irrigated_area_proxy_ha": 224.648176818,
+        "net_deficit_mm": 178.4466356,
+        "demand_m3_day": 17242.02638574022,
+        "et0_mm": 182.16,
+        "rain_mm": 12.6979,
+        "month": "2023-03"
+      },
+      {
+        "watershed_id": "05-ARK-AGR-02",
+        "cropland_ha": 244.432,
+        "irrigated_area_proxy_ha": 57.266995552,
+        "net_deficit_mm": 185.6455263,
+        "demand_m3_day": 4572.628614568085,
+        "et0_mm": 183.43,
+        "rain_mm": 4.2796,
+        "month": "2023-03"
+      },
+      {
+        "watershed_id": "05-ARK-AGR-03",
+        "cropland_ha": 1894.531,
+        "irrigated_area_proxy_ha": 443.86208986599996,
+        "net_deficit_mm": 184.3026133,
+        "demand_m3_day": 35184.921766496016,
+        "et0_mm": 183.13,
+        "rain_mm": 5.7573,
+        "month": "2023-03"
+      },
+      {
+        "watershed_id": "05-ARK-AGR-04",
+        "cropland_ha": 758.231,
+        "irrigated_area_proxy_ha": 177.642908066,
+        "net_deficit_mm": 187.2733337,
+        "demand_m3_day": 14308.72240932578,
+        "et0_mm": 184.57,
+        "rain_mm": 3.629,
+        "month": "2023-03"
+      }
+    ],
+    "conditional_supply_m3_day": {
+      "BWSSB-VV-DOD-20": 4765.856000000001,
+      "BWSSB-VV-DOD-40": 9706.5895
+    },
+    "flows": [
+      {
+        "stp_id": "BWSSB-VV-DOD-20",
+        "watershed_id": "05-ARK-AGR-01",
+        "distance_km": 13.41608,
+        "route_status": "unverified straight-line to cropland-weighted reference (not a farm or pipeline)",
+        "verified_delivery": false,
+        "allocated_m3_day": 4765.856000000002
+      },
+      {
+        "stp_id": "BWSSB-VV-DOD-20",
+        "watershed_id": "05-ARK-AGR-02",
+        "distance_km": 20.290571,
+        "route_status": "unverified straight-line to cropland-weighted reference (not a farm or pipeline)",
+        "verified_delivery": false,
+        "allocated_m3_day": 0.0
+      },
+      {
+        "stp_id": "BWSSB-VV-DOD-20",
+        "watershed_id": "05-ARK-AGR-03",
+        "distance_km": 19.926376,
+        "route_status": "unverified straight-line to cropland-weighted reference (not a farm or pipeline)",
+        "verified_delivery": false,
+        "allocated_m3_day": 0.0
+      },
+      {
+        "stp_id": "BWSSB-VV-DOD-20",
+        "watershed_id": "05-ARK-AGR-04",
+        "distance_km": 22.909302,
+        "route_status": "unverified straight-line to cropland-weighted reference (not a farm or pipeline)",
+        "verified_delivery": false,
+        "allocated_m3_day": 0.0
+      },
+      {
+        "stp_id": "BWSSB-VV-DOD-40",
+        "watershed_id": "05-ARK-AGR-01",
+        "distance_km": 13.398016,
+        "route_status": "unverified straight-line to cropland-weighted reference (not a farm or pipeline)",
+        "verified_delivery": false,
+        "allocated_m3_day": 9706.5895
+      },
+      {
+        "stp_id": "BWSSB-VV-DOD-40",
+        "watershed_id": "05-ARK-AGR-02",
+        "distance_km": 20.274225,
+        "route_status": "unverified straight-line to cropland-weighted reference (not a farm or pipeline)",
+        "verified_delivery": false,
+        "allocated_m3_day": 0.0
+      },
+      {
+        "stp_id": "BWSSB-VV-DOD-40",
+        "watershed_id": "05-ARK-AGR-03",
+        "distance_km": 19.921932,
+        "route_status": "unverified straight-line to cropland-weighted reference (not a farm or pipeline)",
+        "verified_delivery": false,
+        "allocated_m3_day": 0.0
+      },
+      {
+        "stp_id": "BWSSB-VV-DOD-40",
+        "watershed_id": "05-ARK-AGR-04",
+        "distance_km": 22.898473,
+        "route_status": "unverified straight-line to cropland-weighted reference (not a farm or pipeline)",
+        "verified_delivery": false,
+        "allocated_m3_day": 0.0
+      }
+    ],
+    "total_demand_m3_day": 71308.29917613011,
+    "total_allocated_m3_day": 14472.445500000002,
+    "unmet_m3_day": 56835.85367613011,
+    "distance_proxy_m3_km_day": 193988.14679091203,
+    "verified_allocation_m3_day": 0,
+    "distance_baseline_m3_km_day": 193988.14679091203,
+    "priority_weights": {
+      "05-ARK-AGR-01": 1.0,
+      "05-ARK-AGR-02": 1.0,
+      "05-ARK-AGR-03": 1.0,
+      "05-ARK-AGR-04": 1.0
+    },
+    "reachable_watersheds": [
+      "05-ARK-AGR-01",
+      "05-ARK-AGR-02",
+      "05-ARK-AGR-03",
+      "05-ARK-AGR-04"
+    ],
+    "unreachable_positive_watersheds": [],
+    "max_normalized_floor": null,
+    "applied_normalized_floor": null,
+    "coverage_by_watershed": {
+      "05-ARK-AGR-01": 0.8393703371182193,
+      "05-ARK-AGR-02": 0.0,
+      "05-ARK-AGR-03": 0.0,
+      "05-ARK-AGR-04": 0.0
+    },
+    "quota_m3_day": {
+      "05-ARK-AGR-01": 0.0,
+      "05-ARK-AGR-02": 0.0,
+      "05-ARK-AGR-03": 0.0,
+      "05-ARK-AGR-04": 0.0
+    },
+    "minimum_coverage_all": 0.0,
+    "minimum_coverage_reachable": 0.0,
+    "watersheds_served": 1
+  },
+  "balanced": {
+    "options": {
+      "kc": 1.02841,
+      "irrigated_share": 0.234286,
+      "efficiency": 0.75,
+      "effective_rain_fraction": 0.7,
+      "diversion_fraction": 0.25,
+      "max_distance_km": 30,
+      "month": 3,
+      "weather": "typical",
+      "mode": "conditional",
+      "policy": "balanced",
+      "fairness_strength": 1.0,
+      "historical_stress_multiplier": 1.25,
+      "demand_profile": "manual"
+    },
+    "historical_weather_month": "2023-03",
+    "demands": [
+      {
+        "watershed_id": "05-ARK-AGR-01",
+        "cropland_ha": 958.863,
+        "irrigated_area_proxy_ha": 224.648176818,
+        "net_deficit_mm": 178.4466356,
+        "demand_m3_day": 17242.02638574022,
+        "et0_mm": 182.16,
+        "rain_mm": 12.6979,
+        "month": "2023-03"
+      },
+      {
+        "watershed_id": "05-ARK-AGR-02",
+        "cropland_ha": 244.432,
+        "irrigated_area_proxy_ha": 57.266995552,
+        "net_deficit_mm": 185.6455263,
+        "demand_m3_day": 4572.628614568085,
+        "et0_mm": 183.43,
+        "rain_mm": 4.2796,
+        "month": "2023-03"
+      },
+      {
+        "watershed_id": "05-ARK-AGR-03",
+        "cropland_ha": 1894.531,
+        "irrigated_area_proxy_ha": 443.86208986599996,
+        "net_deficit_mm": 184.3026133,
+        "demand_m3_day": 35184.921766496016,
+        "et0_mm": 183.13,
+        "rain_mm": 5.7573,
+        "month": "2023-03"
+      },
+      {
+        "watershed_id": "05-ARK-AGR-04",
+        "cropland_ha": 758.231,
+        "irrigated_area_proxy_ha": 177.642908066,
+        "net_deficit_mm": 187.2733337,
+        "demand_m3_day": 14308.72240932578,
+        "et0_mm": 184.57,
+        "rain_mm": 3.629,
+        "month": "2023-03"
+      }
+    ],
+    "conditional_supply_m3_day": {
+      "BWSSB-VV-DOD-20": 4765.856000000001,
+      "BWSSB-VV-DOD-40": 9706.5895
+    },
+    "flows": [
+      {
+        "stp_id": "BWSSB-VV-DOD-20",
+        "watershed_id": "05-ARK-AGR-01",
+        "distance_km": 13.41608,
+        "route_status": "unverified straight-line to cropland-weighted reference (not a farm or pipeline)",
+        "verified_delivery": false,
+        "allocated_m3_day": 0
+      },
+      {
+        "stp_id": "BWSSB-VV-DOD-20",
+        "watershed_id": "05-ARK-AGR-02",
+        "distance_km": 20.290571,
+        "route_status": "unverified straight-line to cropland-weighted reference (not a farm or pipeline)",
+        "verified_delivery": false,
+        "allocated_m3_day": 0
+      },
+      {
+        "stp_id": "BWSSB-VV-DOD-20",
+        "watershed_id": "05-ARK-AGR-03",
+        "distance_km": 19.926376,
+        "route_status": "unverified straight-line to cropland-weighted reference (not a farm or pipeline)",
+        "verified_delivery": false,
+        "allocated_m3_day": 4765.856000000002
+      },
+      {
+        "stp_id": "BWSSB-VV-DOD-20",
+        "watershed_id": "05-ARK-AGR-04",
+        "distance_km": 22.909302,
+        "route_status": "unverified straight-line to cropland-weighted reference (not a farm or pipeline)",
+        "verified_delivery": false,
+        "allocated_m3_day": 0
+      },
+      {
+        "stp_id": "BWSSB-VV-DOD-40",
+        "watershed_id": "05-ARK-AGR-01",
+        "distance_km": 13.398016,
+        "route_status": "unverified straight-line to cropland-weighted reference (not a farm or pipeline)",
+        "verified_delivery": false,
+        "allocated_m3_day": 3499.3723039283623
+      },
+      {
+        "stp_id": "BWSSB-VV-DOD-40",
+        "watershed_id": "05-ARK-AGR-02",
+        "distance_km": 20.274225,
+        "route_status": "unverified straight-line to cropland-weighted reference (not a farm or pipeline)",
+        "verified_delivery": false,
+        "allocated_m3_day": 928.0423061644051
+      },
+      {
+        "stp_id": "BWSSB-VV-DOD-40",
+        "watershed_id": "05-ARK-AGR-03",
+        "distance_km": 19.921932,
+        "route_status": "unverified straight-line to cropland-weighted reference (not a farm or pipeline)",
+        "verified_delivery": false,
+        "allocated_m3_day": 2375.13415921883
+      },
+      {
+        "stp_id": "BWSSB-VV-DOD-40",
+        "watershed_id": "05-ARK-AGR-04",
+        "distance_km": 22.898473,
+        "route_status": "unverified straight-line to cropland-weighted reference (not a farm or pipeline)",
+        "verified_delivery": false,
+        "allocated_m3_day": 2904.040730688402
+      }
+    ],
+    "total_demand_m3_day": 71308.29917613011,
+    "total_allocated_m3_day": 14472.445500000002,
+    "unmet_m3_day": 56835.85367613011,
+    "distance_proxy_m3_km_day": 274481.58273394447,
+    "verified_allocation_m3_day": 0,
+    "distance_baseline_m3_km_day": 193988.14679091203,
+    "priority_weights": {
+      "05-ARK-AGR-01": 1.0,
+      "05-ARK-AGR-02": 1.0,
+      "05-ARK-AGR-03": 1.0,
+      "05-ARK-AGR-04": 1.0
+    },
+    "reachable_watersheds": [
+      "05-ARK-AGR-01",
+      "05-ARK-AGR-02",
+      "05-ARK-AGR-03",
+      "05-ARK-AGR-04"
+    ],
+    "unreachable_positive_watersheds": [],
+    "max_normalized_floor": 0.20295597661435374,
+    "applied_normalized_floor": 0.20295597661435374,
+    "coverage_by_watershed": {
+      "05-ARK-AGR-01": 0.20295597661435374,
+      "05-ARK-AGR-02": 0.20295597661435374,
+      "05-ARK-AGR-03": 0.20295597661435374,
+      "05-ARK-AGR-04": 0.20295597661435374
+    },
+    "quota_m3_day": {
+      "05-ARK-AGR-01": 3499.3723039283623,
+      "05-ARK-AGR-02": 928.0423061644051,
+      "05-ARK-AGR-03": 7140.990159218832,
+      "05-ARK-AGR-04": 2904.040730688402
+    },
+    "minimum_coverage_all": 0.20295597661435374,
+    "minimum_coverage_reachable": 0.20295597661435374,
+    "watersheds_served": 4
+  },
+  "historical_stress": {
+    "options": {
+      "kc": 1.02841,
+      "irrigated_share": 0.234286,
+      "efficiency": 0.75,
+      "effective_rain_fraction": 0.7,
+      "diversion_fraction": 0.25,
+      "max_distance_km": 30,
+      "month": 3,
+      "weather": "typical",
+      "mode": "conditional",
+      "policy": "historical_stress",
+      "fairness_strength": 1.0,
+      "historical_stress_multiplier": 1.25,
+      "demand_profile": "manual"
+    },
+    "historical_weather_month": "2023-03",
+    "demands": [
+      {
+        "watershed_id": "05-ARK-AGR-01",
+        "cropland_ha": 958.863,
+        "irrigated_area_proxy_ha": 224.648176818,
+        "net_deficit_mm": 178.4466356,
+        "demand_m3_day": 17242.02638574022,
+        "et0_mm": 182.16,
+        "rain_mm": 12.6979,
+        "month": "2023-03"
+      },
+      {
+        "watershed_id": "05-ARK-AGR-02",
+        "cropland_ha": 244.432,
+        "irrigated_area_proxy_ha": 57.266995552,
+        "net_deficit_mm": 185.6455263,
+        "demand_m3_day": 4572.628614568085,
+        "et0_mm": 183.43,
+        "rain_mm": 4.2796,
+        "month": "2023-03"
+      },
+      {
+        "watershed_id": "05-ARK-AGR-03",
+        "cropland_ha": 1894.531,
+        "irrigated_area_proxy_ha": 443.86208986599996,
+        "net_deficit_mm": 184.3026133,
+        "demand_m3_day": 35184.921766496016,
+        "et0_mm": 183.13,
+        "rain_mm": 5.7573,
+        "month": "2023-03"
+      },
+      {
+        "watershed_id": "05-ARK-AGR-04",
+        "cropland_ha": 758.231,
+        "irrigated_area_proxy_ha": 177.642908066,
+        "net_deficit_mm": 187.2733337,
+        "demand_m3_day": 14308.72240932578,
+        "et0_mm": 184.57,
+        "rain_mm": 3.629,
+        "month": "2023-03"
+      }
+    ],
+    "conditional_supply_m3_day": {
+      "BWSSB-VV-DOD-20": 4765.856000000001,
+      "BWSSB-VV-DOD-40": 9706.5895
+    },
+    "flows": [
+      {
+        "stp_id": "BWSSB-VV-DOD-20",
+        "watershed_id": "05-ARK-AGR-01",
+        "distance_km": 13.41608,
+        "route_status": "unverified straight-line to cropland-weighted reference (not a farm or pipeline)",
+        "verified_delivery": false,
+        "allocated_m3_day": 0
+      },
+      {
+        "stp_id": "BWSSB-VV-DOD-20",
+        "watershed_id": "05-ARK-AGR-02",
+        "distance_km": 20.290571,
+        "route_status": "unverified straight-line to cropland-weighted reference (not a farm or pipeline)",
+        "verified_delivery": false,
+        "allocated_m3_day": 0
+      },
+      {
+        "stp_id": "BWSSB-VV-DOD-20",
+        "watershed_id": "05-ARK-AGR-03",
+        "distance_km": 19.926376,
+        "route_status": "unverified straight-line to cropland-weighted reference (not a farm or pipeline)",
+        "verified_delivery": false,
+        "allocated_m3_day": 4765.856000000002
+      },
+      {
+        "stp_id": "BWSSB-VV-DOD-20",
+        "watershed_id": "05-ARK-AGR-04",
+        "distance_km": 22.909302,
+        "route_status": "unverified straight-line to cropland-weighted reference (not a farm or pipeline)",
+        "verified_delivery": false,
+        "allocated_m3_day": 0
+      },
+      {
+        "stp_id": "BWSSB-VV-DOD-40",
+        "watershed_id": "05-ARK-AGR-01",
+        "distance_km": 13.398016,
+        "route_status": "unverified straight-line to cropland-weighted reference (not a farm or pipeline)",
+        "verified_delivery": false,
+        "allocated_m3_day": 3115.1083261823615
+      },
+      {
+        "stp_id": "BWSSB-VV-DOD-40",
+        "watershed_id": "05-ARK-AGR-02",
+        "distance_km": 20.274225,
+        "route_status": "unverified straight-line to cropland-weighted reference (not a farm or pipeline)",
+        "verified_delivery": false,
+        "allocated_m3_day": 826.1345361100509
+      },
+      {
+        "stp_id": "BWSSB-VV-DOD-40",
+        "watershed_id": "05-ARK-AGR-03",
+        "distance_km": 19.921932,
+        "route_status": "unverified straight-line to cropland-weighted reference (not a farm or pipeline)",
+        "verified_delivery": false,
+        "allocated_m3_day": 3180.196881111314
+      },
+      {
+        "stp_id": "BWSSB-VV-DOD-40",
+        "watershed_id": "05-ARK-AGR-04",
+        "distance_km": 22.898473,
+        "route_status": "unverified straight-line to cropland-weighted reference (not a farm or pipeline)",
+        "verified_delivery": false,
+        "allocated_m3_day": 2585.149756596274
+      }
+    ],
+    "total_demand_m3_day": 71308.29917613011,
+    "total_allocated_m3_day": 14472.445500000002,
+    "unmet_m3_day": 56835.85367613011,
+    "distance_proxy_m3_km_day": 276003.3951936344,
+    "verified_allocation_m3_day": 0,
+    "distance_baseline_m3_km_day": 193988.14679091203,
+    "priority_weights": {
+      "05-ARK-AGR-01": 1.0,
+      "05-ARK-AGR-02": 1.0,
+      "05-ARK-AGR-03": 1.25,
+      "05-ARK-AGR-04": 1.0
+    },
+    "reachable_watersheds": [
+      "05-ARK-AGR-01",
+      "05-ARK-AGR-02",
+      "05-ARK-AGR-03",
+      "05-ARK-AGR-04"
+    ],
+    "unreachable_positive_watersheds": [],
+    "max_normalized_floor": 0.1806695023247771,
+    "applied_normalized_floor": 0.1806695023247771,
+    "coverage_by_watershed": {
+      "05-ARK-AGR-01": 0.18066950232477713,
+      "05-ARK-AGR-02": 0.1806695023247771,
+      "05-ARK-AGR-03": 0.22583687790597137,
+      "05-ARK-AGR-04": 0.1806695023247771
+    },
+    "quota_m3_day": {
+      "05-ARK-AGR-01": 3115.108326182361,
+      "05-ARK-AGR-02": 826.1345361100509,
+      "05-ARK-AGR-03": 7946.052881111315,
+      "05-ARK-AGR-04": 2585.149756596274
+    },
+    "minimum_coverage_all": 0.1806695023247771,
+    "minimum_coverage_reachable": 0.1806695023247771,
+    "watersheds_served": 4
+  }
+}

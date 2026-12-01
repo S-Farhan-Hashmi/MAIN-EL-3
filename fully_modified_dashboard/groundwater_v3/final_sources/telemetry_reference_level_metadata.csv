@@ -1,0 +1,3 @@
+station_name,reported_RL_MSL,distinct_RL_MSL_values,records,use
+Bang Uni Ars Ls_1,727.0,1,2768,reference metadata only; elevation and measurement datum not independently verified; do not infer hydraulic head
+Thalaghattapurapz_1,889.0,1,3094,reference metadata only; elevation and measurement datum not independently verified; do not infer hydraulic head

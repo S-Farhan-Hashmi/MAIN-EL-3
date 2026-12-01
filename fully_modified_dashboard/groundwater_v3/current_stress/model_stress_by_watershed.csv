@@ -1,0 +1,19 @@
+watershed_id,class,basis,model,spatial_class,observed_signal,confidence,official_stress
+05-ARK-VV-01,elevated,local_model_nowcast,persistence,elevated,elevated,provisional local model,unknown
+05-ARK-VV-02,elevated,spatial_classifier,logistic,elevated,unknown,low — spatial model extrapolation,unknown
+05-ARK-VV-03,elevated,spatial_classifier,logistic,elevated,unknown,low — spatial model extrapolation,unknown
+05-ARK-VV-04,elevated,spatial_classifier,logistic,elevated,unknown,low — spatial model extrapolation,unknown
+05-ARK-VV-05,watch,spatial_classifier,logistic,watch,unknown,low — spatial model extrapolation,unknown
+05-ARK-VV-06,elevated,local_model_nowcast,persistence,watch,elevated,provisional local model,unknown
+05-ARK-VV-07,watch,spatial_classifier,logistic,watch,unknown,low — spatial model extrapolation,unknown
+05-ARK-VV-08,watch,spatial_classifier,logistic,watch,unknown,low — spatial model extrapolation,unknown
+05-ARK-VV-09,watch,spatial_classifier,logistic,watch,unknown,low — spatial model extrapolation,unknown
+05-ARK-VV-10,watch,spatial_classifier,logistic,watch,unknown,low — spatial model extrapolation,unknown
+05-ARK-OUT-01,watch,spatial_classifier,logistic,watch,unknown,low — spatial model extrapolation,unknown
+05-ARK-VV-11,watch,spatial_classifier,logistic,watch,unknown,low — spatial model extrapolation,unknown
+05-ARK-OUT-02,watch,spatial_classifier,logistic,watch,unknown,low — spatial model extrapolation,unknown
+05-ARK-VV-12,normal,local_model_nowcast,persistence,watch,unknown,provisional local model,unknown
+05-ARK-AGR-01,watch,spatial_classifier,logistic,watch,unknown,low — spatial model extrapolation,unknown
+05-ARK-AGR-02,watch,spatial_classifier,logistic,watch,unknown,low — spatial model extrapolation,unknown
+05-ARK-AGR-03,watch,spatial_classifier,logistic,watch,unknown,low — spatial model extrapolation,unknown
+05-ARK-AGR-04,watch,spatial_classifier,logistic,watch,unknown,low — spatial model extrapolation,unknown

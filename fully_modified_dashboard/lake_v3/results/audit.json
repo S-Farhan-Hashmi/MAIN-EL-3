@@ -1,0 +1,43 @@
+{
+  "observations": 4248,
+  "by_source": {
+    "CPCB_measured_byramangala_station": 44,
+    "CPCB_measured_historical": 1304,
+    "KSPCB_measured_pdf": 2900
+  },
+  "station_count": 102,
+  "corridor_observations": 536,
+  "byramangala_observations": 44,
+  "measured_kspcb_months": 31,
+  "forecast_pairs": 3885,
+  "selected": {
+    "corridor": {
+      "reg_name": "hgb_delta",
+      "cls_name": "hgb",
+      "cls_threshold": 0.44999999999999996,
+      "ml_challenger": "hgb_delta"
+    },
+    "all_lakes": {
+      "reg_name": "hgb_delta",
+      "cls_name": "logistic",
+      "cls_threshold": 0.44999999999999996,
+      "ml_challenger": "hgb_delta"
+    }
+  },
+  "validation_rows": 1693,
+  "validation_corridor_rows": 185,
+  "july_holdout_rows": 98,
+  "july_holdout_corridor_rows": 11,
+  "forecast_status_counts": {
+    "historical_or_expired": 101,
+    "stale_origin_model_trained_after_target": 1
+  },
+  "limitations": [
+    "July 2026 is a locked chronological retrospective evaluation, not a previously unseen prospective deployment period.",
+    "No observed target-month rainfall or imputed target BOD is used; optional chemistry may be missing.",
+    "Actual data stop in July 2026 for KSPCB and 2021 for Byramangala; no operational live forecasts.",
+    "The 11 corridor station list is a project convention, not a validated watershed boundary.",
+    "Historical CPCB and KSPCB protocol differences may contribute to domain shift; chart estimates and undated academic samples are excluded.",
+    "Spatial cross-validation is not a claim of validated pollution mapping or time-forward skill."
+  ]
+}

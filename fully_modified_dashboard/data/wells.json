@@ -1,0 +1,1127 @@
+[
+  {
+    "station_id": "124510077304001",
+    "station_name": "Bang Uni Ars Ls",
+    "lat": 12.7528,
+    "lon": 77.5111,
+    "well_type": "Bore Well",
+    "n_readings": 45,
+    "start_date": "2006-11-05",
+    "end_date": "2024-01-05",
+    "min_depth_m": 8.55,
+    "max_depth_m": 35.1,
+    "mean_depth_m": 22.33,
+    "latest_reading": {
+      "date": "2024-01-05",
+      "depth_m": 22.42,
+      "previous_depth_m": 19.2,
+      "depth_change_m": 3.2200000000000024,
+      "suspect_jump": false
+    },
+    "sparkline_12": [
+      11.13,
+      18.51,
+      19.27,
+      14.65,
+      14.9,
+      16.12,
+      14.0,
+      11.59,
+      8.55,
+      11.39,
+      19.2,
+      22.42
+    ],
+    "readings_per_year": [
+      {
+        "year": "2006",
+        "count": 1
+      },
+      {
+        "year": "2007",
+        "count": 1
+      },
+      {
+        "year": "2008",
+        "count": 1
+      },
+      {
+        "year": "2009",
+        "count": 3
+      },
+      {
+        "year": "2012",
+        "count": 1
+      },
+      {
+        "year": "2013",
+        "count": 1
+      },
+      {
+        "year": "2014",
+        "count": 4
+      },
+      {
+        "year": "2015",
+        "count": 4
+      },
+      {
+        "year": "2016",
+        "count": 3
+      },
+      {
+        "year": "2017",
+        "count": 4
+      },
+      {
+        "year": "2018",
+        "count": 4
+      },
+      {
+        "year": "2019",
+        "count": 4
+      },
+      {
+        "year": "2020",
+        "count": 3
+      },
+      {
+        "year": "2021",
+        "count": 3
+      },
+      {
+        "year": "2022",
+        "count": 4
+      },
+      {
+        "year": "2023",
+        "count": 3
+      },
+      {
+        "year": "2024",
+        "count": 1
+      }
+    ],
+    "suspect_jumps_count": 5,
+    "is_stale": false,
+    "data_quality_chip": "5 suspect jumps",
+    "forecast": {
+      "station_id": "124510077304001",
+      "target_date": "2024-05-15",
+      "origin_date": "2024-01-05",
+      "season": "May",
+      "q10": 17.665598279130187,
+      "q50": 21.74479327710667,
+      "q90": 28.340078241684093,
+      "depth_now": 22.42,
+      "level": "unknown",
+      "level_stable": "unknown",
+      "is_expired": true,
+      "current_risk_status": "Expired Historical Output",
+      "reason": "no_threshold_for_station_season;hysteresis",
+      "thr_watch": null,
+      "thr_critical": null,
+      "p_watch": null,
+      "p_critical": null,
+      "horizon_days": 131,
+      "horizon_weeks": 18.714285714285715,
+      "recharge_class": "Unclassified (no defensible dataset)",
+      "forecast_status": "target_date_in_past",
+      "stale_origin": false,
+      "status_desc": "target_in_past",
+      "forecast_type_label": "Historical Prediction (Target: 2024-05-15 \u2014 Expired)",
+      "expiration_notice": "Target date 2024-05-15 has elapsed. Retained for historical model verification only; not a live forecast.",
+      "model_version": "seasonal_groundwater_v2"
+    }
+  },
+  {
+    "station_id": "124510077305001",
+    "station_name": "Bang Uni Ars Us",
+    "lat": 12.7528,
+    "lon": 77.5139,
+    "well_type": "Bore Well",
+    "n_readings": 5,
+    "start_date": "2006-11-05",
+    "end_date": "2023-11-05",
+    "min_depth_m": 6.54,
+    "max_depth_m": 26.54,
+    "mean_depth_m": 15.67,
+    "latest_reading": {
+      "date": "2023-11-05",
+      "depth_m": 20.65,
+      "previous_depth_m": 26.54,
+      "depth_change_m": -5.890000000000001,
+      "suspect_jump": false
+    },
+    "sparkline_12": [
+      16.44,
+      6.54,
+      8.17,
+      26.54,
+      20.65
+    ],
+    "readings_per_year": [
+      {
+        "year": "2006",
+        "count": 1
+      },
+      {
+        "year": "2007",
+        "count": 1
+      },
+      {
+        "year": "2008",
+        "count": 1
+      },
+      {
+        "year": "2014",
+        "count": 1
+      },
+      {
+        "year": "2023",
+        "count": 1
+      }
+    ],
+    "suspect_jumps_count": 1,
+    "is_stale": false,
+    "data_quality_chip": "Sparse (5 readings)",
+    "forecast": {
+      "station_id": "124510077305001",
+      "target_date": "2024-01-05",
+      "origin_date": "2023-11-05",
+      "season": "Jan",
+      "q10": 11.840759628534489,
+      "q50": 21.185116963146054,
+      "q90": 28.056628217082494,
+      "depth_now": 20.65,
+      "level": "unknown",
+      "level_stable": "unknown",
+      "is_expired": true,
+      "current_risk_status": "Expired Historical Output",
+      "reason": "no_threshold_for_station_season;hysteresis",
+      "thr_watch": null,
+      "thr_critical": null,
+      "p_watch": null,
+      "p_critical": null,
+      "horizon_days": 61,
+      "horizon_weeks": 8.714285714285714,
+      "recharge_class": "Unclassified (no defensible dataset)",
+      "forecast_status": "target_date_in_past",
+      "stale_origin": false,
+      "status_desc": "target_in_past",
+      "forecast_type_label": "Historical Prediction (Target: 2024-01-05 \u2014 Expired)",
+      "expiration_notice": "Target date 2024-01-05 has elapsed. Retained for historical model verification only; not a live forecast.",
+      "model_version": "seasonal_groundwater_v2"
+    }
+  },
+  {
+    "station_id": "124800077261501",
+    "station_name": "Bidadi",
+    "lat": 12.8,
+    "lon": 77.4375,
+    "well_type": "Bore Well",
+    "n_readings": 76,
+    "start_date": "1999-08-25",
+    "end_date": "2024-01-05",
+    "min_depth_m": 2.42,
+    "max_depth_m": 28.72,
+    "mean_depth_m": 12.82,
+    "latest_reading": {
+      "date": "2024-01-05",
+      "depth_m": 16.0,
+      "previous_depth_m": 14.35,
+      "depth_change_m": 1.6500000000000004,
+      "suspect_jump": false
+    },
+    "sparkline_12": [
+      13.72,
+      16.95,
+      15.82,
+      9.22,
+      10.58,
+      3.57,
+      8.07,
+      13.15,
+      11.55,
+      14.91,
+      14.35,
+      16.0
+    ],
+    "readings_per_year": [
+      {
+        "year": "1999",
+        "count": 1
+      },
+      {
+        "year": "2000",
+        "count": 4
+      },
+      {
+        "year": "2001",
+        "count": 3
+      },
+      {
+        "year": "2002",
+        "count": 3
+      },
+      {
+        "year": "2003",
+        "count": 1
+      },
+      {
+        "year": "2004",
+        "count": 3
+      },
+      {
+        "year": "2005",
+        "count": 4
+      },
+      {
+        "year": "2006",
+        "count": 4
+      },
+      {
+        "year": "2007",
+        "count": 3
+      },
+      {
+        "year": "2008",
+        "count": 4
+      },
+      {
+        "year": "2009",
+        "count": 2
+      },
+      {
+        "year": "2010",
+        "count": 4
+      },
+      {
+        "year": "2011",
+        "count": 4
+      },
+      {
+        "year": "2012",
+        "count": 2
+      },
+      {
+        "year": "2013",
+        "count": 3
+      },
+      {
+        "year": "2014",
+        "count": 4
+      },
+      {
+        "year": "2015",
+        "count": 3
+      },
+      {
+        "year": "2016",
+        "count": 1
+      },
+      {
+        "year": "2017",
+        "count": 2
+      },
+      {
+        "year": "2018",
+        "count": 4
+      },
+      {
+        "year": "2019",
+        "count": 4
+      },
+      {
+        "year": "2020",
+        "count": 2
+      },
+      {
+        "year": "2021",
+        "count": 3
+      },
+      {
+        "year": "2022",
+        "count": 3
+      },
+      {
+        "year": "2023",
+        "count": 4
+      },
+      {
+        "year": "2024",
+        "count": 1
+      }
+    ],
+    "suspect_jumps_count": 2,
+    "is_stale": false,
+    "data_quality_chip": "2 suspect jumps",
+    "forecast": {
+      "station_id": "124800077261501",
+      "target_date": "2024-05-15",
+      "origin_date": "2024-01-05",
+      "season": "May",
+      "q10": 12.78371898457738,
+      "q50": 16.220107655797513,
+      "q90": 21.953037916103984,
+      "depth_now": 16.0,
+      "level": "critical",
+      "level_stable": "critical",
+      "is_expired": true,
+      "current_risk_status": "Expired Historical Output",
+      "reason": "p_critical>=threshold;hysteresis",
+      "thr_watch": 11.129999999999999,
+      "thr_critical": 13.62,
+      "p_watch": 0.9481237468400281,
+      "p_critical": 0.8026558290770192,
+      "horizon_days": 131,
+      "horizon_weeks": 18.714285714285715,
+      "recharge_class": "Unclassified (no defensible dataset)",
+      "forecast_status": "target_date_in_past",
+      "stale_origin": false,
+      "status_desc": "target_in_past",
+      "forecast_type_label": "Historical Prediction (Target: 2024-05-15 \u2014 Expired)",
+      "expiration_notice": "Target date 2024-05-15 has elapsed. Retained for historical model verification only; not a live forecast.",
+      "model_version": "seasonal_groundwater_v2"
+    }
+  },
+  {
+    "station_id": "125100077250001",
+    "station_name": "Hejjala",
+    "lat": 12.85,
+    "lon": 77.4167,
+    "well_type": "Dug Well",
+    "n_readings": 84,
+    "start_date": "1987-05-25",
+    "end_date": "2016-05-15",
+    "min_depth_m": 1.81,
+    "max_depth_m": 12.2,
+    "mean_depth_m": 8.48,
+    "latest_reading": {
+      "date": "2016-05-15",
+      "depth_m": 3.99,
+      "previous_depth_m": 11.84,
+      "depth_change_m": -7.85,
+      "suspect_jump": false
+    },
+    "sparkline_12": [
+      10.84,
+      11.84,
+      11.84,
+      11.84,
+      11.84,
+      11.84,
+      11.84,
+      11.84,
+      11.84,
+      11.84,
+      11.84,
+      3.99
+    ],
+    "readings_per_year": [
+      {
+        "year": "1987",
+        "count": 3
+      },
+      {
+        "year": "1988",
+        "count": 4
+      },
+      {
+        "year": "1989",
+        "count": 4
+      },
+      {
+        "year": "1990",
+        "count": 3
+      },
+      {
+        "year": "1991",
+        "count": 4
+      },
+      {
+        "year": "1992",
+        "count": 2
+      },
+      {
+        "year": "1993",
+        "count": 4
+      },
+      {
+        "year": "1994",
+        "count": 3
+      },
+      {
+        "year": "1995",
+        "count": 4
+      },
+      {
+        "year": "1996",
+        "count": 7
+      },
+      {
+        "year": "1997",
+        "count": 4
+      },
+      {
+        "year": "1998",
+        "count": 4
+      },
+      {
+        "year": "1999",
+        "count": 4
+      },
+      {
+        "year": "2000",
+        "count": 4
+      },
+      {
+        "year": "2001",
+        "count": 4
+      },
+      {
+        "year": "2002",
+        "count": 4
+      },
+      {
+        "year": "2003",
+        "count": 1
+      },
+      {
+        "year": "2004",
+        "count": 1
+      },
+      {
+        "year": "2005",
+        "count": 2
+      },
+      {
+        "year": "2006",
+        "count": 2
+      },
+      {
+        "year": "2007",
+        "count": 2
+      },
+      {
+        "year": "2008",
+        "count": 3
+      },
+      {
+        "year": "2009",
+        "count": 4
+      },
+      {
+        "year": "2010",
+        "count": 3
+      },
+      {
+        "year": "2011",
+        "count": 1
+      },
+      {
+        "year": "2013",
+        "count": 2
+      },
+      {
+        "year": "2016",
+        "count": 1
+      }
+    ],
+    "suspect_jumps_count": 0,
+    "is_stale": true,
+    "data_quality_chip": "Discontinued (2016)",
+    "forecast": {
+      "station_id": "125100077250001",
+      "target_date": "2016-08-25",
+      "origin_date": "2016-05-15",
+      "season": "Aug",
+      "q10": 1.8075415381403204,
+      "q50": 5.662857880465201,
+      "q90": 11.352834298147354,
+      "depth_now": 3.99,
+      "level": "safe",
+      "level_stable": "safe",
+      "is_expired": true,
+      "current_risk_status": "Expired Historical Output",
+      "reason": "below_watch_probability;hysteresis",
+      "thr_watch": 10.26,
+      "thr_critical": 11.24,
+      "p_watch": 0.1768252251275605,
+      "p_critical": 0.10793214522272598,
+      "horizon_days": 102,
+      "horizon_weeks": 14.571428571428571,
+      "recharge_class": "Unclassified (no defensible dataset)",
+      "forecast_status": "stale_origin",
+      "stale_origin": true,
+      "status_desc": "stale_origin",
+      "forecast_type_label": "Discontinued Origin (2016-05-15) \u2014 Historical",
+      "expiration_notice": "Target date 2016-08-25 has elapsed. Retained for historical model verification only; not a live forecast.",
+      "model_version": "seasonal_groundwater_v2"
+    }
+  },
+  {
+    "station_id": "125610077304001",
+    "station_name": "Jnanabharathi",
+    "lat": 12.9361,
+    "lon": 77.5111,
+    "well_type": "Bore Well",
+    "n_readings": 24,
+    "start_date": "2006-11-05",
+    "end_date": "2023-05-25",
+    "min_depth_m": 11.39,
+    "max_depth_m": 38.9,
+    "mean_depth_m": 26.97,
+    "latest_reading": {
+      "date": "2023-05-25",
+      "depth_m": 11.39,
+      "previous_depth_m": 38.9,
+      "depth_change_m": -27.509999999999998,
+      "suspect_jump": true
+    },
+    "sparkline_12": [
+      27.38,
+      27.3,
+      27.65,
+      26.2,
+      20.72,
+      22.86,
+      28.56,
+      29.88,
+      31.2,
+      32.5,
+      38.9,
+      11.39
+    ],
+    "readings_per_year": [
+      {
+        "year": "2006",
+        "count": 1
+      },
+      {
+        "year": "2007",
+        "count": 2
+      },
+      {
+        "year": "2008",
+        "count": 4
+      },
+      {
+        "year": "2009",
+        "count": 4
+      },
+      {
+        "year": "2010",
+        "count": 4
+      },
+      {
+        "year": "2011",
+        "count": 2
+      },
+      {
+        "year": "2012",
+        "count": 3
+      },
+      {
+        "year": "2013",
+        "count": 3
+      },
+      {
+        "year": "2023",
+        "count": 1
+      }
+    ],
+    "suspect_jumps_count": 1,
+    "is_stale": true,
+    "data_quality_chip": "Discontinued (2023)",
+    "forecast": {
+      "station_id": "125610077304001",
+      "target_date": "2023-08-25",
+      "origin_date": "2023-05-25",
+      "season": "Aug",
+      "q10": 6.575934724117272,
+      "q50": 12.19284305958957,
+      "q90": 19.011189551398406,
+      "depth_now": 11.39,
+      "level": "unknown",
+      "level_stable": "unknown",
+      "is_expired": true,
+      "current_risk_status": "Expired Historical Output",
+      "reason": "no_threshold_for_station_season;hysteresis",
+      "thr_watch": null,
+      "thr_critical": null,
+      "p_watch": null,
+      "p_critical": null,
+      "horizon_days": 92,
+      "horizon_weeks": 13.142857142857142,
+      "recharge_class": "Unclassified (no defensible dataset)",
+      "forecast_status": "stale_origin",
+      "stale_origin": true,
+      "status_desc": "stale_origin",
+      "forecast_type_label": "Discontinued Origin (2023-05-25) \u2014 Historical",
+      "expiration_notice": "Target date 2023-08-25 has elapsed. Retained for historical model verification only; not a live forecast.",
+      "model_version": "seasonal_groundwater_v2"
+    }
+  },
+  {
+    "station_id": "125430077290001",
+    "station_name": "Kengeri1",
+    "lat": 12.9083,
+    "lon": 77.4833,
+    "well_type": "Dug Well",
+    "n_readings": 41,
+    "start_date": "1993-01-25",
+    "end_date": "2013-01-05",
+    "min_depth_m": 0.89,
+    "max_depth_m": 7.95,
+    "mean_depth_m": 3.29,
+    "latest_reading": {
+      "date": "2013-01-05",
+      "depth_m": 7.95,
+      "previous_depth_m": 4.98,
+      "depth_change_m": 2.9699999999999998,
+      "suspect_jump": false
+    },
+    "sparkline_12": [
+      2.42,
+      1.4,
+      2.25,
+      3.47,
+      2.3,
+      1.84,
+      5.43,
+      3.2,
+      4.45,
+      3.75,
+      4.98,
+      7.95
+    ],
+    "readings_per_year": [
+      {
+        "year": "1993",
+        "count": 4
+      },
+      {
+        "year": "1994",
+        "count": 3
+      },
+      {
+        "year": "1995",
+        "count": 4
+      },
+      {
+        "year": "1996",
+        "count": 7
+      },
+      {
+        "year": "1997",
+        "count": 4
+      },
+      {
+        "year": "1998",
+        "count": 4
+      },
+      {
+        "year": "1999",
+        "count": 2
+      },
+      {
+        "year": "2000",
+        "count": 3
+      },
+      {
+        "year": "2001",
+        "count": 4
+      },
+      {
+        "year": "2002",
+        "count": 4
+      },
+      {
+        "year": "2003",
+        "count": 1
+      },
+      {
+        "year": "2013",
+        "count": 1
+      }
+    ],
+    "suspect_jumps_count": 0,
+    "is_stale": true,
+    "data_quality_chip": "Discontinued (2013)",
+    "forecast": {
+      "station_id": "125430077290001",
+      "target_date": "2013-05-15",
+      "origin_date": "2013-01-05",
+      "season": "May",
+      "q10": 3.169081191282559,
+      "q50": 7.263938653462684,
+      "q90": 11.80412179298936,
+      "depth_now": 7.95,
+      "level": "critical",
+      "level_stable": "critical",
+      "is_expired": true,
+      "current_risk_status": "Expired Historical Output",
+      "reason": "p_critical>=threshold;hysteresis",
+      "thr_watch": 4.5575,
+      "thr_critical": 5.207,
+      "p_watch": 0.7643743943186497,
+      "p_critical": 0.7009289624814006,
+      "horizon_days": 130,
+      "horizon_weeks": 18.571428571428573,
+      "recharge_class": "Unclassified (no defensible dataset)",
+      "forecast_status": "stale_origin",
+      "stale_origin": true,
+      "status_desc": "stale_origin",
+      "forecast_type_label": "Discontinued Origin (2013-01-05) \u2014 Historical",
+      "expiration_notice": "Target date 2013-05-15 has elapsed. Retained for historical model verification only; not a live forecast.",
+      "model_version": "seasonal_groundwater_v2"
+    }
+  },
+  {
+    "station_id": "124800077192001",
+    "station_name": "Suggaunahalli",
+    "lat": 12.8,
+    "lon": 77.3222,
+    "well_type": "Dug Well",
+    "n_readings": 108,
+    "start_date": "1987-08-25",
+    "end_date": "2024-01-05",
+    "min_depth_m": 1.84,
+    "max_depth_m": 11.24,
+    "mean_depth_m": 6.76,
+    "latest_reading": {
+      "date": "2024-01-05",
+      "depth_m": 9.2,
+      "previous_depth_m": 9.23,
+      "depth_change_m": -0.030000000000001137,
+      "suspect_jump": false
+    },
+    "sparkline_12": [
+      11.05,
+      7.44,
+      5.1,
+      6.04,
+      6.46,
+      5.34,
+      4.89,
+      7.97,
+      8.62,
+      9.26,
+      9.23,
+      9.2
+    ],
+    "readings_per_year": [
+      {
+        "year": "1987",
+        "count": 2
+      },
+      {
+        "year": "1988",
+        "count": 4
+      },
+      {
+        "year": "1989",
+        "count": 4
+      },
+      {
+        "year": "1990",
+        "count": 3
+      },
+      {
+        "year": "1991",
+        "count": 3
+      },
+      {
+        "year": "1992",
+        "count": 2
+      },
+      {
+        "year": "1993",
+        "count": 2
+      },
+      {
+        "year": "1994",
+        "count": 2
+      },
+      {
+        "year": "1995",
+        "count": 4
+      },
+      {
+        "year": "1996",
+        "count": 7
+      },
+      {
+        "year": "1997",
+        "count": 4
+      },
+      {
+        "year": "1998",
+        "count": 4
+      },
+      {
+        "year": "1999",
+        "count": 4
+      },
+      {
+        "year": "2000",
+        "count": 4
+      },
+      {
+        "year": "2001",
+        "count": 3
+      },
+      {
+        "year": "2002",
+        "count": 4
+      },
+      {
+        "year": "2003",
+        "count": 4
+      },
+      {
+        "year": "2004",
+        "count": 4
+      },
+      {
+        "year": "2005",
+        "count": 4
+      },
+      {
+        "year": "2006",
+        "count": 2
+      },
+      {
+        "year": "2007",
+        "count": 1
+      },
+      {
+        "year": "2008",
+        "count": 3
+      },
+      {
+        "year": "2009",
+        "count": 4
+      },
+      {
+        "year": "2010",
+        "count": 4
+      },
+      {
+        "year": "2011",
+        "count": 1
+      },
+      {
+        "year": "2013",
+        "count": 3
+      },
+      {
+        "year": "2014",
+        "count": 3
+      },
+      {
+        "year": "2015",
+        "count": 3
+      },
+      {
+        "year": "2017",
+        "count": 2
+      },
+      {
+        "year": "2018",
+        "count": 2
+      },
+      {
+        "year": "2019",
+        "count": 2
+      },
+      {
+        "year": "2021",
+        "count": 2
+      },
+      {
+        "year": "2022",
+        "count": 3
+      },
+      {
+        "year": "2023",
+        "count": 4
+      },
+      {
+        "year": "2024",
+        "count": 1
+      }
+    ],
+    "suspect_jumps_count": 0,
+    "is_stale": false,
+    "data_quality_chip": "Normal",
+    "forecast": {
+      "station_id": "124800077192001",
+      "target_date": "2024-05-15",
+      "origin_date": "2024-01-05",
+      "season": "May",
+      "q10": 6.3920058297903,
+      "q50": 9.652367915786595,
+      "q90": 13.349878814859384,
+      "depth_now": 9.2,
+      "level": "critical",
+      "level_stable": "critical",
+      "is_expired": true,
+      "current_risk_status": "Expired Historical Output",
+      "reason": "p_critical>=threshold;hysteresis",
+      "thr_watch": 7.6,
+      "thr_critical": 8.58,
+      "p_watch": 0.7517963172988422,
+      "p_critical": 0.6315642726177638,
+      "horizon_days": 131,
+      "horizon_weeks": 18.714285714285715,
+      "recharge_class": "Unclassified (no defensible dataset)",
+      "forecast_status": "target_date_in_past",
+      "stale_origin": false,
+      "status_desc": "target_in_past",
+      "forecast_type_label": "Historical Prediction (Target: 2024-05-15 \u2014 Expired)",
+      "expiration_notice": "Target date 2024-05-15 has elapsed. Retained for historical model verification only; not a live forecast.",
+      "model_version": "seasonal_groundwater_v2"
+    }
+  },
+  {
+    "station_id": "125210077322001",
+    "station_name": "Thalaghattapurapz",
+    "lat": 12.8694,
+    "lon": 77.5389,
+    "well_type": "Bore Well",
+    "n_readings": 57,
+    "start_date": "2007-01-05",
+    "end_date": "2024-08-25",
+    "min_depth_m": 3.67,
+    "max_depth_m": 19.38,
+    "mean_depth_m": 9.49,
+    "latest_reading": {
+      "date": "2024-08-25",
+      "depth_m": 7.03,
+      "previous_depth_m": 7.53,
+      "depth_change_m": -0.5,
+      "suspect_jump": false
+    },
+    "sparkline_12": [
+      5.58,
+      3.67,
+      5.15,
+      5.56,
+      3.96,
+      3.99,
+      6.48,
+      6.7,
+      7.29,
+      6.8,
+      7.53,
+      7.03
+    ],
+    "readings_per_year": [
+      {
+        "year": "2007",
+        "count": 3
+      },
+      {
+        "year": "2008",
+        "count": 4
+      },
+      {
+        "year": "2009",
+        "count": 4
+      },
+      {
+        "year": "2010",
+        "count": 4
+      },
+      {
+        "year": "2011",
+        "count": 3
+      },
+      {
+        "year": "2012",
+        "count": 3
+      },
+      {
+        "year": "2013",
+        "count": 4
+      },
+      {
+        "year": "2014",
+        "count": 4
+      },
+      {
+        "year": "2015",
+        "count": 1
+      },
+      {
+        "year": "2016",
+        "count": 1
+      },
+      {
+        "year": "2017",
+        "count": 2
+      },
+      {
+        "year": "2018",
+        "count": 4
+      },
+      {
+        "year": "2019",
+        "count": 4
+      },
+      {
+        "year": "2020",
+        "count": 3
+      },
+      {
+        "year": "2021",
+        "count": 3
+      },
+      {
+        "year": "2022",
+        "count": 4
+      },
+      {
+        "year": "2023",
+        "count": 4
+      },
+      {
+        "year": "2024",
+        "count": 2
+      }
+    ],
+    "suspect_jumps_count": 1,
+    "is_stale": false,
+    "data_quality_chip": "1 suspect jumps",
+    "forecast": {
+      "station_id": "125210077322001",
+      "target_date": "2024-11-05",
+      "origin_date": "2024-08-25",
+      "season": "Nov",
+      "q10": 3.528112770603232,
+      "q50": 5.818195921940635,
+      "q90": 11.080450270028994,
+      "depth_now": 7.03,
+      "level": "unknown",
+      "level_stable": "unknown",
+      "is_expired": true,
+      "current_risk_status": "Expired Historical Output",
+      "reason": "no_threshold_for_station_season;hysteresis",
+      "thr_watch": null,
+      "thr_critical": null,
+      "p_watch": null,
+      "p_critical": null,
+      "horizon_days": 72,
+      "horizon_weeks": 10.285714285714286,
+      "recharge_class": "Unclassified (no defensible dataset)",
+      "forecast_status": "target_date_in_past",
+      "stale_origin": false,
+      "status_desc": "target_in_past",
+      "forecast_type_label": "Historical Prediction (Target: 2024-11-05 \u2014 Expired)",
+      "expiration_notice": "Target date 2024-11-05 has elapsed. Retained for historical model verification only; not a live forecast.",
+      "model_version": "seasonal_groundwater_v2"
+    }
+  }
+]

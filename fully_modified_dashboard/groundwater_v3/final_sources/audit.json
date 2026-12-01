@@ -1,0 +1,73 @@
+{
+  "nw_dp_verified_same_snapshots": true,
+  "atlas_rows": 245,
+  "atlas_coordinate_sites": 10,
+  "statuses": {
+    "same_round_exact_or_rounded": 225,
+    "possible_new_round": 17,
+    "possible_cross_station_misassignment": 2,
+    "no_unique_coordinate_match": 1
+  },
+  "acrekey": {
+    "csv_wells": 64,
+    "geojson_features": 64,
+    "box_wells": 2,
+    "box_reported_measurements": 4,
+    "matching_atlas_rows": 4
+  },
+  "provisional_new_rounds": 16,
+  "newest_round_candidates": [
+    {
+      "atlas_name": "Bang Uni Ars Us",
+      "existing_station_name": "Bang Uni Ars Us",
+      "round_date": "2024-05-10 00:00:00",
+      "atlas_depth_m": 42.08,
+      "disposition": "hold_for_primary_record_verification"
+    },
+    {
+      "atlas_name": "Bidadi",
+      "existing_station_name": "Bidadi",
+      "round_date": "2024-05-10 00:00:00",
+      "atlas_depth_m": 18.5,
+      "disposition": "source_qualified_provisional_seasonal_reference"
+    },
+    {
+      "atlas_name": "Suggaunahalli",
+      "existing_station_name": "Suggaunahalli",
+      "round_date": "2025-01-10 00:00:00",
+      "atlas_depth_m": 8.24,
+      "disposition": "source_qualified_provisional_seasonal_reference"
+    },
+    {
+      "atlas_name": "Suggaunahalli",
+      "existing_station_name": "Suggaunahalli",
+      "round_date": "2024-08-31 00:00:00",
+      "atlas_depth_m": 8.9,
+      "disposition": "source_qualified_provisional_seasonal_reference"
+    },
+    {
+      "atlas_name": "Suggaunahalli",
+      "existing_station_name": "Suggaunahalli",
+      "round_date": "2025-08-27 00:00:00",
+      "atlas_depth_m": 8.35,
+      "disposition": "source_qualified_provisional_seasonal_reference"
+    }
+  ],
+  "telemetry_reference_level_metadata": [
+    {
+      "station_name": "Bang Uni Ars Ls_1",
+      "reported_RL_MSL": 727.0,
+      "distinct_RL_MSL_values": 1,
+      "records": 2768,
+      "use": "reference metadata only; elevation and measurement datum not independently verified; do not infer hydraulic head"
+    },
+    {
+      "station_name": "Thalaghattapurapz_1",
+      "reported_RL_MSL": 889.0,
+      "distinct_RL_MSL_values": 1,
+      "records": 3094,
+      "use": "reference metadata only; elevation and measurement datum not independently verified; do not infer hydraulic head"
+    }
+  ],
+  "note": "Preserve original manual tables; comparable round is a potential duplicate, not a fresh acquisition. Do not treat a secondary republished date as an exact observed timestamp. No change to historical test denominator."
+}

@@ -1,0 +1,10 @@
+{
+  "original_artifact_sha256": "5285060f7e57c0d540569b75557acbad3deacb69103a515afcdcfe12ba6ba7d2",
+  "max_abs_difference": 3.552713678800501e-15,
+  "per_quantile_max_abs_difference": [
+    1.7763568394002505e-15,
+    3.552713678800501e-15,
+    3.552713678800501e-15
+  ],
+  "verified": true
+}

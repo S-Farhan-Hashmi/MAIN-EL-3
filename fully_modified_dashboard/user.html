@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Corridor Explorer | Water Intelligence</title>
+  <meta name="description" content="Explore four integrated watershed maps and research scenarios for Vrishabhavathi Valley.">
+  <link rel="stylesheet" href="dashboard.css"><link rel="stylesheet" href="motion.css"><link rel="stylesheet" href="polish.css"><link rel="stylesheet" href="portals.css"><link rel="stylesheet" href="user.css">
+  <script src="polish.js"></script><script src="motion.js" defer></script><script src="user_snapshot.js" defer></script><script src="user.js" defer></script>
+</head>
+<body class="dashboard-page page-motion user-page">
+  <header class="user-header">
+    <a class="user-brand" href="index.html"><span class="user-mark"><svg viewBox="0 0 32 32" fill="none" aria-hidden="true"><path d="M16 3C12 9 6 14 6 21a10 10 0 0 0 20 0c0-7-6-12-10-18Z" stroke="currentColor" stroke-width="2"/><path d="M9 21c4-5 10 5 14 0" stroke="currentColor" stroke-width="2"/></svg></span><span>Water Intelligence<small>VRISHABHAVATHI VALLEY</small></span></a>
+    <nav aria-label="Portals"><a class="user-active" href="user.html" aria-current="page">User portal</a><a href="login.html?role=farmer">Farmer</a><a href="login.html?role=developer">Developer</a></nav>
+    <div class="user-header-right"><button class="theme-toggle icon-button" id="themeToggle" aria-label="Switch to dark mode">◐</button><a class="button outline" href="index.html">Home</a></div>
+  </header>
+  <main id="userMain" aria-busy="true">
+    <div class="user-intro"><div><p class="user-kicker">CORRIDOR EXPLORER</p><h1>Water through the valley.</h1><p>Explore the connections between groundwater, lakes, treatment plants and agricultural demand. Select any watershed to see the evidence behind its map.</p></div></div>
+    <div class="user-workspace">
+      <aside class="user-layers" aria-label="Map layers"><div class="user-layer-heading"><span>MAP LAYERS</span><small>4 integrated results</small></div><div id="userLayers"></div><div class="user-layer-foot"><strong>About the map</strong><p>Project watershed polygons, not farm boundaries. Select a layer to compare the corresponding data.</p></div></aside>
+      <section class="user-stage" aria-labelledby="userLayerTitle">
+        <div class="user-stage-heading"><div><p id="userLayerTag" class="user-kicker"></p><h2 id="userLayerTitle"></h2><p id="userLayerDescription"></p></div><button id="userExport" class="button outline" type="button">Download CSV</button></div>
+        <div class="user-controls"><div class="field"><label for="userView">Map display</label><select id="userView"></select></div><div class="field"><label for="userZone">Watershed</label><select id="userZone"></select></div><div class="field point-control"><label for="userPoint">Monitoring point / facility</label><select id="userPoint"></select></div><div class="field scenario-control"><label for="userMonth">Planning month</label><select id="userMonth"></select></div><div class="field scenario-control"><label for="userWeather">Historic weather</label><select id="userWeather"><option value="typical">Typical</option><option value="wet">Wet</option><option value="dry">Dry</option></select></div><div class="field scenario-control"><label for="userProfile">Irrigation assumptions</label><select id="userProfile"><option value="manual">NABARD default</option><option value="pmksy_taluk">PMKSY taluk-weighted</option><option value="pmksy_field_annual">PMKSY annual field crops</option><option value="pmksy_field_seasonal">PMKSY seasonal field crops</option></select></div><div class="field scenario-control"><label for="userMode">Allocation evidence</label><select id="userMode"><option value="conditional">Conditional scenario</option><option value="verified">Verified only</option></select></div></div>
+        <div id="userMetrics" class="user-metrics"></div>
+        <div class="user-map-grid"><div class="user-map-card"><div class="user-map-caption"><div><strong>Vrishabhavathi corridor</strong><small>Geographic watershed view · select a zone or monitoring point</small></div><div class="user-map-actions"><button id="userZoomOut" type="button" aria-label="Zoom out">−</button><button id="userZoomIn" type="button" aria-label="Zoom in">+</button><button id="userZoomReset" type="button">Reset</button></div></div><div id="userMap" class="user-map"></div><div id="userLegend" class="user-legend"></div><p id="userMapNote" class="user-map-note"></p></div><aside class="user-detail" aria-label="Selected watershed evidence" id="userDetails"></aside></div>
+        <details class="user-disclosure" id="userGuideDisclosure"><summary>How to interpret this map</summary><section id="userExplanation" class="user-explanation" aria-label="How to interpret this map"></section></details>
+        <details class="user-disclosure" id="userResultsDisclosure"><summary>Detailed map results</summary><section class="user-results" id="userResults" aria-label="Detailed map results"></section></details>
+      </section>
+    </div>
+    <div class="user-source"><strong>Data sources</strong><p>Supplied GIS/AHP handoff · CGWB / NWIC / KGWA · KSPCB/CPCB lake records · CHIRPS / ERA5 · ESA WorldCover 2021 · NABARD · PMKSY 2016 · Doddabele STP archive and February/March 2026 reports.</p></div>
+  </main>
+  <footer>Vrishabhavathi Water Intelligence · Student research project · <a href="index.html">Project home</a></footer>
+  <noscript>This interactive map requires JavaScript.</noscript>
+</body></html>

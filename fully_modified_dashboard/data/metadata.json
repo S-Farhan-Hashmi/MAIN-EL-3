@@ -1,0 +1,129 @@
+{
+  "project_name": "Vrishabhavathi Water Intelligence",
+  "pilot_area": "Vrishabhavathi Valley Corridor (Kengeri to Byramangala Lake to Bidadi)",
+  "sub_watershed": "Arkavathi Sub-watershed, Cauvery River Basin",
+  "spatial_unit": "Monitoring Well (station_id)",
+  "watershed_note": "Wells shown as points; watershed polygons pending verification.",
+  "data_sources": {
+    "groundwater": {
+      "latest_date": "2024-08-25",
+      "label": "Aug 2024",
+      "provenance": "India-WRIS / CGWB manual field readings (provenance unverified / pending independent confirmation)",
+      "record_span": "1987\u20132024 (37 yrs)",
+      "monitoring_cadence": "Seasonal manual measurements (Jan, May, Aug, Nov). No live streaming sensor telemetry."
+    },
+    "rainfall": {
+      "latest_date": "2024-12-01",
+      "label": "Dec 2024",
+      "provenance": "CHIRPS v2.0 satellite-gauge monthly precipitation (0.05\u00b0 resolution)",
+      "record_span": "2010\u20132024 (15 yrs)"
+    },
+    "lakes": {
+      "latest_obs_date": "2026-07-01",
+      "latest_forecast_date": "2026-08-01",
+      "label": "Jul 2026 Obs / Aug 2026 Forecast",
+      "provenance": "Karnataka State Pollution Control Board (KSPCB) monthly monitoring observations",
+      "record_span": "2024\u20132026 (131 Bengaluru lakes)"
+    },
+    "stp": {
+      "latest_obs_date": "2023-01-31",
+      "label": "Jan 2023 (1,845 Daily Logs)",
+      "provenance": "BWSSB Doddabele 20 & 40 MLD STP daily operational logs + ECMWF ERA5 / Open-Meteo daily rainfall",
+      "record_span": "2018\u20132023 (2 Doddabele STPs, 60 MLD combined capacity)",
+      "model": "Linear Ridge (alpha=1.0) + 98.0% calibrated overflow threshold (live JS + Python inference)"
+    }
+  },
+  "forecast_audit": {
+    "as_of_date": "2026-10-30",
+    "status": "All groundwater and lake forecasts have elapsed target dates (2013\u20132026). None represent live predictions.",
+    "groundwater_expired_count": 8,
+    "groundwater_live_count": 0,
+    "lake_forecast_expired": true,
+    "discontinued_wells_count": 3
+  },
+  "stress_summary": {
+    "active_monitored_wells_2024": 5,
+    "discontinued_stale_wells": 3,
+    "expired_forecasts_count": 8,
+    "live_forecasts_count": 0,
+    "historical_model_stress_counts": {
+      "safe": 1,
+      "watch": 0,
+      "critical": 3,
+      "unknown": 4
+    },
+    "notice": "All 8 forecasts have past target dates (2013\u20132024). Do not interpret historical model outputs as current conditions."
+  },
+  "data_as_of": "GW: Aug 2024 \u2022 Lake: Jul 2026 \u2022 STP: Jan 2023 (Live Predictor)",
+  "latest_reading_date": "2024-08-25",
+  "total_wells": 8,
+  "total_readings": 440,
+  "record_span": "1987-2024 (37 yrs)",
+  "seasons_monitored": "Jan, May, Aug, Nov",
+  "stress_counts": {
+    "safe": 1,
+    "watch": 0,
+    "critical": 3,
+    "unknown": 4
+  },
+  "has_watersheds_geojson": false,
+  "parameter_limits": {
+    "bod": {
+      "name": "Biochemical Oxygen Demand (BOD)",
+      "unit": "mg/L",
+      "limit": 8.0,
+      "direction": "max",
+      "limit_label": "CPCB Class C Maximum (8.0 mg/L)",
+      "reference": "CPCB Designated Best Use Water Quality Criteria (Class C - Drinking with conventional treatment)",
+      "guidance": "Higher values indicate heavier organic pollution. Values >8.0 mg/L indicate serious organic load."
+    },
+    "do": {
+      "name": "Dissolved Oxygen (DO)",
+      "unit": "mg/L",
+      "limit": 4.0,
+      "direction": "min",
+      "limit_label": "CPCB Class C Minimum (4.0 mg/L)",
+      "reference": "CPCB Criteria for Aquatic Life & Class C: DO must be >= 4.0 mg/L",
+      "guidance": "Higher is healthier. DO below 4.0 mg/L creates hypoxic conditions and threatens aquatic biodiversity."
+    },
+    "ph": {
+      "name": "pH",
+      "unit": "pH units",
+      "limit": 8.5,
+      "limit_min": 6.5,
+      "direction": "range",
+      "limit_label": "Tolerance Range (6.5 \u2013 8.5)",
+      "reference": "CPCB Inland Surface Water General Standards",
+      "guidance": "Neutral to mildly alkaline range required to sustain freshwater ecological processes."
+    },
+    "cod": {
+      "name": "Chemical Oxygen Demand (COD)",
+      "unit": "mg/L",
+      "limit": 50.0,
+      "direction": "max",
+      "limit_label": "Surface Discharge Max (50.0 mg/L)",
+      "reference": "CPCB / EPA General Standards for Discharge into Inland Surface Waters",
+      "guidance": "Measures total chemically oxidizable matter, reflecting industrial and sewage inflow."
+    },
+    "turbidity": {
+      "name": "Turbidity",
+      "unit": "NTU",
+      "limit": 10.0,
+      "direction": "max",
+      "limit_label": "IS 10500 Desirable Max (10.0 NTU)",
+      "reference": "IS 10500 Surface Water Guidelines",
+      "guidance": "Measures water clarity; high values reflect suspended sediment, silt, and algal growth."
+    },
+    "tds": {
+      "name": "Total Dissolved Solids (TDS)",
+      "unit": "mg/L",
+      "limit": 1000.0,
+      "direction": "max",
+      "limit_label": "Inland Water Upper Max (1000 mg/L)",
+      "reference": "CPCB / IS 10500 Inland Surface Water Specification",
+      "guidance": "Elevated TDS points to mineral leaching, urban stormwater run-off, and saline wastewater."
+    }
+  },
+  "validation_errors": [],
+  "validation_warnings": []
+}

@@ -1,0 +1,133 @@
+{
+  "annual_field_share": 0.08033072748290523,
+  "seasonal_field_shares": {
+    "Kharif": 0.0723545095154914,
+    "Rabi": 0.0025640239853717836,
+    "Summer": 0.008846393511282727
+  },
+  "taluk_share_by_watershed": {
+    "05-ARK-AGR-01": 0.20911835063886214,
+    "05-ARK-AGR-02": 0.209120242590877,
+    "05-ARK-AGR-03": 0.18976311035339907,
+    "05-ARK-AGR-04": 0.2077922077922078
+  },
+  "district_fallback_share": 0.23637748029753808,
+  "watershed_summary": [
+    {
+      "watershed_id": "05-ARK-AGR-01",
+      "cropland_ha": 958.862883,
+      "matched_taluk_fraction": 0.9536074792917554,
+      "fallback_fraction": 0.04639252070824462,
+      "irrigation_share_proxy": 0.20911835063886214
+    },
+    {
+      "watershed_id": "05-ARK-AGR-02",
+      "cropland_ha": 244.431914,
+      "matched_taluk_fraction": 0.9535412930409689,
+      "fallback_fraction": 0.04645870695903109,
+      "irrigation_share_proxy": 0.209120242590877
+    },
+    {
+      "watershed_id": "05-ARK-AGR-03",
+      "cropland_ha": 1894.530685,
+      "matched_taluk_fraction": 0.9795784985132424,
+      "fallback_fraction": 0.020421501486757587,
+      "irrigation_share_proxy": 0.18976311035339907
+    },
+    {
+      "watershed_id": "05-ARK-AGR-04",
+      "cropland_ha": 758.231458,
+      "matched_taluk_fraction": 1.0,
+      "fallback_fraction": 0.0,
+      "irrigation_share_proxy": 0.2077922077922078
+    }
+  ],
+  "overlay": [
+    {
+      "watershed_id": "05-ARK-AGR-01",
+      "taluk": "Bangalore-South",
+      "cropland_ha": 44.484066,
+      "share_of_cropland": 0.04639252070824466,
+      "irrigation_share_proxy": 0.23637748029753808,
+      "proxy_source": "2016 district fallback; no same-name historical taluk"
+    },
+    {
+      "watershed_id": "05-ARK-AGR-01",
+      "taluk": "Ramanagara",
+      "cropland_ha": 914.378817,
+      "share_of_cropland": 0.9536074792917554,
+      "irrigation_share_proxy": 0.2077922077922078,
+      "proxy_source": "2016 matching taluk net ratio"
+    },
+    {
+      "watershed_id": "05-ARK-AGR-02",
+      "taluk": "Harohalli",
+      "cropland_ha": 11.355991,
+      "share_of_cropland": 0.04645870695903122,
+      "irrigation_share_proxy": 0.23637748029753808,
+      "proxy_source": "2016 district fallback; no same-name historical taluk"
+    },
+    {
+      "watershed_id": "05-ARK-AGR-02",
+      "taluk": "Ramanagara",
+      "cropland_ha": 233.075924,
+      "share_of_cropland": 0.9535412930409689,
+      "irrigation_share_proxy": 0.2077922077922078,
+      "proxy_source": "2016 matching taluk net ratio"
+    },
+    {
+      "watershed_id": "05-ARK-AGR-03",
+      "taluk": "Bangalore-South",
+      "cropland_ha": 38.689161,
+      "share_of_cropland": 0.020421501486757667,
+      "irrigation_share_proxy": 0.23637748029753808,
+      "proxy_source": "2016 district fallback; no same-name historical taluk"
+    },
+    {
+      "watershed_id": "05-ARK-AGR-03",
+      "taluk": "Magadi",
+      "cropland_ha": 410.033413,
+      "share_of_cropland": 0.21643007226753913,
+      "irrigation_share_proxy": 0.12179282966157767,
+      "proxy_source": "2016 matching taluk net ratio"
+    },
+    {
+      "watershed_id": "05-ARK-AGR-03",
+      "taluk": "Ramanagara",
+      "cropland_ha": 1445.808111,
+      "share_of_cropland": 0.7631484262457032,
+      "irrigation_share_proxy": 0.2077922077922078,
+      "proxy_source": "2016 matching taluk net ratio"
+    },
+    {
+      "watershed_id": "05-ARK-AGR-04",
+      "taluk": "Ramanagara",
+      "cropland_ha": 758.231458,
+      "share_of_cropland": 1.0,
+      "irrigation_share_proxy": 0.2077922077922078,
+      "proxy_source": "2016 matching taluk net ratio"
+    }
+  ],
+  "historical_effective_rain_fraction": 0.3,
+  "season_month_mapping": {
+    "Kharif": [
+      6,
+      7,
+      8,
+      9,
+      10
+    ],
+    "Rabi": [
+      11,
+      12,
+      1,
+      2
+    ],
+    "Summer": [
+      3,
+      4,
+      5
+    ]
+  },
+  "source": "PMKSY Ramanagara District Irrigation Plan 2016, PDF pages 45, 47, 50; rainfall assumption 30%; KGIS boundary mirror. Seasonal mapping is an illustrative assumption. All-crop ratios include horticulture; field shares exclude separately reported horticulture and mulberry. Seasonal shares use peak Kharif field area denominator."
+}

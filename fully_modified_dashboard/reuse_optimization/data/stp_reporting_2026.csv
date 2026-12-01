@@ -1,0 +1,5 @@
+stp_id,report_month,design_capacity_mld,reported_utilization_mld,reported_reuse_mld,compliance_status,source_filename,source_pdf_page,source_note
+BWSSB-VV-DOD-20,2026-02,20,25.66,0.26,Complying,7_Karnataka - February 2026.pdf,17,Table XXII reuse; group note covers STP processes and downstream nala; Annexure 1 page 26 status
+BWSSB-VV-DOD-40,2026-02,40,39.95,0.544,Complying,7_Karnataka - February 2026.pdf,17,Table XXII reuse; group note covers STP processes and downstream nala; Annexure 1 page 26 status
+BWSSB-VV-DOD-20,2026-03,20,19.86,,Complying,10_Karnataka - March 2026.pdf,27,Annexure 1 reports utilization and compliance status; no reported reuse quantity in this row
+BWSSB-VV-DOD-40,2026-03,40,39.95,,Complying,10_Karnataka - March 2026.pdf,27,Annexure 1 reports utilization and compliance status; no reported reuse quantity in this row

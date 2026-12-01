@@ -1,0 +1,23 @@
+{
+  "period": "2025_1",
+  "resource_id": "3f61f64b-0bd1-49f9-b9cf-d1623409fb38",
+  "districts": [
+    "Bengaluru Urban",
+    "Bengaluru Rural",
+    "Ramanagara",
+    "Bangalore Urban",
+    "Bangalore Rural",
+    "Ramanagaram"
+  ],
+  "sub_basin": "Arkavati",
+  "bounds": [
+    12.72,
+    12.97,
+    77.29,
+    77.57
+  ],
+  "district_and_basin_rows": 51912,
+  "local_rows": 5860,
+  "api": "https://nwdp.nwic.gov.in/api/3/action/datastore_search",
+  "file": "telemetry_2025_1_local.csv"
+}

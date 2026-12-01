@@ -1,0 +1,246 @@
+objectid,state,district,block,village,lat,long,date,dwl_mbgl,season,geometry_lon,geometry_lat
+5899,Karnataka,Bengaluru South,Ramanagara,Suggaunahalli,12.8,77.3222,2023-08-01,9.3,During Monsoon,77.32219999985936,12.800000000367296
+22036,Karnataka,Bengaluru South,Ramanagara,Suggaunahalli,12.8,77.3222,2022-08-01,5.3,During Monsoon,77.32219999985936,12.800000000367296
+37648,Karnataka,Bengaluru South,Ramanagara,Suggaunahalli,12.8,77.3222,2021-08-01,5.1,During Monsoon,77.32219999985936,12.800000000367296
+61865,Karnataka,Bengaluru South,Ramanagara,Suggaunahalli,12.8,77.3222,2019-08-07,11.1,During Monsoon,77.32219999985936,12.800000000367296
+92296,Karnataka,Bengaluru South,Ramanagara,Suggaunahalli,12.8,77.3222,2017-08-25,11.2,During Monsoon,77.32219999985936,12.800000000367296
+150499,Karnataka,Bengaluru South,Ramanagara,Suggaunahalli,12.8,77.3222,2013-08-25,11.2,During Monsoon,77.32219999985936,12.800000000367296
+181926,Karnataka,Bengaluru South,Ramanagara,Suggaunahalli,12.8,77.3222,2010-08-25,5.7,During Monsoon,77.32219999985936,12.800000000367296
+191715,Karnataka,Bengaluru Urban,Bengaluru South,Doddamaranahalli,12.9167,77.3417,2009-08-25,13.6,During Monsoon,77.34170000012463,12.916699999722875
+192248,Karnataka,Bengaluru South,Ramanagara,Hejjala,12.85,77.4167,2009-08-25,11.8,During Monsoon,77.41670000003934,12.850000000208418
+192249,Karnataka,Bengaluru South,Ramanagara,Suggaunahalli,12.8,77.3222,2009-08-25,5.6,During Monsoon,77.32219999985936,12.800000000367296
+202558,Karnataka,Bengaluru South,Ramanagara,Hejjala,12.85,77.4167,2008-08-25,10.8,During Monsoon,77.41670000003934,12.850000000208418
+202560,Karnataka,Bengaluru South,Ramanagara,Suggaunahalli,12.8,77.3222,2008-08-25,6.8,During Monsoon,77.32219999985936,12.800000000367296
+212956,Karnataka,Bengaluru South,Ramanagara,Hejjala,12.85,77.4167,2007-08-25,11.8,During Monsoon,77.41670000003934,12.850000000208418
+212957,Karnataka,Bengaluru South,Ramanagara,Suggaunahalli,12.8,77.3222,2007-08-25,7.2,During Monsoon,77.32219999985936,12.800000000367296
+234088,Karnataka,Bengaluru South,Ramanagara,Suggaunahalli,12.8,77.3222,2005-08-25,7.2,During Monsoon,77.32219999985936,12.800000000367296
+244466,Karnataka,Bengaluru South,Ramanagara,Suggaunahalli,12.8,77.3222,2004-08-25,5.9,During Monsoon,77.32219999985936,12.800000000367296
+255581,Karnataka,Bengaluru South,Ramanagara,Suggaunahalli,12.8,77.3222,2003-08-25,7.1,During Monsoon,77.32219999985936,12.800000000367296
+266111,Karnataka,Bengaluru Urban,Bangalore City,Kengeri,12.9083,77.4833,2002-08-25,4.5,During Monsoon,77.4833000001576,12.908300000131135
+266489,Karnataka,Bengaluru South,Ramanagara,Hejjala,12.85,77.4167,2002-08-25,10.3,During Monsoon,77.41670000003934,12.850000000208418
+266490,Karnataka,Bengaluru South,Ramanagara,Suggaunahalli,12.8,77.3222,2002-08-25,6.0,During Monsoon,77.32219999985936,12.800000000367296
+276656,Karnataka,Bengaluru Urban,Bangalore City,Kengeri,12.9083,77.4833,2001-08-25,2.3,During Monsoon,77.4833000001576,12.908300000131135
+277054,Karnataka,Bengaluru South,Ramanagara,Hejjala,12.85,77.4167,2001-08-25,9.5,During Monsoon,77.41670000003934,12.850000000208418
+287562,Karnataka,Bengaluru Urban,Bangalore City,Kengeri,12.9083,77.4833,2000-08-25,2.4,During Monsoon,77.4833000001576,12.908300000131135
+287990,Karnataka,Bengaluru South,Ramanagara,Bidadi,12.8,77.3944,2000-08-25,4.1,During Monsoon,77.39440000044078,12.800000000367296
+287991,Karnataka,Bengaluru South,Ramanagara,Hejjala,12.85,77.4167,2000-08-25,7.0,During Monsoon,77.41670000003934,12.850000000208418
+287992,Karnataka,Bengaluru South,Ramanagara,Suggaunahalli,12.8,77.3222,2000-08-25,2.8,During Monsoon,77.32219999985936,12.800000000367296
+298945,Karnataka,Bengaluru South,Ramanagara,Bidadi,12.8,77.3944,1999-08-25,6.2,During Monsoon,77.39440000044078,12.800000000367296
+298946,Karnataka,Bengaluru South,Ramanagara,Hejjala,12.85,77.4167,1999-08-25,9.3,During Monsoon,77.41670000003934,12.850000000208418
+298947,Karnataka,Bengaluru South,Ramanagara,Suggaunahalli,12.8,77.3222,1999-08-25,5.9,During Monsoon,77.32219999985936,12.800000000367296
+309467,Karnataka,Bengaluru Urban,Bangalore City,Kengeri,12.9083,77.4833,1998-08-25,0.9,During Monsoon,77.4833000001576,12.908300000131135
+309902,Karnataka,Bengaluru South,Ramanagara,Bidadi,12.8,77.3944,1998-08-25,1.5,During Monsoon,77.39440000044078,12.800000000367296
+309903,Karnataka,Bengaluru South,Ramanagara,Hejjala,12.85,77.4167,1998-08-25,6.9,During Monsoon,77.41670000003934,12.850000000208418
+309904,Karnataka,Bengaluru South,Ramanagara,Suggaunahalli,12.8,77.3222,1998-08-25,2.9,During Monsoon,77.32219999985936,12.800000000367296
+320048,Karnataka,Bengaluru Urban,Bangalore City,Kengeri,12.9083,77.4833,1997-08-25,4.1,During Monsoon,77.4833000001576,12.908300000131135
+320511,Karnataka,Bengaluru South,Ramanagara,Bidadi,12.8,77.3944,1997-08-25,5.4,During Monsoon,77.39440000044078,12.800000000367296
+320512,Karnataka,Bengaluru South,Ramanagara,Hejjala,12.85,77.4167,1997-08-25,10.4,During Monsoon,77.41670000003934,12.850000000208418
+320513,Karnataka,Bengaluru South,Ramanagara,Suggaunahalli,12.8,77.3222,1997-08-25,5.6,During Monsoon,77.32219999985936,12.800000000367296
+330918,Karnataka,Bengaluru Urban,Bangalore City,Kengeri,12.9083,77.4833,1996-08-25,2.5,During Monsoon,77.4833000001576,12.908300000131135
+331376,Karnataka,Bengaluru South,Ramanagara,Bidadi,12.8,77.3944,1996-08-25,8.5,During Monsoon,77.39440000044078,12.800000000367296
+331377,Karnataka,Bengaluru South,Ramanagara,Hejjala,12.85,77.4167,1996-08-25,10.0,During Monsoon,77.41670000003934,12.850000000208418
+331378,Karnataka,Bengaluru South,Ramanagara,Suggaunahalli,12.8,77.3222,1996-08-25,7.8,During Monsoon,77.32219999985936,12.800000000367296
+341673,Karnataka,Bengaluru Urban,Bangalore City,Kengeri,12.9083,77.4833,1995-08-25,3.4,During Monsoon,77.4833000001576,12.908300000131135
+342122,Karnataka,Bengaluru South,Ramanagara,Bidadi,12.8,77.3944,1995-08-25,7.2,During Monsoon,77.39440000044078,12.800000000367296
+342123,Karnataka,Bengaluru South,Ramanagara,Hejjala,12.85,77.4167,1995-08-25,9.4,During Monsoon,77.41670000003934,12.850000000208418
+342124,Karnataka,Bengaluru South,Ramanagara,Suggaunahalli,12.8,77.3222,1995-08-25,7.2,During Monsoon,77.32219999985936,12.800000000367296
+352510,Karnataka,Bengaluru Urban,Bangalore City,Kengeri,12.9083,77.4833,1994-08-25,4.4,During Monsoon,77.4833000001576,12.908300000131135
+352969,Karnataka,Bengaluru South,Ramanagara,Bidadi,12.8,77.3944,1994-08-25,6.1,During Monsoon,77.39440000044078,12.800000000367296
+352970,Karnataka,Bengaluru South,Ramanagara,Hejjala,12.85,77.4167,1994-08-25,8.6,During Monsoon,77.41670000003934,12.850000000208418
+352971,Karnataka,Bengaluru South,Ramanagara,Suggaunahalli,12.8,77.3222,1994-08-25,6.7,During Monsoon,77.32219999985936,12.800000000367296
+366184,Karnataka,Bengaluru South,Ramanagara,Suggaunahalli,12.8,77.3222,2024-01-01,9.2,Post Monsoon,77.32219999985936,12.800000000367296
+383108,Karnataka,Bengaluru South,Ramanagara,Suggaunahalli,12.8,77.3222,2023-01-01,8.0,Post Monsoon,77.32219999985936,12.800000000367296
+398648,Karnataka,Bengaluru South,Ramanagara,Suggaunahalli,12.8,77.3222,2022-01-01,6.5,Post Monsoon,77.32219999985936,12.800000000367296
+492782,Karnataka,Bengaluru South,Ramanagara,Suggaunahalli,12.8,77.3222,2016-01-05,0.2,Post Monsoon,77.32219999985936,12.800000000367296
+508281,Karnataka,Bengaluru South,Ramanagara,Suggaunahalli,12.8,77.3222,2015-01-05,11.2,Post Monsoon,77.32219999985936,12.800000000367296
+523101,Karnataka,Bengaluru South,Ramanagara,Suggaunahalli,12.8,77.3222,2014-01-05,11.2,Post Monsoon,77.32219999985936,12.800000000367296
+534865,Karnataka,Bengaluru Urban,Bangalore City,Kengeri,12.9083,77.4833,2013-01-05,8.0,Post Monsoon,77.4833000001576,12.908300000131135
+534876,Karnataka,Bengaluru Urban,Bengaluru South,Doddamaranahalli,12.9167,77.3417,2013-01-05,13.6,Post Monsoon,77.34170000012463,12.916699999722875
+535659,Karnataka,Bengaluru South,Ramanagara,Hejjala,12.85,77.4167,2013-01-05,11.8,Post Monsoon,77.41670000003934,12.850000000208418
+555356,Karnataka,Bengaluru Urban,Bengaluru South,Doddamaranahalli,12.9167,77.3417,2011-01-05,13.6,Post Monsoon,77.34170000012463,12.916699999722875
+555871,Karnataka,Bengaluru South,Ramanagara,Hejjala,12.85,77.4167,2011-01-05,11.8,Post Monsoon,77.41670000003934,12.850000000208418
+555872,Karnataka,Bengaluru South,Ramanagara,Suggaunahalli,12.8,77.3222,2011-01-05,5.7,Post Monsoon,77.32219999985936,12.800000000367296
+565620,Karnataka,Bengaluru Urban,Bengaluru South,Doddamaranahalli,12.9167,77.3417,2010-01-05,13.6,Post Monsoon,77.34170000012463,12.916699999722875
+566146,Karnataka,Bengaluru South,Ramanagara,Hejjala,12.85,77.4167,2010-01-05,11.8,Post Monsoon,77.41670000003934,12.850000000208418
+566147,Karnataka,Bengaluru South,Ramanagara,Suggaunahalli,12.8,77.3222,2010-01-05,6.1,Post Monsoon,77.32219999985936,12.800000000367296
+576085,Karnataka,Bengaluru Urban,Bengaluru South,Doddamaranahalli,12.9167,77.3417,2009-01-05,13.6,Post Monsoon,77.34170000012463,12.916699999722875
+576623,Karnataka,Bengaluru South,Ramanagara,Hejjala,12.85,77.4167,2009-01-05,11.8,Post Monsoon,77.41670000003934,12.850000000208418
+576625,Karnataka,Bengaluru South,Ramanagara,Suggaunahalli,12.8,77.3222,2009-01-05,6.2,Post Monsoon,77.32219999985936,12.800000000367296
+586038,Karnataka,Bengaluru Urban,Bengaluru South,Doddamaranahalli,12.9167,77.3417,2008-01-05,13.6,Post Monsoon,77.34170000012463,12.916699999722875
+586570,Karnataka,Bengaluru South,Ramanagara,Hejjala,12.85,77.4167,2008-01-05,11.8,Post Monsoon,77.41670000003934,12.850000000208418
+608137,Karnataka,Bengaluru South,Ramanagara,Hejjala,12.85,77.4167,2006-01-05,4.9,Post Monsoon,77.41670000003934,12.850000000208418
+608138,Karnataka,Bengaluru South,Ramanagara,Suggaunahalli,12.8,77.3222,2006-01-05,3.9,Post Monsoon,77.32219999985936,12.800000000367296
+619077,Karnataka,Bengaluru South,Ramanagara,Hejjala,12.85,77.4167,2005-01-05,10.2,Post Monsoon,77.41670000003934,12.850000000208418
+619078,Karnataka,Bengaluru South,Ramanagara,Suggaunahalli,12.8,77.3222,2005-01-05,6.0,Post Monsoon,77.32219999985936,12.800000000367296
+630016,Karnataka,Bengaluru South,Ramanagara,Suggaunahalli,12.8,77.3222,2004-01-05,7.6,Post Monsoon,77.32219999985936,12.800000000367296
+640634,Karnataka,Bengaluru Urban,Bangalore City,Kengeri,12.9083,77.4833,2003-01-05,5.0,Post Monsoon,77.4833000001576,12.908300000131135
+640990,Karnataka,Bengaluru South,Ramanagara,Suggaunahalli,12.8,77.3222,2003-01-05,6.5,Post Monsoon,77.32219999985936,12.800000000367296
+651262,Karnataka,Bengaluru Urban,Bangalore City,Kengeri,12.9083,77.4833,2002-01-05,5.4,Post Monsoon,77.4833000001576,12.908300000131135
+651683,Karnataka,Bengaluru South,Ramanagara,Hejjala,12.85,77.4167,2002-01-05,8.7,Post Monsoon,77.41670000003934,12.850000000208418
+651684,Karnataka,Bengaluru South,Ramanagara,Suggaunahalli,12.8,77.3222,2002-01-05,5.3,Post Monsoon,77.32219999985936,12.800000000367296
+661791,Karnataka,Bengaluru Urban,Bangalore City,Kengeri,12.9083,77.4833,2001-01-05,2.3,Post Monsoon,77.4833000001576,12.908300000131135
+662247,Karnataka,Bengaluru South,Ramanagara,Bidadi,12.8,77.3944,2001-01-05,3.5,Post Monsoon,77.39440000044078,12.800000000367296
+662248,Karnataka,Bengaluru South,Ramanagara,Hejjala,12.85,77.4167,2001-01-05,6.5,Post Monsoon,77.41670000003934,12.850000000208418
+662249,Karnataka,Bengaluru South,Ramanagara,Suggaunahalli,12.8,77.3222,2001-01-05,2.8,Post Monsoon,77.32219999985936,12.800000000367296
+671748,Karnataka,Bengaluru Urban,Bangalore City,Kengeri,12.9083,77.4833,2000-01-20,2.4,Post Monsoon,77.4833000001576,12.908300000131135
+672190,Karnataka,Bengaluru South,Ramanagara,Bidadi,12.8,77.3944,2000-01-20,3.6,Post Monsoon,77.39440000044078,12.800000000367296
+672191,Karnataka,Bengaluru South,Ramanagara,Hejjala,12.85,77.4167,2000-01-20,5.8,Post Monsoon,77.41670000003934,12.850000000208418
+672192,Karnataka,Bengaluru South,Ramanagara,Suggaunahalli,12.8,77.3222,2000-01-20,3.1,Post Monsoon,77.32219999985936,12.800000000367296
+683567,Karnataka,Bengaluru South,Ramanagara,Bidadi,12.8,77.3944,1999-01-05,4.3,Post Monsoon,77.39440000044078,12.800000000367296
+683568,Karnataka,Bengaluru South,Ramanagara,Hejjala,12.85,77.4167,1999-01-05,6.3,Post Monsoon,77.41670000003934,12.850000000208418
+683569,Karnataka,Bengaluru South,Ramanagara,Suggaunahalli,12.8,77.3222,1999-01-05,6.4,Post Monsoon,77.32219999985936,12.800000000367296
+694297,Karnataka,Bengaluru Urban,Bangalore City,Kengeri,12.9083,77.4833,1998-01-05,2.2,Post Monsoon,77.4833000001576,12.908300000131135
+694764,Karnataka,Bengaluru South,Ramanagara,Bidadi,12.8,77.3944,1998-01-05,2.2,Post Monsoon,77.39440000044078,12.800000000367296
+694765,Karnataka,Bengaluru South,Ramanagara,Hejjala,12.85,77.4167,1998-01-05,7.2,Post Monsoon,77.41670000003934,12.850000000208418
+694767,Karnataka,Bengaluru South,Ramanagara,Suggaunahalli,12.8,77.3222,1998-01-05,3.6,Post Monsoon,77.32219999985936,12.800000000367296
+705519,Karnataka,Bengaluru Urban,Bangalore City,Kengeri,12.9083,77.4833,1997-01-25,3.1,Post Monsoon,77.4833000001576,12.908300000131135
+706028,Karnataka,Bengaluru South,Ramanagara,Bidadi,12.8,77.3944,1997-01-25,4.3,Post Monsoon,77.39440000044078,12.800000000367296
+706029,Karnataka,Bengaluru South,Ramanagara,Hejjala,12.85,77.4167,1997-01-25,7.7,Post Monsoon,77.41670000003934,12.850000000208418
+706031,Karnataka,Bengaluru South,Ramanagara,Suggaunahalli,12.8,77.3222,1997-01-25,6.5,Post Monsoon,77.32219999985936,12.800000000367296
+716750,Karnataka,Bengaluru Urban,Bangalore City,Kengeri,12.9083,77.4833,1996-01-25,4.6,Post Monsoon,77.4833000001576,12.908300000131135
+717202,Karnataka,Bengaluru South,Ramanagara,Bidadi,12.8,77.3944,1996-01-25,7.1,Post Monsoon,77.39440000044078,12.800000000367296
+717203,Karnataka,Bengaluru South,Ramanagara,Hejjala,12.85,77.4167,1996-01-25,9.6,Post Monsoon,77.41670000003934,12.850000000208418
+717204,Karnataka,Bengaluru South,Ramanagara,Suggaunahalli,12.8,77.3222,1996-01-25,6.6,Post Monsoon,77.32219999985936,12.800000000367296
+727732,Karnataka,Bengaluru Urban,Bangalore City,Kengeri,12.9083,77.4833,1995-01-25,3.8,Post Monsoon,77.4833000001576,12.908300000131135
+728172,Karnataka,Bengaluru South,Ramanagara,Bidadi,12.8,77.3944,1995-01-25,6.1,Post Monsoon,77.39440000044078,12.800000000367296
+728173,Karnataka,Bengaluru South,Ramanagara,Hejjala,12.85,77.4167,1995-01-25,9.2,Post Monsoon,77.41670000003934,12.850000000208418
+728174,Karnataka,Bengaluru South,Ramanagara,Suggaunahalli,12.8,77.3222,1995-01-25,6.7,Post Monsoon,77.32219999985936,12.800000000367296
+738597,Karnataka,Bengaluru Urban,Bangalore City,Kengeri,12.9083,77.4833,1994-01-25,2.1,Post Monsoon,77.4833000001576,12.908300000131135
+738789,Karnataka,Bengaluru South,Ramanagara,Hejjala,12.85,77.4167,1994-01-25,5.3,Post Monsoon,77.41670000003934,12.850000000208418
+805277,Karnataka,Bengaluru Urban,Bangalore City,Thalaghattapurapz,12.8694,77.5389,2024-05-10,9.28,Pre Monsoon,77.53890000026446,12.86940000029683
+805278,Karnataka,Bengaluru Urban,Bangalore City,Thalaghattapurapz,12.8694,77.5389,2023-05-01,6.7,Pre Monsoon,77.53890000026446,12.86940000029683
+805279,Karnataka,Bengaluru Urban,Bangalore City,Thalaghattapurapz,12.8694,77.5389,2022-05-01,5.56,Pre Monsoon,77.53890000026446,12.86940000029683
+805280,Karnataka,Bengaluru Urban,Bangalore City,Thalaghattapurapz,12.8694,77.5389,2019-05-27,9.25,Pre Monsoon,77.53890000026446,12.86940000029683
+805281,Karnataka,Bengaluru Urban,Bangalore City,Thalaghattapurapz,12.8694,77.5389,2018-05-25,7.7,Pre Monsoon,77.53890000026446,12.86940000029683
+805282,Karnataka,Bengaluru Urban,Bangalore City,Thalaghattapurapz,12.8694,77.5389,2014-05-25,18.65,Pre Monsoon,77.53890000026446,12.86940000029683
+805352,Karnataka,Bengaluru Urban,Bengaluru South,Bang Uni Ars Ls,12.7528,77.5111,2020-05-22,27.55,Pre Monsoon,77.51109999976188,12.752799999947328
+805353,Karnataka,Bengaluru Urban,Bengaluru South,Bang Uni Ars Ls,12.7528,77.5111,2019-05-27,29.3,Pre Monsoon,77.51109999976188,12.752799999947328
+805354,Karnataka,Bengaluru Urban,Bengaluru South,Bang Uni Ars Ls,12.7528,77.5111,2018-05-25,20.2,Pre Monsoon,77.51109999976188,12.752799999947328
+805355,Karnataka,Bengaluru Urban,Bengaluru South,Bang Uni Ars Ls,12.7528,77.5111,2017-05-25,35.1,Pre Monsoon,77.51109999976188,12.752799999947328
+805356,Karnataka,Bengaluru Urban,Bengaluru South,Bang Uni Ars Ls,12.7528,77.5111,2016-05-25,26.34,Pre Monsoon,77.51109999976188,12.752799999947328
+805357,Karnataka,Bengaluru Urban,Bengaluru South,Bang Uni Ars Ls,12.7528,77.5111,2015-05-25,26.51,Pre Monsoon,77.51109999976188,12.752799999947328
+805358,Karnataka,Bengaluru Urban,Bengaluru South,Bang Uni Ars Ls,12.7528,77.5111,2014-05-25,31.76,Pre Monsoon,77.51109999976188,12.752799999947328
+805359,Karnataka,Bengaluru Urban,Bengaluru South,Bang Uni Ars Us,12.7528,77.5139,2024-05-10,42.08,Pre Monsoon,77.51389999999346,12.752799999947328
+805360,Karnataka,Bengaluru Urban,Bengaluru South,Bang Uni Ars Us,12.7528,77.5139,2023-05-01,11.39,Pre Monsoon,77.51389999999346,12.752799999947328
+805361,Karnataka,Bengaluru Urban,Bengaluru South,Bang Uni Ars Us,12.7528,77.5139,2022-05-01,16.12,Pre Monsoon,77.51389999999346,12.752799999947328
+814376,Karnataka,Bengaluru South,Ramanagara,Bidadi,12.8,77.4375,2024-05-10,18.5,Pre Monsoon,77.43749999996298,12.800000000367296
+814377,Karnataka,Bengaluru South,Ramanagara,Bidadi,12.8,77.4375,2023-05-01,11.55,Pre Monsoon,77.43749999996298,12.800000000367296
+814378,Karnataka,Bengaluru South,Ramanagara,Bidadi,12.8,77.4375,2022-05-01,10.58,Pre Monsoon,77.43749999996298,12.800000000367296
+814379,Karnataka,Bengaluru South,Ramanagara,Bidadi,12.8,77.4375,2020-05-22,16.93,Pre Monsoon,77.43749999996298,12.800000000367296
+814380,Karnataka,Bengaluru South,Ramanagara,Bidadi,12.8,77.4375,2019-05-27,17.64,Pre Monsoon,77.43749999996298,12.800000000367296
+814381,Karnataka,Bengaluru South,Ramanagara,Bidadi,12.8,77.4375,2018-05-25,13.62,Pre Monsoon,77.43749999996298,12.800000000367296
+814382,Karnataka,Bengaluru South,Ramanagara,Bidadi,12.8,77.4375,2017-05-25,37.81,Pre Monsoon,77.43749999996298,12.800000000367296
+814383,Karnataka,Bengaluru South,Ramanagara,Bidadi,12.8,77.4375,2016-05-25,20.4,Pre Monsoon,77.43749999996298,12.800000000367296
+814384,Karnataka,Bengaluru South,Ramanagara,Bidadi,12.8,77.4375,2015-05-25,21.89,Pre Monsoon,77.43749999996298,12.800000000367296
+814385,Karnataka,Bengaluru South,Ramanagara,Bidadi,12.8,77.4375,2014-05-25,28.72,Pre Monsoon,77.43749999996298,12.800000000367296
+814386,Karnataka,Bengaluru South,Ramanagara,Hejjala,12.85,77.4167,2016-05-25,3.99,Pre Monsoon,77.41670000003934,12.850000000208418
+814434,Karnataka,Bengaluru South,Ramanagara,Suggaunahalli,12.8,77.3222,2023-05-01,8.62,Pre Monsoon,77.32219999985936,12.800000000367296
+814435,Karnataka,Bengaluru South,Ramanagara,Suggaunahalli,12.8,77.3222,2018-05-25,11.24,Pre Monsoon,77.32219999985936,12.800000000367296
+814436,Karnataka,Bengaluru South,Ramanagara,Suggaunahalli,12.8,77.3222,2017-05-25,11.24,Pre Monsoon,77.32219999985936,12.800000000367296
+814437,Karnataka,Bengaluru South,Ramanagara,Suggaunahalli,12.8,77.3222,2015-05-25,11.24,Pre Monsoon,77.32219999985936,12.800000000367296
+814438,Karnataka,Bengaluru South,Ramanagara,Suggaunahalli,12.8,77.3222,2014-05-25,11.24,Pre Monsoon,77.32219999985936,12.800000000367296
+948022,Karnataka,Bengaluru South,Ramanagara,Suggaunahalli,12.8,77.3222,2023-11-01,9.2,Post Monsoon,77.32219999985936,12.800000000367296
+965756,Karnataka,Bengaluru South,Ramanagara,Suggaunahalli,12.8,77.3222,2022-11-01,4.9,Post Monsoon,77.32219999985936,12.800000000367296
+982481,Karnataka,Bengaluru South,Ramanagara,Suggaunahalli,12.8,77.3222,2021-11-01,6.0,Post Monsoon,77.32219999985936,12.800000000367296
+1014318,Karnataka,Bengaluru South,Ramanagara,Suggaunahalli,12.8,77.3222,2019-11-23,7.4,Post Monsoon,77.32219999985936,12.800000000367296
+1030994,Karnataka,Bengaluru South,Ramanagara,Suggaunahalli,12.8,77.3222,2018-11-05,11.2,Post Monsoon,77.32219999985936,12.800000000367296
+1081029,Karnataka,Bengaluru South,Ramanagara,Suggaunahalli,12.8,77.3222,2015-11-05,11.2,Post Monsoon,77.32219999985936,12.800000000367296
+1096718,Karnataka,Bengaluru South,Ramanagara,Suggaunahalli,12.8,77.3222,2014-11-05,11.2,Post Monsoon,77.32219999985936,12.800000000367296
+1111327,Karnataka,Bengaluru South,Ramanagara,Suggaunahalli,12.8,77.3222,2013-11-05,7.2,Post Monsoon,77.32219999985936,12.800000000367296
+1142849,Karnataka,Bengaluru Urban,Bengaluru South,Doddamaranahalli,12.9167,77.3417,2010-11-05,13.6,Post Monsoon,77.34170000012463,12.916699999722875
+1143360,Karnataka,Bengaluru South,Ramanagara,Hejjala,12.85,77.4167,2010-11-05,11.8,Post Monsoon,77.41670000003934,12.850000000208418
+1143362,Karnataka,Bengaluru South,Ramanagara,Suggaunahalli,12.8,77.3222,2010-11-05,5.1,Post Monsoon,77.32219999985936,12.800000000367296
+1153237,Karnataka,Bengaluru Urban,Bengaluru South,Doddamaranahalli,12.9167,77.3417,2009-11-05,13.6,Post Monsoon,77.34170000012463,12.916699999722875
+1153754,Karnataka,Bengaluru South,Ramanagara,Hejjala,12.85,77.4167,2009-11-05,11.8,Post Monsoon,77.41670000003934,12.850000000208418
+1153755,Karnataka,Bengaluru South,Ramanagara,Suggaunahalli,12.8,77.3222,2009-11-05,6.8,Post Monsoon,77.32219999985936,12.800000000367296
+1164227,Karnataka,Bengaluru South,Ramanagara,Suggaunahalli,12.8,77.3222,2008-11-05,5.7,Post Monsoon,77.32219999985936,12.800000000367296
+1173587,Karnataka,Bengaluru Urban,Bengaluru South,Doddamaranahalli,12.9167,77.3417,2007-11-05,13.6,Post Monsoon,77.34170000012463,12.916699999722875
+1174132,Karnataka,Bengaluru South,Ramanagara,Hejjala,12.85,77.4167,2007-11-05,10.3,Post Monsoon,77.41670000003934,12.850000000208418
+1195841,Karnataka,Bengaluru South,Ramanagara,Hejjala,12.85,77.4167,2005-11-05,2.6,Post Monsoon,77.41670000003934,12.850000000208418
+1195842,Karnataka,Bengaluru South,Ramanagara,Suggaunahalli,12.8,77.3222,2005-11-05,3.5,Post Monsoon,77.32219999985936,12.800000000367296
+1206683,Karnataka,Bengaluru South,Ramanagara,Hejjala,12.85,77.4167,2004-11-05,7.3,Post Monsoon,77.41670000003934,12.850000000208418
+1206684,Karnataka,Bengaluru South,Ramanagara,Suggaunahalli,12.8,77.3222,2004-11-05,5.6,Post Monsoon,77.32219999985936,12.800000000367296
+1217879,Karnataka,Bengaluru South,Ramanagara,Hejjala,12.85,77.4167,2003-11-05,11.5,Post Monsoon,77.41670000003934,12.850000000208418
+1217880,Karnataka,Bengaluru South,Ramanagara,Suggaunahalli,12.8,77.3222,2003-11-05,5.2,Post Monsoon,77.32219999985936,12.800000000367296
+1228279,Karnataka,Bengaluru Urban,Bangalore City,Kengeri,12.9083,77.4833,2002-11-05,3.8,Post Monsoon,77.4833000001576,12.908300000131135
+1228674,Karnataka,Bengaluru South,Ramanagara,Hejjala,12.85,77.4167,2002-11-05,10.8,Post Monsoon,77.41670000003934,12.850000000208418
+1228675,Karnataka,Bengaluru South,Ramanagara,Suggaunahalli,12.8,77.3222,2002-11-05,7.0,Post Monsoon,77.32219999985936,12.800000000367296
+1238968,Karnataka,Bengaluru Urban,Bangalore City,Kengeri,12.9083,77.4833,2001-11-05,1.8,Post Monsoon,77.4833000001576,12.908300000131135
+1239399,Karnataka,Bengaluru South,Ramanagara,Hejjala,12.85,77.4167,2001-11-05,6.4,Post Monsoon,77.41670000003934,12.850000000208418
+1239400,Karnataka,Bengaluru South,Ramanagara,Suggaunahalli,12.8,77.3222,2001-11-05,3.4,Post Monsoon,77.32219999985936,12.800000000367296
+1250197,Karnataka,Bengaluru Urban,Bangalore City,Kengeri,12.9083,77.4833,2000-11-05,1.4,Post Monsoon,77.4833000001576,12.908300000131135
+1250669,Karnataka,Bengaluru South,Ramanagara,Bidadi,12.8,77.3944,2000-11-05,1.5,Post Monsoon,77.39440000044078,12.800000000367296
+1250670,Karnataka,Bengaluru South,Ramanagara,Hejjala,12.85,77.4167,2000-11-05,2.2,Post Monsoon,77.41670000003934,12.850000000208418
+1250671,Karnataka,Bengaluru South,Ramanagara,Suggaunahalli,12.8,77.3222,2000-11-05,1.8,Post Monsoon,77.32219999985936,12.800000000367296
+1261438,Karnataka,Bengaluru Urban,Bangalore City,Kengeri,12.9083,77.4833,1999-11-05,1.7,Post Monsoon,77.4833000001576,12.908300000131135
+1261900,Karnataka,Bengaluru South,Ramanagara,Bidadi,12.8,77.3944,1999-11-05,2.1,Post Monsoon,77.39440000044078,12.800000000367296
+1261901,Karnataka,Bengaluru South,Ramanagara,Hejjala,12.85,77.4167,1999-11-05,3.8,Post Monsoon,77.41670000003934,12.850000000208418
+1261902,Karnataka,Bengaluru South,Ramanagara,Suggaunahalli,12.8,77.3222,1999-11-05,2.2,Post Monsoon,77.32219999985936,12.800000000367296
+1271902,Karnataka,Bengaluru Urban,Bangalore City,Kengeri,12.9083,77.4833,1998-11-05,1.7,Post Monsoon,77.4833000001576,12.908300000131135
+1272368,Karnataka,Bengaluru South,Ramanagara,Bidadi,12.8,77.3944,1998-11-05,2.3,Post Monsoon,77.39440000044078,12.800000000367296
+1272369,Karnataka,Bengaluru South,Ramanagara,Hejjala,12.85,77.4167,1998-11-05,3.5,Post Monsoon,77.41670000003934,12.850000000208418
+1272370,Karnataka,Bengaluru South,Ramanagara,Suggaunahalli,12.8,77.3222,1998-11-05,3.5,Post Monsoon,77.32219999985936,12.800000000367296
+1283242,Karnataka,Bengaluru Urban,Bangalore City,Kengeri,12.9083,77.4833,1997-11-05,2.2,Post Monsoon,77.4833000001576,12.908300000131135
+1283700,Karnataka,Bengaluru South,Ramanagara,Bidadi,12.8,77.3944,1997-11-05,1.3,Post Monsoon,77.39440000044078,12.800000000367296
+1283701,Karnataka,Bengaluru South,Ramanagara,Hejjala,12.85,77.4167,1997-11-05,7.5,Post Monsoon,77.41670000003934,12.850000000208418
+1283703,Karnataka,Bengaluru South,Ramanagara,Suggaunahalli,12.8,77.3222,1997-11-05,2.7,Post Monsoon,77.32219999985936,12.800000000367296
+1294428,Karnataka,Bengaluru Urban,Bangalore City,Kengeri,12.9083,77.4833,1996-11-25,1.9,Post Monsoon,77.4833000001576,12.908300000131135
+1294928,Karnataka,Bengaluru South,Ramanagara,Bidadi,12.8,77.3944,1996-11-25,2.8,Post Monsoon,77.39440000044078,12.800000000367296
+1294929,Karnataka,Bengaluru South,Ramanagara,Hejjala,12.85,77.4167,1996-11-25,5.1,Post Monsoon,77.41670000003934,12.850000000208418
+1294930,Karnataka,Bengaluru South,Ramanagara,Suggaunahalli,12.8,77.3222,1996-11-25,5.6,Post Monsoon,77.32219999985936,12.800000000367296
+1305718,Karnataka,Bengaluru Urban,Bangalore City,Kengeri,12.9083,77.4833,1995-11-25,2.8,Post Monsoon,77.4833000001576,12.908300000131135
+1305722,Karnataka,Bengaluru Urban,Bengaluru South,Raghuvanahalli,12.85,77.5194,1995-11-25,16.6,Post Monsoon,77.51939999999917,12.850000000208418
+1306256,Karnataka,Bengaluru South,Ramanagara,Bidadi,12.8,77.3944,1995-11-25,5.9,Post Monsoon,77.39440000044078,12.800000000367296
+1306257,Karnataka,Bengaluru South,Ramanagara,Hejjala,12.85,77.4167,1995-11-25,8.2,Post Monsoon,77.41670000003934,12.850000000208418
+1306259,Karnataka,Bengaluru South,Ramanagara,Suggaunahalli,12.8,77.3222,1995-11-25,6.2,Post Monsoon,77.32219999985936,12.800000000367296
+1316941,Karnataka,Bengaluru Urban,Bangalore City,Kengeri,12.9083,77.4833,1994-11-25,2.7,Post Monsoon,77.4833000001576,12.908300000131135
+1317394,Karnataka,Bengaluru South,Ramanagara,Bidadi,12.8,77.3944,1994-11-25,4.9,Post Monsoon,77.39440000044078,12.800000000367296
+1317395,Karnataka,Bengaluru South,Ramanagara,Hejjala,12.85,77.4167,1994-11-25,8.1,Post Monsoon,77.41670000003934,12.850000000208418
+1317396,Karnataka,Bengaluru South,Ramanagara,Suggaunahalli,12.8,77.3222,1994-11-25,6.0,Post Monsoon,77.32219999985936,12.800000000367296
+1329851,Karnataka,Bengaluru South,Ramanagara,Suggaunahalli,12.8,77.3222,2025-01-10,8.24,Post Monsoon,77.32219999985936,12.800000000367296
+1363691,Karnataka,Bengaluru South,Ramanagara,Suggaunahalli,12.8,77.3222,2024-08-31,8.9,During Monsoon,77.32219999985936,12.800000000367296
+1381279,Karnataka,Bengaluru South,Ramanagara,Suggaunahalli,12.8,77.3222,2025-08-27,8.35,During Monsoon,77.32219999985936,12.800000000367296
+1424507,Karnataka,Bengaluru South,Ramanagara,Hejjala,12.85,77.4167,2013-05-25,11.84,Pre Monsoon,77.41670000003934,12.850000000208418
+1424513,Karnataka,Bengaluru South,Ramanagara,Suggaunahalli,12.8,77.3222,2013-05-25,9.84,Pre Monsoon,77.32219999985936,12.800000000367296
+1455666,Karnataka,Bengaluru Urban,Bengaluru South,Doddamaranahalli,12.9167,77.3417,2010-05-05,13.62,Pre Monsoon,77.34170000012463,12.916699999722875
+1456180,Karnataka,Bengaluru South,Ramanagara,Hejjala,12.85,77.4167,2010-05-05,11.84,Pre Monsoon,77.41670000003934,12.850000000208418
+1456181,Karnataka,Bengaluru South,Ramanagara,Suggaunahalli,12.8,77.3222,2010-05-25,6.11,Pre Monsoon,77.32219999985936,12.800000000367296
+1465809,Karnataka,Bengaluru Urban,Bengaluru South,Doddamaranahalli,12.9167,77.3417,2009-05-25,13.62,Pre Monsoon,77.34170000012463,12.916699999722875
+1466343,Karnataka,Bengaluru South,Ramanagara,Hejjala,12.85,77.4167,2009-05-25,11.84,Pre Monsoon,77.41670000003934,12.850000000208418
+1466344,Karnataka,Bengaluru South,Ramanagara,Suggaunahalli,12.8,77.3222,2009-05-25,6.44,Pre Monsoon,77.32219999985936,12.800000000367296
+1476751,Karnataka,Bengaluru South,Ramanagara,Hejjala,12.85,77.4167,2008-05-25,11.84,Pre Monsoon,77.41670000003934,12.850000000208418
+1476752,Karnataka,Bengaluru South,Ramanagara,Suggaunahalli,12.8,77.3222,2008-05-25,7.08,Pre Monsoon,77.32219999985936,12.800000000367296
+1496951,Karnataka,Bengaluru South,Ramanagara,Hejjala,12.85,77.4167,2006-05-25,9.54,Pre Monsoon,77.41670000003934,12.850000000208418
+1496952,Karnataka,Bengaluru South,Ramanagara,Suggaunahalli,12.8,77.3222,2006-05-25,4.94,Pre Monsoon,77.32219999985936,12.800000000367296
+1507292,Karnataka,Bengaluru South,Ramanagara,Suggaunahalli,12.8,77.3222,2005-05-25,6.61,Pre Monsoon,77.32219999985936,12.800000000367296
+1517597,Karnataka,Bengaluru South,Ramanagara,Suggaunahalli,12.8,77.3222,2004-05-25,7.94,Pre Monsoon,77.32219999985936,12.800000000367296
+1527608,Karnataka,Bengaluru South,Ramanagara,Suggaunahalli,12.8,77.3222,2003-05-25,6.54,Pre Monsoon,77.32219999985936,12.800000000367296
+1537329,Karnataka,Bengaluru Urban,Bangalore City,Kengeri,12.9083,77.4833,2002-05-25,3.2,Pre Monsoon,77.4833000001576,12.908300000131135
+1537683,Karnataka,Bengaluru South,Ramanagara,Hejjala,12.85,77.4167,2002-05-25,11.24,Pre Monsoon,77.41670000003934,12.850000000208418
+1537684,Karnataka,Bengaluru South,Ramanagara,Suggaunahalli,12.8,77.3222,2002-05-25,5.39,Pre Monsoon,77.32219999985936,12.800000000367296
+1547441,Karnataka,Bengaluru Urban,Bangalore City,Kengeri,12.9083,77.4833,2001-05-25,3.47,Pre Monsoon,77.4833000001576,12.908300000131135
+1547826,Karnataka,Bengaluru South,Ramanagara,Hejjala,12.85,77.4167,2001-05-25,10.22,Pre Monsoon,77.41670000003934,12.850000000208418
+1547827,Karnataka,Bengaluru South,Ramanagara,Suggaunahalli,12.8,77.3222,2001-05-25,5.36,Pre Monsoon,77.32219999985936,12.800000000367296
+1558107,Karnataka,Bengaluru South,Ramanagara,Bidadi,12.8,77.3944,2000-05-25,5.41,Pre Monsoon,77.39440000044078,12.800000000367296
+1558108,Karnataka,Bengaluru South,Ramanagara,Hejjala,12.85,77.4167,2000-05-25,10.45,Pre Monsoon,77.41670000003934,12.850000000208418
+1558109,Karnataka,Bengaluru South,Ramanagara,Suggaunahalli,12.8,77.3222,2000-05-25,4.03,Pre Monsoon,77.32219999985936,12.800000000367296
+1568385,Karnataka,Bengaluru Urban,Bangalore City,Kengeri,12.9083,77.4833,1999-05-25,1.95,Pre Monsoon,77.4833000001576,12.908300000131135
+1568801,Karnataka,Bengaluru South,Ramanagara,Bidadi,12.8,77.3944,1999-05-25,4.6,Pre Monsoon,77.39440000044078,12.800000000367296
+1568802,Karnataka,Bengaluru South,Ramanagara,Hejjala,12.85,77.4167,1999-05-25,8.7,Pre Monsoon,77.41670000003934,12.850000000208418
+1568803,Karnataka,Bengaluru South,Ramanagara,Suggaunahalli,12.8,77.3222,1999-05-25,3.62,Pre Monsoon,77.32219999985936,12.800000000367296
+1579196,Karnataka,Bengaluru Urban,Bangalore City,Kengeri,12.9083,77.4833,1998-05-25,4.4,Pre Monsoon,77.4833000001576,12.908300000131135
+1579590,Karnataka,Bengaluru South,Ramanagara,Bidadi,12.8,77.3944,1998-05-25,4.56,Pre Monsoon,77.39440000044078,12.800000000367296
+1579591,Karnataka,Bengaluru South,Ramanagara,Hejjala,12.85,77.4167,1998-05-25,11.67,Pre Monsoon,77.41670000003934,12.850000000208418
+1579592,Karnataka,Bengaluru South,Ramanagara,Suggaunahalli,12.8,77.3222,1998-05-25,4.26,Pre Monsoon,77.32219999985936,12.800000000367296
+1589756,Karnataka,Bengaluru Urban,Bangalore City,Kengeri,12.9083,77.4833,1997-05-25,4.02,Pre Monsoon,77.4833000001576,12.908300000131135
+1590210,Karnataka,Bengaluru South,Ramanagara,Bidadi,12.8,77.3944,1997-05-25,6.05,Pre Monsoon,77.39440000044078,12.800000000367296
+1590211,Karnataka,Bengaluru South,Ramanagara,Hejjala,12.85,77.4167,1997-05-25,11.62,Pre Monsoon,77.41670000003934,12.850000000208418
+1590212,Karnataka,Bengaluru South,Ramanagara,Suggaunahalli,12.8,77.3222,1997-05-25,6.39,Pre Monsoon,77.32219999985936,12.800000000367296
+1600484,Karnataka,Bengaluru Urban,Bangalore City,Kengeri,12.9083,77.4833,1996-05-25,5.03,Pre Monsoon,77.4833000001576,12.908300000131135
+1600901,Karnataka,Bengaluru South,Ramanagara,Bidadi,12.8,77.3944,1996-05-25,8.8,Pre Monsoon,77.39440000044078,12.800000000367296
+1600902,Karnataka,Bengaluru South,Ramanagara,Hejjala,12.85,77.4167,1996-05-25,11.23,Pre Monsoon,77.41670000003934,12.850000000208418
+1600903,Karnataka,Bengaluru South,Ramanagara,Suggaunahalli,12.8,77.3222,1996-05-25,7.63,Pre Monsoon,77.32219999985936,12.800000000367296
+1611147,Karnataka,Bengaluru Urban,Bangalore City,Kengeri,12.9083,77.4833,1995-05-25,5.62,Pre Monsoon,77.4833000001576,12.908300000131135
+1611561,Karnataka,Bengaluru South,Ramanagara,Bidadi,12.8,77.3944,1995-05-25,7.75,Pre Monsoon,77.39440000044078,12.800000000367296
+1611562,Karnataka,Bengaluru South,Ramanagara,Hejjala,12.85,77.4167,1995-05-25,10.73,Pre Monsoon,77.41670000003934,12.850000000208418
+1611563,Karnataka,Bengaluru South,Ramanagara,Suggaunahalli,12.8,77.3222,1995-05-25,6.64,Pre Monsoon,77.32219999985936,12.800000000367296

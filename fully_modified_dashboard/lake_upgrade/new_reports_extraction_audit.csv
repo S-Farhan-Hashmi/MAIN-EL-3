@@ -1,0 +1,6 @@
+month,source_pdf,pages,headers_matched,raw_rows,sha256,error
+2023-07,KSPCB_Bengaluru_Lakes_2023-07.pdf,1,1,90,9076cddd3522cb13d6dbe2f8ad0c4dbaaeb65c903dad693fa7cbb2d707ae77c0,
+2023-08,KSPCB_Bengaluru_Lakes_2023-08.pdf,6,0,104,3f3e9d8d352a952274baccd4a2407dadeeb180d08d77b001643ef89a8ed81e42,Borderless station-code positional extraction; verified header positions and date.
+2023-09,KSPCB_Bengaluru_Lakes_2023-09.pdf,2,1,98,396a591fca3e0c0f6dab63b316646f8e46118b6fc42f04200bb31cba8a81f65c,
+2023-10,KSPCB_Bengaluru_Lakes_2023-10.pdf,1,1,115,09397fd88030cbdb5ec5b98484075c6273ceaf5ff1843e9f4b6914ae89ae635d,
+2023-12,KSPCB_Bengaluru_Lakes_2023-12.pdf,1,1,90,6d7fccd300994d6a9c6c471dbb53d65553c55184984c46f73c6423e6a06b2ab9,

@@ -1,0 +1,1029 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8"/>
+  <meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+  <title>Vrishabhavathi Water Intelligence — Groundwater, Lake & STP Circular Reuse</title>
+  
+  <!-- Fonts: Geist, JetBrains Mono, Material Symbols Outlined -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Geist:wght@100..900&family=JetBrains+Mono:wght@100..900&display=swap" rel="stylesheet"/>
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&display=swap" rel="stylesheet"/>
+
+  <!-- Leaflet CSS & JS (Pinned CDN) -->
+  <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css" integrity="sha256-p4NxAoJBhIIN+hmNHrzRCf9tD/miZyoHS5obTRR9BMY=" crossorigin=""/>
+  <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js" integrity="sha256-20nQCchB9co0qIjJZRGuk2/Z9VM+kNiyxNV1lvTlZBo=" crossorigin=""></script>
+
+  <!-- Apache ECharts (Pinned CDN) -->
+  <script src="https://cdn.jsdelivr.net/npm/echarts@5.5.0/dist/echarts.min.js"></script>
+
+  <!-- Tailwind CSS via CDN with Template Configuration -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script id="tailwind-config">
+    tailwind.config = {
+      darkMode: "class",
+      theme: {
+        extend: {
+          colors: {
+            "on-primary-container": "#e8fff4",
+            "on-surface-variant": "#3e4944",
+            "primary-container": "#0d8267",
+            "on-error-container": "#93000a",
+            "surface-container": "#e5eeff",
+            "on-tertiary-fixed": "#131b2e",
+            "surface-tint": "#006b54",
+            "tertiary-fixed-dim": "#bec6e0",
+            "secondary-fixed-dim": "#81d1f0",
+            "inverse-on-surface": "#eaf1ff",
+            "secondary-fixed": "#b9eaff",
+            "outline": "#6e7a74",
+            "on-surface": "#0b1c30",
+            "secondary-container": "#8fdfff",
+            "error-container": "#ffdad6",
+            "on-primary": "#ffffff",
+            "surface": "#f8f9ff",
+            "surface-variant": "#d3e4fe",
+            "primary-fixed-dim": "#77d8b9",
+            "surface-container-highest": "#d3e4fe",
+            "on-tertiary-fixed-variant": "#3f465c",
+            "on-tertiary": "#ffffff",
+            "surface-dim": "#cbdbf5",
+            "on-primary-fixed-variant": "#00513f",
+            "on-secondary-container": "#00647d",
+            "error": "#ba1a1a",
+            "surface-bright": "#f8f9ff",
+            "on-tertiary-container": "#faf8ff",
+            "on-primary-fixed": "#002118",
+            "inverse-primary": "#77d8b9",
+            "on-secondary-fixed": "#001f29",
+            "primary": "#006750",
+            "surface-container-lowest": "#ffffff",
+            "outline-variant": "#bdc9c3",
+            "on-error": "#ffffff",
+            "on-background": "#0b1c30",
+            "tertiary-fixed": "#dae2fd",
+            "surface-container-low": "#eff4ff",
+            "primary-fixed": "#93f5d4",
+            "tertiary-container": "#6a7289",
+            "background": "#f8f9ff",
+            "secondary": "#006781",
+            "tertiary": "#525a70",
+            "on-secondary": "#ffffff",
+            "surface-container-high": "#dce9ff",
+            "on-secondary-fixed-variant": "#004d62",
+            "inverse-surface": "#213145",
+            // Fixed Project Semantic Stress Colors
+            "stress-safe": "#0D8267",
+            "stress-watch": "#D97706",
+            "stress-critical": "#DC2626",
+            "stress-unknown": "#64748B",
+            "recharge-cyan": "#06B6D4"
+          },
+          borderRadius: {
+            "DEFAULT": "0.125rem",
+            "lg": "0.25rem",
+            "xl": "0.5rem",
+            "full": "0.75rem"
+          },
+          spacing: {
+            "gutter-desktop": "1.5rem",
+            "space-sm": "0.5rem",
+            "gutter": "1rem",
+            "margin-tablet": "1.5rem",
+            "space-xs": "0.25rem",
+            "margin": "1rem",
+            "space-md": "0.75rem",
+            "margin-desktop": "2rem",
+            "space-lg": "1.25rem",
+            "space-xl": "2rem"
+          },
+          fontFamily: {
+            "sans": ["Geist", "sans-serif"],
+            "mono": ["JetBrains Mono", "monospace"],
+            "display-lg": ["Geist"],
+            "headline-lg-mobile": ["Geist"],
+            "metric-val-md": ["JetBrains Mono"],
+            "headline-sm": ["Geist"],
+            "body-md": ["Geist"],
+            "label-md": ["JetBrains Mono"],
+            "metric-val-lg": ["JetBrains Mono"],
+            "title-md": ["Geist"],
+            "label-sm": ["JetBrains Mono"],
+            "body-lg": ["Geist"],
+            "headline-lg": ["Geist"],
+            "headline-md": ["Geist"],
+            "body-sm": ["Geist"],
+            "code-sm": ["JetBrains Mono"]
+          },
+          fontSize: {
+            "display-lg": ["40px", { "lineHeight": "48px", "letterSpacing": "-0.03em", "fontWeight": "600" }],
+            "headline-lg-mobile": ["26px", { "lineHeight": "34px", "letterSpacing": "-0.02em", "fontWeight": "600" }],
+            "metric-val-md": ["18px", { "lineHeight": "24px", "letterSpacing": "-0.02em", "fontWeight": "500" }],
+            "headline-sm": ["18px", { "lineHeight": "24px", "letterSpacing": "-0.015em", "fontWeight": "600" }],
+            "body-md": ["14px", { "lineHeight": "20px", "fontWeight": "400" }],
+            "label-md": ["12px", { "lineHeight": "16px", "letterSpacing": "0.02em", "fontWeight": "500" }],
+            "metric-val-lg": ["28px", { "lineHeight": "32px", "letterSpacing": "-0.03em", "fontWeight": "600" }],
+            "title-md": ["16px", { "lineHeight": "22px", "letterSpacing": "-0.01em", "fontWeight": "500" }],
+            "label-sm": ["11px", { "lineHeight": "14px", "letterSpacing": "0.04em", "fontWeight": "500" }],
+            "body-lg": ["16px", { "lineHeight": "24px", "fontWeight": "400" }],
+            "headline-lg": ["32px", { "lineHeight": "40px", "letterSpacing": "-0.025em", "fontWeight": "600" }],
+            "headline-md": ["24px", { "lineHeight": "32px", "letterSpacing": "-0.02em", "fontWeight": "600" }],
+            "body-sm": ["12px", { "lineHeight": "18px", "fontWeight": "400" }],
+            "code-sm": ["11px", { "lineHeight": "14px", "fontWeight": "400" }]
+          }
+        }
+      }
+    };
+  </script>
+
+  <style>
+    @layer base {
+      html, body {
+        margin: 0;
+        padding: 0;
+        font-family: 'Geist', sans-serif;
+        color: #0b1c30;
+      }
+      /* Enforce Tabular Numerals on all Mono and Number classes */
+      .font-mono, [class*="metric-val"], [class*="code-"], [class*="label-"] {
+        font-variant-numeric: tabular-nums;
+      }
+    }
+    /* Slider styling: 4px track, emerald fill, 16px square thumb */
+    input[type=range].scenario-slider {
+      -webkit-appearance: none;
+      appearance: none;
+      height: 4px;
+      background: #CBD5E1;
+      border-radius: 2px;
+      outline: none;
+    }
+    input[type=range].scenario-slider::-webkit-slider-thumb {
+      -webkit-appearance: none;
+      appearance: none;
+      width: 16px;
+      height: 16px;
+      border-radius: 4px;
+      background: #0D8267;
+      cursor: pointer;
+      box-shadow: 0 1px 3px rgba(15, 23, 42, 0.2);
+      transition: transform 0.1s ease;
+    }
+    input[type=range].scenario-slider::-webkit-slider-thumb:hover {
+      transform: scale(1.15);
+    }
+    input[type=range].scenario-slider::-moz-range-thumb {
+      width: 16px;
+      height: 16px;
+      border-radius: 4px;
+      background: #0D8267;
+      cursor: pointer;
+      border: none;
+    }
+    /* Hide scrollbars cleanly */
+    ::-webkit-scrollbar { display: none; }
+  </style>
+</head>
+
+<body class="bg-surface font-body-md text-body-md text-on-surface antialiased">
+
+  <!-- ========================================================================= -->
+  <!-- HEADER: Fixed 64px (h-16), Glass Backdrop, Search, As-Of Chip, Actions     -->
+  <!-- ========================================================================= -->
+  <header class="fixed top-0 left-0 right-0 h-16 z-50 bg-surface/90 backdrop-blur-xl shadow-[0_1px_8px_rgba(15,23,42,0.04)] border-b border-slate-200">
+    <div class="h-16 w-full px-margin-desktop flex items-center justify-between gap-space-lg">
+      
+      <!-- Brand & Basin Context -->
+      <div class="flex items-center gap-space-md shrink-0">
+        <div class="w-8 h-8 rounded-lg bg-primary-container text-white flex items-center justify-center shadow-sm">
+          <span class="material-symbols-outlined text-[20px]">water_drop</span>
+        </div>
+        <div class="flex flex-col leading-tight">
+          <span class="font-title-md text-title-md text-on-surface font-semibold tracking-tight">Vrishabhavathi Water Intelligence</span>
+          <span class="text-[11px] font-label-sm text-outline">Arkavathi Sub-watershed • Cauvery Basin</span>
+        </div>
+
+        <!-- Basin Context Pill -->
+        <div class="hidden xl:flex items-center bg-surface-container-low px-space-md py-1 rounded-xl shadow-[0_1px_2px_rgba(15,23,42,0.04)] border border-slate-200">
+          <span class="material-symbols-outlined text-secondary text-[18px] mr-1.5">layers</span>
+          <span class="font-label-sm text-label-sm text-on-surface font-medium mr-2">Vrishabhavathi Valley Corridor #08</span>
+          <span class="font-code-sm text-[10px] text-outline">Kengeri → Byramangala → Bidadi</span>
+        </div>
+      </div>
+
+      <!-- Search Bar -->
+      <div class="hidden lg:flex items-center gap-space-md flex-1 max-w-md">
+        <div class="flex items-center px-space-md py-1.5 bg-surface-container-lowest rounded-full shadow-[0_1px_2px_rgba(15,23,42,0.04)] border border-slate-200 w-full focus-within:ring-2 focus-within:ring-primary/20">
+          <span class="material-symbols-outlined text-outline mr-2 text-[20px]">search</span>
+          <input id="dashboardSearchInput" class="w-full bg-transparent font-body-sm text-body-sm text-on-surface placeholder:text-outline focus:outline-none" placeholder="Search wells, station IDs (#1248000...), or parameters..." type="text"/>
+        </div>
+      </div>
+
+      <!-- Action Cluster -->
+      <div class="flex items-center gap-space-md shrink-0">
+        <!-- Multi-Source Data As-Of Chip -->
+        <div class="flex items-center gap-1.5 bg-surface-container-low px-space-md py-1 rounded-full border border-slate-200" title="Separate data dates: Groundwater Aug 2024, CHIRPS Rainfall Dec 2024, Lake Quality Jul 2026">
+          <span class="material-symbols-outlined text-secondary text-[16px]">calendar_today</span>
+          <span id="headerDataAsOf" class="font-label-sm text-label-sm text-on-surface font-medium font-mono text-[11px]">GW: Aug 2024 • Lake: Jul 2026 • STP: Jan 2023</span>
+        </div>
+
+        <button aria-label="Notifications & Alerts" class="p-1.5 rounded-xl hover:bg-surface-container-high hover:text-on-surface text-on-surface-variant transition-colors relative" title="View Stress Alerts">
+          <span class="material-symbols-outlined text-[20px]">notifications</span>
+          <span class="absolute top-1 right-1 w-2 h-2 rounded-full bg-crimson"></span>
+        </button>
+
+        <button id="btnHeaderExport" aria-label="Quick Export Data" class="flex items-center gap-1.5 px-space-md py-1.5 bg-surface-container-lowest hover:bg-surface-container-high hover:text-on-surface text-on-surface-variant font-label-md text-label-md rounded-xl shadow-[0_1px_2px_rgba(15,23,42,0.04)] border border-slate-200 transition-colors">
+          <span class="material-symbols-outlined text-[18px]">ios_share</span>
+          <span class="hidden sm:inline">Export</span>
+        </button>
+
+        <!-- Hydrologist Profile Pill -->
+        <div class="flex items-center gap-space-sm pl-space-xs border-l border-slate-200">
+          <div class="w-8 h-8 rounded-full bg-surface-container-high flex items-center justify-center font-label-md text-primary font-semibold border border-slate-200">
+            AG
+          </div>
+          <div class="hidden 2xl:flex flex-col text-left leading-tight">
+            <span class="font-label-md text-label-md text-on-surface font-medium">Groundwater Hydrology</span>
+            <span class="font-label-sm text-label-sm text-outline">Research Prototype v2</span>
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </header>
+
+  <!-- ========================================================================= -->
+  <!-- SIDEBAR: Fixed 256px (w-64), Navigation, Stress Summary Bar               -->
+  <!-- ========================================================================= -->
+  <aside class="fixed left-0 top-16 bottom-0 w-64 bg-surface-container-lowest z-40 flex flex-col justify-between py-space-lg shadow-[0_1px_8px_rgba(15,23,42,0.04)] border-r border-slate-200 overflow-y-auto">
+    <div class="flex flex-col gap-space-xs">
+      <div class="px-space-lg pb-space-sm">
+        <span class="font-label-sm text-label-sm uppercase tracking-wider text-outline font-semibold">Corridor Navigation</span>
+      </div>
+      <nav class="flex flex-col gap-1 px-space-md">
+        <a class="flex items-center px-space-md py-2.5 rounded-xl bg-primary-container text-on-primary-container font-medium shadow-[0_1px_2px_rgba(15,23,42,0.04)] font-body-sm text-body-sm" href="#overview">
+          <span class="material-symbols-outlined mr-3 text-[20px]">public</span>
+          <span>Overview and Map</span>
+        </a>
+        <a class="flex items-center px-space-md py-2.5 rounded-xl text-on-surface-variant hover:bg-surface-container-high hover:text-on-surface transition-colors font-body-sm text-body-sm" href="#hydrograph">
+          <span class="material-symbols-outlined mr-3 text-[20px]">show_chart</span>
+          <span>Groundwater Forecast</span>
+        </a>
+        <a class="flex items-center px-space-md py-2.5 rounded-xl text-on-surface-variant hover:bg-surface-container-high hover:text-on-surface transition-colors font-body-sm text-body-sm" href="#models">
+          <span class="material-symbols-outlined mr-3 text-[20px]">model_training</span>
+          <span>Stress & Alerts</span>
+        </a>
+        <a class="flex items-center px-space-md py-2.5 rounded-xl text-on-surface-variant hover:bg-surface-container-high hover:text-on-surface transition-colors font-body-sm text-body-sm" href="#lake">
+          <span class="material-symbols-outlined mr-3 text-[20px]">science</span>
+          <span>Lake Quality</span>
+        </a>
+        <a class="flex items-center px-space-md py-2.5 rounded-xl text-on-surface-variant hover:bg-surface-container-high hover:text-on-surface transition-colors font-body-sm text-body-sm" href="#rainfall">
+          <span class="material-symbols-outlined mr-3 text-[20px]">rainy</span>
+          <span>Rainfall & Recharge</span>
+        </a>
+        <a class="flex items-center px-space-md py-2.5 rounded-xl text-on-surface-variant hover:bg-surface-container-high hover:text-on-surface transition-colors font-body-sm text-body-sm" href="#scenario">
+          <span class="material-symbols-outlined mr-3 text-[20px]">tune</span>
+          <span>Scenario Simulator</span>
+        </a>
+        <a class="flex items-center px-space-md py-2.5 rounded-xl text-on-surface-variant hover:bg-surface-container-high hover:text-on-surface transition-colors font-body-sm text-body-sm" href="#stations">
+          <span class="material-symbols-outlined mr-3 text-[20px]">sensors</span>
+          <span>Station Network</span>
+        </a>
+        <a class="flex items-center px-space-md py-2.5 rounded-xl text-on-surface-variant hover:bg-surface-container-high hover:text-on-surface transition-colors font-body-sm text-body-sm" href="#methods">
+          <span class="material-symbols-outlined mr-3 text-[20px]">menu_book</span>
+          <span>Data and Methods</span>
+        </a>
+        <!-- Doddabele STP & Circular Reuse Link -->
+        <a class="flex items-center px-space-md py-2.5 rounded-xl text-on-surface-variant hover:bg-surface-container-high hover:text-on-surface transition-colors font-body-sm text-body-sm" href="#stp">
+          <span class="material-symbols-outlined mr-3 text-[20px] text-primary">recycling</span>
+          <span>STP Inflow &amp; Reuse</span>
+        </a>
+      </nav>
+    </div>
+
+    <!-- Bottom Stress Summary Widget -->
+    <div class="px-space-md flex flex-col gap-space-sm pt-4 border-t border-slate-200">
+      <div id="sidebarStressBar" class="bg-surface-container-low p-space-md rounded-xl border border-slate-200">
+        <!-- Rendered by app.js -->
+        <span class="text-outline text-xs">Loading corridor stress...</span>
+      </div>
+      <div class="px-2 text-[11px] text-outline leading-tight">
+        Spatial Unit: <strong class="text-on-surface">Monitoring Well</strong>
+        <span class="block text-[10px] text-slate-400 mt-0.5">Key swappable to watershed_id once verified.</span>
+      </div>
+    </div>
+  </aside>
+
+  <!-- ========================================================================= -->
+  <!-- MAIN CONTENT: Fluid 12-column layout (pl-64 on desktop, responsive)        -->
+  <!-- ========================================================================= -->
+  <div class="pl-64">
+    <main class="w-full pt-16 px-gutter-desktop pb-margin-desktop bg-surface min-h-screen">
+      <div class="flex flex-col w-full gap-space-lg">
+
+        <!-- 1. TITLE BLOCK & CONTROL BAR -->
+        <div id="overview" class="bg-surface-container-lowest rounded-xl p-space-lg shadow-sm border border-slate-200 flex flex-col xl:flex-row xl:items-center justify-between gap-space-md mt-space-sm">
+          <div class="flex flex-col gap-space-xs">
+            <div class="flex flex-wrap items-center gap-space-sm">
+              <h1 class="font-headline-md text-headline-md text-on-surface font-semibold tracking-tight">Vrishabhavathi Valley Groundwater, Lake & STP Intelligence</h1>
+              <span id="metaWellCount" class="bg-surface-container-high text-on-surface-variant font-label-md text-label-md px-space-sm py-0.5 rounded-full font-mono">8 Wells</span>
+              <span id="metaRecordSpan" class="bg-surface-container-high text-on-surface-variant font-label-md text-label-md px-space-sm py-0.5 rounded-full font-mono">1987–2024 (37 yrs)</span>
+              <span class="bg-surface-container-high text-on-surface-variant font-label-md text-label-md px-space-sm py-0.5 rounded-full font-mono">Seasonal (Jan, May, Aug, Nov)</span>
+            </div>
+            <div class="flex flex-wrap items-center gap-x-space-md gap-y-1 text-on-surface-variant font-label-sm text-label-sm pt-0.5">
+              <span class="flex items-center gap-1">
+                <span class="material-symbols-outlined text-outline text-[16px]">location_on</span>
+                Corridor: <strong class="text-on-surface font-medium">Kengeri → Byramangala → Bidadi</strong>
+              </span>
+              <span class="text-outline-variant">•</span>
+              <span class="flex items-center gap-1">
+                <span class="material-symbols-outlined text-outline text-[16px]">water</span>
+                Basin: <strong class="text-on-surface font-medium">Arkavathi Sub-basin / Cauvery</strong>
+              </span>
+              <span class="text-outline-variant">•</span>
+              <span class="flex items-center gap-1">
+                <span class="material-symbols-outlined text-outline text-[16px]">schedule</span>
+                Telemetry: <strong class="text-on-surface font-medium">Seasonal Field Readings (No live streaming)</strong>
+              </span>
+            </div>
+          </div>
+
+          <!-- Controls cluster -->
+          <div class="flex flex-wrap items-center gap-space-sm">
+            <div class="flex items-center bg-surface-container-low px-space-md py-1.5 rounded-xl text-on-surface-variant font-label-md text-label-md shadow-sm border border-slate-200">
+              <span class="material-symbols-outlined text-[18px] mr-1.5 text-secondary">date_range</span>
+              <select id="dateFilterSelect" class="bg-transparent text-on-surface font-mono font-medium focus:outline-none cursor-pointer">
+                <option value="all">Full Record Span (1987–2024)</option>
+                <option value="2010_2024">CHIRPS Era (2010–2024)</option>
+                <option value="last5">Recent 5 Years (2019–2024)</option>
+              </select>
+            </div>
+
+            <button id="btnExportWellCsv" class="flex items-center gap-1.5 bg-primary-container text-on-primary px-space-md py-1.5 rounded-xl font-label-md text-label-md shadow-sm hover:opacity-95 transition-opacity">
+              <span class="material-symbols-outlined text-[18px]">cloud_download</span>
+              <span>Export Well Time-Series (CSV)</span>
+            </button>
+          </div>
+        </div>
+
+        <!-- Prominent Historical & Expired Forecast Notice Banner -->
+        <div class="bg-amber-50/95 border border-amber-300 rounded-xl p-space-md flex flex-col md:flex-row items-start md:items-center justify-between gap-space-sm text-amber-950 font-body-sm shadow-sm">
+          <div class="flex items-start md:items-center gap-2.5">
+            <span class="material-symbols-outlined text-amber-600 text-[24px] shrink-0 mt-0.5 md:mt-0">history_toggle_off</span>
+            <div>
+              <span class="font-semibold text-amber-900 block">Historical Dataset & Expired Forecast Notice (As of October 2026)</span>
+              <p class="text-[12px] text-amber-800 leading-tight mt-0.5">
+                Groundwater observations conclude in August 2024; all 8 well forecast target dates have elapsed (2013–2024). Lake monitoring reflects July 2026 observations with an August 2026 historical model prediction. <strong>No values represent live real-time predictions.</strong>
+              </p>
+            </div>
+          </div>
+          <div class="flex items-center gap-2 shrink-0">
+            <span class="px-2.5 py-1 bg-amber-200/90 text-amber-900 font-mono text-[11px] rounded-lg font-semibold border border-amber-300">
+              Historical Verification Mode
+            </span>
+          </div>
+        </div>
+
+        <!-- 2. SIX KPI CARDS IN UNIFORM METRIC-CARD STYLE -->
+        <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 xl:grid-cols-6 gap-space-md items-stretch">
+
+          <!-- KPI 1: Selected Well Latest Depth -->
+          <div class="bg-surface-container-lowest p-3.5 rounded-xl shadow-sm border border-slate-200 flex flex-col justify-between h-full hover:shadow-md transition-shadow">
+            <div>
+              <div class="flex items-center justify-between gap-1 min-h-[24px]">
+                <span class="font-label-sm text-[10px] leading-tight text-outline uppercase tracking-normal truncate">Water Depth</span>
+                <span id="kpi1Delta" class="bg-on-primary-container text-primary-container text-[10px] leading-none px-1.5 py-1 rounded font-mono font-medium whitespace-nowrap shrink-0">-0.42m</span>
+              </div>
+              <div class="flex items-baseline gap-1 mt-1.5 min-h-[30px] whitespace-nowrap">
+                <span id="kpi1Val" class="text-[24px] leading-none text-on-surface font-mono font-semibold tracking-tight">22.42</span>
+                <span class="text-[11px] text-outline font-mono">m bgl</span>
+              </div>
+            </div>
+            <div id="kpi1Sparkline" class="my-2.5 h-10 flex items-center w-full">
+              <!-- Rendered via SVG -->
+            </div>
+            <div class="flex items-center justify-between gap-1.5 font-label-sm text-[10px] leading-none text-outline pt-2 border-t border-slate-100 whitespace-nowrap">
+              <span id="kpi1Station" class="truncate">Bang Uni Ars Ls</span>
+              <span class="text-primary font-medium shrink-0">Higher = Deeper</span>
+            </div>
+          </div>
+
+          <!-- KPI 2: Stress Summary Counts -->
+          <div class="bg-surface-container-lowest p-3.5 rounded-xl shadow-sm border border-slate-200 flex flex-col justify-between h-full hover:shadow-md transition-shadow">
+            <div>
+              <div class="flex items-center justify-between gap-1 min-h-[24px]">
+                <span class="font-label-sm text-[10px] leading-tight text-outline uppercase tracking-normal truncate">Well Stress</span>
+                <span class="bg-amber-100 text-amber-800 text-[10px] leading-none px-1.5 py-1 rounded font-mono font-medium border border-amber-200 whitespace-nowrap shrink-0">Historical</span>
+              </div>
+              <div class="flex items-baseline gap-1 mt-1.5 min-h-[30px] whitespace-nowrap">
+                <span id="kpi2TotalVal" class="text-[24px] leading-none text-on-surface font-mono font-semibold tracking-tight">8</span>
+                <span class="text-[11px] text-outline">stations</span>
+              </div>
+            </div>
+            <div class="my-2.5 h-10 flex flex-col justify-end gap-1.5">
+              <div class="flex justify-between items-center font-code-sm text-[10px] leading-none whitespace-nowrap">
+                <span id="kpi2SafeCount" class="text-emerald-700 font-semibold" title="1 Safe (stale 2016)">1 Safe</span>
+                <span id="kpi2CritCount" class="text-red-700 font-semibold" title="3 Critical (historical)">3 Critical</span>
+              </div>
+              <div id="kpi2StackedBar" class="w-full bg-surface-container-low h-2 rounded-full overflow-hidden flex shadow-inner shrink-0">
+                <!-- Stacked segments inserted via JS -->
+              </div>
+            </div>
+            <div class="flex items-center justify-between gap-1.5 font-label-sm text-[10px] leading-none text-outline pt-2 border-t border-slate-100 whitespace-nowrap">
+              <span class="text-amber-700 font-medium truncate">8 Forecasts Exp.</span>
+              <span class="text-outline font-medium shrink-0">Archive</span>
+            </div>
+          </div>
+
+          <!-- KPI 3: Next-Season Forecast (Historical / Expired) -->
+          <div class="bg-surface-container-lowest p-3.5 rounded-xl shadow-sm border border-slate-200 flex flex-col justify-between h-full hover:shadow-md transition-shadow">
+            <div>
+              <div class="flex items-center justify-between gap-1 min-h-[24px]">
+                <span class="font-label-sm text-[10px] leading-tight text-outline uppercase tracking-normal truncate">Forecast (q50)</span>
+                <span id="kpi3Chip" class="bg-amber-100 text-amber-800 text-[10px] leading-none px-1.5 py-1 rounded font-mono font-medium border border-amber-200 whitespace-nowrap shrink-0">Elapsed</span>
+              </div>
+              <div class="flex items-baseline gap-1 mt-1.5 min-h-[30px] whitespace-nowrap">
+                <span id="kpi3Val" class="text-[24px] leading-none text-primary font-mono font-semibold tracking-tight">21.74</span>
+                <span class="text-[11px] text-outline font-mono">m q50</span>
+              </div>
+            </div>
+            <div class="my-2.5 h-10 flex flex-col justify-end gap-1.5">
+              <span id="kpi3Band" class="font-code-sm text-[10px] leading-none text-secondary font-medium truncate">10-90%: 17.7 – 28.3 m</span>
+              <div class="w-full bg-surface-container-low h-1.5 rounded-full overflow-hidden shrink-0">
+                <div class="bg-secondary h-full rounded-full w-[70%]"></div>
+              </div>
+            </div>
+            <div class="flex items-center justify-between gap-1.5 font-label-sm text-[10px] leading-none text-outline pt-2 border-t border-slate-100 whitespace-nowrap">
+              <span id="kpi3TargetDate" class="truncate font-mono text-amber-700 font-medium">May 2024</span>
+              <span class="text-outline font-medium shrink-0">Conformal</span>
+            </div>
+          </div>
+
+          <!-- KPI 4: 12-Month Rainfall (CHIRPS) -->
+          <div id="rainfall" class="bg-surface-container-lowest p-3.5 rounded-xl shadow-sm border border-slate-200 flex flex-col justify-between h-full hover:shadow-md transition-shadow">
+            <div>
+              <div class="flex items-center justify-between gap-1 min-h-[24px]">
+                <span class="font-label-sm text-[10px] leading-tight text-outline uppercase tracking-normal truncate">12M Rainfall</span>
+                <span class="bg-cyan-50 text-cyan-800 text-[10px] leading-none px-1.5 py-1 rounded font-mono font-medium border border-cyan-200 whitespace-nowrap shrink-0">Recharge</span>
+              </div>
+              <div class="flex items-baseline gap-1 mt-1.5 min-h-[30px] whitespace-nowrap">
+                <span id="kpi4Val" class="text-[24px] leading-none text-cyan-800 font-mono font-semibold tracking-tight">1176</span>
+                <span class="text-[11px] text-outline font-mono">mm</span>
+              </div>
+            </div>
+            <div id="kpi4Bars" class="my-2.5 h-10 flex items-end gap-1 pt-1">
+              <!-- Rendered via JS -->
+            </div>
+            <div class="flex items-center justify-between gap-1.5 font-label-sm text-[10px] leading-none text-outline pt-2 border-t border-slate-100 whitespace-nowrap">
+              <span id="kpi4Ratio" class="font-mono truncate">+0% vs mean</span>
+              <span class="text-cyan-800 font-medium shrink-0">CHIRPS v2.0</span>
+            </div>
+          </div>
+
+          <!-- KPI 5: Lake Quality (Selected Parameter) -->
+          <div class="bg-surface-container-lowest p-3.5 rounded-xl shadow-sm border border-slate-200 flex flex-col justify-between h-full hover:shadow-md transition-shadow">
+            <div>
+              <div class="flex items-center justify-between gap-1 min-h-[24px]">
+                <span id="kpi5Label" class="font-label-sm text-[10px] leading-tight text-outline uppercase tracking-normal truncate">BOD · Kengeri</span>
+                <span id="kpi5Trend" class="bg-surface-container-high text-on-surface-variant text-[10px] leading-none px-1.5 py-1 rounded font-mono font-medium whitespace-nowrap shrink-0">Observed</span>
+              </div>
+              <div class="flex items-baseline gap-1 mt-1.5 min-h-[30px] whitespace-nowrap">
+                <span id="kpi5Val" class="text-[24px] leading-none text-on-surface font-mono font-semibold tracking-tight">8.9</span>
+                <span id="kpi5Unit" class="text-[11px] text-outline font-mono">mg/L</span>
+              </div>
+            </div>
+            <div class="my-2.5 h-10 flex flex-col justify-end gap-1.5">
+              <div class="flex justify-between items-center font-label-sm text-[10px] leading-none text-on-surface-variant whitespace-nowrap">
+                <span>Limit</span>
+                <span class="font-mono text-crimson font-medium">8.0 mg/L Max</span>
+              </div>
+              <div class="w-full bg-surface-container-low h-1.5 rounded-full overflow-hidden shrink-0">
+                <div class="bg-red-500 h-full rounded-full w-[88%]"></div>
+              </div>
+            </div>
+            <div class="flex items-center justify-between gap-1.5 font-label-sm text-[10px] leading-none text-outline pt-2 border-t border-slate-100 whitespace-nowrap">
+              <span class="truncate">Critical · Jul '26</span>
+              <span class="text-primary font-medium shrink-0">KSPCB</span>
+            </div>
+          </div>
+
+          <!-- KPI 6: Doddabele STP Predicted Inflow & Reuse -->
+          <div class="bg-surface-container-lowest p-3.5 rounded-xl shadow-sm border border-slate-200 flex flex-col justify-between h-full hover:shadow-md transition-shadow cursor-pointer" onclick="document.getElementById('stp').scrollIntoView({behavior:'smooth'})">
+            <div>
+              <div class="flex items-center justify-between gap-1 min-h-[24px]">
+                <span id="kpi6Label" class="font-label-sm text-[10px] leading-tight text-outline uppercase tracking-normal truncate">STP (DOD-40)</span>
+                <span id="kpi6Chip" class="bg-on-primary-container text-primary-container text-[10px] leading-none px-1.5 py-1 rounded font-mono font-medium whitespace-nowrap shrink-0">Normal</span>
+              </div>
+              <div class="flex items-baseline gap-1 mt-1.5 min-h-[30px] whitespace-nowrap">
+                <span id="kpi6Val" class="text-[24px] leading-none text-primary font-mono font-semibold tracking-tight">—</span>
+                <span class="text-[11px] text-outline font-mono">MLD</span>
+              </div>
+            </div>
+            <div class="my-2.5 h-10 flex flex-col justify-end gap-1.5">
+              <div class="flex justify-between items-center gap-2 font-label-sm text-[10px] leading-none text-on-surface-variant whitespace-nowrap">
+                <span id="kpi6UtilText">Util: —</span>
+                <span id="kpi6ReuseText" class="font-mono text-primary font-medium">Reuse: —</span>
+              </div>
+              <div class="w-full bg-surface-container-low h-1.5 rounded-full overflow-hidden shrink-0">
+                <div id="kpi6UtilBar" class="bg-primary-container h-full rounded-full transition-all" style="width: 0%;"></div>
+              </div>
+            </div>
+            <div class="flex items-center justify-between gap-1.5 font-label-sm text-[10px] leading-none text-outline pt-2 border-t border-slate-100 whitespace-nowrap">
+              <span id="kpi6AlertTier" class="font-medium text-primary truncate">Linear Ridge</span>
+              <span class="font-mono shrink-0">96.5% Acc</span>
+            </div>
+          </div>
+
+        </div>
+
+        <!-- 3. FORECAST MODELS PANEL (Replacing simulation-engine cards) -->
+        <div id="models" class="bg-surface-container-lowest rounded-xl p-space-lg shadow-sm border border-slate-200 flex flex-col gap-space-md">
+          <div class="flex flex-col md:flex-row md:items-center justify-between gap-space-sm pb-space-xs border-b border-slate-100">
+            <div class="flex items-center gap-space-sm">
+              <span class="material-symbols-outlined text-primary text-[24px]">model_training</span>
+              <div>
+                <h2 class="font-title-md text-title-md text-on-surface font-semibold">Evaluated Groundwater, Lake & Doddabele STP Models</h2>
+                <span class="font-body-sm text-body-sm text-outline">Empirical holdout metrics across all three project domains: Groundwater (n=47), Lake Quality (n=618 & n=131), and Doddabele STP (n=370).</span>
+              </div>
+            </div>
+            <div class="flex items-center gap-space-xs">
+              <span class="font-label-sm text-label-sm text-outline mr-1">Evaluation Subset:</span>
+              <span class="px-space-md py-1 bg-surface-container text-on-surface font-label-sm text-label-sm rounded-xl font-mono">Horizons ≤ 365 Days (n=47)</span>
+            </div>
+          </div>
+
+          <!-- Model Cards Grid -->
+          <div id="forecastModelsGrid" class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-space-md">
+            <!-- Populated by app.js from data/models.json -->
+          </div>
+        </div>
+
+        <!-- 4. SCENARIO CONTROLS ROW (Template slider style) -->
+        <div id="scenario" class="bg-surface-container-low p-space-md rounded-xl border border-slate-200 flex flex-col lg:flex-row gap-space-lg items-center justify-between">
+          <div class="grid grid-cols-1 sm:grid-cols-3 gap-space-lg w-full flex-1">
+            
+            <!-- Slider 1: Rainfall Multiplier -->
+            <div class="flex flex-col gap-1.5">
+              <div class="flex justify-between font-label-sm text-label-sm">
+                <span class="text-outline font-medium">Rainfall Multiplier (CHIRPS)</span>
+                <span id="valRainfall" class="font-code-sm text-code-sm text-primary font-semibold">1.00× (Normal)</span>
+              </div>
+              <input id="sliderRainfall" class="scenario-slider w-full cursor-pointer" max="140" min="60" type="range" value="100"/>
+              <div class="flex justify-between text-outline text-[10px] font-label-sm">
+                <span>0.60× Drought</span>
+                <span>1.00× (Baseline)</span>
+                <span>1.40× Wet Season</span>
+              </div>
+            </div>
+
+            <!-- Selector 2: Forecast Horizon -->
+            <div class="flex flex-col gap-1.5">
+              <div class="flex justify-between font-label-sm text-label-sm">
+                <span class="text-outline font-medium">Forecast Horizon</span>
+                <span class="font-code-sm text-code-sm text-on-surface font-semibold">Seasonal Cadence</span>
+              </div>
+              <select id="scenarioHorizonSelect" class="bg-surface-container-lowest border border-slate-300 rounded px-2.5 py-1 text-on-surface font-mono text-[12px] focus:outline-none">
+                <option value="next">Next Nominal Reading (1 season ahead)</option>
+                <option value="two_ahead">Two Nominal Readings (2 seasons ahead)</option>
+              </select>
+              <div class="flex justify-between text-outline text-[10px] font-label-sm">
+                <span>Elapsed days tracked</span>
+                <span>Irregular intervals supported</span>
+              </div>
+            </div>
+
+            <!-- Selector 3: Stress Threshold Percentiles -->
+            <div class="flex flex-col gap-1.5">
+              <div class="flex justify-between font-label-sm text-label-sm">
+                <span class="text-outline font-medium">Stress Threshold Percentiles</span>
+                <span class="font-code-sm text-code-sm text-on-surface font-semibold">Watch / Critical</span>
+              </div>
+              <select id="scenarioThresholdSelect" class="bg-surface-container-lowest border border-slate-300 rounded px-2.5 py-1 text-on-surface font-mono text-[12px] focus:outline-none">
+                <option value="75_90">P75 Watch / P90 Critical (Calibrated)</option>
+                <option value="70_85">P70 Watch / P85 Critical (Conservative)</option>
+                <option value="80_95">P80 Watch / P95 Critical (Permissive)</option>
+              </select>
+              <div class="flex justify-between text-outline text-[10px] font-label-sm">
+                <span>Station seasonal history</span>
+                <span>Minimum 8 train obs</span>
+              </div>
+            </div>
+
+          </div>
+
+          <!-- Buttons -->
+          <div class="flex sm:flex-row flex-col gap-space-xs shrink-0 w-full lg:w-auto">
+            <button id="btnResetScenario" class="px-space-md py-2 bg-surface-container-lowest text-on-surface font-label-md text-label-md rounded-xl hover:bg-surface-container transition-colors shadow-sm border border-slate-200 text-center">
+              Reset Baseline
+            </button>
+            <button id="btnRunScenario" class="px-space-lg py-2 bg-primary-container text-on-primary font-label-md text-label-md rounded-xl shadow-sm hover:opacity-95 transition-all flex items-center justify-center gap-2">
+              <span class="material-symbols-outlined text-[18px]">play_arrow</span>
+              <span>Trigger Simulation</span>
+            </button>
+          </div>
+        </div>
+
+        <!-- Scenario notice alert banner (hidden until action) -->
+        <div id="scenarioNotice" class="hidden p-space-md bg-amber-50 border border-amber-200 rounded-xl text-on-surface font-body-sm text-body-sm">
+          <!-- Filled by app.js -->
+        </div>
+
+        <!-- 5. PRIMARY INTERACTIVE VISUALIZATION HUB (Split 60% / 40%) -->
+        <div class="grid grid-cols-1 lg:grid-cols-12 gap-space-lg">
+          
+          <!-- LEFT COLUMN: Main Chart Card (Hydrograph Slot) - 7 cols / ~60% -->
+          <div id="hydrograph" class="lg:col-span-7 xl:col-span-8 bg-surface-container-lowest rounded-xl p-space-lg shadow-sm border border-slate-200 flex flex-col justify-between">
+            <div>
+              <div class="flex flex-col sm:flex-row sm:items-center justify-between pb-space-md gap-space-sm border-b border-slate-100">
+                <div>
+                  <div class="flex items-center gap-2">
+                    <h3 id="chartWellTitle" class="font-title-md text-title-md font-semibold text-on-surface">Integrated Groundwater Hydrograph & Quantile Forecast</h3>
+                    <span id="chartWellType" class="bg-surface-container-high text-on-surface-variant font-code-sm text-code-sm px-2 py-0.5 rounded">Bore Well • #124510077304001</span>
+                  </div>
+                  <p class="font-body-sm text-body-sm text-outline mt-0.5">Observed water level depth (m bgl) with calibrated 10-90% forecast bounds and persistence baseline</p>
+                </div>
+              </div>
+
+              <!-- Interactive Legend Filters -->
+              <div class="flex flex-wrap items-center gap-x-space-md gap-y-2 py-space-sm font-label-sm text-label-sm border-b border-slate-100">
+                <span class="flex items-center gap-1.5">
+                  <span class="w-3 h-3 rounded-full bg-[#0F172A]"></span>
+                  <span class="text-on-surface font-medium">Observed Depth (Navy)</span>
+                </span>
+                <span class="flex items-center gap-1.5">
+                  <span class="w-3 h-3 rotate-45 bg-[#DC2626]"></span>
+                  <span class="text-red-700 font-medium">Suspect Jump (>10m)</span>
+                </span>
+                <span class="flex items-center gap-1.5">
+                  <span class="w-3 h-3 rounded-full bg-[#0E7490]"></span>
+                  <span class="text-cyan-800 font-medium">Forecast Median (q50)</span>
+                </span>
+                <span class="flex items-center gap-1.5">
+                  <span class="w-3 h-3 bg-[#0E7490] opacity-25 rounded"></span>
+                  <span class="text-outline">10-90% Ensemble Band</span>
+                </span>
+                <span class="flex items-center gap-1.5">
+                  <span class="material-symbols-outlined text-[14px] text-slate-500">close</span>
+                  <span class="text-outline">Persistence Baseline</span>
+                </span>
+                <span class="flex items-center gap-1.5">
+                  <span class="w-3 h-0.5 border-t-2 border-dashed border-[#D97706]"></span>
+                  <span class="text-amber-700 font-medium">Watch Limit</span>
+                </span>
+                <span class="flex items-center gap-1.5">
+                  <span class="w-3 h-0.5 border-t-2 border-dashed border-[#DC2626]"></span>
+                  <span class="text-red-700 font-medium">Critical Limit</span>
+                </span>
+              </div>
+
+              <!-- Main ECharts Canvas -->
+              <div id="mainHydrographCanvas" class="relative w-full h-80 rounded-xl overflow-hidden mt-space-xs p-1">
+                <!-- ECharts attaches here -->
+              </div>
+            </div>
+
+            <!-- Hydrograph Footer: 4 Diagnostic Summary Tiles -->
+            <div class="grid grid-cols-2 sm:grid-cols-4 gap-space-sm pt-space-md border-t border-slate-100 mt-space-sm">
+              <div id="tileForecastDepth" class="bg-surface-container-low p-space-sm rounded-xl border border-slate-200">
+                <!-- Populated by app.js -->
+              </div>
+              <div id="tileCriticalRisk" class="bg-surface-container-low p-space-sm rounded-xl border border-slate-200">
+                <!-- Populated by app.js -->
+              </div>
+              <div id="tileHorizon" class="bg-surface-container-low p-space-sm rounded-xl border border-slate-200">
+                <!-- Populated by app.js -->
+              </div>
+              <div id="tileConfidence" class="bg-surface-container-low p-space-sm rounded-xl border border-slate-200">
+                <!-- Populated by app.js -->
+              </div>
+            </div>
+          </div>
+
+          <!-- RIGHT COLUMN: GIS Basin Map & Catchment Topology - 5 cols / ~40% -->
+          <div class="lg:col-span-5 xl:col-span-4 bg-surface-container-lowest rounded-xl p-space-lg shadow-sm border border-slate-200 flex flex-col justify-between gap-space-md">
+            <div>
+              <div class="flex items-center justify-between pb-space-sm border-b border-slate-100">
+                <div>
+                  <h3 class="font-title-md text-title-md font-semibold text-on-surface">Corridor Topology & Monitoring Network</h3>
+                  <span class="font-body-sm text-body-sm text-outline">8 CGWB/India-WRIS observation wells along Vrishabhavathi valley</span>
+                </div>
+                <span class="bg-surface-container text-on-surface-variant font-label-sm text-label-sm px-2 py-0.5 rounded-full font-mono">Leaflet GIS</span>
+              </div>
+
+              <!-- Leaflet Map Container with Floating Glass Layer Toggles -->
+              <div class="relative w-full h-64 bg-surface-container-low rounded-xl overflow-hidden mt-space-xs border border-slate-200">
+                <div id="leafletMapContainer" class="w-full h-full z-0"></div>
+
+                <!-- Floating Glass Layer Controls (Template Style) -->
+                <div class="absolute top-2 right-2 bg-white/90 backdrop-blur-md px-2 py-1.5 rounded-lg shadow-md border border-slate-200 z-10 flex flex-col gap-1 text-[11px] font-label-sm">
+                  <span class="font-semibold text-outline text-[10px] uppercase tracking-wider mb-0.5">Map Layers</span>
+                  <button id="toggleLayerWells" class="px-2 py-0.5 rounded bg-primary-container text-on-primary-container flex items-center justify-between gap-2 font-medium">
+                    <span>Monitoring Wells</span>
+                    <span class="w-1.5 h-1.5 rounded-full bg-emerald-400"></span>
+                  </button>
+                  <button id="toggleLayerWatersheds" class="px-2 py-0.5 rounded bg-surface-container-lowest text-on-surface-variant flex items-center justify-between gap-2 border border-slate-200">
+                    <span>Watershed Polygons</span>
+                    <span class="text-[9px] text-amber-600 font-mono">Unverified</span>
+                  </button>
+                  <button id="toggleLayerRecharge" class="px-2 py-0.5 rounded bg-surface-container-lowest text-on-surface-variant flex items-center justify-between gap-2 border border-slate-200">
+                    <span>Recharge Class</span>
+                    <span class="w-1.5 h-1.5 rounded-full bg-cyan-500"></span>
+                  </button>
+                  <button id="toggleLayerStps" class="px-2 py-0.5 rounded bg-primary-container text-on-primary-container flex items-center justify-between gap-2 font-medium">
+                    <span>Doddabele STPs</span>
+                    <span class="w-1.5 h-1.5 rounded-full bg-purple-300"></span>
+                  </button>
+                </div>
+
+                <!-- Watershed unverified badge -->
+                <div id="watershedNoticeBadge" class="hidden absolute bottom-2 left-2 bg-amber-50/95 backdrop-blur-md px-2.5 py-1 rounded text-amber-900 border border-amber-300 text-[11px] z-10 font-medium">
+                  ⚠️ Watershed polygons pending verification. Wells shown as points.
+                </div>
+              </div>
+
+              <!-- Sub-Basin / Corridor Stations Breakdown Table -->
+              <div class="mt-space-md flex flex-col gap-1">
+                <div class="flex items-center justify-between font-label-sm text-label-sm text-outline px-space-xs pb-1 uppercase tracking-wider">
+                  <span>Well / Corridor Zone</span>
+                  <span class="text-right">Stress / Forecast (q50)</span>
+                </div>
+                <div id="subBasinTableList" class="flex flex-col gap-1.5 font-label-sm text-label-sm">
+                  <!-- Populated by app.js -->
+                </div>
+              </div>
+            </div>
+
+            <div class="bg-surface-container-low p-space-sm rounded-xl border border-slate-200 flex items-center justify-between">
+              <span class="font-label-sm text-label-sm text-outline">Drainage Corridor:</span>
+              <span class="font-code-sm text-code-sm font-semibold text-primary">Vrishabhavathi → Byramangala → Arkavathi</span>
+            </div>
+          </div>
+
+        </div>
+
+        <!-- 6. LAKE QUALITY CARD -->
+        <div id="lake" class="bg-surface-container-lowest rounded-xl p-space-lg shadow-sm border border-slate-200 flex flex-col gap-space-md">
+          <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-space-sm pb-space-xs border-b border-slate-100">
+            <div class="flex items-center gap-2">
+              <span class="material-symbols-outlined text-primary text-[22px]">science</span>
+              <div>
+                <h3 class="font-title-md text-title-md font-semibold text-on-surface">Lake Water Quality Trend & Physicochemical Parameters</h3>
+                <span class="font-body-sm text-body-sm text-outline">Receiving water body: Kengeri Lake (Vrishabhavathi valley corridor). Monthly KSPCB monitoring observations & ML predictions.</span>
+              </div>
+            </div>
+            <div class="flex flex-wrap items-center gap-space-sm">
+              <div class="flex items-center gap-1.5">
+                <label for="lakeSelect" class="font-label-sm text-label-sm text-outline">Selected Lake:</label>
+                <select id="lakeSelect" class="bg-surface-container-low border border-slate-300 rounded-xl px-2.5 py-1.5 text-on-surface font-mono font-medium text-[12px] focus:outline-none cursor-pointer">
+                  <option value="kengeritank">Kengeri Lake (Vrishabhavathi Corridor)</option>
+                </select>
+              </div>
+              <div class="flex items-center gap-1.5">
+                <label for="lakeParamSelect" class="font-label-sm text-label-sm text-outline">Parameter:</label>
+                <select id="lakeParamSelect" class="bg-surface-container-low border border-slate-300 rounded-xl px-2.5 py-1.5 text-on-surface font-mono font-medium text-[12px] focus:outline-none cursor-pointer">
+                  <option value="bod">BOD (Biochemical Oxygen Demand) - mg/L</option>
+                  <option value="do">DO (Dissolved Oxygen) - mg/L</option>
+                  <option value="ph">pH (Acid-Base Equilibrium)</option>
+                  <option value="cod">COD (Chemical Oxygen Demand) - mg/L</option>
+                  <option value="turbidity">Turbidity - NTU</option>
+                  <option value="tds">TDS (Total Dissolved Solids) - mg/L</option>
+                </select>
+              </div>
+            </div>
+          </div>
+
+          <!-- Lake Quality ECharts Canvas -->
+          <div id="lakeQualityCanvas" class="relative w-full h-72 rounded-xl overflow-hidden p-1">
+            <!-- ECharts attaches here -->
+          </div>
+          <!-- Lake Quality Empty State if File Missing -->
+          <div id="lakeQualityEmptyState" class="hidden"></div>
+
+          <!-- Lake Diagnostic Strip: July 2026 Test vs August 2026 Forecast -->
+          <div id="lakeDiagnosticsStrip" class="grid grid-cols-1 sm:grid-cols-3 gap-space-sm pt-space-sm border-t border-slate-100 text-[12px]">
+            <div class="bg-surface-container-low p-2 rounded-lg border border-slate-200">
+              <span class="font-label-sm text-outline block">Selected Lake & Basin Scope</span>
+              <strong id="lakeDiagName" class="text-on-surface font-semibold block truncate">Kengeri Lake</strong>
+              <span id="lakeDiagCorridor" class="text-[11px] text-primary font-mono block">Vrishabhavathi Valley Corridor</span>
+            </div>
+            <div class="bg-surface-container-low p-2 rounded-lg border border-slate-200">
+              <span class="font-label-sm text-outline block">July 2026 Holdout Evaluation (Test Sample)</span>
+              <div class="flex items-baseline gap-2 font-mono">
+                <span id="lakeDiagTestActual" class="text-on-surface font-semibold">Obs: 12.0 mg/L</span>
+                <span id="lakeDiagTestPred" class="text-slate-500 text-[11px]">ML: 6.2 mg/L</span>
+              </div>
+              <span class="text-[10px] text-amber-800 block mt-0.5">Separate test: Lake mean (7.2 mg/L) beat ML</span>
+            </div>
+            <div class="bg-surface-container-low p-2 rounded-lg border border-slate-200">
+              <span class="font-label-sm text-outline block">Model Forecast (Historical Archive)</span>
+              <div class="flex items-baseline gap-2 font-mono">
+                <span id="lakeDiagFcVal" class="text-primary font-semibold">Aug 2026: 6.86 mg/L</span>
+                <span id="lakeDiagFcProb" class="text-[11px] text-slate-500 font-mono">p_polluted: 0.25</span>
+              </div>
+              <span class="text-[10px] text-amber-800 block mt-0.5">Expired target date • Not a current live forecast</span>
+            </div>
+          </div>
+
+          <!-- Mandatory Source / Safety Caption -->
+          <div class="flex items-center gap-2 font-label-sm text-label-sm text-outline pt-space-xs border-t border-slate-100">
+            <span class="material-symbols-outlined text-[16px] text-amber-600">info</span>
+            <span class="italic text-on-surface-variant font-medium">Check units and the source of any limit before treating it as a safety threshold.</span>
+          </div>
+        </div>
+
+
+        <!-- 6B. DODDABELE STP INFLOW, OVERFLOW RISK & CIRCULAR REUSE MODULE -->
+        <div id="stp" class="bg-surface-container-lowest rounded-xl p-space-lg shadow-sm border border-slate-200 flex flex-col gap-space-lg">
+          <div class="flex flex-col lg:flex-row lg:items-center justify-between gap-space-sm pb-space-sm border-b border-slate-100">
+            <div class="flex items-center gap-2.5 min-w-0">
+              <span class="material-symbols-outlined text-primary text-[24px] shrink-0">recycling</span>
+              <div class="min-w-0">
+                <h3 class="font-title-md text-title-md font-semibold text-on-surface">Doddabele STP Inflow, Overflow Risk &amp; Circular Reuse Predictor</h3>
+                <span class="font-body-sm text-body-sm text-outline block">BWSSB-VV-DOD-20 (20 MLD) &amp; BWSSB-VV-DOD-40 (40 MLD) • Linear Ridge (α=1.0) • 98% Calibrated Threshold • 1,845 daily logs (ECMWF ERA5)</span>
+              </div>
+            </div>
+            <div class="flex items-center gap-2 shrink-0 whitespace-nowrap">
+              <button id="btnStpChartHistory" class="px-3 py-1.5 rounded-xl bg-primary-container text-on-primary-container font-label-sm font-medium transition-colors whitespace-nowrap">Historical Series</button>
+              <button id="btnStpChartTest" class="px-3 py-1.5 rounded-xl bg-surface-container-lowest text-on-surface-variant border border-slate-200 font-label-sm font-medium hover:bg-surface-container transition-colors whitespace-nowrap">80/20 Test: Actual vs Pred</button>
+              <button id="btnExportStpCsv" class="flex items-center gap-1 px-3 py-1.5 rounded-xl bg-surface-container-lowest text-on-surface-variant border border-slate-200 font-label-sm font-medium hover:bg-surface-container transition-colors whitespace-nowrap">
+                <span class="material-symbols-outlined text-[16px]">download</span>
+                <span>Test CSV</span>
+              </button>
+            </div>
+          </div>
+
+          <!-- TOP: Interactive STP Input Parameters & Model Output -->
+          <div class="bg-surface-container-low rounded-xl p-space-md border border-slate-200 flex flex-col gap-space-md">
+            <div class="flex flex-wrap items-center justify-between gap-2 border-b border-slate-200 pb-2.5">
+              <span class="font-label-md font-semibold text-on-surface">Interactive STP Input Parameters</span>
+              <div class="flex items-center gap-2">
+                <button id="btnStpPresetLatest" class="px-2.5 py-1 text-[11px] font-mono rounded-lg bg-white border border-slate-300 text-on-surface-variant hover:bg-slate-50 transition-colors" title="Load latest date from dataset">Dataset Day</button>
+                <button id="btnStpPresetStorm" class="px-2.5 py-1 text-[11px] font-mono rounded-lg bg-amber-100 border border-amber-300 text-amber-900 hover:bg-amber-200 transition-colors" title="Test heavy monsoon inflow scenario">Storm Test</button>
+              </div>
+            </div>
+
+            <!-- Row 1: Primary 5 Inputs Aligned Horizontally -->
+            <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-12 gap-3 items-end">
+              <div class="lg:col-span-4">
+                <label for="stpSelect" class="block font-label-sm text-[11px] text-outline mb-1 whitespace-nowrap">Select STP Plant</label>
+                <select id="stpSelect" class="w-full h-9 bg-white border border-slate-300 rounded-lg px-2.5 text-on-surface font-mono text-[12px] focus:outline-none focus:ring-2 focus:ring-primary/20">
+                  <option value="BWSSB-VV-DOD-40">BWSSB-VV-DOD-40 (40 MLD)</option>
+                  <option value="BWSSB-VV-DOD-20">BWSSB-VV-DOD-20 (20 MLD)</option>
+                </select>
+              </div>
+              <div class="lg:col-span-2">
+                <label for="stpDateInput" class="block font-label-sm text-[11px] text-outline mb-1 whitespace-nowrap">Target Date</label>
+                <input id="stpDateInput" type="date" value="2022-09-05" class="w-full h-9 bg-white border border-slate-300 rounded-lg px-2.5 text-on-surface font-mono text-[12px] focus:outline-none focus:ring-2 focus:ring-primary/20"/>
+              </div>
+              <div class="lg:col-span-2">
+                <label for="stpPrevInflow" class="block font-label-sm text-[11px] text-outline mb-1 whitespace-nowrap">Prev Inflow (MLD)</label>
+                <input id="stpPrevInflow" type="number" step="0.1" min="0" max="80" value="41.5" class="w-full h-9 bg-white border border-slate-300 rounded-lg px-2.5 text-on-surface font-mono text-[12px] focus:outline-none focus:ring-2 focus:ring-primary/20"/>
+              </div>
+              <div class="lg:col-span-2">
+                <label for="stpRainfallMm" class="block font-label-sm text-[11px] text-outline mb-1 whitespace-nowrap">Daily Rain (mm)</label>
+                <input id="stpRainfallMm" type="number" step="0.1" min="0" max="300" value="11.4" class="w-full h-9 bg-white border border-slate-300 rounded-lg px-2.5 text-on-surface font-mono text-[12px] focus:outline-none focus:ring-2 focus:ring-primary/20"/>
+              </div>
+              <div class="lg:col-span-2">
+                <label for="stpRain3dMm" class="block font-label-sm text-[11px] text-outline mb-1 whitespace-nowrap">3-Day Rain (mm)</label>
+                <input id="stpRain3dMm" type="number" step="0.1" min="0" max="600" value="29.0" class="w-full h-9 bg-white border border-slate-300 rounded-lg px-2.5 text-on-surface font-mono text-[12px] focus:outline-none focus:ring-2 focus:ring-primary/20"/>
+              </div>
+            </div>
+
+            <!-- Row 2: Operational Flags & ERA5 Rainfall Status -->
+            <div class="grid grid-cols-1 lg:grid-cols-12 gap-3 items-center">
+              <label class="lg:col-span-3 h-9 flex items-center justify-between bg-white px-3 rounded-lg border border-slate-200 cursor-pointer">
+                <span class="font-label-sm text-on-surface-variant whitespace-nowrap">Power Failure Flag</span>
+                <input id="stpPowerFlag" type="checkbox" class="accent-primary w-4 h-4 cursor-pointer"/>
+              </label>
+              <label class="lg:col-span-3 h-9 flex items-center justify-between bg-white px-3 rounded-lg border border-slate-200 cursor-pointer">
+                <span class="font-label-sm text-on-surface-variant whitespace-nowrap">Maintenance / Linework</span>
+                <input id="stpMaintFlag" type="checkbox" class="accent-primary w-4 h-4 cursor-pointer"/>
+              </label>
+              <div id="stpRainfallStatus" class="lg:col-span-6 h-9 flex items-center text-[11px] font-mono px-3 rounded-lg bg-emerald-50 border border-emerald-200 text-emerald-900 truncate">
+                ECMWF ERA5 rainfall loaded for 2022-09-05
+              </div>
+            </div>
+
+            <!-- Model Prediction Output Card -->
+            <div class="bg-white rounded-xl p-space-md border border-slate-200 shadow-sm flex flex-col gap-3">
+              <div class="flex flex-wrap items-center justify-between gap-2 border-b border-slate-100 pb-2">
+                <div class="flex flex-wrap items-center gap-2">
+                  <span class="font-label-sm uppercase tracking-wider text-outline font-semibold">Predicted Model Output</span>
+                  <span id="stpOutFormulaNote" class="text-[11px] font-mono text-outline">
+                    Overflow triggers at ≥ 98.0% capacity • 97% hydraulic recovery
+                  </span>
+                </div>
+                <span id="stpOutAlertBadge" class="px-2.5 py-0.5 rounded-full font-mono text-[11px] font-semibold bg-red-100 text-red-800 whitespace-nowrap">Critical_Overflow</span>
+              </div>
+              <div class="grid grid-cols-2 sm:grid-cols-4 gap-3">
+                <div class="bg-surface-container-low px-3 py-2.5 rounded-lg border border-slate-100 flex flex-col justify-center">
+                  <span class="text-[10px] font-label-sm text-outline block">Predicted Inflow</span>
+                  <strong id="stpOutInflow" class="font-mono text-[18px] text-on-surface whitespace-nowrap">— MLD</strong>
+                </div>
+                <div class="bg-surface-container-low px-3 py-2.5 rounded-lg border border-slate-100 flex flex-col justify-center">
+                  <span class="text-[10px] font-label-sm text-outline block">Utilization</span>
+                  <strong id="stpOutUtil" class="font-mono text-[18px] text-primary whitespace-nowrap">—%</strong>
+                </div>
+                <div class="bg-surface-container-low px-3 py-2.5 rounded-lg border border-slate-100 flex flex-col justify-center">
+                  <span class="text-[10px] font-label-sm text-outline block">Overflow Excess</span>
+                  <strong id="stpOutExcess" class="font-mono text-[18px] text-red-700 whitespace-nowrap">— MLD</strong>
+                </div>
+                <div class="bg-surface-container-low px-3 py-2.5 rounded-lg border border-slate-100 flex flex-col justify-center">
+                  <span class="text-[10px] font-label-sm text-outline block">Reusable Water</span>
+                  <strong id="stpOutReuse" class="font-mono text-[18px] text-emerald-700 whitespace-nowrap">— MLD</strong>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- BOTTOM: Full-Width ECharts STP Time Series & 80/20 Validation Chart -->
+          <div class="w-full flex flex-col gap-space-md">
+            <div id="stpMainChartCanvas" class="w-full h-80 sm:h-96 rounded-xl border border-slate-100 p-2"></div>
+
+            <!-- Per-STP Accuracy & Reuse Summary Strip -->
+            <div id="stpPlantSummaryStrip" class="grid grid-cols-1 md:grid-cols-3 gap-space-md text-[12px]">
+              <!-- Populated by app.js -->
+            </div>
+          </div>
+        </div>
+
+        <!-- 7. WELLS TABLE (Template's Stations Table) -->
+        <div id="stations" class="bg-surface-container-lowest rounded-xl p-space-lg shadow-sm border border-slate-200 flex flex-col gap-space-md">
+          <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-space-sm pb-space-xs border-b border-slate-100">
+            <div class="flex items-center gap-2">
+              <span class="material-symbols-outlined text-primary text-[22px]">sensors</span>
+              <div>
+                <h3 class="font-title-md text-title-md font-semibold text-on-surface">Vrishabhavathi Groundwater Monitoring Stations</h3>
+                <span class="font-body-sm text-body-sm text-outline">Seasonal monitoring network (Jan, May, Aug, Nov). Click any station to synchronize hydrograph, metrics and map.</span>
+              </div>
+            </div>
+            <div class="flex items-center gap-space-xs">
+              <span class="px-space-md py-1 bg-surface-container-low text-on-surface-variant font-label-sm text-label-sm rounded-xl font-mono border border-slate-200">
+                8 Pilot Stations
+              </span>
+            </div>
+          </div>
+
+          <!-- Data Table Container with Horizontal Scroll -->
+          <div id="wellsTableContainer" class="overflow-x-auto w-full">
+            <table class="w-full text-left border-collapse">
+              <thead>
+                <tr class="bg-surface-container-low text-outline font-label-sm text-label-sm uppercase tracking-wider border-b border-slate-200">
+                  <th class="py-2.5 px-space-md rounded-l-lg">Station ID & Name</th>
+                  <th class="py-2.5 px-space-md">Well Type</th>
+                  <th class="py-2.5 px-space-md text-right">Latest Depth & Date</th>
+                  <th class="py-2.5 px-space-md text-right">Change vs Prev</th>
+                  <th class="py-2.5 px-space-md text-right">Forecast (q50)</th>
+                  <th class="py-2.5 px-space-md text-center">Stress Chip</th>
+                  <th class="py-2.5 px-space-md">Data Quality</th>
+                  <th class="py-2.5 px-space-md text-right rounded-r-lg">Quick Actions</th>
+                </tr>
+              </thead>
+              <tbody id="wellsTableBody" class="font-body-sm text-body-sm divide-y divide-slate-100">
+                <!-- Populated by app.js -->
+              </tbody>
+            </table>
+          </div>
+
+          <!-- Table Summary Footer & Provenance Notes -->
+          <div id="methods" class="flex flex-col gap-2 font-label-sm text-label-sm text-outline pt-space-xs border-t border-slate-100">
+            <div class="flex flex-col md:flex-row md:items-center justify-between gap-2">
+              <div class="flex items-center gap-2">
+                <span class="inline-block w-2 h-2 rounded-full bg-primary-container"></span>
+                <span>Source: <strong class="text-on-surface">India-WRIS/CGWB groundwater; CHIRPS v2.0 rainfall; KSPCB lake logs; BWSSB Doddabele STP logs + ECMWF ERA5 daily rainfall.</strong></span>
+              </div>
+              <div>
+                <span>Showing 8 of 8 corridor stations</span>
+              </div>
+            </div>
+            <div class="text-[11px] text-slate-500 leading-relaxed bg-surface-container-low p-3 rounded-lg border border-slate-200">
+              <span class="font-semibold text-on-surface">Scientific Integrity & Methodology Disclaimers:</span><br/>
+              • <strong class="text-on-surface">No live telemetry feed:</strong> There is no real-time telemetry or 60s sensor streaming. All data reflects manual seasonal observations.<br/>
+              • <strong class="text-on-surface">Stress Classification:</strong> Stress labels are a project-defined research index from each well's own seasonal history, not official CGWB categories.<br/>
+              • <strong class="text-on-surface">Spatial Units:</strong> Spatial unit is currently the monitoring well (<code class="font-mono">station_id</code>); watershed polygons are pending verification.<br/>
+              • <strong class="text-on-surface">Known Data Facts:</strong> Hejjala ends in 2016 and Kengeri1 ends in 2013 (stale origins); Bang Uni Ars Us has only 5 observations; dug wells are shallow (1–12 m) and bore wells deep (6–39 m); 10 suspect jumps (>10m) are flagged and retained.<br/>
+              • <strong class="text-on-surface">Doddabele STP Model:</strong> Standardized Linear Ridge (α=1.0) trained chronologically (80/20 split) on 1,845 daily BWSSB logs (BWSSB-VV-DOD-20 &amp; BWSSB-VV-DOD-40) with real 2018–2023 ECMWF ERA5 rainfall and a calibrated 98.0% overflow threshold (95.66% inflow accuracy, 96.49% overflow accuracy, F1=0.9791).
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </main>
+  </div>
+
+  <!-- Loading indicator modal -->
+  <div id="globalLoader" class="fixed inset-0 bg-slate-900/30 backdrop-blur-sm z-50 flex items-center justify-center">
+    <div class="bg-white p-6 rounded-xl shadow-xl flex items-center gap-4 border border-slate-200">
+      <span class="material-symbols-outlined text-[28px] text-primary animate-spin">sync</span>
+      <div>
+        <h4 class="font-semibold text-on-surface font-title-md">Loading Hydrological Data...</h4>
+        <span class="font-code-sm text-[12px] text-outline">Parsing groundwater and lake quality models</span>
+      </div>
+    </div>
+  </div>
+
+  <!-- Application script -->
+  <script src="app.js"></script>
+</body>
+</html>

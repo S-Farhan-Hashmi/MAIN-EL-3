@@ -1,0 +1,31 @@
+{
+  "rain12_available": 1209,
+  "total_pairs": 1209,
+  "selection_r": {
+    "features": "history",
+    "model": "hgb_residual",
+    "model_weight": 1.0,
+    "n": 130,
+    "mae_m": 3.4477103080483693,
+    "rmse_m": 6.075165174149593
+  },
+  "selection_c": {
+    "features": "history",
+    "model": "persistence",
+    "n": 126,
+    "n_total": 130,
+    "coverage": 0.9692307692307692,
+    "critical_n": 23,
+    "threshold": 0.5,
+    "f1": 0.7619047619047619,
+    "precision": 0.8421052631578947,
+    "recall": 0.6956521739130435,
+    "brier": 0.07936507936507936
+  },
+  "interval": {
+    "coverage": 0.8849206349206349,
+    "mean_width_m": 19.114047526043088
+  },
+  "test_n": 252,
+  "note": "Previously evaluated 2025\u201326 rows reused; model selection restricted to 2023, not independent prospective validation."
+}

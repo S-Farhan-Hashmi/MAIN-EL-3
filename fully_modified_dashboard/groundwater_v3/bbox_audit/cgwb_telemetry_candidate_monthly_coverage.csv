@@ -1,0 +1,73 @@
+station_key,station_name,month,candidate_depth_m,days,first_day,last_day,n_samples,span_days,qualifies
+cgwb_six_hourly__Bang Uni Ars Ls_1__12.75__77.51,Bang Uni Ars Ls_1,2023-10-01,19.45,23,2023-10-05,2023-10-31,88,26,True
+cgwb_six_hourly__Bang Uni Ars Ls_1__12.75__77.51,Bang Uni Ars Ls_1,2023-11-01,19.869999999999997,30,2023-11-01,2023-11-30,116,29,True
+cgwb_six_hourly__Bang Uni Ars Ls_1__12.75__77.51,Bang Uni Ars Ls_1,2023-12-01,20.73,31,2023-12-01,2023-12-31,120,30,True
+cgwb_six_hourly__Bang Uni Ars Ls_1__12.75__77.51,Bang Uni Ars Ls_1,2024-01-01,21.79,31,2024-01-01,2024-01-31,124,30,True
+cgwb_six_hourly__Bang Uni Ars Ls_1__12.75__77.51,Bang Uni Ars Ls_1,2024-02-01,23.68,29,2024-02-01,2024-02-29,116,28,True
+cgwb_six_hourly__Bang Uni Ars Ls_1__12.75__77.51,Bang Uni Ars Ls_1,2024-03-01,26.705,30,2024-03-01,2024-03-31,113,30,True
+cgwb_six_hourly__Bang Uni Ars Ls_1__12.75__77.51,Bang Uni Ars Ls_1,2024-04-01,32.5525,30,2024-04-01,2024-04-30,115,29,True
+cgwb_six_hourly__Bang Uni Ars Ls_1__12.75__77.51,Bang Uni Ars Ls_1,2024-05-01,33.52,30,2024-05-01,2024-05-31,104,30,True
+cgwb_six_hourly__Bang Uni Ars Ls_1__12.75__77.51,Bang Uni Ars Ls_1,2024-06-01,33.53,30,2024-06-01,2024-06-30,102,29,True
+cgwb_six_hourly__Bang Uni Ars Ls_1__12.75__77.51,Bang Uni Ars Ls_1,2024-07-01,33.285,31,2024-07-01,2024-07-31,124,30,True
+cgwb_six_hourly__Bang Uni Ars Ls_1__12.75__77.51,Bang Uni Ars Ls_1,2024-08-01,29.0375,30,2024-08-01,2024-08-31,103,30,True
+cgwb_six_hourly__Bang Uni Ars Ls_1__12.75__77.51,Bang Uni Ars Ls_1,2024-09-01,26.564999999999998,30,2024-09-01,2024-09-30,115,29,True
+cgwb_six_hourly__Bang Uni Ars Ls_1__12.75__77.51,Bang Uni Ars Ls_1,2024-10-01,25.13,31,2024-10-01,2024-10-31,123,30,True
+cgwb_six_hourly__Bang Uni Ars Ls_1__12.75__77.51,Bang Uni Ars Ls_1,2024-11-01,20.71,30,2024-11-01,2024-11-30,112,29,True
+cgwb_six_hourly__Bang Uni Ars Ls_1__12.75__77.51,Bang Uni Ars Ls_1,2024-12-01,19.2275,26,2024-12-01,2024-12-26,101,25,True
+cgwb_six_hourly__Bang Uni Ars Ls_1__12.75__77.51,Bang Uni Ars Ls_1,2025-01-01,18.7,31,2025-01-01,2025-01-31,123,30,True
+cgwb_six_hourly__Bang Uni Ars Ls_1__12.75__77.51,Bang Uni Ars Ls_1,2025-02-01,18.805,25,2025-02-01,2025-02-28,88,27,True
+cgwb_six_hourly__Bang Uni Ars Ls_1__12.75__77.51,Bang Uni Ars Ls_1,2025-03-01,19.5,31,2025-03-01,2025-03-31,117,30,True
+cgwb_six_hourly__Bang Uni Ars Ls_1__12.75__77.51,Bang Uni Ars Ls_1,2025-04-01,20.3925,28,2025-04-01,2025-04-30,80,29,True
+cgwb_six_hourly__Bang Uni Ars Ls_1__12.75__77.51,Bang Uni Ars Ls_1,2025-05-01,21.06,22,2025-05-01,2025-05-31,39,30,True
+cgwb_six_hourly__Bang Uni Ars Ls_1__12.75__77.51,Bang Uni Ars Ls_1,2025-06-01,20.89,27,2025-06-01,2025-06-30,45,29,True
+cgwb_six_hourly__Bang Uni Ars Ls_1__12.75__77.51,Bang Uni Ars Ls_1,2025-07-01,20.96,26,2025-07-01,2025-07-31,57,30,True
+cgwb_six_hourly__Bang Uni Ars Ls_1__12.75__77.51,Bang Uni Ars Ls_1,2025-08-01,20.7575,20,2025-08-05,2025-08-28,41,23,True
+cgwb_six_hourly__Bang Uni Ars Ls_1__12.75__77.51,Bang Uni Ars Ls_1,2025-09-01,20.177500000000002,22,2025-09-01,2025-09-30,44,29,True
+cgwb_six_hourly__Bang Uni Ars Ls_1__12.75__77.51,Bang Uni Ars Ls_1,2025-10-01,18.95,31,2025-10-01,2025-10-31,62,30,True
+cgwb_six_hourly__Bang Uni Ars Ls_1__12.75__77.51,Bang Uni Ars Ls_1,2025-11-01,18.26,27,2025-11-01,2025-11-27,50,26,True
+cgwb_six_hourly__Bang Uni Ars Ls_1__12.75__77.51,Bang Uni Ars Ls_1,2025-12-01,18.27,30,2025-12-01,2025-12-31,51,30,True
+cgwb_six_hourly__Bang Uni Ars Ls_1__12.75__77.51,Bang Uni Ars Ls_1,2026-01-01,19.045,31,2026-01-01,2026-01-31,62,30,True
+cgwb_six_hourly__Bang Uni Ars Ls_1__12.75__77.51,Bang Uni Ars Ls_1,2026-02-01,19.8175,28,2026-02-01,2026-02-28,56,27,True
+cgwb_six_hourly__Bang Uni Ars Ls_1__12.75__77.51,Bang Uni Ars Ls_1,2026-03-01,21.38,17,2026-03-01,2026-03-31,36,30,True
+cgwb_six_hourly__Bang Uni Ars Ls_1__12.75__77.51,Bang Uni Ars Ls_1,2026-04-01,22.92,29,2026-04-01,2026-04-30,56,29,True
+cgwb_six_hourly__Bang Uni Ars Ls_1__12.75__77.51,Bang Uni Ars Ls_1,2026-05-01,25.200000000000003,31,2026-05-01,2026-05-31,59,30,True
+cgwb_six_hourly__Bang Uni Ars Ls_1__12.75__77.51,Bang Uni Ars Ls_1,2026-06-01,26.33,5,2026-06-01,2026-06-19,7,18,False
+cgwb_six_hourly__Bang Uni Ars Ls_1__12.75__77.51,Bang Uni Ars Ls_1,2026-11-01,33.61,8,2026-11-01,2026-11-16,17,15,False
+cgwb_six_hourly__Thalaghattapurapz_1__12.8694__77.5389,Thalaghattapurapz_1,2023-07-01,6.0175,14,2023-07-18,2023-07-31,53,13,False
+cgwb_six_hourly__Thalaghattapurapz_1__12.8694__77.5389,Thalaghattapurapz_1,2023-08-01,6.355,28,2023-08-01,2023-08-28,109,27,True
+cgwb_six_hourly__Thalaghattapurapz_1__12.8694__77.5389,Thalaghattapurapz_1,2023-09-01,6.0425,18,2023-09-13,2023-09-30,71,17,False
+cgwb_six_hourly__Thalaghattapurapz_1__12.8694__77.5389,Thalaghattapurapz_1,2023-10-01,5.76,27,2023-10-01,2023-10-31,104,30,True
+cgwb_six_hourly__Thalaghattapurapz_1__12.8694__77.5389,Thalaghattapurapz_1,2023-11-01,6.015,30,2023-11-01,2023-11-30,116,29,True
+cgwb_six_hourly__Thalaghattapurapz_1__12.8694__77.5389,Thalaghattapurapz_1,2023-12-01,6.43,31,2023-12-01,2023-12-31,120,30,True
+cgwb_six_hourly__Thalaghattapurapz_1__12.8694__77.5389,Thalaghattapurapz_1,2024-01-01,6.8149999999999995,31,2024-01-01,2024-01-31,124,30,True
+cgwb_six_hourly__Thalaghattapurapz_1__12.8694__77.5389,Thalaghattapurapz_1,2024-02-01,7.52,29,2024-02-01,2024-02-29,116,28,True
+cgwb_six_hourly__Thalaghattapurapz_1__12.8694__77.5389,Thalaghattapurapz_1,2024-03-01,8.61,31,2024-03-01,2024-03-31,120,30,True
+cgwb_six_hourly__Thalaghattapurapz_1__12.8694__77.5389,Thalaghattapurapz_1,2024-04-01,8.93,30,2024-04-01,2024-04-30,116,29,True
+cgwb_six_hourly__Thalaghattapurapz_1__12.8694__77.5389,Thalaghattapurapz_1,2024-05-01,9.14,30,2024-05-01,2024-05-31,104,30,True
+cgwb_six_hourly__Thalaghattapurapz_1__12.8694__77.5389,Thalaghattapurapz_1,2024-06-01,7.775,30,2024-06-01,2024-06-30,104,29,True
+cgwb_six_hourly__Thalaghattapurapz_1__12.8694__77.5389,Thalaghattapurapz_1,2024-07-01,7.220000000000001,31,2024-07-01,2024-07-31,124,30,True
+cgwb_six_hourly__Thalaghattapurapz_1__12.8694__77.5389,Thalaghattapurapz_1,2024-08-01,6.61,30,2024-08-01,2024-08-31,105,30,True
+cgwb_six_hourly__Thalaghattapurapz_1__12.8694__77.5389,Thalaghattapurapz_1,2024-09-01,6.545,30,2024-09-01,2024-09-30,115,29,True
+cgwb_six_hourly__Thalaghattapurapz_1__12.8694__77.5389,Thalaghattapurapz_1,2024-10-01,5.985,31,2024-10-01,2024-10-31,120,30,True
+cgwb_six_hourly__Thalaghattapurapz_1__12.8694__77.5389,Thalaghattapurapz_1,2024-11-01,5.735,30,2024-11-01,2024-11-30,116,29,True
+cgwb_six_hourly__Thalaghattapurapz_1__12.8694__77.5389,Thalaghattapurapz_1,2024-12-01,5.8774999999999995,26,2024-12-01,2024-12-26,101,25,True
+cgwb_six_hourly__Thalaghattapurapz_1__12.8694__77.5389,Thalaghattapurapz_1,2025-01-01,6.59,30,2025-01-01,2025-01-31,112,30,True
+cgwb_six_hourly__Thalaghattapurapz_1__12.8694__77.5389,Thalaghattapurapz_1,2025-02-01,7.355,28,2025-02-01,2025-02-28,107,27,True
+cgwb_six_hourly__Thalaghattapurapz_1__12.8694__77.5389,Thalaghattapurapz_1,2025-03-01,8.1,31,2025-03-01,2025-03-31,120,30,True
+cgwb_six_hourly__Thalaghattapurapz_1__12.8694__77.5389,Thalaghattapurapz_1,2025-04-01,8.557500000000001,28,2025-04-01,2025-04-30,73,29,True
+cgwb_six_hourly__Thalaghattapurapz_1__12.8694__77.5389,Thalaghattapurapz_1,2025-05-01,8.5425,24,2025-05-01,2025-05-31,43,30,True
+cgwb_six_hourly__Thalaghattapurapz_1__12.8694__77.5389,Thalaghattapurapz_1,2025-06-01,7.71,29,2025-06-01,2025-06-30,49,29,True
+cgwb_six_hourly__Thalaghattapurapz_1__12.8694__77.5389,Thalaghattapurapz_1,2025-07-01,7.5625,26,2025-07-01,2025-07-31,49,30,True
+cgwb_six_hourly__Thalaghattapurapz_1__12.8694__77.5389,Thalaghattapurapz_1,2025-08-01,7.14,21,2025-08-01,2025-08-28,39,27,True
+cgwb_six_hourly__Thalaghattapurapz_1__12.8694__77.5389,Thalaghattapurapz_1,2025-09-01,5.8925,22,2025-09-01,2025-09-30,42,29,True
+cgwb_six_hourly__Thalaghattapurapz_1__12.8694__77.5389,Thalaghattapurapz_1,2025-10-01,5.085,31,2025-10-01,2025-10-31,62,30,True
+cgwb_six_hourly__Thalaghattapurapz_1__12.8694__77.5389,Thalaghattapurapz_1,2025-11-01,5.455,27,2025-11-01,2025-11-27,52,26,True
+cgwb_six_hourly__Thalaghattapurapz_1__12.8694__77.5389,Thalaghattapurapz_1,2025-12-01,6.1,31,2025-12-01,2025-12-31,51,30,True
+cgwb_six_hourly__Thalaghattapurapz_1__12.8694__77.5389,Thalaghattapurapz_1,2026-01-01,7.0,31,2026-01-01,2026-01-31,58,30,True
+cgwb_six_hourly__Thalaghattapurapz_1__12.8694__77.5389,Thalaghattapurapz_1,2026-02-01,7.54,28,2026-02-01,2026-02-28,52,27,True
+cgwb_six_hourly__Thalaghattapurapz_1__12.8694__77.5389,Thalaghattapurapz_1,2026-03-01,7.925,17,2026-03-01,2026-03-31,32,30,True
+cgwb_six_hourly__Thalaghattapurapz_1__12.8694__77.5389,Thalaghattapurapz_1,2026-04-01,8.4,29,2026-04-01,2026-04-30,56,29,True
+cgwb_six_hourly__Thalaghattapurapz_1__12.8694__77.5389,Thalaghattapurapz_1,2026-05-01,8.24,31,2026-05-01,2026-05-31,56,30,True
+cgwb_six_hourly__Thalaghattapurapz_1__12.8694__77.5389,Thalaghattapurapz_1,2026-06-01,7.85,5,2026-06-01,2026-06-19,9,18,False
+cgwb_six_hourly__Thalaghattapurapz_1__12.8694__77.5389,Thalaghattapurapz_1,2026-10-01,5.5497499999999995,6,2026-10-26,2026-10-31,21,5,False
+cgwb_six_hourly__Thalaghattapurapz_1__12.8694__77.5389,Thalaghattapurapz_1,2026-11-01,5.83225,22,2026-11-01,2026-11-26,73,25,False

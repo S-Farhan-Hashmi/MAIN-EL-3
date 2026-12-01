@@ -1,0 +1,41 @@
+/* A quiet, cursor-revealed field of dots. The content and controls remain above it. */
+.landing-page .cursor-pattern {
+  position: fixed;
+  inset: 0;
+  z-index: 1;
+  pointer-events: none;
+  --pointer-x: 50vw;
+  --pointer-y: 35vh;
+  background-image: radial-gradient(circle, #397e9e 1.1px, transparent 1.65px);
+  background-size: 20px 20px;
+  -webkit-mask-image: radial-gradient(circle 245px at var(--pointer-x) var(--pointer-y), #000 0%, #000b 24%, transparent 100%);
+  mask-image: radial-gradient(circle 245px at var(--pointer-x) var(--pointer-y), #000 0%, #000b 24%, transparent 100%);
+  opacity: 0;
+  transition: opacity 260ms ease;
+}
+
+.landing-page .cursor-pattern.is-active { opacity: .6; }
+.landing-page main > section > .shell,
+.landing-page .site-footer > .shell { position: relative; z-index: 2; }
+
+@keyframes page-arrival {
+  from { opacity: .12; }
+  to { opacity: 1; }
+}
+
+@keyframes page-departure {
+  from { opacity: 1; }
+  to { opacity: 0; }
+}
+
+.page-motion { animation: page-arrival 280ms cubic-bezier(.2,.72,.3,1) both; }
+.page-motion.is-leaving { animation: page-departure 170ms ease both; }
+
+@media (hover: none), (pointer: coarse) {
+  .landing-page .cursor-pattern { display: none; }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .landing-page .cursor-pattern { display: none; transition: none; }
+  .page-motion, .page-motion.is-leaving { animation: none; }
+}

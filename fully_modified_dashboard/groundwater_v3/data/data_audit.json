@@ -1,0 +1,53 @@
+{
+  "bounds": [
+    12.72,
+    12.97,
+    77.29,
+    77.57
+  ],
+  "as_of": "2026-11-27",
+  "scope_note": "project well bounding box plus buffer; not verified watershed delineation",
+  "original_observations": 440,
+  "quarterly": {
+    "n": 907,
+    "stations": 23,
+    "official_local": 830,
+    "matched_original_stations": 8,
+    "overlapping_original_records": 363,
+    "original_only_records": 77,
+    "additional_official_original_records": 0,
+    "rejected": 0
+  },
+  "state_monthly": {
+    "local_raw": 1362,
+    "local_ids": 15,
+    "valid": 1231,
+    "valid_ids": 14,
+    "rejected": 131,
+    "rejected_reasons": {
+      "negative_depth_needs_source_verification": 70,
+      "outside_reported_arkavati_subbasin": 61
+    }
+  },
+  "telemetry": {
+    "local_raw": 21029,
+    "valid_raw": 14056,
+    "valid_ids": 13,
+    "daily": 3974,
+    "qualified_months": 120,
+    "qualified_station_ids": 7,
+    "overlap_manual_months": 104,
+    "rejected": 6951,
+    "rejected_reasons": {
+      "conflicting_same_station_timestamp": 3084,
+      "missing_or_negative_depth_or_invalid_date_or_location": 2564,
+      "conflicting_manual_subbasin_metadata": 1303
+    }
+  },
+  "limitations": [
+    "Manual monthly and telemetry monthly medians remain separate networks. No extraction or rainfall values invented.",
+    "Additional stations are local candidates, not validated corridor membership.",
+    "CGWB official files advertised through 2025/2030 but actual observations stop earlier; empty releases recorded.",
+    "Negative depth values excluded pending unit/sentinel verification; missing targets not filled."
+  ]
+}

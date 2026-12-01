@@ -1,0 +1,15 @@
+data/raw/*
+data/interim/*
+data/processed/*
+!data/*/.gitkeep
+*.tif
+*.gpkg
+*.parquet
+.env
+__pycache__/
+.ipynb_checkpoints/
+.vscode/
+
+# Local groundwater source data and backups
+/groundwater-level-collected-manually.csv
+*.csv.bak

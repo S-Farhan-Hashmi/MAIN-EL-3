@@ -1,0 +1,9 @@
+watershed_id,taluk,cropland_ha,share_of_cropland,irrigation_share_proxy,proxy_source
+05-ARK-AGR-01,Bangalore-South,44.484066,0.04639252070824466,0.23637748029753808,2016 district fallback; no same-name historical taluk
+05-ARK-AGR-01,Ramanagara,914.378817,0.9536074792917554,0.2077922077922078,2016 matching taluk net ratio
+05-ARK-AGR-02,Harohalli,11.355991,0.04645870695903122,0.23637748029753808,2016 district fallback; no same-name historical taluk
+05-ARK-AGR-02,Ramanagara,233.075924,0.9535412930409689,0.2077922077922078,2016 matching taluk net ratio
+05-ARK-AGR-03,Bangalore-South,38.689161,0.020421501486757667,0.23637748029753808,2016 district fallback; no same-name historical taluk
+05-ARK-AGR-03,Magadi,410.033413,0.21643007226753913,0.12179282966157767,2016 matching taluk net ratio
+05-ARK-AGR-03,Ramanagara,1445.808111,0.7631484262457032,0.2077922077922078,2016 matching taluk net ratio
+05-ARK-AGR-04,Ramanagara,758.231458,1.0,0.2077922077922078,2016 matching taluk net ratio

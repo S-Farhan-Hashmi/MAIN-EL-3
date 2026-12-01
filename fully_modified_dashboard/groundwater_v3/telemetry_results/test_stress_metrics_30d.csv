@@ -1,0 +1,9 @@
+sensor,horizon,model,selected_model,threshold,n,n_total,coverage,critical_n,f1,precision,recall,brier,fp,fn
+Bang Uni Ars Ls_1,30,persistence,persistence,0.5,96,96,1.0,0,,,,0.0,0,0
+Bang Uni Ars Ls_1,30,selected,logistic,0.35,96,96,1.0,0,,,,0.00176508838605006,0,0
+Thalaghattapurapz_1,30,persistence,persistence,0.5,96,96,1.0,3,0.75,0.6,1.0,0.020833333333333332,2,0
+Thalaghattapurapz_1,30,selected,persistence,0.5,96,96,1.0,3,0.75,0.6,1.0,0.020833333333333332,2,0
+010316,30,persistence,persistence,0.5,215,215,1.0,187,0.8947368421052632,0.8808290155440415,0.9090909090909091,0.18604651162790697,23,17
+010316,30,selected,persistence,0.5,215,215,1.0,187,0.8947368421052632,0.8808290155440415,0.9090909090909091,0.18604651162790697,23,17
+011116,30,persistence,persistence,0.5,234,234,1.0,4,0.0,0.0,0.0,0.042735042735042736,6,4
+011116,30,selected,persistence,0.5,234,234,1.0,4,0.0,0.0,0.0,0.042735042735042736,6,4

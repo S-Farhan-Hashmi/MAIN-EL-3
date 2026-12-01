@@ -1,0 +1,286 @@
+sensor,watershed_id,date,actual,predicted_regional,predicted_v3,majority_baseline
+kgwa_monthly_manual:kgwa_manual_011111,05-ARK-AGR-01,2024-01-01,normal,elevated,watch,normal
+kgwa_monthly_manual:kgwa_manual_011111,05-ARK-AGR-01,2024-03-01,normal,watch,watch,normal
+kgwa_monthly_manual:kgwa_manual_011111,05-ARK-AGR-01,2024-04-01,normal,elevated,watch,normal
+kgwa_monthly_manual:kgwa_manual_011111,05-ARK-AGR-01,2024-05-01,normal,elevated,watch,normal
+kgwa_monthly_manual:kgwa_manual_011111,05-ARK-AGR-01,2025-01-01,normal,normal,watch,normal
+kgwa_monthly_manual:kgwa_manual_011111,05-ARK-AGR-01,2025-03-01,normal,normal,watch,normal
+kgwa_monthly_manual:kgwa_manual_011111,05-ARK-AGR-01,2025-04-01,normal,normal,normal,normal
+kgwa_monthly_manual:kgwa_manual_011111,05-ARK-AGR-01,2025-05-01,normal,normal,normal,normal
+kgwa_monthly_manual:kgwa_manual_011111,05-ARK-AGR-01,2024-06-01,normal,elevated,watch,normal
+kgwa_monthly_manual:kgwa_manual_011111,05-ARK-AGR-01,2024-07-01,normal,normal,watch,normal
+kgwa_monthly_manual:kgwa_manual_011111,05-ARK-AGR-01,2024-08-01,normal,elevated,watch,normal
+kgwa_monthly_manual:kgwa_manual_011111,05-ARK-AGR-01,2024-09-01,normal,elevated,watch,normal
+kgwa_monthly_manual:kgwa_manual_011111,05-ARK-AGR-01,2025-06-01,normal,normal,normal,normal
+kgwa_monthly_manual:kgwa_manual_011111,05-ARK-AGR-01,2025-07-01,normal,normal,normal,normal
+kgwa_monthly_manual:kgwa_manual_011111,05-ARK-AGR-01,2025-08-01,normal,normal,watch,normal
+kgwa_monthly_manual:kgwa_manual_011111,05-ARK-AGR-01,2025-09-01,normal,normal,watch,normal
+kgwa_monthly_manual:kgwa_manual_011111,05-ARK-AGR-01,2024-10-01,normal,elevated,elevated,normal
+kgwa_monthly_manual:kgwa_manual_011111,05-ARK-AGR-01,2024-11-01,normal,normal,watch,normal
+kgwa_monthly_manual:kgwa_manual_011111,05-ARK-AGR-01,2024-12-01,normal,watch,watch,normal
+kgwa_monthly_manual:kgwa_manual_011111,05-ARK-AGR-01,2025-10-01,normal,normal,watch,normal
+kgwa_monthly_manual:kgwa_manual_011111,05-ARK-AGR-01,2025-11-01,normal,normal,watch,normal
+kgwa_monthly_manual:kgwa_manual_011111,05-ARK-AGR-01,2025-12-01,normal,elevated,watch,normal
+kgwa_monthly_manual:kgwa_manual_011121,05-ARK-AGR-02,2024-01-01,normal,elevated,watch,normal
+kgwa_monthly_manual:kgwa_manual_011121,05-ARK-AGR-02,2024-03-01,normal,elevated,watch,normal
+kgwa_monthly_manual:kgwa_manual_011121,05-ARK-AGR-02,2024-04-01,normal,elevated,watch,normal
+kgwa_monthly_manual:kgwa_manual_011121,05-ARK-AGR-02,2024-05-01,normal,watch,watch,normal
+kgwa_monthly_manual:kgwa_manual_011121,05-ARK-AGR-02,2025-01-01,normal,normal,watch,normal
+kgwa_monthly_manual:kgwa_manual_011121,05-ARK-AGR-02,2025-03-01,normal,normal,watch,normal
+kgwa_monthly_manual:kgwa_manual_011121,05-ARK-AGR-02,2025-04-01,normal,normal,normal,normal
+kgwa_monthly_manual:kgwa_manual_011121,05-ARK-AGR-02,2025-05-01,normal,normal,normal,normal
+kgwa_monthly_manual:kgwa_manual_011121,05-ARK-AGR-02,2024-06-01,normal,elevated,watch,normal
+kgwa_monthly_manual:kgwa_manual_011121,05-ARK-AGR-02,2024-07-01,normal,elevated,watch,normal
+kgwa_monthly_manual:kgwa_manual_011121,05-ARK-AGR-02,2024-08-01,normal,elevated,watch,normal
+kgwa_monthly_manual:kgwa_manual_011121,05-ARK-AGR-02,2024-09-01,normal,elevated,watch,normal
+kgwa_monthly_manual:kgwa_manual_011121,05-ARK-AGR-02,2025-06-01,normal,normal,normal,normal
+kgwa_monthly_manual:kgwa_manual_011121,05-ARK-AGR-02,2025-07-01,normal,normal,normal,normal
+kgwa_monthly_manual:kgwa_manual_011121,05-ARK-AGR-02,2025-08-01,normal,normal,watch,normal
+kgwa_monthly_manual:kgwa_manual_011121,05-ARK-AGR-02,2025-09-01,normal,normal,watch,normal
+kgwa_monthly_manual:kgwa_manual_011121,05-ARK-AGR-02,2024-10-01,normal,elevated,elevated,normal
+kgwa_monthly_manual:kgwa_manual_011121,05-ARK-AGR-02,2024-11-01,normal,normal,watch,normal
+kgwa_monthly_manual:kgwa_manual_011121,05-ARK-AGR-02,2024-12-01,normal,elevated,watch,normal
+kgwa_monthly_manual:kgwa_manual_011121,05-ARK-AGR-02,2025-10-01,normal,normal,watch,normal
+kgwa_monthly_manual:kgwa_manual_011121,05-ARK-AGR-02,2025-11-01,normal,normal,watch,normal
+kgwa_monthly_manual:kgwa_manual_011121,05-ARK-AGR-02,2025-12-01,normal,normal,watch,normal
+cgwb_quarterly:124800077192001,05-ARK-AGR-03,2024-01-01,watch,watch,normal,normal
+cgwb_quarterly:cgwb_sbdoddi_12.73417_77.29861,05-ARK-AGR-04,2024-01-01,watch,elevated,normal,normal
+kgwa_monthly_manual:kgwa_manual_011118,05-ARK-AGR-04,2024-01-01,elevated,elevated,normal,normal
+kgwa_monthly_manual:kgwa_manual_011118,05-ARK-AGR-04,2024-03-01,elevated,elevated,watch,normal
+kgwa_monthly_manual:kgwa_manual_011118,05-ARK-AGR-04,2024-04-01,elevated,elevated,watch,normal
+kgwa_monthly_manual:kgwa_manual_011118,05-ARK-AGR-04,2024-05-01,elevated,elevated,normal,normal
+kgwa_monthly_manual:kgwa_manual_011118,05-ARK-AGR-04,2025-01-01,watch,normal,normal,normal
+kgwa_monthly_manual:kgwa_manual_011118,05-ARK-AGR-04,2025-03-01,elevated,elevated,watch,normal
+kgwa_monthly_manual:kgwa_manual_011118,05-ARK-AGR-04,2025-04-01,elevated,elevated,normal,normal
+kgwa_monthly_manual:kgwa_manual_011118,05-ARK-AGR-04,2025-05-01,watch,elevated,normal,normal
+kgwa_monthly_manual:kgwa_manual_011118,05-ARK-AGR-04,2024-06-01,normal,elevated,normal,normal
+kgwa_monthly_manual:kgwa_manual_011118,05-ARK-AGR-04,2024-07-01,elevated,elevated,normal,normal
+kgwa_monthly_manual:kgwa_manual_011118,05-ARK-AGR-04,2024-08-01,elevated,elevated,elevated,normal
+kgwa_monthly_manual:kgwa_manual_011118,05-ARK-AGR-04,2024-09-01,elevated,elevated,elevated,normal
+kgwa_monthly_manual:kgwa_manual_011118,05-ARK-AGR-04,2025-06-01,elevated,normal,normal,normal
+kgwa_monthly_manual:kgwa_manual_011118,05-ARK-AGR-04,2025-07-01,elevated,elevated,normal,normal
+kgwa_monthly_manual:kgwa_manual_011118,05-ARK-AGR-04,2025-08-01,watch,elevated,normal,normal
+kgwa_monthly_manual:kgwa_manual_011118,05-ARK-AGR-04,2025-09-01,watch,elevated,normal,normal
+kgwa_monthly_manual:kgwa_manual_011118,05-ARK-AGR-04,2024-10-01,elevated,elevated,elevated,normal
+kgwa_monthly_manual:kgwa_manual_011118,05-ARK-AGR-04,2024-11-01,elevated,elevated,normal,normal
+kgwa_monthly_manual:kgwa_manual_011118,05-ARK-AGR-04,2024-12-01,elevated,elevated,normal,normal
+kgwa_monthly_manual:kgwa_manual_011118,05-ARK-AGR-04,2025-10-01,watch,elevated,elevated,normal
+kgwa_monthly_manual:kgwa_manual_011118,05-ARK-AGR-04,2025-11-01,watch,elevated,normal,normal
+kgwa_monthly_manual:kgwa_manual_011118,05-ARK-AGR-04,2025-12-01,watch,elevated,elevated,normal
+cgwb_quarterly:cgwb_talachakuppe_12.95972_77.29,05-ARK-OUT-02,2024-01-01,watch,elevated,elevated,normal
+KGWA standardized:Rajarajeshwari Nagara Pattanagere:12.920000:77.520000,05-ARK-VV-01,2024-01-01,normal,watch,normal,normal
+KGWA standardized:Rajarajeshwari Nagara Pattanagere:12.920000:77.520000,05-ARK-VV-01,2024-02-01,watch,watch,watch,normal
+KGWA standardized:Rajarajeshwari Nagara Pattanagere:12.920000:77.520000,05-ARK-VV-01,2024-03-01,watch,watch,watch,normal
+KGWA standardized:Rajarajeshwari Nagara Pattanagere:12.920000:77.520000,05-ARK-VV-01,2024-04-01,watch,watch,watch,normal
+KGWA standardized:Rajarajeshwari Nagara Pattanagere:12.920000:77.520000,05-ARK-VV-01,2024-05-01,watch,watch,normal,normal
+KGWA standardized:Rajarajeshwari Nagara Pattanagere:12.920000:77.520000,05-ARK-VV-01,2025-01-01,normal,normal,normal,normal
+KGWA standardized:Rajarajeshwari Nagara Pattanagere:12.920000:77.520000,05-ARK-VV-01,2025-02-01,normal,watch,normal,normal
+KGWA standardized:Rajarajeshwari Nagara Pattanagere:12.920000:77.520000,05-ARK-VV-01,2025-03-01,normal,watch,watch,normal
+KGWA standardized:Rajarajeshwari Nagara Pattanagere:12.920000:77.520000,05-ARK-VV-01,2025-04-01,normal,normal,normal,normal
+KGWA standardized:Rajarajeshwari Nagara Pattanagere:12.920000:77.520000,05-ARK-VV-01,2025-05-01,normal,normal,normal,normal
+KGWA standardized:Rajarajeshwari Nagara Pattanagere:12.920000:77.520000,05-ARK-VV-01,2024-06-01,normal,watch,watch,normal
+KGWA standardized:Rajarajeshwari Nagara Pattanagere:12.920000:77.520000,05-ARK-VV-01,2024-07-01,normal,watch,normal,normal
+KGWA standardized:Rajarajeshwari Nagara Pattanagere:12.920000:77.520000,05-ARK-VV-01,2024-08-01,normal,elevated,elevated,normal
+KGWA standardized:Rajarajeshwari Nagara Pattanagere:12.920000:77.520000,05-ARK-VV-01,2024-09-01,normal,elevated,elevated,normal
+KGWA standardized:Rajarajeshwari Nagara Pattanagere:12.920000:77.520000,05-ARK-VV-01,2025-06-01,normal,normal,normal,normal
+KGWA standardized:Rajarajeshwari Nagara Pattanagere:12.920000:77.520000,05-ARK-VV-01,2025-07-01,normal,normal,normal,normal
+KGWA standardized:Rajarajeshwari Nagara Pattanagere:12.920000:77.520000,05-ARK-VV-01,2025-08-01,normal,watch,elevated,normal
+KGWA standardized:Rajarajeshwari Nagara Pattanagere:12.920000:77.520000,05-ARK-VV-01,2025-09-01,normal,normal,elevated,normal
+KGWA standardized:Rajarajeshwari Nagara Pattanagere:12.920000:77.520000,05-ARK-VV-01,2024-10-01,normal,watch,elevated,normal
+KGWA standardized:Rajarajeshwari Nagara Pattanagere:12.920000:77.520000,05-ARK-VV-01,2024-11-01,normal,normal,normal,normal
+KGWA standardized:Rajarajeshwari Nagara Pattanagere:12.920000:77.520000,05-ARK-VV-01,2024-12-01,normal,watch,normal,normal
+KGWA standardized:Rajarajeshwari Nagara Pattanagere:12.920000:77.520000,05-ARK-VV-01,2025-10-01,normal,normal,elevated,normal
+KGWA standardized:Rajarajeshwari Nagara Pattanagere:12.920000:77.520000,05-ARK-VV-01,2025-11-01,normal,normal,normal,normal
+KGWA standardized:Rajarajeshwari Nagara Pattanagere:12.920000:77.520000,05-ARK-VV-01,2025-12-01,elevated,elevated,watch,normal
+cgwb_quarterly:cgwb_bangaloreiv_12.94417_77.55833,05-ARK-VV-01,2024-01-01,normal,elevated,watch,normal
+cgwb_quarterly:cgwb_bangaloreiv_12.94417_77.55833,05-ARK-VV-01,2024-08-01,normal,elevated,elevated,normal
+cgwb_quarterly:cgwb_chennamankereachkattu_12.92833_77.55639,05-ARK-VV-01,2024-01-01,elevated,elevated,watch,normal
+cgwb_quarterly:cgwb_chennamankereachkattu_12.92833_77.55639,05-ARK-VV-01,2024-08-01,normal,elevated,elevated,normal
+cgwb_quarterly:cgwb_sevakshetrahospitalbanshankariii_12.92278_77.56889,05-ARK-VV-01,2024-01-01,normal,elevated,watch,normal
+cgwb_quarterly:cgwb_sevakshetrahospitalbanshankariii_12.92278_77.56889,05-ARK-VV-01,2024-08-01,elevated,elevated,elevated,normal
+kgwa_monthly_manual:kgwa_manual_010316,05-ARK-VV-01,2024-01-01,normal,watch,normal,normal
+kgwa_monthly_manual:kgwa_manual_010316,05-ARK-VV-01,2024-02-01,normal,elevated,watch,normal
+kgwa_monthly_manual:kgwa_manual_010316,05-ARK-VV-01,2024-03-01,normal,elevated,normal,normal
+kgwa_monthly_manual:kgwa_manual_010316,05-ARK-VV-01,2024-04-01,normal,watch,watch,normal
+kgwa_monthly_manual:kgwa_manual_010316,05-ARK-VV-01,2024-05-01,normal,watch,normal,normal
+kgwa_monthly_manual:kgwa_manual_010316,05-ARK-VV-01,2025-01-01,normal,normal,normal,normal
+kgwa_monthly_manual:kgwa_manual_010316,05-ARK-VV-01,2025-02-01,watch,normal,normal,normal
+kgwa_monthly_manual:kgwa_manual_010316,05-ARK-VV-01,2025-03-01,watch,normal,watch,normal
+kgwa_monthly_manual:kgwa_manual_010316,05-ARK-VV-01,2025-04-01,elevated,normal,normal,normal
+kgwa_monthly_manual:kgwa_manual_010316,05-ARK-VV-01,2025-05-01,normal,normal,normal,normal
+kgwa_monthly_manual:kgwa_manual_010316,05-ARK-VV-01,2024-06-01,normal,elevated,watch,normal
+kgwa_monthly_manual:kgwa_manual_010316,05-ARK-VV-01,2024-07-01,normal,elevated,normal,normal
+kgwa_monthly_manual:kgwa_manual_010316,05-ARK-VV-01,2024-08-01,normal,elevated,elevated,normal
+kgwa_monthly_manual:kgwa_manual_010316,05-ARK-VV-01,2024-09-01,normal,elevated,elevated,normal
+kgwa_monthly_manual:kgwa_manual_010316,05-ARK-VV-01,2025-06-01,normal,normal,normal,normal
+kgwa_monthly_manual:kgwa_manual_010316,05-ARK-VV-01,2025-07-01,normal,normal,normal,normal
+kgwa_monthly_manual:kgwa_manual_010316,05-ARK-VV-01,2025-08-01,normal,elevated,elevated,normal
+kgwa_monthly_manual:kgwa_manual_010316,05-ARK-VV-01,2025-09-01,normal,normal,elevated,normal
+kgwa_monthly_manual:kgwa_manual_010316,05-ARK-VV-01,2024-10-01,normal,elevated,elevated,normal
+kgwa_monthly_manual:kgwa_manual_010316,05-ARK-VV-01,2024-11-01,normal,normal,normal,normal
+kgwa_monthly_manual:kgwa_manual_010316,05-ARK-VV-01,2024-12-01,normal,normal,normal,normal
+kgwa_monthly_manual:kgwa_manual_010316,05-ARK-VV-01,2025-10-01,normal,normal,elevated,normal
+kgwa_monthly_manual:kgwa_manual_010316,05-ARK-VV-01,2025-11-01,normal,normal,normal,normal
+kgwa_monthly_manual:kgwa_manual_010316,05-ARK-VV-01,2025-12-01,normal,normal,watch,normal
+cgwb_quarterly:cgwb_gsipz_12.91028_77.56806,05-ARK-VV-02,2024-01-01,elevated,elevated,elevated,normal
+cgwb_quarterly:cgwb_gsipz_12.91028_77.56806,05-ARK-VV-02,2024-08-01,normal,elevated,elevated,normal
+cgwb_quarterly:cgwb_jigani_12.91111_77.56778,05-ARK-VV-02,2024-01-01,watch,elevated,elevated,normal
+cgwb_quarterly:cgwb_jigani_12.91111_77.56778,05-ARK-VV-02,2024-08-01,normal,elevated,elevated,normal
+cgwb_quarterly:cgwb_vasanthpura_12.895_77.55306,05-ARK-VV-02,2024-01-01,watch,elevated,elevated,normal
+cgwb_quarterly:cgwb_vasanthpura_12.895_77.55306,05-ARK-VV-02,2024-08-01,normal,elevated,elevated,normal
+CGWB signed telemetry:Thalaghattapurapz_1:12.869400:77.538900,05-ARK-VV-05,2025-06-01,elevated,normal,normal,normal
+CGWB signed telemetry:Thalaghattapurapz_1:12.869400:77.538900,05-ARK-VV-05,2025-07-01,elevated,normal,watch,normal
+CGWB signed telemetry:Thalaghattapurapz_1:12.869400:77.538900,05-ARK-VV-05,2025-08-01,watch,elevated,elevated,normal
+CGWB signed telemetry:Thalaghattapurapz_1:12.869400:77.538900,05-ARK-VV-05,2025-09-01,normal,normal,elevated,normal
+CGWB signed telemetry:Thalaghattapurapz_1:12.869400:77.538900,05-ARK-VV-05,2025-10-01,normal,normal,elevated,normal
+CGWB signed telemetry:Thalaghattapurapz_1:12.869400:77.538900,05-ARK-VV-05,2025-11-01,normal,normal,elevated,normal
+CGWB signed telemetry:Thalaghattapurapz_1:12.869400:77.538900,05-ARK-VV-05,2025-12-01,watch,elevated,elevated,normal
+cgwb_quarterly:125210077322001,05-ARK-VV-05,2024-01-01,normal,elevated,elevated,normal
+cgwb_quarterly:125210077322001,05-ARK-VV-05,2024-08-01,normal,elevated,elevated,normal
+cgwb_quarterly:cgwb_gollahalli_12.86306_77.56556,05-ARK-VV-05,2024-01-01,watch,elevated,elevated,normal
+cgwb_quarterly:cgwb_gollahalli_12.86306_77.56556,05-ARK-VV-05,2024-08-01,elevated,elevated,elevated,normal
+kgwa_monthly_manual:kgwa_manual_011233,05-ARK-VV-05,2025-06-01,normal,normal,normal,normal
+kgwa_monthly_manual:kgwa_manual_011233,05-ARK-VV-05,2025-07-01,normal,normal,watch,normal
+kgwa_monthly_manual:kgwa_manual_011233,05-ARK-VV-05,2025-08-01,normal,normal,elevated,normal
+kgwa_monthly_manual:kgwa_manual_011233,05-ARK-VV-05,2025-09-01,normal,normal,elevated,normal
+kgwa_monthly_manual:kgwa_manual_011233,05-ARK-VV-05,2025-10-01,normal,normal,elevated,normal
+kgwa_monthly_manual:kgwa_manual_011233,05-ARK-VV-05,2025-11-01,normal,watch,elevated,normal
+kgwa_monthly_manual:kgwa_manual_011233,05-ARK-VV-05,2025-12-01,normal,elevated,elevated,normal
+KGWA standardized:Tavarekere_1:12.960000:77.410000,05-ARK-VV-06,2025-01-01,normal,normal,normal,normal
+KGWA standardized:Tavarekere_1:12.960000:77.410000,05-ARK-VV-06,2025-02-01,normal,normal,normal,normal
+KGWA standardized:Tavarekere_1:12.960000:77.410000,05-ARK-VV-06,2025-03-01,normal,normal,watch,normal
+KGWA standardized:Tavarekere_1:12.960000:77.410000,05-ARK-VV-06,2025-04-01,normal,normal,normal,normal
+KGWA standardized:Tavarekere_1:12.960000:77.410000,05-ARK-VV-06,2025-05-01,normal,elevated,normal,normal
+KGWA standardized:Tavarekere_1:12.960000:77.410000,05-ARK-VV-06,2024-08-01,normal,elevated,elevated,normal
+KGWA standardized:Tavarekere_1:12.960000:77.410000,05-ARK-VV-06,2024-09-01,normal,watch,elevated,normal
+KGWA standardized:Tavarekere_1:12.960000:77.410000,05-ARK-VV-06,2025-06-01,normal,normal,normal,normal
+KGWA standardized:Tavarekere_1:12.960000:77.410000,05-ARK-VV-06,2025-07-01,elevated,normal,elevated,normal
+KGWA standardized:Tavarekere_1:12.960000:77.410000,05-ARK-VV-06,2025-08-01,normal,elevated,elevated,normal
+KGWA standardized:Tavarekere_1:12.960000:77.410000,05-ARK-VV-06,2025-09-01,normal,normal,elevated,normal
+KGWA standardized:Tavarekere_1:12.960000:77.410000,05-ARK-VV-06,2024-10-01,normal,elevated,elevated,normal
+KGWA standardized:Tavarekere_1:12.960000:77.410000,05-ARK-VV-06,2024-11-01,normal,normal,elevated,normal
+KGWA standardized:Tavarekere_1:12.960000:77.410000,05-ARK-VV-06,2024-12-01,normal,watch,elevated,normal
+KGWA standardized:Tavarekere_1:12.960000:77.410000,05-ARK-VV-06,2025-10-01,normal,elevated,elevated,normal
+KGWA standardized:Tavarekere_1:12.960000:77.410000,05-ARK-VV-06,2025-11-01,normal,normal,elevated,normal
+KGWA standardized:Tavarekere_1:12.960000:77.410000,05-ARK-VV-06,2025-12-01,normal,watch,elevated,normal
+kgwa_monthly_manual:kgwa_manual_010311,05-ARK-VV-06,2024-01-01,watch,elevated,elevated,normal
+kgwa_monthly_manual:kgwa_manual_010311,05-ARK-VV-06,2024-02-01,elevated,elevated,elevated,normal
+kgwa_monthly_manual:kgwa_manual_010311,05-ARK-VV-06,2024-03-01,elevated,elevated,normal,normal
+kgwa_monthly_manual:kgwa_manual_010311,05-ARK-VV-06,2025-01-01,normal,normal,normal,normal
+kgwa_monthly_manual:kgwa_manual_010311,05-ARK-VV-06,2025-02-01,normal,normal,normal,normal
+kgwa_monthly_manual:kgwa_manual_010311,05-ARK-VV-06,2025-03-01,normal,normal,watch,normal
+kgwa_monthly_manual:kgwa_manual_010311,05-ARK-VV-06,2025-04-01,normal,normal,normal,normal
+kgwa_monthly_manual:kgwa_manual_010311,05-ARK-VV-06,2025-05-01,normal,elevated,normal,normal
+kgwa_monthly_manual:kgwa_manual_010311,05-ARK-VV-06,2024-06-01,elevated,elevated,elevated,normal
+kgwa_monthly_manual:kgwa_manual_010311,05-ARK-VV-06,2024-07-01,watch,elevated,elevated,normal
+kgwa_monthly_manual:kgwa_manual_010311,05-ARK-VV-06,2024-08-01,normal,elevated,elevated,normal
+kgwa_monthly_manual:kgwa_manual_010311,05-ARK-VV-06,2024-09-01,normal,elevated,elevated,normal
+kgwa_monthly_manual:kgwa_manual_010311,05-ARK-VV-06,2025-06-01,normal,normal,normal,normal
+kgwa_monthly_manual:kgwa_manual_010311,05-ARK-VV-06,2025-07-01,normal,normal,elevated,normal
+kgwa_monthly_manual:kgwa_manual_010311,05-ARK-VV-06,2025-08-01,normal,elevated,elevated,normal
+kgwa_monthly_manual:kgwa_manual_010311,05-ARK-VV-06,2025-09-01,normal,normal,elevated,normal
+kgwa_monthly_manual:kgwa_manual_010311,05-ARK-VV-06,2024-10-01,normal,elevated,elevated,normal
+kgwa_monthly_manual:kgwa_manual_010311,05-ARK-VV-06,2024-11-01,normal,watch,elevated,normal
+kgwa_monthly_manual:kgwa_manual_010311,05-ARK-VV-06,2024-12-01,normal,watch,elevated,normal
+kgwa_monthly_manual:kgwa_manual_010311,05-ARK-VV-06,2025-10-01,normal,elevated,elevated,normal
+kgwa_monthly_manual:kgwa_manual_010311,05-ARK-VV-06,2025-11-01,normal,elevated,elevated,normal
+kgwa_monthly_manual:kgwa_manual_010311,05-ARK-VV-06,2025-12-01,normal,elevated,elevated,normal
+cgwb_quarterly:124800077261501,05-ARK-VV-08,2024-01-01,watch,watch,watch,normal
+kgwa_monthly_manual:kgwa_manual_010317,05-ARK-VV-10,2024-01-01,watch,elevated,watch,normal
+kgwa_monthly_manual:kgwa_manual_010317,05-ARK-VV-10,2024-02-01,watch,elevated,watch,normal
+kgwa_monthly_manual:kgwa_manual_010317,05-ARK-VV-10,2024-03-01,elevated,watch,watch,normal
+kgwa_monthly_manual:kgwa_manual_010317,05-ARK-VV-10,2024-04-01,elevated,watch,watch,normal
+kgwa_monthly_manual:kgwa_manual_010317,05-ARK-VV-10,2024-05-01,elevated,elevated,watch,normal
+kgwa_monthly_manual:kgwa_manual_010317,05-ARK-VV-10,2025-01-01,normal,normal,watch,normal
+kgwa_monthly_manual:kgwa_manual_010317,05-ARK-VV-10,2025-02-01,normal,normal,normal,normal
+kgwa_monthly_manual:kgwa_manual_010317,05-ARK-VV-10,2025-03-01,normal,normal,watch,normal
+kgwa_monthly_manual:kgwa_manual_010317,05-ARK-VV-10,2025-04-01,normal,normal,normal,normal
+kgwa_monthly_manual:kgwa_manual_010317,05-ARK-VV-10,2025-05-01,normal,normal,normal,normal
+kgwa_monthly_manual:kgwa_manual_010317,05-ARK-VV-10,2024-06-01,normal,elevated,watch,normal
+kgwa_monthly_manual:kgwa_manual_010317,05-ARK-VV-10,2024-07-01,normal,watch,normal,normal
+kgwa_monthly_manual:kgwa_manual_010317,05-ARK-VV-10,2024-08-01,normal,elevated,watch,normal
+kgwa_monthly_manual:kgwa_manual_010317,05-ARK-VV-10,2024-09-01,normal,watch,watch,normal
+kgwa_monthly_manual:kgwa_manual_010317,05-ARK-VV-10,2025-06-01,watch,normal,normal,normal
+kgwa_monthly_manual:kgwa_manual_010317,05-ARK-VV-10,2025-07-01,normal,normal,normal,normal
+kgwa_monthly_manual:kgwa_manual_010317,05-ARK-VV-10,2025-08-01,normal,normal,watch,normal
+kgwa_monthly_manual:kgwa_manual_010317,05-ARK-VV-10,2025-09-01,normal,normal,watch,normal
+kgwa_monthly_manual:kgwa_manual_010317,05-ARK-VV-10,2024-10-01,normal,elevated,watch,normal
+kgwa_monthly_manual:kgwa_manual_010317,05-ARK-VV-10,2024-11-01,normal,normal,watch,normal
+kgwa_monthly_manual:kgwa_manual_010317,05-ARK-VV-10,2024-12-01,normal,watch,watch,normal
+kgwa_monthly_manual:kgwa_manual_010317,05-ARK-VV-10,2025-10-01,normal,normal,watch,normal
+kgwa_monthly_manual:kgwa_manual_010317,05-ARK-VV-10,2025-11-01,normal,normal,watch,normal
+kgwa_monthly_manual:kgwa_manual_010317,05-ARK-VV-10,2025-12-01,watch,normal,watch,normal
+CGWB signed telemetry:Bang Uni Ars Ls_1:12.750000:77.510000,05-ARK-VV-11,2025-10-01,normal,normal,watch,normal
+CGWB signed telemetry:Bang Uni Ars Ls_1:12.750000:77.510000,05-ARK-VV-11,2025-11-01,normal,normal,watch,normal
+CGWB signed telemetry:Bang Uni Ars Ls_1:12.750000:77.510000,05-ARK-VV-11,2025-12-01,normal,normal,watch,normal
+cgwb_quarterly:124510077304001,05-ARK-VV-11,2024-01-01,normal,elevated,watch,normal
+kgwa_monthly_manual:kgwa_manual_010846,05-ARK-VV-11,2024-01-01,watch,elevated,watch,normal
+kgwa_monthly_manual:kgwa_manual_010846,05-ARK-VV-11,2024-02-01,watch,watch,watch,normal
+kgwa_monthly_manual:kgwa_manual_010846,05-ARK-VV-11,2024-03-01,watch,elevated,watch,normal
+kgwa_monthly_manual:kgwa_manual_010846,05-ARK-VV-11,2024-04-01,watch,elevated,watch,normal
+kgwa_monthly_manual:kgwa_manual_010846,05-ARK-VV-11,2024-05-01,watch,elevated,watch,normal
+kgwa_monthly_manual:kgwa_manual_010846,05-ARK-VV-11,2025-01-01,watch,normal,watch,normal
+kgwa_monthly_manual:kgwa_manual_010846,05-ARK-VV-11,2025-02-01,watch,normal,watch,normal
+kgwa_monthly_manual:kgwa_manual_010846,05-ARK-VV-11,2025-03-01,watch,normal,watch,normal
+kgwa_monthly_manual:kgwa_manual_010846,05-ARK-VV-11,2025-04-01,normal,normal,normal,normal
+kgwa_monthly_manual:kgwa_manual_010846,05-ARK-VV-11,2025-05-01,normal,normal,normal,normal
+kgwa_monthly_manual:kgwa_manual_010846,05-ARK-VV-11,2024-06-01,elevated,elevated,watch,normal
+kgwa_monthly_manual:kgwa_manual_010846,05-ARK-VV-11,2024-07-01,elevated,normal,normal,normal
+kgwa_monthly_manual:kgwa_manual_010846,05-ARK-VV-11,2024-08-01,elevated,elevated,watch,normal
+kgwa_monthly_manual:kgwa_manual_010846,05-ARK-VV-11,2024-09-01,elevated,elevated,watch,normal
+kgwa_monthly_manual:kgwa_manual_010846,05-ARK-VV-11,2025-06-01,elevated,normal,normal,normal
+kgwa_monthly_manual:kgwa_manual_010846,05-ARK-VV-11,2025-07-01,elevated,normal,normal,normal
+kgwa_monthly_manual:kgwa_manual_010846,05-ARK-VV-11,2025-08-01,elevated,normal,watch,normal
+kgwa_monthly_manual:kgwa_manual_010846,05-ARK-VV-11,2025-09-01,elevated,normal,watch,normal
+kgwa_monthly_manual:kgwa_manual_010846,05-ARK-VV-11,2024-10-01,normal,elevated,watch,normal
+kgwa_monthly_manual:kgwa_manual_010846,05-ARK-VV-11,2024-11-01,elevated,normal,watch,normal
+kgwa_monthly_manual:kgwa_manual_010846,05-ARK-VV-11,2024-12-01,elevated,watch,watch,normal
+kgwa_monthly_manual:kgwa_manual_010846,05-ARK-VV-11,2025-10-01,normal,normal,watch,normal
+kgwa_monthly_manual:kgwa_manual_010846,05-ARK-VV-11,2025-11-01,normal,normal,watch,normal
+kgwa_monthly_manual:kgwa_manual_010846,05-ARK-VV-11,2025-12-01,watch,normal,watch,normal
+kgwa_monthly_manual:kgwa_manual_011116,05-ARK-VV-12,2024-01-01,normal,elevated,watch,normal
+kgwa_monthly_manual:kgwa_manual_011116,05-ARK-VV-12,2024-03-01,normal,elevated,normal,normal
+kgwa_monthly_manual:kgwa_manual_011116,05-ARK-VV-12,2024-04-01,watch,elevated,watch,normal
+kgwa_monthly_manual:kgwa_manual_011116,05-ARK-VV-12,2024-05-01,normal,elevated,watch,normal
+kgwa_monthly_manual:kgwa_manual_011116,05-ARK-VV-12,2025-01-01,normal,normal,normal,normal
+kgwa_monthly_manual:kgwa_manual_011116,05-ARK-VV-12,2025-03-01,elevated,normal,normal,normal
+kgwa_monthly_manual:kgwa_manual_011116,05-ARK-VV-12,2025-04-01,elevated,normal,normal,normal
+kgwa_monthly_manual:kgwa_manual_011116,05-ARK-VV-12,2025-05-01,normal,elevated,normal,normal
+kgwa_monthly_manual:kgwa_manual_011116,05-ARK-VV-12,2024-06-01,watch,elevated,watch,normal
+kgwa_monthly_manual:kgwa_manual_011116,05-ARK-VV-12,2024-07-01,normal,elevated,watch,normal
+kgwa_monthly_manual:kgwa_manual_011116,05-ARK-VV-12,2024-08-01,normal,elevated,watch,normal
+kgwa_monthly_manual:kgwa_manual_011116,05-ARK-VV-12,2024-09-01,normal,elevated,elevated,normal
+kgwa_monthly_manual:kgwa_manual_011116,05-ARK-VV-12,2025-06-01,watch,normal,normal,normal
+kgwa_monthly_manual:kgwa_manual_011116,05-ARK-VV-12,2025-07-01,watch,normal,normal,normal
+kgwa_monthly_manual:kgwa_manual_011116,05-ARK-VV-12,2025-08-01,watch,elevated,watch,normal
+kgwa_monthly_manual:kgwa_manual_011116,05-ARK-VV-12,2025-09-01,normal,elevated,watch,normal
+kgwa_monthly_manual:kgwa_manual_011116,05-ARK-VV-12,2024-10-01,elevated,elevated,elevated,normal
+kgwa_monthly_manual:kgwa_manual_011116,05-ARK-VV-12,2024-11-01,watch,normal,watch,normal
+kgwa_monthly_manual:kgwa_manual_011116,05-ARK-VV-12,2024-12-01,watch,elevated,watch,normal
+kgwa_monthly_manual:kgwa_manual_011116,05-ARK-VV-12,2025-10-01,normal,normal,watch,normal
+kgwa_monthly_manual:kgwa_manual_011116,05-ARK-VV-12,2025-11-01,normal,watch,watch,normal
+kgwa_monthly_manual:kgwa_manual_011116,05-ARK-VV-12,2025-12-01,watch,elevated,watch,normal
+kgwa_monthly_manual:kgwa_manual_011123,05-ARK-VV-12,2024-01-01,normal,elevated,watch,normal
+kgwa_monthly_manual:kgwa_manual_011123,05-ARK-VV-12,2024-02-01,normal,elevated,normal,normal
+kgwa_monthly_manual:kgwa_manual_011123,05-ARK-VV-12,2024-03-01,elevated,elevated,normal,normal
+kgwa_monthly_manual:kgwa_manual_011123,05-ARK-VV-12,2024-04-01,elevated,elevated,watch,normal
+kgwa_monthly_manual:kgwa_manual_011123,05-ARK-VV-12,2024-05-01,normal,elevated,watch,normal
+kgwa_monthly_manual:kgwa_manual_011123,05-ARK-VV-12,2025-01-01,normal,normal,normal,normal
+kgwa_monthly_manual:kgwa_manual_011123,05-ARK-VV-12,2025-02-01,normal,normal,normal,normal
+kgwa_monthly_manual:kgwa_manual_011123,05-ARK-VV-12,2025-03-01,normal,normal,normal,normal
+kgwa_monthly_manual:kgwa_manual_011123,05-ARK-VV-12,2025-04-01,normal,normal,normal,normal
+kgwa_monthly_manual:kgwa_manual_011123,05-ARK-VV-12,2025-05-01,normal,normal,normal,normal
+kgwa_monthly_manual:kgwa_manual_011123,05-ARK-VV-12,2024-06-01,normal,elevated,watch,normal
+kgwa_monthly_manual:kgwa_manual_011123,05-ARK-VV-12,2024-07-01,normal,elevated,normal,normal
+kgwa_monthly_manual:kgwa_manual_011123,05-ARK-VV-12,2024-08-01,normal,elevated,elevated,normal
+kgwa_monthly_manual:kgwa_manual_011123,05-ARK-VV-12,2024-09-01,normal,elevated,elevated,normal
+kgwa_monthly_manual:kgwa_manual_011123,05-ARK-VV-12,2025-06-01,normal,normal,normal,normal
+kgwa_monthly_manual:kgwa_manual_011123,05-ARK-VV-12,2025-07-01,normal,normal,normal,normal
+kgwa_monthly_manual:kgwa_manual_011123,05-ARK-VV-12,2025-08-01,normal,normal,watch,normal
+kgwa_monthly_manual:kgwa_manual_011123,05-ARK-VV-12,2025-09-01,normal,normal,watch,normal
+kgwa_monthly_manual:kgwa_manual_011123,05-ARK-VV-12,2024-10-01,normal,elevated,elevated,normal
+kgwa_monthly_manual:kgwa_manual_011123,05-ARK-VV-12,2024-11-01,normal,normal,watch,normal
+kgwa_monthly_manual:kgwa_manual_011123,05-ARK-VV-12,2024-12-01,normal,normal,watch,normal
+kgwa_monthly_manual:kgwa_manual_011123,05-ARK-VV-12,2025-10-01,normal,normal,elevated,normal
+kgwa_monthly_manual:kgwa_manual_011123,05-ARK-VV-12,2025-11-01,normal,normal,watch,normal
+kgwa_monthly_manual:kgwa_manual_011123,05-ARK-VV-12,2025-12-01,normal,normal,watch,normal

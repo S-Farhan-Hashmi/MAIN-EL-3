@@ -1,0 +1,82 @@
+{
+  "bounds": [
+    12.74,
+    12.95,
+    77.3,
+    77.55
+  ],
+  "study_scope": "coordinate rectangle, not watershed boundary",
+  "network_summary": {
+    "cgwb_quarterly": {
+      "station_keys": 11,
+      "raw_rows": 404
+    },
+    "cgwb_six_hourly": {
+      "station_keys": 2,
+      "raw_rows": 5862
+    },
+    "kgwa_manual_monthly": {
+      "station_keys": 9,
+      "raw_rows": 554
+    },
+    "kgwa_six_hourly": {
+      "station_keys": 9,
+      "raw_rows": 14580
+    }
+  },
+  "cgwb_new_telemetry_candidates": [
+    {
+      "telemetry_station": "Bang Uni Ars Ls_1",
+      "lat": 12.75,
+      "lon": 77.51,
+      "raw_rows": 2768,
+      "last_report": "2026-11-16 00:00:00",
+      "nearest_original": "Bang Uni Ars Ls",
+      "distance_km": 0.3334193588080741,
+      "overlap_days": 1,
+      "mean_abs_difference_if_negated": 1.0650000000000013,
+      "identity_status": "candidate_only_no_merge",
+      "datum_status": "signed_value_datum_unverified"
+    },
+    {
+      "telemetry_station": "Thalaghattapurapz_1",
+      "lat": 12.8694,
+      "lon": 77.5389,
+      "raw_rows": 3094,
+      "last_report": "2026-11-26 00:00:00",
+      "nearest_original": "Thalaghattapurapz",
+      "distance_km": 0.0,
+      "overlap_days": 4,
+      "mean_abs_difference_if_negated": 0.6925000000000001,
+      "identity_status": "candidate_only_no_merge",
+      "datum_status": "signed_value_datum_unverified"
+    }
+  ],
+  "direct_original_id_matches": [
+    {
+      "original_id": "124510077304001",
+      "reported_state_code": "W124510077304001",
+      "original_station_name": "Bang Uni Ars Ls",
+      "distance_km": 0.0,
+      "valid_rows": 948,
+      "first": "2024-08-05 06:00:00",
+      "last": "2025-11-15 23:00:00",
+      "evidence": "identical_numeric_id_after_W_prefix_and_coordinates; sensor/datum not independently verified"
+    }
+  ],
+  "cross_network_overlap": [
+    {
+      "original_station_id": "124510077304001",
+      "overlap_days": 49,
+      "mean_abs_difference_m": 0.026836734693877866,
+      "max_abs_difference_m": 0.08000000000000185,
+      "correlation": 0.99990613206266
+    }
+  ],
+  "cgwb_candidate_normalized_rows": 5860,
+  "qualified_cgwb_candidate_months": 65,
+  "valid_state_telemetry_rows": 10503,
+  "qualified_state_telemetry_months": 72,
+  "state_telemetry_query": "district prefilter, no station-name or basin filter; exact numeric coordinates applied thereafter",
+  "note": "Raw reports are not automatically usable depth targets. Original station identities and CGWB telemetry sign conventions require verification. Missing/suspicious values remain raw."
+}

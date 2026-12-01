@@ -1,0 +1,5 @@
+season,n_rows,n_known_actual,n_actual_critical,forecast_precision,forecast_recall,forecast_caught_share,persistence_precision,persistence_recall,persistence_caught_share
+Aug,13,6,1,0.25,1.0,1.0,1.0,1.0,1.0
+Jan,14,6,4,1.0,0.75,1.0,1.0,0.25,0.5
+May,8,3,1,0.0,0.0,1.0,,0.0,1.0
+Nov,12,6,2,0.6666666666666666,1.0,1.0,0.6666666666666666,1.0,1.0

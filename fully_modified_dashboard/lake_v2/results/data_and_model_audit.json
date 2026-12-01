@@ -1,0 +1,62 @@
+{
+  "original_train_rows": 2329,
+  "original_train_lakes": 128,
+  "original_final_rows": 131,
+  "external_accepted_samples": 1359,
+  "external_months_added": 1316,
+  "external_matched_lakes": 46,
+  "external_date_min": "2018-01-01 00:00:00",
+  "external_date_max": "2021-12-01 00:00:00",
+  "original_pairs": 2063,
+  "augmented_pairs": 3206,
+  "primary_test_rows": 618,
+  "selected_regression": "historical_mean",
+  "regression_variant": "original_only",
+  "selected_classifier": "historical_share",
+  "validation_selected_ml_challenger": "hgb_residual",
+  "ml_challenger_variant": "original_only",
+  "classification_variant": "with_historical",
+  "classifier_decision_threshold": 0.3,
+  "cold_cv_best_descriptive": "spatial_neighbor",
+  "sources": [
+    {
+      "file": "cpcb_ka_2021_2025.csv",
+      "rows": 3019,
+      "sha256": "451de7385ee9f6956e6bcdb808cbf9402d0f93c62d284d1a76002ca5df19eefb",
+      "date_min": "2021-01-01 08:30:00",
+      "date_max": "2021-12-31 08:30:00",
+      "local_district_rows": 1358
+    },
+    {
+      "file": "cpcb_ka_2026.csv",
+      "rows": 0,
+      "sha256": "56c936b9c67a7baec258f08584f12cea2359b25293235db44b605e4778bbc7fe",
+      "date_min": "NaT",
+      "date_max": "NaT",
+      "local_district_rows": 0
+    },
+    {
+      "file": "cpcb_ka_historical.csv",
+      "rows": 7446,
+      "sha256": "59b51f509b4e62f3bb257cbf8923b060ee9e5e94299abe4ae3335f5935456cf5",
+      "date_min": "2018-01-03 08:30:00",
+      "date_max": "2020-12-31 08:30:00",
+      "local_district_rows": 2943
+    },
+    {
+      "file": "kspcb_ka_2005_2022.csv",
+      "rows": 1451,
+      "sha256": "4e4ff7d97ca015b59f1ef9ed150201fbb68363a7c06c0f1a4ae00f1f802b2466",
+      "local_district_rows": 0,
+      "use": "not merged: no verified Bengaluru station matches/coordinates"
+    }
+  ],
+  "limitations": [
+    "Legacy BOD missingness flag absent; some supplied BOD targets may be previously imputed.",
+    "Original cleaned input rainfall lacks a missingness flag; only origin rainfall is used.",
+    "CPCB station match uses exact normalized name and <=1km distance; not proof of identical sampling protocol.",
+    "No June 2026 observation in original input: July test is a long-gap estimate, not next-month validation.",
+    "As-of timestamp is not observation freshness; expired outputs are labeled.",
+    "Thresholds and model selection use only pre-July-2025 rolling validation."
+  ]
+}

@@ -1,0 +1,52 @@
+{
+  "user_resources": [
+    {
+      "file": "cgwb_tel_2026_2030.csv",
+      "url": "https://nwdp.nwic.gov.in/dataset/3782ba15-9b12-46a8-ae44-410b1f84020e/resource/b9a76d29-078e-4551-8092-e22f0e60bb45/download/gwl_tel_6_hourly_cgwb_ka_2026_2030.csv",
+      "bytes": 33919340,
+      "sha256": "9dba6b94f0f051d35fbb0650ddd359f2418fce43e89e9dbf8e4caea12911bad8",
+      "existing_sha256": "9dba6b94f0f051d35fbb0650ddd359f2418fce43e89e9dbf8e4caea12911bad8",
+      "already_used_snapshot": true,
+      "local_file": "raw\\cgwb_tel_2026_2030.csv"
+    },
+    {
+      "file": "kgwa_2026_2030.csv",
+      "url": "https://nwdp.nwic.gov.in/dataset/1cbc78e5-42e2-4140-a584-ec752c994955/resource/4e393536-9a75-4ae8-a246-64a2530e16a9/download/karnataka_man_gw_wl_monthly_data_2026_2030.csv",
+      "bytes": 3332292,
+      "sha256": "07d04f501c90cf6692669c828f387bbac9d45aaf4a19c3c9d2ff8ba465a222ae",
+      "existing_sha256": "07d04f501c90cf6692669c828f387bbac9d45aaf4a19c3c9d2ff8ba465a222ae",
+      "already_used_snapshot": true,
+      "local_file": "raw\\kgwa_2026_2030.csv"
+    },
+    {
+      "file": "acrekey_premonsoon_wells.csv",
+      "url": "https://acrenkey.com/blogs/assets/data/bengaluru-groundwater-depth-by-area-cgwb-wells.csv",
+      "bytes": 5119,
+      "sha256": "79c158d7d45464dca80f55715f7d99fe91bf764cc59404a5d8a66d8a31e298ea",
+      "local_file": "final_sources\\raw\\acrekey_premonsoon_wells.csv"
+    },
+    {
+      "file": "acrekey_premonsoon_wells.geojson",
+      "url": "https://acrenkey.com/blogs/assets/data/bengaluru-groundwater-depth-by-area-cgwb-wells.geojson",
+      "bytes": 14592,
+      "sha256": "6bbe08bdebf0c9d57ee58e8b49d485fc4c23590a758acfed1784ee8d9e0a26d1",
+      "local_file": "final_sources\\raw\\acrekey_premonsoon_wells.geojson"
+    }
+  ],
+  "atlas": {
+    "layer": "https://livingatlas.esri.in/server1/rest/services/Water/Pre_Post_Monsoon_DTWL_CGWB_2014_2024/MapServer/0",
+    "query": {
+      "where": "1=1",
+      "geometry": "77.3,12.74,77.55,12.95",
+      "geometryType": "esriGeometryEnvelope",
+      "inSR": "4326",
+      "spatialRel": "esriSpatialRelIntersects",
+      "outSR": "4326",
+      "outFields": "objectid,state,district,block,village,lat,long,date,dwl_mbgl,season",
+      "f": "json"
+    },
+    "box_rows": 245,
+    "metadata_name": "Ground Water Level Pre Post Monsoon1994 2026",
+    "count": 245
+  }
+}

@@ -1,0 +1,13 @@
+lake_id,station_code,lat,lon,reference_name,coordinate_report_months
+regional_kspcb_3601,3601,13.02092,77.495848,Karihobanahalli Lake,5
+regional_kspcb_3615,3615,12.88373,77.598226,Arakere Lake,3
+regional_kspcb_3625,3625,13.048774,77.587205,Hebbal Lake,2
+regional_kspcb_4094,4094,13.016906,77.475409,Gangondanahalli Lake,3
+regional_kspcb_4541,4541,13.097908,77.458539,Alur Lake,4
+regional_kspcb_5560,5560,12.9867,77.7227,"Hoodi (Rajapalya Lake) Itpl Main Road, Near Hoodi,Bengaluru",5
+regional_kspcb_5561,5561,12.9609,77.7083,"Munekolalu Lake ,Marathahalli, East Taluka ,Bengaluru",5
+regional_kspcb_5562,5562,12.9874,77.6917,"Mahadevpuraâ Lake, K. R. Puram , Bangalore East Taluka",5
+regional_kspcb_5571,5571,12.886024,77.66597,"Kudlu Doddakere, Kudlu Vill,Bengaluru",5
+regional_kspcb_5572,5572,12.893066,77.655959,"Kudlu Chikkakere, Bgp Layout Kudlu Vill ,Bengaluru",5
+regional_kspcb_5573,5573,12.850254,77.645186,"Doddathogur Lake , Doddathoguru Vill,Bengaluru",5
+regional_kspcb_5574,5574,12.866965,77.565735,"Anjanapura Lake ( Avala Halli Lake) Anjanapura,Bengaluru",5

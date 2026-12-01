@@ -1,0 +1,11 @@
+sensor,rain_station_id,rain_lat,rain_lon,grid_lat,grid_lon,cell_contains_reference,reference
+010316,kgwa_manual_010316,12.92915,77.51733,12.924999298527837,77.52500383742154,True,same verified CHIRPS grid cell; not a point rain gauge
+010317,kgwa_manual_010317,12.90694,77.40528,12.924999298527837,77.42500383593142,True,same verified CHIRPS grid cell; not a point rain gauge
+010320,kgwa_manual_010320,12.84268,77.51216,12.82499929703772,77.52500383742154,True,same verified CHIRPS grid cell; not a point rain gauge
+011111,kgwa_manual_011111,12.750951,77.422782,12.774999296292664,77.42500383593142,True,same verified CHIRPS grid cell; not a point rain gauge
+011116,kgwa_manual_011116,12.805461,77.405367,12.82499929703772,77.42500383593142,True,same verified CHIRPS grid cell; not a point rain gauge
+011118,kgwa_manual_011118,12.775004,77.334962,12.774999296292664,77.3250038344413,True,same verified CHIRPS grid cell; not a point rain gauge
+011123,kgwa_manual_011123,12.854516,77.364693,12.87499929778278,77.37500383518636,True,same verified CHIRPS grid cell; not a point rain gauge
+011233,kgwa_manual_011233,12.87354,77.54282,12.87499929778278,77.52500383742154,True,same verified CHIRPS grid cell; not a point rain gauge
+Bang Uni Ars Ls_1,124510077304001,12.7528,77.5111,12.774999296292664,77.52500383742154,True,same verified CHIRPS grid cell; not a point rain gauge
+Thalaghattapurapz_1,125210077322001,12.8694,77.5389,12.87499929778278,77.52500383742154,True,same verified CHIRPS grid cell; not a point rain gauge

@@ -1,0 +1,7 @@
+station_name,n_rows,n_known_actual,n_actual_critical,forecast_precision,forecast_recall,forecast_caught_share,persistence_precision,persistence_recall,persistence_caught_share
+Bang Uni Ars Ls,11,0,0,,,,,,
+Bang Uni Ars Us,1,0,0,,,,,,
+Bidadi,11,11,3,0.42857142857142855,1.0,1.0,0.5,0.3333333333333333,0.6666666666666666
+Jnanabharathi,1,0,0,,,,,,
+Suggaunahalli,10,10,5,0.75,0.6,1.0,1.0,0.6,0.8
+Thalaghattapurapz,13,0,0,,,,,,

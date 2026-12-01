@@ -1,0 +1,1945 @@
+{
+  "model_version": "seasonal_groundwater_v2",
+  "data_quality": {
+    "tidy_rows": 440,
+    "tidy_stations": 8,
+    "tidy_date_min": "1987-05-25",
+    "tidy_date_max": "2024-08-25",
+    "tidy_is_imputed_true": 0,
+    "seasonal_rows": 431,
+    "seasonal_stations": 8,
+    "season_counts": {
+      "Nov": 120,
+      "Jan": 110,
+      "May": 101,
+      "Aug": 100
+    },
+    "seasonal_aggregated_groups": 9,
+    "rainfall_rows": 4224,
+    "rainfall_stations": 8,
+    "rainfall_years": "1981-2024",
+    "rainfall_missing_values": 0,
+    "rainfall_invalid_flags": 0,
+    "rainfall_duplicate_keys": 0,
+    "rainfall_identical_pairs": [
+      {
+        "station_a": "124510077304001",
+        "station_b": "124510077305001",
+        "max_abs_difference": 0.0
+      }
+    ],
+    "rainfall_coverage": [
+      {
+        "station_id": "124510077304001",
+        "station_name": "Bang Uni Ars Ls",
+        "first_year": 1981,
+        "last_year": 2024,
+        "expected_months": 528,
+        "observed_rows": 528,
+        "valid_months": 528,
+        "missing_or_invalid_months": 0
+      },
+      {
+        "station_id": "124510077305001",
+        "station_name": "Bang Uni Ars Us",
+        "first_year": 1981,
+        "last_year": 2024,
+        "expected_months": 528,
+        "observed_rows": 528,
+        "valid_months": 528,
+        "missing_or_invalid_months": 0
+      },
+      {
+        "station_id": "124800077192001",
+        "station_name": "Suggaunahalli",
+        "first_year": 1981,
+        "last_year": 2024,
+        "expected_months": 528,
+        "observed_rows": 528,
+        "valid_months": 528,
+        "missing_or_invalid_months": 0
+      },
+      {
+        "station_id": "124800077261501",
+        "station_name": "Bidadi",
+        "first_year": 1981,
+        "last_year": 2024,
+        "expected_months": 528,
+        "observed_rows": 528,
+        "valid_months": 528,
+        "missing_or_invalid_months": 0
+      },
+      {
+        "station_id": "125100077250001",
+        "station_name": "Hejjala",
+        "first_year": 1981,
+        "last_year": 2024,
+        "expected_months": 528,
+        "observed_rows": 528,
+        "valid_months": 528,
+        "missing_or_invalid_months": 0
+      },
+      {
+        "station_id": "125210077322001",
+        "station_name": "Thalaghattapurapz",
+        "first_year": 1981,
+        "last_year": 2024,
+        "expected_months": 528,
+        "observed_rows": 528,
+        "valid_months": 528,
+        "missing_or_invalid_months": 0
+      },
+      {
+        "station_id": "125430077290001",
+        "station_name": "Kengeri1",
+        "first_year": 1981,
+        "last_year": 2024,
+        "expected_months": 528,
+        "observed_rows": 528,
+        "valid_months": 528,
+        "missing_or_invalid_months": 0
+      },
+      {
+        "station_id": "125610077304001",
+        "station_name": "Jnanabharathi",
+        "first_year": 1981,
+        "last_year": 2024,
+        "expected_months": 528,
+        "observed_rows": 528,
+        "valid_months": 528,
+        "missing_or_invalid_months": 0
+      }
+    ],
+    "panel_rows": 431,
+    "transition_rows": 423,
+    "qualified_rows": 415,
+    "suspect_jump_count": 10,
+    "suspect_jumps": [
+      {
+        "station_id": "124510077304001",
+        "station_name": "Bang Uni Ars Ls",
+        "obs_date": "2006-11-05",
+        "target_date": "2007-08-25",
+        "depth_now_m": 11.8,
+        "target_depth_m": 28.8,
+        "target_change_m": 17.0,
+        "horizon_days": 293.0
+      },
+      {
+        "station_id": "124510077304001",
+        "station_name": "Bang Uni Ars Ls",
+        "obs_date": "2009-08-25",
+        "target_date": "2009-11-05",
+        "depth_now_m": 28.81,
+        "target_depth_m": 10.71,
+        "target_change_m": -18.099999999999998,
+        "horizon_days": 72.0
+      },
+      {
+        "station_id": "124510077304001",
+        "station_name": "Bang Uni Ars Ls",
+        "obs_date": "2009-11-05",
+        "target_date": "2012-11-05",
+        "depth_now_m": 10.71,
+        "target_depth_m": 29.35,
+        "target_change_m": 18.64,
+        "horizon_days": 1096.0
+      },
+      {
+        "station_id": "124510077304001",
+        "station_name": "Bang Uni Ars Ls",
+        "obs_date": "2017-05-15",
+        "target_date": "2017-08-25",
+        "depth_now_m": 35.1,
+        "target_depth_m": 12.23,
+        "target_change_m": -22.87,
+        "horizon_days": 102.0
+      },
+      {
+        "station_id": "124510077304001",
+        "station_name": "Bang Uni Ars Ls",
+        "obs_date": "2020-08-25",
+        "target_date": "2020-11-30",
+        "depth_now_m": 25.91,
+        "target_depth_m": 11.13,
+        "target_change_m": -14.78,
+        "horizon_days": 97.0
+      },
+      {
+        "station_id": "124510077305001",
+        "station_name": "Bang Uni Ars Us",
+        "obs_date": "2008-01-05",
+        "target_date": "2014-11-05",
+        "depth_now_m": 8.17,
+        "target_depth_m": 26.54,
+        "target_change_m": 18.369999999999997,
+        "horizon_days": 2496.0
+      },
+      {
+        "station_id": "124800077261501",
+        "station_name": "Bidadi",
+        "obs_date": "2012-05-15",
+        "target_date": "2013-05-15",
+        "depth_now_m": 8.94,
+        "target_depth_m": 27.12,
+        "target_change_m": 18.18,
+        "horizon_days": 365.0
+      },
+      {
+        "station_id": "124800077261501",
+        "station_name": "Bidadi",
+        "obs_date": "2017-01-05",
+        "target_date": "2017-11-05",
+        "depth_now_m": 24.5,
+        "target_depth_m": 7.22,
+        "target_change_m": -17.28,
+        "horizon_days": 304.0
+      },
+      {
+        "station_id": "125210077322001",
+        "station_name": "Thalaghattapurapz",
+        "obs_date": "2017-08-25",
+        "target_date": "2017-11-05",
+        "depth_now_m": 16.76,
+        "target_depth_m": 4.15,
+        "target_change_m": -12.610000000000001,
+        "horizon_days": 72.0
+      },
+      {
+        "station_id": "125610077304001",
+        "station_name": "Jnanabharathi",
+        "obs_date": "2013-08-25",
+        "target_date": "2023-05-25",
+        "depth_now_m": 38.9,
+        "target_depth_m": 11.39,
+        "target_change_m": -27.509999999999998,
+        "horizon_days": 3560.0
+      }
+    ],
+    "stations": [
+      "Bang Uni Ars Ls",
+      "Bang Uni Ars Us",
+      "Bidadi",
+      "Hejjala",
+      "Jnanabharathi",
+      "Kengeri1",
+      "Suggaunahalli",
+      "Thalaghattapurapz"
+    ],
+    "has_watershed_mapping": false
+  },
+  "feature_availability": {
+    "transitions_total": 423,
+    "excluded_missing_origin_or_rainfall": 8,
+    "modelling_rows": 415,
+    "rows_missing_12m_rainfall": 0,
+    "rows_missing_6m_rainfall": 0
+  },
+  "split": {
+    "train_rows": 272,
+    "calibration_rows": 96,
+    "test_rows": 47,
+    "train_stations": 8,
+    "calibration_stations": 8,
+    "test_stations": 6,
+    "train_target_min": "1987-11-25",
+    "train_target_max": "2012-11-05",
+    "calibration_target_min": "2013-01-05",
+    "calibration_target_max": "2020-11-30",
+    "test_target_min": "2021-01-10",
+    "test_target_max": "2024-08-25",
+    "gap_train_to_calibration_days": 61,
+    "gap_calibration_to_test_days": 41
+  },
+  "model": {
+    "selected_candidate": {
+      "name": "hgb_direct",
+      "kind": "hgb",
+      "offset": "none"
+    },
+    "candidate_selection_cv": [
+      {
+        "candidate": "hgb_direct",
+        "kind": "hgb",
+        "offset": "none",
+        "n_folds": 17,
+        "n_validation": 210,
+        "cv_mae_m": 2.111643184529087,
+        "cv_rmse_m": 3.046153720062685,
+        "cv_persistence_mae_m": 2.3586658033229244,
+        "cv_drift_mae_m": 2.3586658033229244,
+        "loso_n_stations": 7,
+        "loso_mae_m": 2.9110170631028325,
+        "loso_rmse_m": 4.76334914830369,
+        "loso_worst_station_mae_m": 8.502521576798554,
+        "robust_mae_m": 2.5113301238159598,
+        "robust_rank": 1
+      },
+      {
+        "candidate": "hgb_nominal_season_residual",
+        "kind": "hgb",
+        "offset": "nominal_season",
+        "n_folds": 17,
+        "n_validation": 210,
+        "cv_mae_m": 2.114966196545614,
+        "cv_rmse_m": 3.021453622204253,
+        "cv_persistence_mae_m": 2.3586658033229244,
+        "cv_drift_mae_m": 2.1471933169570265,
+        "loso_n_stations": 7,
+        "loso_mae_m": 2.925476271246755,
+        "loso_rmse_m": 4.767031629429658,
+        "loso_worst_station_mae_m": 8.731295375402855,
+        "robust_mae_m": 2.5202212338961845,
+        "robust_rank": 2
+      },
+      {
+        "candidate": "hgb_station_residual",
+        "kind": "hgb",
+        "offset": "station",
+        "n_folds": 17,
+        "n_validation": 210,
+        "cv_mae_m": 2.1520760010599775,
+        "cv_rmse_m": 3.28516095499167,
+        "cv_persistence_mae_m": 2.3586658033229244,
+        "cv_drift_mae_m": 2.2471706100395092,
+        "loso_n_stations": 7,
+        "loso_mae_m": 2.940809711898036,
+        "loso_rmse_m": 4.771636188816714,
+        "loso_worst_station_mae_m": 8.475142046963521,
+        "robust_mae_m": 2.5464428564790067,
+        "robust_rank": 3
+      },
+      {
+        "candidate": "linear_quantile_direct",
+        "kind": "linear",
+        "offset": "none",
+        "n_folds": 17,
+        "n_validation": 210,
+        "cv_mae_m": 2.319101418113625,
+        "cv_rmse_m": 3.5977657730224624,
+        "cv_persistence_mae_m": 2.3586658033229244,
+        "cv_drift_mae_m": 2.3586658033229244,
+        "loso_n_stations": 7,
+        "loso_mae_m": 6.5615834608396595,
+        "loso_rmse_m": 9.240459546073723,
+        "loso_worst_station_mae_m": 18.419235264168933,
+        "robust_mae_m": 4.440342439476642,
+        "robust_rank": 4
+      },
+      {
+        "candidate": "linear_quantile_nominal_season_residual",
+        "kind": "linear",
+        "offset": "nominal_season",
+        "n_folds": 17,
+        "n_validation": 210,
+        "cv_mae_m": 2.3153397666712214,
+        "cv_rmse_m": 3.5952249152268747,
+        "cv_persistence_mae_m": 2.3586658033229244,
+        "cv_drift_mae_m": 2.1471933169570265,
+        "loso_n_stations": 7,
+        "loso_mae_m": 6.605987299723116,
+        "loso_rmse_m": 9.302800750971008,
+        "loso_worst_station_mae_m": 18.586496299592177,
+        "robust_mae_m": 4.4606635331971685,
+        "robust_rank": 5
+      }
+    ],
+    "config": {
+      "quantiles": [
+        0.1,
+        0.5,
+        0.9
+      ],
+      "max_iter": 200,
+      "learning_rate": 0.05,
+      "max_leaf_nodes": 8,
+      "min_samples_leaf": 10,
+      "l2_regularization": 1.0,
+      "random_state": 42,
+      "early_stopping": false,
+      "min_training_rows": 30,
+      "min_calibration_rows": 10,
+      "nominal_coverage": 0.8
+    },
+    "feature_manifest": {
+      "numeric_features": [
+        "depth_now_m",
+        "prev_depth_m",
+        "depth_change_1_m",
+        "depth_change_2_m",
+        "days_since_prev_obs",
+        "origin_month",
+        "rainfall_prev_1m_mm",
+        "rainfall_prev_3m_mm",
+        "rainfall_prev_6m_mm",
+        "rainfall_prev_12m_mm",
+        "rainfall_12m_coverage_months",
+        "station_hist_mean_depth_m",
+        "next_season_hist_mean_depth_m",
+        "depth_anomaly_vs_next_season_m",
+        "depth_percentile_next_season",
+        "depth_trend_last4_m_per_year",
+        "seasonal_change_hist_m",
+        "rainfall_prev_3m_anomaly_mm",
+        "rainfall_prev_12m_anomaly_mm",
+        "rainfall_prev_3m_z"
+      ],
+      "categorical_features": [
+        "station_id",
+        "well_type",
+        "origin_season",
+        "nominal_next_season"
+      ],
+      "levels": {
+        "station_id": [
+          "124510077304001",
+          "124510077305001",
+          "124800077192001",
+          "124800077261501",
+          "125100077250001",
+          "125210077322001",
+          "125430077290001",
+          "125610077304001"
+        ],
+        "well_type": [
+          "Bore Well",
+          "Dug Well"
+        ],
+        "origin_season": [
+          "Aug",
+          "Jan",
+          "May",
+          "Nov"
+        ],
+        "nominal_next_season": [
+          "Aug",
+          "Jan",
+          "May",
+          "Nov"
+        ]
+      },
+      "encoded_feature_count": 42,
+      "encoded_feature_names": [
+        "depth_now_m",
+        "prev_depth_m",
+        "depth_change_1_m",
+        "depth_change_2_m",
+        "days_since_prev_obs",
+        "origin_month",
+        "rainfall_prev_1m_mm",
+        "rainfall_prev_3m_mm",
+        "rainfall_prev_6m_mm",
+        "rainfall_prev_12m_mm",
+        "rainfall_12m_coverage_months",
+        "station_hist_mean_depth_m",
+        "next_season_hist_mean_depth_m",
+        "depth_anomaly_vs_next_season_m",
+        "depth_percentile_next_season",
+        "depth_trend_last4_m_per_year",
+        "seasonal_change_hist_m",
+        "rainfall_prev_3m_anomaly_mm",
+        "rainfall_prev_12m_anomaly_mm",
+        "rainfall_prev_3m_z",
+        "station_id=124510077304001",
+        "station_id=124510077305001",
+        "station_id=124800077192001",
+        "station_id=124800077261501",
+        "station_id=125100077250001",
+        "station_id=125210077322001",
+        "station_id=125430077290001",
+        "station_id=125610077304001",
+        "station_id=__UNKNOWN__",
+        "well_type=Bore Well",
+        "well_type=Dug Well",
+        "well_type=__UNKNOWN__",
+        "origin_season=Aug",
+        "origin_season=Jan",
+        "origin_season=May",
+        "origin_season=Nov",
+        "origin_season=__UNKNOWN__",
+        "nominal_next_season=Aug",
+        "nominal_next_season=Jan",
+        "nominal_next_season=May",
+        "nominal_next_season=Nov",
+        "nominal_next_season=__UNKNOWN__"
+      ]
+    },
+    "n_train": 272,
+    "calibration": {
+      "n_calibration": 96,
+      "nominal_coverage": 0.8,
+      "calibration_raw_coverage": 0.6875,
+      "calibration_raw_width_m": 6.683213159306753,
+      "calibration_conformal_coverage": 0.8541666666666666,
+      "calibration_conformal_width_m": 10.69543176236139,
+      "test_conformal_coverage": 0.851063829787234,
+      "test_conformal_width_m": 8.667005504002349,
+      "alpha": 0.2,
+      "tail_alpha": 0.1,
+      "tail_conformal_level": 0.9166666666666666,
+      "adjustment_low_m": 1.2836709641854815,
+      "adjustment_high_m": 2.7285476388691547
+    }
+  },
+  "overall_test": {
+    "n": 47,
+    "mae_m": 2.5045670529852955,
+    "rmse_m": 4.382026449215454,
+    "persistence_mae_m": 2.698723404255319,
+    "persistence_rmse_m": 4.997384848012902,
+    "skill_vs_persistence": 0.12313608367427042,
+    "mae_skill_vs_persistence": 0.07194377569923616,
+    "mean_signed_error_m": 0.7919439786994605,
+    "median_abs_error_m": 1.4949033387256971,
+    "mase": 1.1579056980861415,
+    "stations": 6,
+    "interval_coverage": 0.851063829787234,
+    "interval_mean_width_m": 8.667005504002349,
+    "coverage_wilson_ci95_low": 0.7231437757640644,
+    "coverage_wilson_ci95_high": 0.9259328000356828,
+    "coverage_successes": 40,
+    "pinball_q10": 0.7451309462057097,
+    "pinball_q50": 1.2522835264926477,
+    "pinball_q90": 0.6030120886808118,
+    "climatology": {
+      "n": 47,
+      "mae_m": 4.875933182740672,
+      "rmse_m": 6.522876204027264
+    },
+    "climatology_rows_available": 47,
+    "best_simple_baseline": {
+      "name": "drift_global_depth_m",
+      "mae_m": 2.6957587609511893,
+      "rmse_m": 4.99931782680519
+    },
+    "model_minus_best_baseline_mae_m": -0.1911917079658938,
+    "best_baseline_mae_m": 2.6957587609511893,
+    "best_baseline_rmse_m": 4.99931782680519,
+    "skill_vs_best_baseline": 0.12347512180161102,
+    "best_baseline_column": "drift_global_depth_m"
+  },
+  "primary_horizon_days": 365,
+  "primary_test": {
+    "n": 44,
+    "mae_m": 1.9499596326862987,
+    "rmse_m": 2.6220853349275672,
+    "persistence_mae_m": 2.0704545454545453,
+    "persistence_rmse_m": 2.926382346236328,
+    "skill_vs_persistence": 0.10398402372134397,
+    "mae_skill_vs_persistence": 0.05819732340068995,
+    "mean_signed_error_m": 0.12056680333552018,
+    "median_abs_error_m": 1.4273058350889936,
+    "mase": 0.9015008669998187,
+    "stations": 4,
+    "interval_coverage": 0.8863636363636364,
+    "interval_mean_width_m": 8.408928846479888,
+    "coverage_wilson_ci95_low": 0.7602084758339172,
+    "coverage_wilson_ci95_high": 0.950472193989075,
+    "coverage_successes": 39,
+    "pinball_q10": 0.46389020015600035,
+    "pinball_q50": 0.9749798163431493,
+    "pinball_q90": 0.5320745667407267,
+    "climatology": {
+      "n": 44,
+      "mae_m": 4.523646374344649,
+      "rmse_m": 5.959788938200198
+    },
+    "climatology_rows_available": 44,
+    "best_simple_baseline": {
+      "name": "drift_global_depth_m",
+      "mae_m": 2.06538770053476,
+      "rmse_m": 2.922161759108196
+    },
+    "model_minus_best_baseline_mae_m": -0.11542806784846116,
+    "best_baseline_mae_m": 2.06538770053476,
+    "best_baseline_rmse_m": 2.922161759108196,
+    "skill_vs_best_baseline": 0.10268987445520739,
+    "best_baseline_column": "drift_global_depth_m"
+  },
+  "bootstrap_vs_best_baseline": {
+    "metric": "mae",
+    "difference": -0.1911917079658938,
+    "ci95_low": -0.5678667162158695,
+    "ci95_high": 0.1596621503165307,
+    "prob_model_better": 0.847,
+    "n_rows": 47,
+    "n_boot": 2000,
+    "resampling_unit": "row",
+    "n_units": 47
+  },
+  "bootstrap_vs_best_baseline_station_cluster": {
+    "metric": "mae",
+    "difference": -0.1911917079658938,
+    "ci95_low": -0.8406299144322569,
+    "ci95_high": 0.1602800143222176,
+    "prob_model_better": 0.8115,
+    "n_rows": 47,
+    "n_boot": 2000,
+    "resampling_unit": "station_id",
+    "n_units": 6
+  },
+  "primary_bootstrap_vs_best_baseline": {
+    "metric": "mae",
+    "difference": -0.11542806784846116,
+    "ci95_low": -0.4641778978821685,
+    "ci95_high": 0.22751349871167345,
+    "prob_model_better": 0.74,
+    "n_rows": 44,
+    "n_boot": 2000,
+    "resampling_unit": "row",
+    "n_units": 44
+  },
+  "primary_bootstrap_vs_best_baseline_station_cluster": {
+    "metric": "mae",
+    "difference": -0.11542806784846116,
+    "ci95_low": -0.5380934602395238,
+    "ci95_high": 0.2157906054735168,
+    "prob_model_better": 0.682,
+    "n_rows": 44,
+    "n_boot": 2000,
+    "resampling_unit": "station_id",
+    "n_units": 4
+  },
+  "baseline_comparison": [
+    {
+      "forecast": "model_q50",
+      "n": 47,
+      "mae_m": 2.5045670529852955,
+      "rmse_m": 4.382026449215454,
+      "mae_rank": 1.0
+    },
+    {
+      "forecast": "drift_global_depth_m",
+      "n": 47,
+      "mae_m": 2.6957587609511893,
+      "rmse_m": 4.99931782680519,
+      "mae_rank": 2.0
+    },
+    {
+      "forecast": "persistence_depth_m",
+      "n": 47,
+      "mae_m": 2.698723404255319,
+      "rmse_m": 4.997384848012902,
+      "mae_rank": 3.0
+    },
+    {
+      "forecast": "drift_nominal_season_depth_m",
+      "n": 47,
+      "mae_m": 2.7652795490486892,
+      "rmse_m": 4.8057654980460285,
+      "mae_rank": 4.0
+    },
+    {
+      "forecast": "drift_station_depth_m",
+      "n": 47,
+      "mae_m": 4.164240863850376,
+      "rmse_m": 7.069707033777523,
+      "mae_rank": 5.0
+    },
+    {
+      "forecast": "seasonal_naive_depth_m",
+      "n": 47,
+      "mae_m": 4.466170212765958,
+      "rmse_m": 6.286691278728624,
+      "mae_rank": 6.0
+    },
+    {
+      "forecast": "climatology_depth_m",
+      "n": 47,
+      "mae_m": 4.875933182740672,
+      "rmse_m": 6.522876204027264,
+      "mae_rank": 7.0
+    }
+  ],
+  "primary_baseline_comparison": [
+    {
+      "forecast": "model_q50",
+      "n": 44,
+      "mae_m": 1.9499596326862987,
+      "rmse_m": 2.6220853349275672,
+      "mae_rank": 1.0
+    },
+    {
+      "forecast": "drift_global_depth_m",
+      "n": 44,
+      "mae_m": 2.06538770053476,
+      "rmse_m": 2.922161759108196,
+      "mae_rank": 2.0
+    },
+    {
+      "forecast": "persistence_depth_m",
+      "n": 44,
+      "mae_m": 2.0704545454545453,
+      "rmse_m": 2.926382346236328,
+      "mae_rank": 3.0
+    },
+    {
+      "forecast": "drift_nominal_season_depth_m",
+      "n": 44,
+      "mae_m": 2.1166289096268187,
+      "rmse_m": 2.886061433281231,
+      "mae_rank": 4.0
+    },
+    {
+      "forecast": "drift_station_depth_m",
+      "n": 44,
+      "mae_m": 3.564502465448989,
+      "rmse_m": 5.794562492332389,
+      "mae_rank": 5.0
+    },
+    {
+      "forecast": "seasonal_naive_depth_m",
+      "n": 44,
+      "mae_m": 3.8350000000000004,
+      "rmse_m": 5.172985334671583,
+      "mae_rank": 6.0
+    },
+    {
+      "forecast": "climatology_depth_m",
+      "n": 44,
+      "mae_m": 4.523646374344649,
+      "rmse_m": 5.959788938200198,
+      "mae_rank": 7.0
+    }
+  ],
+  "subsets": {
+    "all_test_rows": {
+      "n": 47,
+      "mae_m": 2.5045670529852955,
+      "rmse_m": 4.382026449215454,
+      "persistence_mae_m": 2.698723404255319,
+      "persistence_rmse_m": 4.997384848012902,
+      "skill_vs_persistence": 0.12313608367427042,
+      "mae_skill_vs_persistence": 0.07194377569923616,
+      "mean_signed_error_m": 0.7919439786994605,
+      "median_abs_error_m": 1.4949033387256971,
+      "mase": 1.1579056980861415,
+      "stations": 6,
+      "interval_coverage": 0.851063829787234,
+      "interval_mean_width_m": 8.667005504002349,
+      "coverage_wilson_ci95_low": 0.7231437757640644,
+      "coverage_wilson_ci95_high": 0.9259328000356828,
+      "coverage_successes": 40,
+      "pinball_q10": 0.7451309462057097,
+      "pinball_q50": 1.2522835264926477,
+      "pinball_q90": 0.6030120886808118,
+      "climatology": {
+        "n": 47,
+        "mae_m": 4.875933182740672,
+        "rmse_m": 6.522876204027264
+      },
+      "climatology_rows_available": 47,
+      "best_simple_baseline": {
+        "name": "drift_global_depth_m",
+        "mae_m": 2.6957587609511893,
+        "rmse_m": 4.99931782680519
+      },
+      "model_minus_best_baseline_mae_m": -0.1911917079658938,
+      "best_baseline_mae_m": 2.6957587609511893,
+      "best_baseline_rmse_m": 4.99931782680519,
+      "skill_vs_best_baseline": 0.12347512180161102,
+      "best_baseline_column": "drift_global_depth_m"
+    },
+    "primary_horizon_<=_limit": {
+      "n": 44,
+      "mae_m": 1.9499596326862987,
+      "rmse_m": 2.6220853349275672,
+      "persistence_mae_m": 2.0704545454545453,
+      "persistence_rmse_m": 2.926382346236328,
+      "skill_vs_persistence": 0.10398402372134397,
+      "mae_skill_vs_persistence": 0.05819732340068995,
+      "mean_signed_error_m": 0.12056680333552018,
+      "median_abs_error_m": 1.4273058350889936,
+      "mase": 0.9015008669998187,
+      "stations": 4,
+      "interval_coverage": 0.8863636363636364,
+      "interval_mean_width_m": 8.408928846479888,
+      "coverage_wilson_ci95_low": 0.7602084758339172,
+      "coverage_wilson_ci95_high": 0.950472193989075,
+      "coverage_successes": 39,
+      "pinball_q10": 0.46389020015600035,
+      "pinball_q50": 0.9749798163431493,
+      "pinball_q90": 0.5320745667407267,
+      "climatology": {
+        "n": 44,
+        "mae_m": 4.523646374344649,
+        "rmse_m": 5.959788938200198
+      },
+      "climatology_rows_available": 44,
+      "best_simple_baseline": {
+        "name": "drift_global_depth_m",
+        "mae_m": 2.06538770053476,
+        "rmse_m": 2.922161759108196
+      },
+      "model_minus_best_baseline_mae_m": -0.11542806784846116,
+      "best_baseline_mae_m": 2.06538770053476,
+      "best_baseline_rmse_m": 2.922161759108196,
+      "skill_vs_best_baseline": 0.10268987445520739,
+      "best_baseline_column": "drift_global_depth_m"
+    },
+    "long_gaps_>_primary_limit": {
+      "n": 3,
+      "mae_m": 10.638809217370584,
+      "rmse_m": 14.141979311209838,
+      "persistence_mae_m": 11.913333333333332,
+      "persistence_rmse_m": 16.298954976725756,
+      "skill_vs_persistence": 0.1323382798833418,
+      "mae_skill_vs_persistence": 0.10698299798232358,
+      "mean_signed_error_m": 10.638809217370584,
+      "median_abs_error_m": 4.747910849491969,
+      "mase": 4.918509887352211,
+      "stations": 3,
+      "interval_coverage": 0.3333333333333333,
+      "interval_mean_width_m": 12.452129814331718,
+      "coverage_wilson_ci95_low": 0.06149194472039621,
+      "coverage_wilson_ci95_high": 0.7923403991979522,
+      "coverage_successes": 1,
+      "pinball_q10": 4.8699952216014495,
+      "pinball_q50": 5.319404608685292,
+      "pinball_q90": 1.6434290771353945,
+      "climatology": {
+        "n": 3,
+        "mae_m": 10.042806372549018,
+        "rmse_m": 12.068032875697535
+      },
+      "climatology_rows_available": 3,
+      "best_simple_baseline": {
+        "name": "climatology_depth_m",
+        "mae_m": 10.042806372549018,
+        "rmse_m": 12.068032875697535
+      },
+      "model_minus_best_baseline_mae_m": 0.596002844821566,
+      "best_baseline_mae_m": 10.042806372549018,
+      "best_baseline_rmse_m": 12.068032875697535,
+      "skill_vs_best_baseline": -0.1718545563203422,
+      "best_baseline_column": "climatology_depth_m"
+    },
+    "stations_seen_in_training": {
+      "n": 47,
+      "mae_m": 2.5045670529852955,
+      "rmse_m": 4.382026449215454,
+      "persistence_mae_m": 2.698723404255319,
+      "persistence_rmse_m": 4.997384848012902,
+      "skill_vs_persistence": 0.12313608367427042,
+      "mae_skill_vs_persistence": 0.07194377569923616,
+      "mean_signed_error_m": 0.7919439786994605,
+      "median_abs_error_m": 1.4949033387256971,
+      "mase": 1.1579056980861415,
+      "stations": 6,
+      "interval_coverage": 0.851063829787234,
+      "interval_mean_width_m": 8.667005504002349,
+      "coverage_wilson_ci95_low": 0.7231437757640644,
+      "coverage_wilson_ci95_high": 0.9259328000356828,
+      "coverage_successes": 40,
+      "pinball_q10": 0.7451309462057097,
+      "pinball_q50": 1.2522835264926477,
+      "pinball_q90": 0.6030120886808118,
+      "climatology": {
+        "n": 47,
+        "mae_m": 4.875933182740672,
+        "rmse_m": 6.522876204027264
+      },
+      "climatology_rows_available": 47,
+      "best_simple_baseline": {
+        "name": "drift_global_depth_m",
+        "mae_m": 2.6957587609511893,
+        "rmse_m": 4.99931782680519
+      },
+      "model_minus_best_baseline_mae_m": -0.1911917079658938,
+      "best_baseline_mae_m": 2.6957587609511893,
+      "best_baseline_rmse_m": 4.99931782680519,
+      "skill_vs_best_baseline": 0.12347512180161102,
+      "best_baseline_column": "drift_global_depth_m"
+    },
+    "excluding_suspect_>10m_jumps": {
+      "n": 46,
+      "mae_m": 2.0418053173367396,
+      "rmse_m": 2.7045081692783466,
+      "persistence_mae_m": 2.1593478260869565,
+      "persistence_rmse_m": 3.01074561038205,
+      "skill_vs_persistence": 0.10171481776729818,
+      "mae_skill_vs_persistence": 0.05443426359116055,
+      "mean_signed_error_m": 0.2919513066533865,
+      "median_abs_error_m": 1.4731472854357692,
+      "mase": 0.9439627533664093,
+      "stations": 5,
+      "interval_coverage": 0.8695652173913043,
+      "interval_mean_width_m": 8.493940807713168,
+      "coverage_wilson_ci95_low": 0.74334142220927,
+      "coverage_wilson_ci95_high": 0.9388215963796489,
+      "coverage_successes": 40,
+      "pinball_q10": 0.46051540395618273,
+      "pinball_q50": 1.0209026586683698,
+      "pinball_q90": 0.5465494788461963,
+      "climatology": {
+        "n": 46,
+        "mae_m": 4.606986078017643,
+        "rmse_m": 6.083255172091989
+      },
+      "climatology_rows_available": 46,
+      "best_simple_baseline": {
+        "name": "drift_global_depth_m",
+        "mae_m": 2.1557129156010233,
+        "rmse_m": 3.0084852678767375
+      },
+      "model_minus_best_baseline_mae_m": -0.11390759826428365,
+      "best_baseline_mae_m": 2.1557129156010233,
+      "best_baseline_rmse_m": 3.0084852678767375,
+      "skill_vs_best_baseline": 0.10103991594844175,
+      "best_baseline_column": "drift_global_depth_m"
+    },
+    "excluding_long_gaps_and_unseen_station": {
+      "n": 44,
+      "mae_m": 1.9499596326862987,
+      "rmse_m": 2.6220853349275672,
+      "persistence_mae_m": 2.0704545454545453,
+      "persistence_rmse_m": 2.926382346236328,
+      "skill_vs_persistence": 0.10398402372134397,
+      "mae_skill_vs_persistence": 0.05819732340068995,
+      "mean_signed_error_m": 0.12056680333552018,
+      "median_abs_error_m": 1.4273058350889936,
+      "mase": 0.9015008669998187,
+      "stations": 4,
+      "interval_coverage": 0.8863636363636364,
+      "interval_mean_width_m": 8.408928846479888,
+      "coverage_wilson_ci95_low": 0.7602084758339172,
+      "coverage_wilson_ci95_high": 0.950472193989075,
+      "coverage_successes": 39,
+      "pinball_q10": 0.46389020015600035,
+      "pinball_q50": 0.9749798163431493,
+      "pinball_q90": 0.5320745667407267,
+      "climatology": {
+        "n": 44,
+        "mae_m": 4.523646374344649,
+        "rmse_m": 5.959788938200198
+      },
+      "climatology_rows_available": 44,
+      "best_simple_baseline": {
+        "name": "drift_global_depth_m",
+        "mae_m": 2.06538770053476,
+        "rmse_m": 2.922161759108196
+      },
+      "model_minus_best_baseline_mae_m": -0.11542806784846116,
+      "best_baseline_mae_m": 2.06538770053476,
+      "best_baseline_rmse_m": 2.922161759108196,
+      "skill_vs_best_baseline": 0.10268987445520739,
+      "best_baseline_column": "drift_global_depth_m"
+    }
+  },
+  "per_station": [
+    {
+      "n": 11,
+      "mae_m": 3.153045828653104,
+      "rmse_m": 3.7877718416704105,
+      "persistence_mae_m": 3.2427272727272727,
+      "persistence_rmse_m": 4.010344578258038,
+      "skill_vs_persistence": 0.05549965401833512,
+      "mae_skill_vs_persistence": 0.027656178436104684,
+      "mean_signed_error_m": -0.10713276277221549,
+      "median_abs_error_m": 3.0125088318909867,
+      "mase": 1.4577089189816168,
+      "station_name": "Bang Uni Ars Ls",
+      "stations": 1,
+      "interval_coverage": 0.7272727272727273,
+      "interval_mean_width_m": 9.318219334471387,
+      "coverage_wilson_ci95_low": 0.43435469882387084,
+      "coverage_wilson_ci95_high": 0.902539407099751,
+      "nse": 0.06642322950021151,
+      "nse_persistence": -0.046515811261883755
+    },
+    {
+      "n": 1,
+      "mae_m": 4.747910849491969,
+      "rmse_m": 4.747910849491969,
+      "persistence_mae_m": 5.890000000000001,
+      "persistence_rmse_m": 5.890000000000001,
+      "skill_vs_persistence": 0.1939030815803109,
+      "mae_skill_vs_persistence": 0.1939030815803109,
+      "mean_signed_error_m": 4.747910849491969,
+      "median_abs_error_m": 4.747910849491969,
+      "mase": 2.1950432591049664,
+      "station_name": "Bang Uni Ars Us",
+      "stations": 1,
+      "interval_coverage": 1.0,
+      "interval_mean_width_m": 13.925222309898007,
+      "coverage_wilson_ci95_low": 0.20654931437723745,
+      "coverage_wilson_ci95_high": 1.0,
+      "nse": null,
+      "nse_persistence": null
+    },
+    {
+      "n": 11,
+      "mae_m": 2.5006715074207837,
+      "rmse_m": 3.1619878949354323,
+      "persistence_mae_m": 3.2799999999999994,
+      "persistence_rmse_m": 3.92198465529426,
+      "skill_vs_persistence": 0.1937786164800296,
+      "mae_skill_vs_persistence": 0.2376001501765902,
+      "mean_signed_error_m": 0.2804320104856657,
+      "median_abs_error_m": 1.643740786016636,
+      "mase": 1.156104718391497,
+      "station_name": "Bidadi",
+      "stations": 1,
+      "interval_coverage": 0.9090909090909091,
+      "interval_mean_width_m": 9.735574926479996,
+      "coverage_wilson_ci95_low": 0.6226415635484043,
+      "coverage_wilson_ci95_high": 0.9837678271141151,
+      "nse": 0.3392104525403312,
+      "nse_persistence": -0.016610378198206766
+    },
+    {
+      "n": 1,
+      "mae_m": 23.791606892818862,
+      "rmse_m": 23.791606892818862,
+      "persistence_mae_m": 27.509999999999998,
+      "persistence_rmse_m": 27.509999999999998,
+      "skill_vs_persistence": 0.13516514384518852,
+      "mae_skill_vs_persistence": 0.13516514384518852,
+      "mean_signed_error_m": 23.791606892818862,
+      "median_abs_error_m": 23.791606892818862,
+      "mase": 10.999281155193819,
+      "station_name": "Jnanabharathi",
+      "stations": 1,
+      "interval_coverage": 0.0,
+      "interval_mean_width_m": 16.627981533304624,
+      "coverage_wilson_ci95_low": 0.0,
+      "coverage_wilson_ci95_high": 0.7934506856227626,
+      "nse": null,
+      "nse_persistence": null
+    },
+    {
+      "n": 10,
+      "mae_m": 1.3743354246619772,
+      "rmse_m": 1.618084047000024,
+      "persistence_mae_m": 0.9700000000000001,
+      "persistence_rmse_m": 1.3532479447610481,
+      "skill_vs_persistence": -0.19570404910959582,
+      "mae_skill_vs_persistence": -0.4168406439814196,
+      "mean_signed_error_m": -0.25627512736799474,
+      "median_abs_error_m": 1.1839992639260113,
+      "mase": 0.635379602794401,
+      "station_name": "Suggaunahalli",
+      "stations": 1,
+      "interval_coverage": 0.9,
+      "interval_mean_width_m": 6.597051890235647,
+      "coverage_wilson_ci95_low": 0.5958499732047615,
+      "coverage_wilson_ci95_high": 0.9821237869049271,
+      "nse": 0.1293427817657269,
+      "nse_persistence": 0.3910245218976508
+    },
+    {
+      "n": 13,
+      "mae_m": 1.0185299080435017,
+      "rmse_m": 1.2383902135323501,
+      "persistence_mae_m": 0.9223076923076923,
+      "persistence_rmse_m": 1.1718853973897725,
+      "skill_vs_persistence": -0.056750272928316026,
+      "mae_skill_vs_persistence": -0.1043276734416616,
+      "mean_signed_error_m": 0.718331446568908,
+      "median_abs_error_m": 0.7213020205663137,
+      "mase": 0.4708844120539697,
+      "station_name": "Thalaghattapurapz",
+      "stations": 1,
+      "interval_coverage": 0.9230769230769231,
+      "interval_mean_width_m": 7.787215313237384,
+      "coverage_wilson_ci95_low": 0.6668604907890041,
+      "coverage_wilson_ci95_high": 0.9862895787574435,
+      "nse": 0.03806773292314625,
+      "nse_persistence": 0.13861013891930207
+    }
+  ],
+  "per_target_season": [
+    {
+      "n": 13,
+      "mae_m": 2.46317609046315,
+      "rmse_m": 3.31596214826793,
+      "persistence_mae_m": 2.2507692307692304,
+      "persistence_rmse_m": 3.259905614490182,
+      "skill_vs_persistence": -0.017195753621999987,
+      "mae_skill_vs_persistence": -0.09437078523653297,
+      "mean_signed_error_m": 0.6829863065889318,
+      "median_abs_error_m": 1.5321767065768963,
+      "mase": 1.1387699231838342,
+      "target_season": "Aug",
+      "stations": 4,
+      "interval_coverage": 0.7692307692307693,
+      "interval_mean_width_m": 8.56323003904157,
+      "coverage_wilson_ci95_low": 0.49743624053272495,
+      "coverage_wilson_ci95_high": 0.9182047128150143
+    },
+    {
+      "n": 14,
+      "mae_m": 1.9365261330426058,
+      "rmse_m": 2.526104259809365,
+      "persistence_mae_m": 2.3814285714285717,
+      "persistence_rmse_m": 3.08537332772366,
+      "skill_vs_persistence": 0.1812646342952977,
+      "mae_skill_vs_persistence": 0.18682165979014764,
+      "mean_signed_error_m": -0.7051245953119031,
+      "median_abs_error_m": 1.4368643825175913,
+      "mase": 0.895290322241542,
+      "target_season": "Jan",
+      "stations": 4,
+      "interval_coverage": 0.9285714285714286,
+      "interval_mean_width_m": 7.742058902246795,
+      "coverage_wilson_ci95_low": 0.6853129557584889,
+      "coverage_wilson_ci95_high": 0.9872777847521093
+    },
+    {
+      "n": 8,
+      "mae_m": 3.7086907963045492,
+      "rmse_m": 8.455072967788634,
+      "persistence_mae_m": 4.476249999999999,
+      "persistence_rmse_m": 9.819640395656045,
+      "skill_vs_persistence": 0.13896307531496366,
+      "mae_skill_vs_persistence": 0.1714737120794081,
+      "mean_signed_error_m": 3.2304625390703716,
+      "median_abs_error_m": 0.9564565144683543,
+      "mase": 1.7145934265812923,
+      "target_season": "May",
+      "stations": 5,
+      "interval_coverage": 0.875,
+      "interval_mean_width_m": 10.313448704402468,
+      "coverage_wilson_ci95_low": 0.5291118177871464,
+      "coverage_wilson_ci95_high": 0.9775825085499433
+    },
+    {
+      "n": 12,
+      "mae_m": 2.409372506771255,
+      "rmse_m": 2.8623351294238413,
+      "persistence_mae_m": 2.3691666666666666,
+      "persistence_rmse_m": 3.30333543558628,
+      "skill_vs_persistence": 0.13350152134464344,
+      "mae_skill_vs_persistence": -0.016970456604117556,
+      "mean_signed_error_m": 1.0308824195851827,
+      "median_abs_error_m": 1.8081121366907977,
+      "mase": 1.1138955737189065,
+      "target_season": "Nov",
+      "stations": 5,
+      "interval_coverage": 0.8333333333333334,
+      "interval_mean_width_m": 8.760904492824586,
+      "coverage_wilson_ci95_low": 0.5519691377470266,
+      "coverage_wilson_ci95_high": 0.9530348578161463
+    }
+  ],
+  "largest_errors": [
+    {
+      "station_id": "125610077304001",
+      "station_name": "Jnanabharathi",
+      "origin_date": "2013-08-25T00:00:00",
+      "target_date": "2023-05-25T00:00:00",
+      "target_season": "May",
+      "horizon_days": 3560.0,
+      "depth_now_m": 38.9,
+      "target_depth_m": 11.39,
+      "q10": 26.764939877426617,
+      "q50": 35.18160689281886,
+      "q90": 43.39292141073124,
+      "signed_error_m": 23.791606892818862,
+      "absolute_error_m": 23.791606892818862,
+      "persistence_absolute_error_m": 27.509999999999998,
+      "suspect_jump_target": true
+    },
+    {
+      "station_id": "124510077304001",
+      "station_name": "Bang Uni Ars Ls",
+      "origin_date": "2023-05-25T00:00:00",
+      "target_date": "2023-08-25T00:00:00",
+      "target_season": "Aug",
+      "horizon_days": 92.0,
+      "depth_now_m": 11.39,
+      "target_depth_m": 19.2,
+      "q10": 8.159953698226815,
+      "q50": 11.398924447620061,
+      "q90": 17.814603952882493,
+      "signed_error_m": -7.801075552379938,
+      "absolute_error_m": 7.801075552379938,
+      "persistence_absolute_error_m": 7.809999999999999,
+      "suspect_jump_target": false
+    },
+    {
+      "station_id": "124800077261501",
+      "station_name": "Bidadi",
+      "origin_date": "2022-05-25T00:00:00",
+      "target_date": "2022-08-25T00:00:00",
+      "target_season": "Aug",
+      "horizon_days": 92.0,
+      "depth_now_m": 10.58,
+      "target_depth_m": 3.57,
+      "q10": 6.296626585107547,
+      "q50": 10.324749958009702,
+      "q90": 17.15957099460435,
+      "signed_error_m": 6.754749958009702,
+      "absolute_error_m": 6.754749958009702,
+      "persistence_absolute_error_m": 7.01,
+      "suspect_jump_target": false
+    },
+    {
+      "station_id": "124800077261501",
+      "station_name": "Bidadi",
+      "origin_date": "2021-08-31T00:00:00",
+      "target_date": "2021-11-30T00:00:00",
+      "target_season": "Nov",
+      "horizon_days": 91.0,
+      "depth_now_m": 15.82,
+      "target_depth_m": 9.22,
+      "q10": 6.946432326605707,
+      "q50": 14.752173045812812,
+      "q90": 19.24855538220679,
+      "signed_error_m": 5.5321730458128116,
+      "absolute_error_m": 5.5321730458128116,
+      "persistence_absolute_error_m": 6.6,
+      "suspect_jump_target": false
+    },
+    {
+      "station_id": "124510077304001",
+      "station_name": "Bang Uni Ars Ls",
+      "origin_date": "2023-08-25T00:00:00",
+      "target_date": "2024-01-05T00:00:00",
+      "target_season": "Jan",
+      "horizon_days": 133.0,
+      "depth_now_m": 19.2,
+      "target_depth_m": 22.42,
+      "q10": 14.62712326137666,
+      "q50": 17.117344421834677,
+      "q90": 23.118556107825082,
+      "signed_error_m": -5.302655578165325,
+      "absolute_error_m": 5.302655578165325,
+      "persistence_absolute_error_m": 3.2200000000000024,
+      "suspect_jump_target": false
+    },
+    {
+      "station_id": "124510077305001",
+      "station_name": "Bang Uni Ars Us",
+      "origin_date": "2014-11-05T00:00:00",
+      "target_date": "2023-11-05T00:00:00",
+      "target_season": "Nov",
+      "horizon_days": 3287.0,
+      "depth_now_m": 26.54,
+      "target_depth_m": 20.65,
+      "q10": 16.791848919155676,
+      "q50": 25.397910849491968,
+      "q90": 30.717071229053683,
+      "signed_error_m": 4.747910849491969,
+      "absolute_error_m": 4.747910849491969,
+      "persistence_absolute_error_m": 5.890000000000001,
+      "suspect_jump_target": false
+    },
+    {
+      "station_id": "124510077304001",
+      "station_name": "Bang Uni Ars Ls",
+      "origin_date": "2022-11-05T00:00:00",
+      "target_date": "2023-01-05T00:00:00",
+      "target_season": "Jan",
+      "horizon_days": 61.0,
+      "depth_now_m": 11.59,
+      "target_depth_m": 8.55,
+      "q10": 8.91199590851998,
+      "q50": 12.955794855571007,
+      "q90": 18.291022696881253,
+      "signed_error_m": 4.405794855571006,
+      "absolute_error_m": 4.405794855571006,
+      "persistence_absolute_error_m": 3.039999999999999,
+      "suspect_jump_target": false
+    },
+    {
+      "station_id": "124510077304001",
+      "station_name": "Bang Uni Ars Ls",
+      "origin_date": "2021-08-31T00:00:00",
+      "target_date": "2021-11-30T00:00:00",
+      "target_season": "Nov",
+      "horizon_days": 91.0,
+      "depth_now_m": 19.27,
+      "target_depth_m": 14.65,
+      "q10": 16.558267871568802,
+      "q50": 18.660646912019732,
+      "q90": 23.338678819006923,
+      "signed_error_m": 4.010646912019732,
+      "absolute_error_m": 4.010646912019732,
+      "persistence_absolute_error_m": 4.619999999999999,
+      "suspect_jump_target": false
+    },
+    {
+      "station_id": "124510077304001",
+      "station_name": "Bang Uni Ars Ls",
+      "origin_date": "2020-11-30T00:00:00",
+      "target_date": "2021-01-10T00:00:00",
+      "target_season": "Jan",
+      "horizon_days": 41.0,
+      "depth_now_m": 11.13,
+      "target_depth_m": 18.51,
+      "q10": 10.11041682550422,
+      "q50": 14.668022049811686,
+      "q90": 19.54107177403446,
+      "signed_error_m": -3.8419779501883156,
+      "absolute_error_m": 3.8419779501883156,
+      "persistence_absolute_error_m": 7.380000000000001,
+      "suspect_jump_target": false
+    },
+    {
+      "station_id": "124800077261501",
+      "station_name": "Bidadi",
+      "origin_date": "2022-11-05T00:00:00",
+      "target_date": "2023-01-05T00:00:00",
+      "target_season": "Jan",
+      "horizon_days": 61.0,
+      "depth_now_m": 8.07,
+      "target_depth_m": 13.15,
+      "q10": 5.076453167618573,
+      "q50": 9.491587150886241,
+      "q90": 14.754418364196546,
+      "signed_error_m": -3.658412849113759,
+      "absolute_error_m": 3.658412849113759,
+      "persistence_absolute_error_m": 5.08,
+      "suspect_jump_target": false
+    },
+    {
+      "station_id": "124800077192001",
+      "station_name": "Suggaunahalli",
+      "origin_date": "2019-11-23T00:00:00",
+      "target_date": "2021-08-31T00:00:00",
+      "target_season": "Aug",
+      "horizon_days": 647.0,
+      "depth_now_m": 7.44,
+      "target_depth_m": 5.1,
+      "q10": 5.529694074484399,
+      "q50": 8.47690990980092,
+      "q90": 12.332879674276924,
+      "signed_error_m": 3.3769099098009203,
+      "absolute_error_m": 3.3769099098009203,
+      "persistence_absolute_error_m": 2.3400000000000007,
+      "suspect_jump_target": false
+    },
+    {
+      "station_id": "124510077304001",
+      "station_name": "Bang Uni Ars Ls",
+      "origin_date": "2022-08-25T00:00:00",
+      "target_date": "2022-11-05T00:00:00",
+      "target_season": "Nov",
+      "horizon_days": 72.0,
+      "depth_now_m": 14.0,
+      "target_depth_m": 11.59,
+      "q10": 10.523200635263048,
+      "q50": 14.602508831890987,
+      "q90": 18.671250664164603,
+      "signed_error_m": 3.0125088318909867,
+      "absolute_error_m": 3.0125088318909867,
+      "persistence_absolute_error_m": 2.41,
+      "suspect_jump_target": false
+    },
+    {
+      "station_id": "124800077261501",
+      "station_name": "Bidadi",
+      "origin_date": "2023-05-25T00:00:00",
+      "target_date": "2023-08-25T00:00:00",
+      "target_season": "Aug",
+      "horizon_days": 92.0,
+      "depth_now_m": 11.55,
+      "target_depth_m": 14.91,
+      "q10": 8.120801279982516,
+      "q50": 12.104620047017399,
+      "q90": 16.165515790234615,
+      "signed_error_m": -2.8053799529826016,
+      "absolute_error_m": 2.8053799529826016,
+      "persistence_absolute_error_m": 3.3599999999999994,
+      "suspect_jump_target": false
+    },
+    {
+      "station_id": "125210077322001",
+      "station_name": "Thalaghattapurapz",
+      "origin_date": "2021-08-31T00:00:00",
+      "target_date": "2021-11-30T00:00:00",
+      "target_season": "Nov",
+      "horizon_days": 91.0,
+      "depth_now_m": 5.58,
+      "target_depth_m": 3.67,
+      "q10": 4.110876406630638,
+      "q50": 6.322281895963221,
+      "q90": 9.751577397024068,
+      "signed_error_m": 2.6522818959632213,
+      "absolute_error_m": 2.6522818959632213,
+      "persistence_absolute_error_m": 1.9100000000000001,
+      "suspect_jump_target": false
+    },
+    {
+      "station_id": "124510077304001",
+      "station_name": "Bang Uni Ars Ls",
+      "origin_date": "2022-05-25T00:00:00",
+      "target_date": "2022-08-25T00:00:00",
+      "target_season": "Aug",
+      "horizon_days": 92.0,
+      "depth_now_m": 16.12,
+      "target_depth_m": 14.0,
+      "q10": 11.988939499255675,
+      "q50": 16.13710148869262,
+      "q90": 21.367186508897735,
+      "signed_error_m": 2.1371014886926183,
+      "absolute_error_m": 2.1371014886926183,
+      "persistence_absolute_error_m": 2.120000000000001,
+      "suspect_jump_target": false
+    }
+  ],
+  "training_only_cv": [
+    {
+      "validation_year": 2010,
+      "n_train": 233,
+      "n_validation": 19,
+      "mae_m": 1.433574764547185,
+      "rmse_m": 2.021552903361079,
+      "persistence_mae_m": 1.1568421052631574,
+      "persistence_rmse_m": 2.160740613771121,
+      "drift_mae_m": 1.5549089006958905,
+      "drift_rmse_m": 2.0428849441833945,
+      "skill_vs_persistence": 0.06441666784201316,
+      "skill_vs_drift": 0.01044211563801134
+    },
+    {
+      "validation_year": 2011,
+      "n_train": 252,
+      "n_validation": 11,
+      "mae_m": 1.9592945988157304,
+      "rmse_m": 2.9655659637937686,
+      "persistence_mae_m": 1.3809090909090906,
+      "persistence_rmse_m": 2.0110942295178513,
+      "drift_mae_m": 1.8827515259254077,
+      "drift_rmse_m": 2.55570984878234,
+      "skill_vs_persistence": -0.4746031887848172,
+      "skill_vs_drift": -0.16036879742303412
+    },
+    {
+      "validation_year": 2012,
+      "n_train": 263,
+      "n_validation": 9,
+      "mae_m": 4.54112873827599,
+      "rmse_m": 6.326817472633144,
+      "persistence_mae_m": 4.9688888888888885,
+      "persistence_rmse_m": 7.056650133817824,
+      "drift_mae_m": 4.498405508072175,
+      "drift_rmse_m": 6.589003618594913,
+      "skill_vs_persistence": 0.10342480459489944,
+      "skill_vs_drift": 0.03979147093224378
+    }
+  ],
+  "classifier": {
+    "config": {
+      "watch_percentile": 75.0,
+      "critical_percentile": 90.0,
+      "min_train_observations": 8,
+      "critical_probability": 0.5,
+      "watch_probability": 0.5,
+      "watch_if_critical_probability": 0.2,
+      "promote_steps": 1,
+      "demote_steps": 2,
+      "hysteresis_max_gap_days": 400,
+      "max_change_m_per_30d": null,
+      "absolute_critical_depth_m": null,
+      "recharge_escalation": null
+    },
+    "n_threshold_groups": 16,
+    "fit_observation_count": 288,
+    "training_end": "2012-12-31",
+    "insufficient_groups": [
+      {
+        "station_id": "124510077304001",
+        "season": "Aug",
+        "n_train": 2
+      },
+      {
+        "station_id": "124510077304001",
+        "season": "May",
+        "n_train": 2
+      },
+      {
+        "station_id": "124510077304001",
+        "season": "Nov",
+        "n_train": 3
+      },
+      {
+        "station_id": "124510077305001",
+        "season": "Jan",
+        "n_train": 1
+      },
+      {
+        "station_id": "124510077305001",
+        "season": "Nov",
+        "n_train": 2
+      },
+      {
+        "station_id": "125210077322001",
+        "season": "Aug",
+        "n_train": 5
+      },
+      {
+        "station_id": "125210077322001",
+        "season": "Jan",
+        "n_train": 6
+      },
+      {
+        "station_id": "125210077322001",
+        "season": "May",
+        "n_train": 4
+      },
+      {
+        "station_id": "125210077322001",
+        "season": "Nov",
+        "n_train": 6
+      },
+      {
+        "station_id": "125610077304001",
+        "season": "Aug",
+        "n_train": 3
+      },
+      {
+        "station_id": "125610077304001",
+        "season": "Jan",
+        "n_train": 6
+      },
+      {
+        "station_id": "125610077304001",
+        "season": "May",
+        "n_train": 4
+      },
+      {
+        "station_id": "125610077304001",
+        "season": "Nov",
+        "n_train": 7
+      }
+    ],
+    "metrics": {
+      "n_rows": 47,
+      "n_known_actual": 21,
+      "n_unknown_actual": 26,
+      "critical_prevalence": 0.38095238095238093,
+      "brier_critical": 0.1720123419815575,
+      "confusion_forecast": {
+        "safe": {
+          "safe": 2,
+          "watch": 0,
+          "critical": 0,
+          "unknown": 0
+        },
+        "watch": {
+          "safe": 4,
+          "watch": 2,
+          "critical": 2,
+          "unknown": 0
+        },
+        "critical": {
+          "safe": 4,
+          "watch": 1,
+          "critical": 6,
+          "unknown": 0
+        },
+        "unknown": {
+          "safe": 0,
+          "watch": 0,
+          "critical": 0,
+          "unknown": 0
+        }
+      },
+      "confusion_forecast_raw": {
+        "safe": {
+          "safe": 3,
+          "watch": 1,
+          "critical": 0,
+          "unknown": 0
+        },
+        "watch": {
+          "safe": 5,
+          "watch": 2,
+          "critical": 2,
+          "unknown": 0
+        },
+        "critical": {
+          "safe": 2,
+          "watch": 0,
+          "critical": 6,
+          "unknown": 0
+        },
+        "unknown": {
+          "safe": 0,
+          "watch": 0,
+          "critical": 0,
+          "unknown": 0
+        }
+      },
+      "confusion_persistence": {
+        "safe": {
+          "safe": 8,
+          "watch": 1,
+          "critical": 2,
+          "unknown": 0
+        },
+        "watch": {
+          "safe": 1,
+          "watch": 2,
+          "critical": 2,
+          "unknown": 0
+        },
+        "critical": {
+          "safe": 1,
+          "watch": 0,
+          "critical": 4,
+          "unknown": 0
+        },
+        "unknown": {
+          "safe": 0,
+          "watch": 0,
+          "critical": 0,
+          "unknown": 0
+        }
+      },
+      "forecast_raw": {
+        "n_actual_critical": 8,
+        "true_positive": 6,
+        "false_positive": 2,
+        "false_negative": 2,
+        "precision": 0.75,
+        "recall": 0.75,
+        "caught_as_watch_or_critical": 8,
+        "share_critical_caught_at_least_watch": 1.0
+      },
+      "forecast_hysteresis": {
+        "n_actual_critical": 8,
+        "true_positive": 6,
+        "false_positive": 5,
+        "false_negative": 2,
+        "precision": 0.5454545454545454,
+        "recall": 0.75,
+        "caught_as_watch_or_critical": 8,
+        "share_critical_caught_at_least_watch": 1.0
+      },
+      "persistence": {
+        "n_actual_critical": 8,
+        "true_positive": 4,
+        "false_positive": 1,
+        "false_negative": 4,
+        "precision": 0.8,
+        "recall": 0.5,
+        "caught_as_watch_or_critical": 6,
+        "share_critical_caught_at_least_watch": 0.75
+      },
+      "always_safe_baseline": {
+        "n_actual_critical": 8,
+        "true_positive": 0,
+        "false_positive": 0,
+        "false_negative": 8,
+        "precision": null,
+        "recall": 0.0,
+        "caught_as_watch_or_critical": 0,
+        "share_critical_caught_at_least_watch": 0.0
+      },
+      "interval_contains_actual_critical": 1.0,
+      "lead_time_days_for_caught_critical": {
+        "n": 8,
+        "min": 41.0,
+        "median": 66.5,
+        "max": 140.0
+      }
+    },
+    "per_station": [
+      {
+        "station_name": "Bang Uni Ars Ls",
+        "n_rows": 11,
+        "n_known_actual": 0,
+        "n_actual_critical": 0,
+        "forecast_precision": null,
+        "forecast_recall": null,
+        "forecast_caught_share": null,
+        "persistence_precision": null,
+        "persistence_recall": null,
+        "persistence_caught_share": null
+      },
+      {
+        "station_name": "Bang Uni Ars Us",
+        "n_rows": 1,
+        "n_known_actual": 0,
+        "n_actual_critical": 0,
+        "forecast_precision": null,
+        "forecast_recall": null,
+        "forecast_caught_share": null,
+        "persistence_precision": null,
+        "persistence_recall": null,
+        "persistence_caught_share": null
+      },
+      {
+        "station_name": "Bidadi",
+        "n_rows": 11,
+        "n_known_actual": 11,
+        "n_actual_critical": 3,
+        "forecast_precision": 0.42857142857142855,
+        "forecast_recall": 1.0,
+        "forecast_caught_share": 1.0,
+        "persistence_precision": 0.5,
+        "persistence_recall": 0.3333333333333333,
+        "persistence_caught_share": 0.6666666666666666
+      },
+      {
+        "station_name": "Jnanabharathi",
+        "n_rows": 1,
+        "n_known_actual": 0,
+        "n_actual_critical": 0,
+        "forecast_precision": null,
+        "forecast_recall": null,
+        "forecast_caught_share": null,
+        "persistence_precision": null,
+        "persistence_recall": null,
+        "persistence_caught_share": null
+      },
+      {
+        "station_name": "Suggaunahalli",
+        "n_rows": 10,
+        "n_known_actual": 10,
+        "n_actual_critical": 5,
+        "forecast_precision": 0.75,
+        "forecast_recall": 0.6,
+        "forecast_caught_share": 1.0,
+        "persistence_precision": 1.0,
+        "persistence_recall": 0.6,
+        "persistence_caught_share": 0.8
+      },
+      {
+        "station_name": "Thalaghattapurapz",
+        "n_rows": 13,
+        "n_known_actual": 0,
+        "n_actual_critical": 0,
+        "forecast_precision": null,
+        "forecast_recall": null,
+        "forecast_caught_share": null,
+        "persistence_precision": null,
+        "persistence_recall": null,
+        "persistence_caught_share": null
+      }
+    ],
+    "per_season": [
+      {
+        "season": "Aug",
+        "n_rows": 13,
+        "n_known_actual": 6,
+        "n_actual_critical": 1,
+        "forecast_precision": 0.25,
+        "forecast_recall": 1.0,
+        "forecast_caught_share": 1.0,
+        "persistence_precision": 1.0,
+        "persistence_recall": 1.0,
+        "persistence_caught_share": 1.0
+      },
+      {
+        "season": "Jan",
+        "n_rows": 14,
+        "n_known_actual": 6,
+        "n_actual_critical": 4,
+        "forecast_precision": 1.0,
+        "forecast_recall": 0.75,
+        "forecast_caught_share": 1.0,
+        "persistence_precision": 1.0,
+        "persistence_recall": 0.25,
+        "persistence_caught_share": 0.5
+      },
+      {
+        "season": "May",
+        "n_rows": 8,
+        "n_known_actual": 3,
+        "n_actual_critical": 1,
+        "forecast_precision": 0.0,
+        "forecast_recall": 0.0,
+        "forecast_caught_share": 1.0,
+        "persistence_precision": null,
+        "persistence_recall": 0.0,
+        "persistence_caught_share": 1.0
+      },
+      {
+        "season": "Nov",
+        "n_rows": 12,
+        "n_known_actual": 6,
+        "n_actual_critical": 2,
+        "forecast_precision": 0.6666666666666666,
+        "forecast_recall": 1.0,
+        "forecast_caught_share": 1.0,
+        "persistence_precision": 0.6666666666666666,
+        "persistence_recall": 1.0,
+        "persistence_caught_share": 1.0
+      }
+    ],
+    "sensitivity": [
+      {
+        "watch_percentile": 70.0,
+        "critical_percentile": 85.0,
+        "n_threshold_groups": 16,
+        "n_known_actual": 21,
+        "n_actual_critical": 8,
+        "forecast_precision": 0.75,
+        "forecast_recall": 0.75,
+        "forecast_caught_share": 1.0,
+        "persistence_precision": 0.7142857142857143,
+        "persistence_recall": 0.625,
+        "persistence_caught_share": 0.75
+      },
+      {
+        "watch_percentile": 75.0,
+        "critical_percentile": 90.0,
+        "n_threshold_groups": 16,
+        "n_known_actual": 21,
+        "n_actual_critical": 8,
+        "forecast_precision": 0.75,
+        "forecast_recall": 0.75,
+        "forecast_caught_share": 1.0,
+        "persistence_precision": 0.8,
+        "persistence_recall": 0.5,
+        "persistence_caught_share": 0.75
+      },
+      {
+        "watch_percentile": 80.0,
+        "critical_percentile": 95.0,
+        "n_threshold_groups": 16,
+        "n_known_actual": 21,
+        "n_actual_critical": 6,
+        "forecast_precision": 0.6,
+        "forecast_recall": 0.5,
+        "forecast_caught_share": 1.0,
+        "persistence_precision": 0.8,
+        "persistence_recall": 0.6666666666666666,
+        "persistence_caught_share": 0.6666666666666666
+      }
+    ]
+  },
+  "handoff": {
+    "schema": [
+      {
+        "column": "watershed_id",
+        "description": "null in prototype; requires verified spatial mapping"
+      },
+      {
+        "column": "spatial_unit_type",
+        "description": "always 'station' in the current prototype"
+      },
+      {
+        "column": "spatial_unit_id",
+        "description": "station identifier used for audit/threshold lookup"
+      },
+      {
+        "column": "station_id",
+        "description": "project monitoring station identifier (string)"
+      },
+      {
+        "column": "station_name",
+        "description": "monitoring station display name"
+      },
+      {
+        "column": "origin_date",
+        "description": "date of the latest observed groundwater depth (forecast origin)"
+      },
+      {
+        "column": "target_date",
+        "description": "date of the next available observed seasonal groundwater reading"
+      },
+      {
+        "column": "season",
+        "description": "target seasonal category (Jan/May/Aug/Nov)"
+      },
+      {
+        "column": "origin_season",
+        "description": "season category at the forecast origin"
+      },
+      {
+        "column": "depth_now",
+        "description": "observed depth to water at the origin, metres below ground"
+      },
+      {
+        "column": "q10",
+        "description": "calibrated lower depth forecast, metres below ground"
+      },
+      {
+        "column": "q50",
+        "description": "median depth forecast, metres below ground"
+      },
+      {
+        "column": "q90",
+        "description": "calibrated upper depth forecast, metres below ground"
+      },
+      {
+        "column": "horizon_weeks",
+        "description": "elapsed weeks to target date; not a fixed weekly horizon model"
+      },
+      {
+        "column": "forecast_horizon_days",
+        "description": "actual elapsed days from origin to target"
+      },
+      {
+        "column": "forecast_horizon_weeks",
+        "description": "actual elapsed days / 7; audit only"
+      },
+      {
+        "column": "recharge_class",
+        "description": "optional; null because no defensible recharge classification exists"
+      },
+      {
+        "column": "interval_nominal",
+        "description": "nominal interval coverage (0.80)"
+      },
+      {
+        "column": "interval_calibrated",
+        "description": "whether split-conformal calibration was applied"
+      },
+      {
+        "column": "model_version",
+        "description": "prototype model identifier"
+      },
+      {
+        "column": "forecast_issue_note",
+        "description": "scope and null-watershed explanation"
+      },
+      {
+        "column": "target_date_basis",
+        "description": "'observed' for evaluation rows; 'nominal' for target-free latest inference"
+      },
+      {
+        "column": "horizon_basis",
+        "description": "'observed' when the target date is known; 'nominal' for operational inference"
+      },
+      {
+        "column": "origin_age_days",
+        "description": "days between the latest observation and the issue/as-of date"
+      },
+      {
+        "column": "stale_origin",
+        "description": "true when the latest observation is older than the staleness limit"
+      },
+      {
+        "column": "forecast_status",
+        "description": "current, stale_origin, target_date_in_past or retrospective_evaluation"
+      }
+    ],
+    "n_rows": 47,
+    "watershed_id_null": true,
+    "spatial_unit_type": "station"
+  },
+  "latest_inference": {
+    "as_of": "2024-08-25",
+    "n_rows": 8,
+    "n_stale": 3,
+    "forecast_status_counts": {
+      "target_date_in_past": 4,
+      "stale_origin": 3,
+      "current": 1
+    },
+    "n_current": 1,
+    "latest_file": "forecast_latest.csv",
+    "handoff_file": "forecast_handoff_latest.csv",
+    "target_date_basis": "nominal",
+    "horizon_basis": "nominal",
+    "staleness_limit_days": 400
+  },
+  "model_card": "model_card.json",
+  "limitations": [
+    "No verified watershed mapping; station-level only, watershed_id is null.",
+    "Monthly CHIRPS rainfall; there is no future-rainfall forecast.",
+    "Eight stations; small, temporally dependent test set (47 rows).",
+    "The model beats persistence and the best simple baseline only by a small point estimate; paired bootstrap intervals include zero.",
+    "Calibrated 80% intervals are wide (mean about 8.4-8.7 m).",
+    "Latest-origin target dates are nominal, not observed; only 1 of 8 current rows is usable as a live forecast.",
+    "Stress labels are project-defined index rules, not official CGWB classes.",
+    "Groundwater provenance, units and extraction data still require verification; no extraction or recharge values were invented.",
+    "Research prototype, not an operational warning system."
+  ]
+}

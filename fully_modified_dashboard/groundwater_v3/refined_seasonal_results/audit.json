@@ -1,0 +1,16 @@
+{
+  "selected": {
+    "scope": "original",
+    "model": "hgb_v2style_shrink25",
+    "n_temporal": 211,
+    "temporal_mae": 2.003017402526547,
+    "loso_mae": 2.828477513960632,
+    "robust_score": 2.4157474582435894
+  },
+  "train_n": 272,
+  "calibration_n": 96,
+  "adjustment_low_m": 0.24749026019436826,
+  "adjustment_high_m": 3.156854812304882,
+  "training_last_target": "2012-11-05",
+  "note": "Retrospective after earlier benchmark review; no previously unseen original-well test data."
+}

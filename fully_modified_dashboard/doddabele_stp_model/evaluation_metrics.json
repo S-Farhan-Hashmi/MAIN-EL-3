@@ -1,0 +1,89 @@
+{
+  "dataset": {
+    "total_rows": 1845,
+    "train_rows": 1475,
+    "test_rows": 370,
+    "split_method": "Chronological 80% Train / 20% Test per STP",
+    "rainfall_source": "ECMWF_ERA5_OpenMeteo_Doddabele_2018_2023",
+    "overflow_threshold_ratio": 0.98
+  },
+  "baseline_simple_average": {
+    "rmse_mld": 6.0179,
+    "mae_mld": 5.5883,
+    "r2": 0.7436,
+    "mean_accuracy_pct": 79.32,
+    "overflow_accuracy": 0.1595,
+    "overflow_precision": 0.0,
+    "overflow_recall": 0.0,
+    "overflow_f1": 0.0,
+    "confusion_matrix": {
+      "tp": 0,
+      "fp": 0,
+      "fn": 311,
+      "tn": 59
+    }
+  },
+  "ridge_model": {
+    "rmse_mld": 1.3658,
+    "mae_mld": 0.8357,
+    "r2": 0.9868,
+    "mean_accuracy_pct": 95.66,
+    "overflow_accuracy": 0.9649,
+    "overflow_precision": 0.9776,
+    "overflow_recall": 0.9807,
+    "overflow_f1": 0.9791,
+    "confusion_matrix": {
+      "tp": 305,
+      "fp": 7,
+      "fn": 6,
+      "tn": 52
+    }
+  },
+  "per_stp_ridge": {
+    "BWSSB-VV-DOD-20": {
+      "rmse_mld": 1.3964,
+      "mae_mld": 0.707,
+      "r2": 0.904,
+      "mean_accuracy_pct": 93.06,
+      "overflow_accuracy": 0.9815,
+      "overflow_precision": 0.9821,
+      "overflow_recall": 0.991,
+      "overflow_f1": 0.9865,
+      "confusion_matrix": {
+        "tp": 110,
+        "fp": 2,
+        "fn": 1,
+        "tn": 49
+      }
+    },
+    "BWSSB-VV-DOD-40": {
+      "rmse_mld": 1.3415,
+      "mae_mld": 0.9359,
+      "r2": -0.1161,
+      "mean_accuracy_pct": 97.69,
+      "overflow_accuracy": 0.9519,
+      "overflow_precision": 0.975,
+      "overflow_recall": 0.975,
+      "overflow_f1": 0.975,
+      "confusion_matrix": {
+        "tp": 195,
+        "fp": 5,
+        "fn": 5,
+        "tn": 3
+      }
+    }
+  },
+  "standardized_coefficients": {
+    "intercept": 0.856046,
+    "stp_is_40mld": -0.000373,
+    "rainfall_mm": 0.000398,
+    "rain_3d_sum_mm": 0.002699,
+    "prev_day_util_ratio": 0.18583,
+    "is_monsoon": -0.005917,
+    "is_weekend": -1.2e-05,
+    "sin_doy": -0.01057,
+    "cos_doy": -0.001363,
+    "power_failure_flag": -0.000147,
+    "maintenance_flag": 0.0
+  }
+}

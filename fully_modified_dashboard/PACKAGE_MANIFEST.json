@@ -1,0 +1,55 @@
+{
+  "archive_name": "fully_modified_dashboard2_maps_explained.zip",
+  "inputs": [
+    {
+      "input_archive": "final_all_baseline_models.zip",
+      "sha256": "a7bf33feb327c1bc9b283a775af270b702360d4d8e90a03c6c7a87db0e5cd5f5",
+      "files_included": 163,
+      "metadata_entries_skipped": 483
+    },
+    {
+      "input_archive": "lake_water_quality_hybrid_v2_v3.zip",
+      "sha256": "1269e14ee95177dbca64b1e62e13838a33d90c5be30cc7958da5c215ee0e697a",
+      "files_included": 131,
+      "metadata_entries_skipped": 0
+    },
+    {
+      "input_archive": "groundwater_hybrid_final_source_validation.zip",
+      "sha256": "832de721113c0bfd04e856fbae4e0bdcd6b2965d92e3f76fbb421f95395e9c94",
+      "files_included": 767,
+      "metadata_entries_skipped": 0
+    }
+  ],
+  "model_status": "upgraded packages integrated into new offline dashboard; original baseline exports and UI preserved in legacy_dashboard.html",
+  "landing_entry": "index.html",
+  "dashboard_entry": "dashboard.html",
+  "farmer_entry": "farmer.html",
+  "user_entry": "user.html",
+  "user_snapshot": "user_snapshot.js",
+  "user_builder": "build_user_portal.py",
+  "groundwater_recent_screen": "groundwater_v3/current_stress/current_stress_summary.json",
+  "groundwater_recent_screen_status": "As of 2026-11-29: 21 audited telemetry series, 2 stable local depth indicators across 2 of 18 watersheds, 1 additional threshold-sensitive watershed; no official current stress classes inferred. See groundwater_v3/current_stress/README.md.",
+  "user_portal_status": "Public read-only corridor explorer; four map layers with 15 display variants, 18 watershed polygons, 55 GIS or original-corridor assets, 10 telemetry stations, full coordinate audit, 9 direct BOD watersheds (including Byramangala), 10 direct groundwater watersheds, 18 historical rainfall reference grids, 144 conditional scenario combinations, no confirmed water allocation",
+  "map_data_validation": "All 102 audited lake stations tested against full watershed polygons; 39 exact public asset assignments, 13 approximate handoff assignments, 3 unassigned; all 18 watershed rainfall records mapped with nearest archived CHIRPS grid and 60 months each; four agricultural zones remain scoped to V2",
+  "map_interpretation": "All four layers and 15 public map display variants include collapsible explanations, selected-zone supporting evidence and result tables. The recommended groundwater V4 model retains 3 local temporal nowcasts, 15 regional-trained spatial predictions, only 18 original watershed polygons; 17 elevated, 1 normal; weak but improved historical holdout performance (F1 0.377 vs 0.291). Groundwater combines V4, AHP screening, intervention ranking, and direct evidence coverage (no composite risk score). Lake defaults to November spatial estimates; measured evidence and coverage remain available, but expired forecast display is removed. Developer model views show retained validated models; historical benchmark records are preserved. Agricultural demand, allocation, potential freshwater savings, unmet demand and scope share one integrated map with STP routes and separate CSVs. Official stress and current measured BOD remain unverified.",
+  "regional_groundwater_v4": "groundwater_v3/regional_v4/regional_summary.json",
+  "user_snapshot_as_of": "2026-11-29",
+  "lake_upgrade": "lake_upgrade/results/summary.json",
+  "lake_upgrade_status": "5,557 measured training rows, 135 station series; temporal V2–V3 retained after matched challenger evaluation; expanded seasonal neighbor spatial model marginally improves held-out MAE. Separate dated Nov 2026 research estimates at 21 direct corridor locations across eight watersheds; no new measured reports past July 2026.",
+  "model_stress": "groundwater_v3/current_stress/model_stress_summary.json",
+  "corridor_stress_screen": "groundwater_v3/current_stress/corridor_stress_screen.json",
+  "login_entry": "login.html",
+  "portal_server": "portal_server.py",
+  "gis_handoff": "gis_handoff/",
+  "gis_builder": "build_gis.py",
+  "reuse_optimization": "reuse_optimization/",
+  "reuse_snapshot": "reuse_snapshot.js",
+  "reuse_status": "V1 distance baseline retained; V2 max-flow, fairness, archived-stress sensitivity, distance and uncertainty scenarios; PMKSY annual, seasonal and taluk-weighted historical irrigation profiles with exact watershed cropland overlay; verified irrigation allocation unknown",
+  "reuse_validation": "72 original V1 and 471 V2 independent LP cases; 216 added profile cases; historical profile data do not validate field-level demand",
+  "reuse_supplementary_sources": "reuse_optimization/data/supplementary/",
+  "landing_preview": "landing_preview.js",
+  "snapshot_as_of": "2026-11-27",
+  "dashboard_export": "dashboard_snapshot.js",
+  "dashboard_builder": "build_dashboard.py",
+  "dashboard_checks": "node test_dashboard.js; node test_landing.js; node test_motion.js; node test_polish.js; node test_reuse.js; node test_reuse_v2.js; node test_user_portal.js; python test_portal_server.py"
+}

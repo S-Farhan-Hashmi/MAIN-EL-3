@@ -1,0 +1,5 @@
+watershed_id,current_stress,historical_reference_label,historical_reference_date,historical_reference_depth_m,station_id,station_name,historical_priority_eligible,sensor_evidence,reason,ahp_risk_class
+05-ARK-AGR-01,unknown,,,,,,False,"011111 (2025-12-01, 1.45 m; unclassified)","No current validated stress label; neutral weight, not safe",Low
+05-ARK-AGR-02,unknown,,,,,,False,,"No current validated stress label; neutral weight, not safe",Low
+05-ARK-AGR-03,unknown,critical,2024-01-05,9.2,124800077192001,Suggaunahalli,True,,Archived observed/reference critical label only; current status unverified,Low
+05-ARK-AGR-04,unknown,,,,,,False,"011118 (2026-10-21, 13.253 m; unclassified)","No current validated stress label; neutral weight, not safe",Low

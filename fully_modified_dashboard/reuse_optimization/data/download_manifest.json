@@ -1,0 +1,30 @@
+{
+  "district_crop_area.csv": {
+    "sha256": "460cd6fb6e198d78bf5b8f41c782cc906171c00080d2cccd10d5080e5f30a29b",
+    "bytes": 1736
+  },
+  "district_irrigated_area.csv": {
+    "sha256": "9d3ec4e0c6326c4390dff505b6b44936a823675f1876c717b4b31b6bd715f79b",
+    "bytes": 283
+  },
+  "era5_et0_daily_2021_2025.json": {
+    "sha256": "d9bc890fe1fdd9ef1bd56b262a116a4b8dea0cf3904c12abb682379c59984e22",
+    "bytes": 133208
+  },
+  "era5_land_et0_unavailable_2021_2025.json": {
+    "sha256": "f1ac79aaa536b08953d850e46af24cd6fbe383cf3acb8a0f8fca8df750b07b1b",
+    "bytes": 133971
+  },
+  "esa_worldcover_2021_corridor.tif": {
+    "sha256": "a4df577954573942f901cc34cf886d62c31840641d6c6ec19158f8ff3fe90a48",
+    "bytes": 780717
+  },
+  "nabard_ramanagara_plp.pdf": {
+    "sha256": "37f82d0f2e2eac43e6fa9722b6d7a2baa870d0e522676532c77fd7112baf1b1e",
+    "bytes": 12054699
+  },
+  "stp_reporting_2026.csv": {
+    "sha256": "ffa566811068da5a4df35cd24a4e41c54f8d3f2e0a531412d98c1a983dd653c3",
+    "bytes": 847
+  }
+}

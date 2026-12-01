@@ -1,0 +1,498 @@
+date,source_pdf,page,table_row,station_code,lake_name,lat_raw,lon_raw,sampling_month_raw,month_basis,use_class,bod_mgl_raw,bod_mgl,do_mgl_raw,do_mgl,ph_raw,ph,conductivity_raw,conductivity,nitrate_n_raw,nitrate_n,cod_mgl_raw,cod_mgl,temperature_c_raw,temperature_c
+2023-07-01,KSPCB_Bengaluru_Lakes_2023-07.pdf,1,2,,DEVASANDRA LAKE,,,Jul,reported_month,"D (Propagation of wild life,fisheries)",7,7.0,4.4,4.4,8.2,8.2,392,392.0,1,1.0,88,88.0,,
+2023-07-01,KSPCB_Bengaluru_Lakes_2023-07.pdf,1,3,,HEBBAL LAKE,,,Jul,reported_month,"D (Propagation of wild life,fisheries)",8,8.0,4.7,4.7,7.2,7.2,550,550.0,2,2.0,72,72.0,,
+2023-07-01,KSPCB_Bengaluru_Lakes_2023-07.pdf,1,4,,JAKKUR LAKE,,,Jul,reported_month,"E (Irrigation, industrial cooling and controlled waste)",12,12.0,2.6,2.6,7,7.0,908,908.0,4.1,4.1,119,119.0,,
+2023-07-01,KSPCB_Bengaluru_Lakes_2023-07.pdf,1,5,,NAGAVARA LAKE,,,Jul,reported_month,"D (Propagation of wild life,fisheries)",8,8.0,4.9,4.9,7,7.0,550,550.0,2,2.0,71,71.0,,
+2023-07-01,KSPCB_Bengaluru_Lakes_2023-07.pdf,1,6,,CHELEKERE LAKE,,,Jul,reported_month,"D (Propagation of wild life,fisheries)",8,8.0,4.8,4.8,7.1,7.1,548,548.0,0.3(BDL),,70,70.0,,
+2023-07-01,KSPCB_Bengaluru_Lakes_2023-07.pdf,1,7,,"Segehalli Lake Baavanapura Road Battarahalli , Bangalore East",,,Jul,reported_month,"E (Irrigation, industrial cooling and controlled waste)",35,35.0,2.9,2.9,7.5,7.5,766,766.0,3,3.0,168,168.0,,
+2023-07-01,KSPCB_Bengaluru_Lakes_2023-07.pdf,1,8,,"Kannamangala Lake Hoskote Main Road , Bengalore",,,Jul,reported_month,"E (Irrigation, industrial cooling and controlled waste)",21,21.0,3.2,3.2,7.9,7.9,1842,1842.0,6,6.0,136,136.0,,
+2023-07-01,KSPCB_Bengaluru_Lakes_2023-07.pdf,1,9,,VEERAPURA TANK,,,Jul,reported_month,"D (Propagation of wild life,fisheries)",5,5.0,5.2,5.2,6.9,6.9,621,621.0,9,9.0,44,44.0,,
+2023-07-01,KSPCB_Bengaluru_Lakes_2023-07.pdf,1,10,,SINGAPURA LAKE,,,Jul,reported_month,"D (Propagation of wild life,fisheries)",11,11.0,4.1,4.1,7.1,7.1,488,488.0,1.7,1.7,100,100.0,,
+2023-07-01,KSPCB_Bengaluru_Lakes_2023-07.pdf,1,11,,PUTTENAHALLI LAKE,,,Jul,reported_month,"D (Propagation of wild life,fisheries)",10,10.0,4.2,4.2,7.4,7.4,784,784.0,2.3,2.3,100,100.0,,
+2023-07-01,KSPCB_Bengaluru_Lakes_2023-07.pdf,1,12,,KUNDALAHALLI LAKE,,,Jul,reported_month,"E (Irrigation, industrial cooling and controlled waste)",30,30.0,2.9,2.9,7,7.0,1538,1538.0,6,6.0,172,172.0,,
+2023-07-01,KSPCB_Bengaluru_Lakes_2023-07.pdf,1,13,,ALLALASANDRA LAKE,,,Jul,reported_month,"E (Irrigation, industrial cooling and controlled waste)",17,17.0,3.4,3.4,8,8.0,528,528.0,1.5,1.5,165,165.0,,
+2023-07-01,KSPCB_Bengaluru_Lakes_2023-07.pdf,1,14,,ULSOOR LAKE TRAINING CENTRE OF FISH BREEDING,,,Jul,reported_month,"D (Propagation of wild life,fisheries)",4,4.0,4.4,4.4,8,8.0,466,466.0,1,1.0,44,44.0,,
+2023-07-01,KSPCB_Bengaluru_Lakes_2023-07.pdf,1,15,,ULSOOR LAKE TEMPLE,,,Jul,reported_month,"D (Propagation of wild life,fisheries)",4,4.0,4,4.0,8,8.0,478,478.0,1,1.0,44,44.0,,
+2023-07-01,KSPCB_Bengaluru_Lakes_2023-07.pdf,1,16,,"Munekolalu Lake ,Marathahalli, East Taluka ,Bengalur",,,Jul,reported_month,"uE (Irrigation, industrial cooling and controlled waste)",23,23.0,3.1,3.1,7,7.0,598,598.0,2,2.0,156,156.0,,
+2023-07-01,KSPCB_Bengaluru_Lakes_2023-07.pdf,1,17,,CHINNAPPANAHALLI LAKE,,,Jul,reported_month,"D (Propagation of wild life,fisheries)",5,5.0,4.4,4.4,7,7.0,700,700.0,3,3.0,44,44.0,,
+2023-07-01,KSPCB_Bengaluru_Lakes_2023-07.pdf,1,18,,BASAVANAPURA LAKE,,,Jul,reported_month,"D (Propagation of wild life,fisheries)",6,6.0,5.4,5.4,7.3,7.3,1048,1048.0,4,4.0,76,76.0,,
+2023-07-01,KSPCB_Bengaluru_Lakes_2023-07.pdf,1,19,,KOTHANURU LAKE,,,Jul,reported_month,"E (Irrigation, industrial cooling and controlled waste)",16,16.0,3.2,3.2,7.4,7.4,1045,1045.0,4,4.0,124,124.0,,
+2023-07-01,KSPCB_Bengaluru_Lakes_2023-07.pdf,1,20,,GOTTIGERE LAKE,,,Jul,reported_month,"D (Propagation of wild life,fisheries)",4,4.0,6.1,6.1,7.2,7.2,586,586.0,2,2.0,44,44.0,,
+2023-07-01,KSPCB_Bengaluru_Lakes_2023-07.pdf,1,21,,KARIHOBANAHALLI LAKE,,,Jul,reported_month,"E (Irrigation, industrial cooling and controlled waste)",24,24.0,1.1,1.1,6.9,6.9,1474,1474.0,3.2,3.2,156,156.0,,
+2023-07-01,KSPCB_Bengaluru_Lakes_2023-07.pdf,1,22,,"Ulsoor Lake Near Kalyani,Bengaluru",,,Jul,reported_month,"D (Propagation of wild life,fisheries)",4,4.0,4.5,4.5,8,8.0,498,498.0,1,1.0,40,40.0,,
+2023-07-01,KSPCB_Bengaluru_Lakes_2023-07.pdf,1,23,,NELAMANGALA LAKE,,,Jul,reported_month,"E (Irrigation, industrial cooling and controlled waste)",14,14.0,3.2,3.2,6.5,6.5,1789,1789.0,6,6.0,100,100.0,,
+2023-07-01,KSPCB_Bengaluru_Lakes_2023-07.pdf,1,24,,PUTTENAHALLI LAKE,,,Jul,reported_month,"D (Propagation of wild life,fisheries)",7,7.0,4.5,4.5,7.3,7.3,1044,1044.0,4,4.0,80,80.0,,
+2023-07-01,KSPCB_Bengaluru_Lakes_2023-07.pdf,1,25,,"Byrasandra Upper Lake,Bengaluru",,,Jul,reported_month,"D (Propagation of wild life,fisheries)",4,4.0,4.3,4.3,8,8.0,843,843.0,3,3.0,40,40.0,,
+2023-07-01,KSPCB_Bengaluru_Lakes_2023-07.pdf,1,26,,RAMPURA LAKE,,,Jul,reported_month,"E (Irrigation, industrial cooling and controlled waste)",12,12.0,3,3.0,6.9,6.9,1418,1418.0,6,6.0,112,112.0,,
+2023-07-01,KSPCB_Bengaluru_Lakes_2023-07.pdf,1,27,,KALENA AGRAHARA LAKE,,,Jul,reported_month,"D (Propagation of wild life,fisheries)",5,5.0,5,5.0,7,7.0,550,550.0,2,2.0,48,48.0,,
+2023-07-01,KSPCB_Bengaluru_Lakes_2023-07.pdf,1,28,,ARAKERE LAKE,,,Jul,reported_month,"D (Propagation of wild life,fisheries)",11,11.0,4.1,4.1,7,7.0,984,984.0,4,4.0,104,104.0,,
+2023-07-01,KSPCB_Bengaluru_Lakes_2023-07.pdf,1,29,,HOSAKEREHALLI LAKE,,,Jul,reported_month,"D (Propagation of wild life,fisheries)",4,4.0,4.9,4.9,6.7,6.7,683,683.0,2.62,2.62,45,45.0,,
+2023-07-01,KSPCB_Bengaluru_Lakes_2023-07.pdf,1,30,,SOMPURA LAKE,,,Jul,reported_month,"D (Propagation of wild life,fisheries)",4.7,4.7,4.7,4.7,7.9,7.9,1222,1222.0,4.69,4.69,44,44.0,,
+2023-07-01,KSPCB_Bengaluru_Lakes_2023-07.pdf,1,31,,UTTARAHALLI DORAIKERE,,,Jul,reported_month,"E (Irrigation, industrial cooling and controlled waste)",17,17.0,3.4,3.4,8.1,8.1,262,262.0,0.8,0.8,170,170.0,,
+2023-07-01,KSPCB_Bengaluru_Lakes_2023-07.pdf,1,32,,MALATHAHALLI LAKE,,,Jul,reported_month,"D (Propagation of wild life,fisheries)",6,6.0,5,5.0,7.9,7.9,1166,1166.0,3.4,3.4,62,62.0,,
+2023-07-01,KSPCB_Bengaluru_Lakes_2023-07.pdf,1,33,,ULLALU LAKE,,,Jul,reported_month,"E (Irrigation, industrial cooling and controlled waste)",17,17.0,3.2,3.2,7.1,7.1,602,602.0,1.7,1.7,173,173.0,,
+2023-07-01,KSPCB_Bengaluru_Lakes_2023-07.pdf,1,34,,KODI SINGASANDRA LAKE,,,Jul,reported_month,"D (Propagation of wild life,fisheries)",8,8.0,4.2,4.2,7,7.0,549,549.0,2,2.0,84,84.0,,
+2023-07-01,KSPCB_Bengaluru_Lakes_2023-07.pdf,1,35,,KAMMAGONDANAHALLI LAKE,,,Jul,reported_month,"E (Irrigation, industrial cooling and controlled waste)",12,12.0,3.2,3.2,6.6,6.6,632,632.0,10,10.0,108,108.0,,
+2023-07-01,KSPCB_Bengaluru_Lakes_2023-07.pdf,1,36,,HOSKERE LAKE,,,Jul,reported_month,"E (Irrigation, industrial cooling and controlled waste)",13,13.0,3.4,3.4,7,7.0,846,846.0,2.4,2.4,125,125.0,,
+2023-07-01,KSPCB_Bengaluru_Lakes_2023-07.pdf,1,37,,SINGASANDRA LAKE,,,Jul,reported_month,"D (Propagation of wild life,fisheries)",7,7.0,4.4,4.4,7,7.0,981,981.0,4,4.0,76,76.0,,
+2023-07-01,KSPCB_Bengaluru_Lakes_2023-07.pdf,1,38,,IBBALUR LAKE,,,Jul,reported_month,"E (Irrigation, industrial cooling and controlled waste)",45,45.0,0.3(BDL),,7,7.0,1056,1056.0,4,4.0,236,236.0,,
+2023-07-01,KSPCB_Bengaluru_Lakes_2023-07.pdf,1,39,,"Basavanapura Lake Ayyappa Nagr Main Road , K. R. Puram , Bengaluru",,,Jul,reported_month,"D (Propagation of wild life,fisheries)",6,6.0,5.5,5.5,7.3,7.3,373,373.0,1.5,1.5,50,50.0,,
+2023-07-01,KSPCB_Bengaluru_Lakes_2023-07.pdf,1,40,,BELLANDUR LAKE,,,Jul,reported_month,"E (Irrigation, industrial cooling and controlled waste)",202,202.0,0.3(BDL),,7,7.0,1382,1382.0,5,5.0,788,788.0,,
+2023-07-01,KSPCB_Bengaluru_Lakes_2023-07.pdf,1,41,,Kannur Lake Near By Hennur Road Bengalore,,,Jul,reported_month,"D (Propagation of wild life,fisheries)",7,7.0,4.8,4.8,7.3,7.3,740,740.0,3.2,3.2,64,64.0,,
+2023-07-01,KSPCB_Bengaluru_Lakes_2023-07.pdf,1,42,,YELEMALLAPPA SHETTY LAKE,,,Jul,reported_month,"E (Irrigation, industrial cooling and controlled waste)",34,34.0,0.3(BDL),,6.7,6.7,1220,1220.0,5.5,5.5,224,224.0,,
+2023-07-01,KSPCB_Bengaluru_Lakes_2023-07.pdf,1,43,,VIBHUTHIPURA LAKE,,,Jul,reported_month,"E (Irrigation, industrial cooling and controlled waste)",12,12.0,3.1,3.1,6.9,6.9,743,743.0,2.85,2.85,110,110.0,,
+2023-07-01,KSPCB_Bengaluru_Lakes_2023-07.pdf,1,44,,BHATTARAHALLI LAKE,,,Jul,reported_month,"D (Propagation of wild life,fisheries)",9,9.0,4.2,4.2,8.2,8.2,580,580.0,2.6,2.6,84,84.0,,
+2023-07-01,KSPCB_Bengaluru_Lakes_2023-07.pdf,1,45,,DODDABIDARAKALLU LAKE,,,Jul,reported_month,"E (Irrigation, industrial cooling and controlled waste)",83,83.0,0.3(BDL),,6.7,6.7,1480,1480.0,5.69,5.69,320,320.0,,
+2023-07-01,KSPCB_Bengaluru_Lakes_2023-07.pdf,1,46,,ANCHEPALYA LAKE,,,Jul,reported_month,"D (Propagation of wild life,fisheries)",4,4.0,4.5,4.5,6.5,6.5,497,497.0,1.91,1.91,40,40.0,,
+2023-07-01,KSPCB_Bengaluru_Lakes_2023-07.pdf,1,47,,VARTHUR LAKE,,,Jul,reported_month,"E (Irrigation, industrial cooling and controlled waste)",73,73.0,0.3(BDL),,7.3,7.3,1380,1380.0,5.3,5.3,328,328.0,,
+2023-07-01,KSPCB_Bengaluru_Lakes_2023-07.pdf,1,48,,KAIKONDANAHALLI LAKE,,,Jul,reported_month,"D (Propagation of wild life,fisheries)",4,4.0,6.7,6.7,7.5,7.5,364,364.0,1.39,1.39,40,40.0,,
+2023-07-01,KSPCB_Bengaluru_Lakes_2023-07.pdf,1,49,,SHEELAVANTA-WHITEFIELD LAKE,,,Jul,reported_month,"E (Irrigation, industrial cooling and controlled waste)",13,13.0,3,3.0,7,7.0,978,978.0,3.76,3.76,116,116.0,,
+2023-07-01,KSPCB_Bengaluru_Lakes_2023-07.pdf,1,50,,"Soulkere, Kaikondrahalli Vill,Bengaluru",,,Jul,reported_month,"D (Propagation of wild life,fisheries)",4,4.0,5.6,5.6,7.3,7.3,647,647.0,2.48,2.48,44,44.0,,
+2023-07-01,KSPCB_Bengaluru_Lakes_2023-07.pdf,1,51,,ALUR LAKE,,,Jul,reported_month,"D (Propagation of wild life,fisheries)",4,4.0,6.1,6.1,6.8,6.8,213,213.0,1,1.0,40,40.0,,
+2023-07-01,KSPCB_Bengaluru_Lakes_2023-07.pdf,1,52,,DODDAKANNEHALLI LAKE,,,Jul,reported_month,"D (Propagation of wild life,fisheries)",11,11.0,4.1,4.1,6.6,6.6,368,368.0,1.1,1.1,111,111.0,,
+2023-07-01,KSPCB_Bengaluru_Lakes_2023-07.pdf,1,53,,HESARAGHATTA LAKE,,,Jul,reported_month,"D (Propagation of wild life,fisheries)",4,4.0,5.2,5.2,6.9,6.9,340,340.0,1.33,1.33,43,43.0,,
+2023-07-01,KSPCB_Bengaluru_Lakes_2023-07.pdf,1,54,,DEVARABEESANAHALLI LAKE,,,Jul,reported_month,"D (Propagation of wild life,fisheries)",11,11.0,4.3,4.3,7.4,7.4,645,645.0,1.9,1.9,107,107.0,,
+2023-07-01,KSPCB_Bengaluru_Lakes_2023-07.pdf,1,55,,CHIKKABANAVARA LAKE,,,Jul,reported_month,"E (Irrigation, industrial cooling and controlled waste)",13,13.0,2.7,2.7,7,7.0,1700,1700.0,6.68,6.68,121,121.0,,
+2023-07-01,KSPCB_Bengaluru_Lakes_2023-07.pdf,1,56,,KASAVANAHALLI LAKE,,,Jul,reported_month,"D (Propagation of wild life,fisheries)",4,4.0,6.5,6.5,6.6,6.6,373,373.0,1.43,1.43,40,40.0,,
+2023-07-01,KSPCB_Bengaluru_Lakes_2023-07.pdf,1,57,,HARALUR LAKE,,,Jul,reported_month,"D (Propagation of wild life,fisheries)",4,4.0,5.4,5.4,7.3,7.3,646,646.0,2.44,2.44,45,45.0,,
+2023-07-01,KSPCB_Bengaluru_Lakes_2023-07.pdf,1,58,,"Kudlu Doddakere, Kudlu Vill,Bengaluru",,,Jul,reported_month,"D (Propagation of wild life,fisheries)",4,4.0,5.5,5.5,7.4,7.4,647,647.0,2.48,2.48,45,45.0,,
+2023-07-01,KSPCB_Bengaluru_Lakes_2023-07.pdf,1,59,,AGARAM LAKE,,,Jul,reported_month,"D (Propagation of wild life,fisheries)",4,4.0,6.3,6.3,6.7,6.7,372,372.0,1.45,1.45,42,42.0,,
+2023-07-01,KSPCB_Bengaluru_Lakes_2023-07.pdf,1,60,,SOMASUNDRAPALYA LAKE,,,Jul,reported_month,"D (Propagation of wild life,fisheries)",4,4.0,6.4,6.4,6.6,6.6,371,371.0,1.42,1.42,41,41.0,,
+2023-07-01,KSPCB_Bengaluru_Lakes_2023-07.pdf,1,61,,PARAPPANA AGRAHARA LAKE,,,Jul,reported_month,"D (Propagation of wild life,fisheries)",4,4.0,5.3,5.3,7.4,7.4,646,646.0,2.53,2.53,45,45.0,,
+2023-07-01,KSPCB_Bengaluru_Lakes_2023-07.pdf,1,62,,MANGAMANAPALYA LAKE(SWARANA KUNTE,,,Jul,reported_month,")D (Propagation of wild life,fisheries)",4,4.0,6.2,6.2,6.6,6.6,371,371.0,1.44,1.44,43,43.0,,
+2023-07-01,KSPCB_Bengaluru_Lakes_2023-07.pdf,1,63,,"Anjanapura Lake ( Avala Halli Lake) Anjanapura,Beng",,,Jul,reported_month,"aDlu (rPuropagation of wild life,fisheries)",4,4.0,6.1,6.1,6.7,6.7,370,370.0,1.42,1.42,42,42.0,,
+2023-07-01,KSPCB_Bengaluru_Lakes_2023-07.pdf,1,64,,SARAKKI LAKE,,,Jul,reported_month,"D (Propagation of wild life,fisheries)",4,4.0,4.9,4.9,7.5,7.5,740,740.0,2.84,2.84,44,44.0,,
+2023-07-01,KSPCB_Bengaluru_Lakes_2023-07.pdf,1,65,,YELACHENAHALLI LAKE,,,Jul,reported_month,"D (Propagation of wild life,fisheries)",4,4.0,4.7,4.7,8.5,8.5,284,284.0,1.1,1.1,46,46.0,,
+2023-07-01,KSPCB_Bengaluru_Lakes_2023-07.pdf,1,66,,CHINNAKURCHI KERE,,,Jul,reported_month,"D (Propagation of wild life,fisheries)",7,7.0,5.8,5.8,8.2,8.2,1401,1401.0,4.3,4.3,65,65.0,,
+2023-07-01,KSPCB_Bengaluru_Lakes_2023-07.pdf,1,67,,VENGAIYYANAKERE( KR PURAM LAKE ),,,Jul,reported_month,"E (Irrigation, industrial cooling and controlled waste)",58,58.0,2.9,2.9,7.2,7.2,1404,1404.0,5,5.0,220,220.0,,
+2023-07-01,KSPCB_Bengaluru_Lakes_2023-07.pdf,1,68,,DHOREKERE TANK,,,Jul,reported_month,"E (Irrigation, industrial cooling and controlled waste)",20,20.0,3,3.0,7.4,7.4,446,446.0,1.3,1.3,199,199.0,,
+2023-07-01,KSPCB_Bengaluru_Lakes_2023-07.pdf,1,69,,SHIVAPURA TANK,,,Jul,reported_month,"E (Irrigation, industrial cooling and controlled waste)",78,78.0,0.3(BDL),,6.7,6.7,1954,1954.0,31,31.0,254,254.0,,
+2023-07-01,KSPCB_Bengaluru_Lakes_2023-07.pdf,1,70,,MADHURE TANK,,,Jul,reported_month,"D (Propagation of wild life,fisheries)",10,10.0,4.1,4.1,7.3,7.3,1127,1127.0,20,20.0,88,88.0,,
+2023-07-01,KSPCB_Bengaluru_Lakes_2023-07.pdf,1,71,,TUBARAHALLI TANK,,,Jul,reported_month,"D (Propagation of wild life,fisheries)",4.3,4.3,4.3,4.3,7,7.0,639,639.0,2,2.0,80,80.0,,
+2023-07-01,KSPCB_Bengaluru_Lakes_2023-07.pdf,1,72,,YELAHANKA TANK,,,Jul,reported_month,"D (Propagation of wild life,fisheries)",11,11.0,4.1,4.1,7,7.0,626,626.0,1.8,1.8,105,105.0,,
+2023-07-01,KSPCB_Bengaluru_Lakes_2023-07.pdf,1,73,,BYRASANDRA TANK,,,Jul,reported_month,"D (Propagation of wild life,fisheries)",4,4.0,4,4.0,7.4,7.4,744,744.0,2,2.0,44,44.0,,
+2023-07-01,KSPCB_Bengaluru_Lakes_2023-07.pdf,1,74,,KALKERE TANK,,,Jul,reported_month,"D (Propagation of wild life,fisheries)",11,11.0,4.2,4.2,7,7.0,1272,1272.0,5,5.0,104,104.0,,
+2023-07-01,KSPCB_Bengaluru_Lakes_2023-07.pdf,1,75,,MADIWALA TANK,,,Jul,reported_month,"D (Propagation of wild life,fisheries)",5,5.0,5.8,5.8,7.3,7.3,972,972.0,3,3.0,60,60.0,,
+2023-07-01,KSPCB_Bengaluru_Lakes_2023-07.pdf,1,76,,CHANDAPURA LAKE,,,Jul,reported_month,"E (Irrigation, industrial cooling and controlled waste)",25,25.0,0.3(BDL),,7,7.0,2390,2390.0,7.3,7.3,313,313.0,,
+2023-07-01,KSPCB_Bengaluru_Lakes_2023-07.pdf,1,77,,RAYASANDRA LAKE,,,Jul,reported_month,"E (Irrigation, industrial cooling and controlled waste)",18,18.0,3.3,3.3,7.1,7.1,1880,1880.0,4,4.0,207,207.0,,
+2023-07-01,KSPCB_Bengaluru_Lakes_2023-07.pdf,1,78,,BEGUR TANK,,,Jul,reported_month,"D (Propagation of wild life,fisheries)",9,9.0,4.3,4.3,7,7.0,552,552.0,2,2.0,88,88.0,,
+2023-07-01,KSPCB_Bengaluru_Lakes_2023-07.pdf,1,79,,NAYANDANAHALLI TANK,,,Jul,reported_month,"D (Propagation of wild life,fisheries)",10,10.0,4.2,4.2,8.1,8.1,963,963.0,2.8,2.8,101,101.0,,
+2023-07-01,KSPCB_Bengaluru_Lakes_2023-07.pdf,1,80,,JIGANI TANK,,,Jul,reported_month,"D (Propagation of wild life,fisheries)",4,4.0,5.2,5.2,7.5,7.5,817,817.0,3.13,3.13,40,40.0,,
+2023-07-01,KSPCB_Bengaluru_Lakes_2023-07.pdf,1,81,,DASARAHALLI TANK,,,Jul,reported_month,"D (Propagation of wild life,fisheries)",4,4.0,4.8,4.8,6.6,6.6,412,412.0,1.59,1.59,40,40.0,,
+2023-07-01,KSPCB_Bengaluru_Lakes_2023-07.pdf,1,82,,RAMAMMANA KERE,,,Jul,reported_month,"D (Propagation of wild life,fisheries)",5,5.0,4.4,4.4,6.9,6.9,1696,1696.0,6.53,6.53,45,45.0,,
+2023-07-01,KSPCB_Bengaluru_Lakes_2023-07.pdf,1,83,,YEDIYUR TANK,,,Jul,reported_month,"D (Propagation of wild life,fisheries)",4,4.0,4.5,4.5,7.6,7.6,245,245.0,1,1.0,42,42.0,,
+2023-07-01,KSPCB_Bengaluru_Lakes_2023-07.pdf,1,84,,KEMPAMBUDHI TANK,,,Jul,reported_month,"E (Irrigation, industrial cooling and controlled waste)",14,14.0,3,3.0,6.9,6.9,435,435.0,1.68,1.68,121,121.0,,
+2023-07-01,KSPCB_Bengaluru_Lakes_2023-07.pdf,1,85,,LALBAGH TANK,,,Jul,reported_month,"E (Irrigation, industrial cooling and controlled waste)",13,13.0,3.1,3.1,7.2,7.2,470,470.0,1.81,1.81,120,120.0,,
+2023-07-01,KSPCB_Bengaluru_Lakes_2023-07.pdf,1,86,,Narasipura Lake,,,Jul,reported_month,"D (Propagation of wild life,fisheries)",9,9.0,4.3,4.3,6.9,6.9,527,527.0,1.12,1.12,117,117.0,,
+2023-07-01,KSPCB_Bengaluru_Lakes_2023-07.pdf,1,87,,Rachenahalli Lake,,,Jul,reported_month,"D (Propagation of wild life,fisheries)",7,7.0,5,5.0,6.8,6.8,1111,1111.0,2,2.0,83,83.0,,
+2023-07-01,KSPCB_Bengaluru_Lakes_2023-07.pdf,1,88,,Kogilu Lake,,,Jul,reported_month,"D (Propagation of wild life,fisheries)",9,9.0,4.2,4.2,6.9,6.9,526,526.0,1.1,1.1,113,113.0,,
+2023-07-01,KSPCB_Bengaluru_Lakes_2023-07.pdf,1,89,,Gubbalala Lake,,,Jul,reported_month,"D (Propagation of wild life,fisheries)",6,6.0,4.8,4.8,6.9,6.9,380,380.0,0.7,0.7,71,71.0,,
+2023-07-01,KSPCB_Bengaluru_Lakes_2023-07.pdf,1,90,,Subramanyapura Lake,,,Jul,reported_month,"D (Propagation of wild life,fisheries)",5,5.0,4.3,4.3,7.1,7.1,732,732.0,1.4,1.4,66,66.0,,
+2023-07-01,KSPCB_Bengaluru_Lakes_2023-07.pdf,1,91,,Devarakere Lake,,,Jul,reported_month,"D (Propagation of wild life,fisheries)",5,5.0,4.4,4.4,6.7,6.7,320,320.0,0.63,0.63,46,46.0,,
+2023-09-01,KSPCB_Bengaluru_Lakes_2023-09.pdf,1,3,,ULSOOR LAKE TRAINING CENTRE OF FISH BREEDING,,,,linked_report_month,"D (Propagation of wild life,fisheries)",7,7.0,4.8,4.8,7.6,7.6,380,380.0,6.79,6.79,60,60.0,,
+2023-09-01,KSPCB_Bengaluru_Lakes_2023-09.pdf,1,4,,"Ulsoor Lake Near Kalyani,Bengaluru",,,,linked_report_month,"D (Propagation of wild life,fisheries)",6,6.0,5.6,5.6,6.7,6.7,385,385.0,7,7.0,52,52.0,,
+2023-09-01,KSPCB_Bengaluru_Lakes_2023-09.pdf,1,5,,"Byrasandra Upper Lake,Bengaluru",,,,linked_report_month,"D (Propagation of wild life,fisheries)",6,6.0,5.4,5.4,6.5,6.5,425,425.0,7,7.0,56,56.0,,
+2023-09-01,KSPCB_Bengaluru_Lakes_2023-09.pdf,1,6,,BYRASANDRA TANK,,,,linked_report_month,"D (Propagation of wild life,fisheries)",6,6.0,5.4,5.4,6.5,6.5,467,467.0,7,7.0,56,56.0,,
+2023-09-01,KSPCB_Bengaluru_Lakes_2023-09.pdf,1,7,,ULSOOR LAKE TEMPLE,,,,linked_report_month,"D (Propagation of wild life,fisheries)",NA,,4.8,4.8,7.6,7.6,380,380.0,7,7.0,60,60.0,,
+2023-09-01,KSPCB_Bengaluru_Lakes_2023-09.pdf,1,8,,SARAKKI LAKE,,,,linked_report_month,"D (Propagation of wild life,fisheries)",7,7.0,4.9,4.9,7.1,7.1,751,751.0,13,13.0,60,60.0,,
+2023-09-01,KSPCB_Bengaluru_Lakes_2023-09.pdf,1,9,,YELACHENAHALLI LAKE,,,,linked_report_month,"D (Propagation of wild life,fisheries)",8,8.0,4.3,4.3,6.8,6.8,387,387.0,5,5.0,92,92.0,,
+2023-09-01,KSPCB_Bengaluru_Lakes_2023-09.pdf,1,10,,YEDIYUR TANK,,,,linked_report_month,"D (Propagation of wild life,fisheries)",7,7.0,4.5,4.5,6.7,6.7,328,328.0,4,4.0,64,64.0,,
+2023-09-01,KSPCB_Bengaluru_Lakes_2023-09.pdf,1,11,,KEMPAMBUDHI TANK,,,,linked_report_month,"D (Propagation of wild life,fisheries)",9,9.0,4.1,4.1,6.5,6.5,512,512.0,7,7.0,84,84.0,,
+2023-09-01,KSPCB_Bengaluru_Lakes_2023-09.pdf,1,12,,LALBAGH TANK,,,,linked_report_month,"D (Propagation of wild life,fisheries)",10,10.0,4.1,4.1,6.8,6.8,545,545.0,8,8.0,88,88.0,,
+2023-09-01,KSPCB_Bengaluru_Lakes_2023-09.pdf,1,13,,NELAMANGALA LAKE,,,,linked_report_month,"E (Irrigation, industrial cooling and controlled waste)",86,86.0,0.3(BDL),,7.2,7.2,1348,1348.0,7,7.0,404,404.0,,
+2023-09-01,KSPCB_Bengaluru_Lakes_2023-09.pdf,1,14,,CHIKKABANAVARA LAKE,,,,linked_report_month,"D (Propagation of wild life,fisheries)",9,9.0,4.1,4.1,7.2,7.2,1597,1597.0,6,6.0,100,100.0,,
+2023-09-01,KSPCB_Bengaluru_Lakes_2023-09.pdf,1,15,,SHIVAPURA TANK,,,,linked_report_month,"E (Irrigation, industrial cooling and controlled waste)",30,30.0,1.4,1.4,6.8,6.8,2040,2040.0,8,8.0,196,196.0,,
+2023-09-01,KSPCB_Bengaluru_Lakes_2023-09.pdf,1,16,,KARIHOBANAHALLI LAKE,,,,linked_report_month,"E (Irrigation, industrial cooling and controlled waste)",21,21.0,0.4,0.4,7.2,7.2,1914,1914.0,8,8.0,172,172.0,,
+2023-09-01,KSPCB_Bengaluru_Lakes_2023-09.pdf,1,17,,BHATTARAHALLI LAKE,,,,linked_report_month,"D (Propagation of wild life,fisheries)",9,9.0,4.4,4.4,7.6,7.6,756,756.0,3,3.0,88,88.0,,
+2023-09-01,KSPCB_Bengaluru_Lakes_2023-09.pdf,1,18,,"Basavanapura Lake Ayyappa Nagr Main Road , K. R. Puram ,",,,,linked_report_month,"D (Propagation of wild life,fisheries)",4,4.0,5.4,5.4,6.5,6.5,434,434.0,1.66,1.66,41,41.0,,
+2023-09-01,KSPCB_Bengaluru_Lakes_2023-09.pdf,1,19,,YBEeLnEgMalAurLuLAPPA SHETTY LAKE,,,,linked_report_month,"E (Irrigation, industrial cooling and controlled waste)",18,18.0,3.2,3.2,6.5,6.5,1556,1556.0,2.17,2.17,160,160.0,,
+2023-09-01,KSPCB_Bengaluru_Lakes_2023-09.pdf,1,20,,BENNIGANAHALLI LAKE,,,,linked_report_month,"D (Propagation of wild life,fisheries)",10,10.0,4.4,4.4,6.6,6.6,486,486.0,2,2.0,100,100.0,,
+2023-09-01,KSPCB_Bengaluru_Lakes_2023-09.pdf,1,21,,VENGAIYYANAKERE( KR PURAM LAKE ),,,,linked_report_month,"E (Irrigation, industrial cooling and controlled waste)",100,100.0,0.3(BDL),,6.7,6.7,1147,1147.0,5,5.0,340,340.0,,
+2023-09-01,KSPCB_Bengaluru_Lakes_2023-09.pdf,1,22,,DEVASANDRA LAKE,,,,linked_report_month,"E (Irrigation, industrial cooling and controlled waste)",12,12.0,3.4,3.4,7,7.0,436,436.0,2,2.0,112,112.0,,
+2023-09-01,KSPCB_Bengaluru_Lakes_2023-09.pdf,1,23,,"Segehalli Lake Baavanapura Road Battarahalli , Bangalore",,,,linked_report_month,"D (Propagation of wild life,fisheries)",7,7.0,5.2,5.2,7,7.0,640,640.0,3,3.0,76,76.0,,
+2023-09-01,KSPCB_Bengaluru_Lakes_2023-09.pdf,1,24,,"KEaasntnamangala Lake Hoskote Main Road , Bengalore",,,,linked_report_month,"E (Irrigation, industrial cooling and controlled waste)",13,13.0,3.2,3.2,7.2,7.2,1346,1346.0,5,5.0,120,120.0,,
+2023-09-01,KSPCB_Bengaluru_Lakes_2023-09.pdf,1,25,,KUNDALAHALLI LAKE,,,,linked_report_month,"E (Irrigation, industrial cooling and controlled waste)",17,17.0,2.9,2.9,7.3,7.3,1556,1556.0,5.96,5.96,160,160.0,,
+2023-09-01,KSPCB_Bengaluru_Lakes_2023-09.pdf,1,26,,JIGANI TANK,,,,linked_report_month,"D (Propagation of wild life,fisheries)",6,6.0,5.2,5.2,7.3,7.3,952,952.0,4,4.0,52,52.0,,
+2023-09-01,KSPCB_Bengaluru_Lakes_2023-09.pdf,1,27,,PARAPPANA AGRAHARA LAKE,,,,linked_report_month,"D (Propagation of wild life,fisheries)",13,13.0,4.1,4.1,7.5,7.5,862,862.0,2.5,2.5,126,126.0,,
+2023-09-01,KSPCB_Bengaluru_Lakes_2023-09.pdf,1,28,,KODI SINGASANDRA LAKE,,,,linked_report_month,"D (Propagation of wild life,fisheries)",12,12.0,4.2,4.2,7.1,7.1,512,512.0,1.5,1.5,121,121.0,,
+2023-09-01,KSPCB_Bengaluru_Lakes_2023-09.pdf,1,29,,BEGUR TANK,,,,linked_report_month,"D (Propagation of wild life,fisheries)",12,12.0,4.2,4.2,7.1,7.1,522,522.0,1.5,1.5,119,119.0,,
+2023-09-01,KSPCB_Bengaluru_Lakes_2023-09.pdf,1,30,,MADIWALA TANK,,,,linked_report_month,"D (Propagation of wild life,fisheries)",12,12.0,4.1,4.1,7.1,7.1,1080,1080.0,3.2,3.2,123,123.0,,
+2023-09-01,KSPCB_Bengaluru_Lakes_2023-09.pdf,1,31,,ARAKERE LAKE,,,,linked_report_month,"D (Propagation of wild life,fisheries)",11,11.0,4.2,4.2,7.4,7.4,859,859.0,2.5,2.5,113,113.0,,
+2023-09-01,KSPCB_Bengaluru_Lakes_2023-09.pdf,1,32,,PUTTENAHALLI LAKE,,,,linked_report_month,"D (Propagation of wild life,fisheries)",11,11.0,4.3,4.3,7.1,7.1,510,510.0,1.5,1.5,115,115.0,,
+2023-09-01,KSPCB_Bengaluru_Lakes_2023-09.pdf,1,33,,MYDALA TANK,,,,linked_report_month,"D (Propagation of wild life,fisheries)",4,4.0,5.3,5.3,6.9,6.9,294,294.0,1,1.0,40,40.0,,
+2023-09-01,KSPCB_Bengaluru_Lakes_2023-09.pdf,1,34,,"Doddakallasandra Lake,Bengaluru",,,,linked_report_month,"D (Propagation of wild life,fisheries)",11,11.0,4.3,4.3,7.6,7.6,791,791.0,2.3,2.3,110,110.0,,
+2023-09-01,KSPCB_Bengaluru_Lakes_2023-09.pdf,1,35,,MANGAMANAPALYA LAKE(SWARANA KUNTE),,,,linked_report_month,"D (Propagation of wild life,fisheries)",13,13.0,4.1,4.1,7.2,7.2,1080,1080.0,3.2,3.2,129,129.0,,
+2023-09-01,KSPCB_Bengaluru_Lakes_2023-09.pdf,1,36,,IBBALUR LAKE,,,,linked_report_month,"D (Propagation of wild life,fisheries)",4,4.0,6.6,6.6,7,7.0,485,485.0,1.9,1.9,40,40.0,,
+2023-09-01,KSPCB_Bengaluru_Lakes_2023-09.pdf,1,37,,SOMASUNDRAPALYA LAKE,,,,linked_report_month,"D (Propagation of wild life,fisheries)",13,13.0,4.1,4.1,7.2,7.2,1084,1084.0,3.2,3.2,130,130.0,,
+2023-09-01,KSPCB_Bengaluru_Lakes_2023-09.pdf,1,38,,AGARAM LAKE,,,,linked_report_month,"D (Propagation of wild life,fisheries)",4,4.0,6.7,6.7,7.1,7.1,483,483.0,1.85,1.85,40,40.0,,
+2023-09-01,KSPCB_Bengaluru_Lakes_2023-09.pdf,1,39,,KALKERE TANK,,,,linked_report_month,"D (Propagation of wild life,fisheries)",11,11.0,4.1,4.1,7.8,7.8,840,840.0,3.6,3.6,110,110.0,,
+2023-09-01,KSPCB_Bengaluru_Lakes_2023-09.pdf,1,40,,RAMPURA LAKE,,,,linked_report_month,"E (Irrigation, industrial cooling and controlled waste)",30,30.0,0.3(BDL),,6.5,6.5,1645,1645.0,5.3,5.3,200,200.0,,
+2023-09-01,KSPCB_Bengaluru_Lakes_2023-09.pdf,1,41,,BASAVANAPURA LAKE,,,,linked_report_month,"D (Propagation of wild life,fisheries)",7,7.0,5,5.0,7.2,7.2,426,426.0,1.8,1.8,68,68.0,,
+2023-09-01,KSPCB_Bengaluru_Lakes_2023-09.pdf,1,42,,GOTTIGERE LAKE,,,,linked_report_month,"D (Propagation of wild life,fisheries)",9,9.0,4.2,4.2,7.4,7.4,666,666.0,2.8,2.8,88,88.0,,
+2023-09-01,KSPCB_Bengaluru_Lakes_2023-09.pdf,1,43,,"Anjanapura Lake ( Avala Halli Lake) Anjanapura,Bengaluru",,,,linked_report_month,"D (Propagation of wild life,fisheries)",7,7.0,4.9,4.9,7.3,7.3,653,653.0,2.8,2.8,65,65.0,,
+2023-09-01,KSPCB_Bengaluru_Lakes_2023-09.pdf,1,44,,KOTHANURU LAKE,,,,linked_report_month,"D (Propagation of wild life,fisheries)",7,7.0,5.1,5.1,7.3,7.3,657,657.0,2.8,2.8,65,65.0,,
+2023-09-01,KSPCB_Bengaluru_Lakes_2023-09.pdf,1,45,,KALENA AGRAHARA LAKE,,,,linked_report_month,"D (Propagation of wild life,fisheries)",8,8.0,4.5,4.5,7.4,7.4,672,672.0,2.8,2.8,72,72.0,,
+2023-09-01,KSPCB_Bengaluru_Lakes_2023-09.pdf,1,46,,KASAVANAHALLI LAKE,,,,linked_report_month,"D (Propagation of wild life,fisheries)",4,4.0,5.3,5.3,7.5,7.5,745,745.0,2.86,2.86,46,46.0,,
+2023-09-01,KSPCB_Bengaluru_Lakes_2023-09.pdf,1,47,,SANKEY TANK,,,,linked_report_month,"D (Propagation of wild life,fisheries)",4,4.0,5.6,5.6,6.7,6.7,498,498.0,1.91,1.91,40,40.0,,
+2023-09-01,KSPCB_Bengaluru_Lakes_2023-09.pdf,1,48,,KAMMASANDRA LAKE,,,,linked_report_month,"E (Irrigation, industrial cooling and controlled waste)",9,9.0,3.8,3.8,6.9,6.9,1820,1820.0,5,5.0,108,108.0,,
+2023-09-01,KSPCB_Bengaluru_Lakes_2023-09.pdf,1,49,,CHANDAPURA LAKE,,,,linked_report_month,"E (Irrigation, industrial cooling and controlled waste)",29,29.0,1.9,1.9,6.8,6.8,1813,1813.0,5,5.0,196,196.0,,
+2023-09-01,KSPCB_Bengaluru_Lakes_2023-09.pdf,1,50,,RAYASANDRA LAKE,,,,linked_report_month,"E (Irrigation, industrial cooling and controlled waste)",12,12.0,3.5,3.5,7,7.0,1678,1678.0,4,4.0,116,116.0,,
+2023-09-01,KSPCB_Bengaluru_Lakes_2023-09.pdf,1,51,,RIVER DAKSHINA PINAKINI NEAR MUGALUR BRIDGE,,,,linked_report_month,"D (Propagation of wild life,fisheries)",5,5.0,5.8,5.8,7,7.0,1826,1826.0,7,7.0,48,48.0,,
+2023-09-01,KSPCB_Bengaluru_Lakes_2023-09.pdf,1,52,,"RMIVUEGRA ALURKRA, BVEANTHGIA AT TIPPAGONDANAHALLI RESERVOIR",,,,linked_report_month,"D (Propagation of wild life,fisheries)",6,6.0,4.8,4.8,7.3,7.3,1148,1148.0,2.3,2.3,76,76.0,,
+2023-09-01,KSPCB_Bengaluru_Lakes_2023-09.pdf,1,53,,PUTTENAHALLI LAKE,,,,linked_report_month,"D (Propagation of wild life,fisheries)",7,7.0,4.4,4.4,7.5,7.5,629,629.0,3,3.0,76,76.0,,
+2023-09-01,KSPCB_Bengaluru_Lakes_2023-09.pdf,1,54,,HEBBAL LAKE,,,,linked_report_month,"D (Propagation of wild life,fisheries)",8,8.0,4.3,4.3,7.4,7.4,609,609.0,3,3.0,80,80.0,,
+2023-09-01,KSPCB_Bengaluru_Lakes_2023-09.pdf,1,55,,NAGAVARA LAKE,,,,linked_report_month,"D (Propagation of wild life,fisheries)",6,6.0,4.4,4.4,7.2,7.2,491,491.0,1,1.0,76,76.0,,
+2023-09-01,KSPCB_Bengaluru_Lakes_2023-09.pdf,1,56,,CHELEKERE LAKE,,,,linked_report_month,"D (Propagation of wild life,fisheries)",7,7.0,4.3,4.3,7.3,7.3,533,533.0,1.1,1.1,80,80.0,,
+2023-09-01,KSPCB_Bengaluru_Lakes_2023-09.pdf,1,57,,SINGAPURA LAKE,,,,linked_report_month,"D (Propagation of wild life,fisheries)",5,5.0,4.1,4.1,7,7.0,538,538.0,1,1.0,64,64.0,,
+2023-09-01,KSPCB_Bengaluru_Lakes_2023-09.pdf,1,58,,NARASIPURA LAKE,,,,linked_report_month,"D (Propagation of wild life,fisheries)",7,7.0,4.6,4.6,7.1,7.1,518,518.0,1,1.0,80,80.0,,
+2023-09-01,KSPCB_Bengaluru_Lakes_2023-09.pdf,1,59,,RACHENAHALLI LAKE,,,,linked_report_month,"D (Propagation of wild life,fisheries)",6,6.0,4.5,4.5,8.1,8.1,429,429.0,1.1,1.1,74,74.0,,
+2023-09-01,KSPCB_Bengaluru_Lakes_2023-09.pdf,1,60,,KOGILU KERE,,,,linked_report_month,"D (Propagation of wild life,fisheries)",5,5.0,4.7,4.7,7.2,7.2,504,504.0,1.1,1.1,63,63.0,,
+2023-09-01,KSPCB_Bengaluru_Lakes_2023-09.pdf,1,61,,MALATHAHALLI LAKE,,,,linked_report_month,"D (Propagation of wild life,fisheries)",4,4.0,5.3,5.3,7.5,7.5,1214,1214.0,4.66,4.66,44,44.0,,
+2023-09-01,KSPCB_Bengaluru_Lakes_2023-09.pdf,1,62,,ULLALU LAKE,,,,linked_report_month,"E (Irrigation, industrial cooling and controlled waste)",16,16.0,3.1,3.1,6.9,6.9,708,708.0,2.72,2.72,118,118.0,,
+2023-09-01,KSPCB_Bengaluru_Lakes_2023-09.pdf,1,63,,ALLALASANDRA LAKE,,,,linked_report_month,"E (Irrigation, industrial cooling and controlled waste)",12,12.0,3.2,3.2,8,8.0,498,498.0,2,2.0,112,112.0,,
+2023-09-01,KSPCB_Bengaluru_Lakes_2023-09.pdf,1,64,,"Munekolalu Lake ,Marathahalli, East Taluka ,Bengaluru",,,,linked_report_month,"D (Propagation of wild life,fisheries)",4,4.0,6,6.0,7.9,7.9,510,510.0,1.8,1.8,48,48.0,,
+2023-09-01,KSPCB_Bengaluru_Lakes_2023-09.pdf,1,65,,CHINNAPPANAHALLI LAKE,,,,linked_report_month,"D (Propagation of wild life,fisheries)",5,5.0,5.7,5.7,8.1,8.1,547,547.0,2.2,2.2,46,46.0,,
+2023-09-01,KSPCB_Bengaluru_Lakes_2023-09.pdf,1,66,,VARTHUR LAKE,,,,linked_report_month,"D (Propagation of wild life,fisheries)",7,7.0,5.6,5.6,6.8,6.8,769,769.0,3,3.0,68,68.0,,
+2023-09-01,KSPCB_Bengaluru_Lakes_2023-09.pdf,1,67,,SHEELAVANTA-WHITEFIELD LAKE,,,,linked_report_month,"D (Propagation of wild life,fisheries)",8,8.0,4.6,4.6,7,7.0,1056,1056.0,4,4.0,88,88.0,,
+2023-09-01,KSPCB_Bengaluru_Lakes_2023-09.pdf,1,68,,VIBHUTHIPURA LAKE,,,,linked_report_month,"D (Propagation of wild life,fisheries)",7,7.0,5.2,5.2,7.2,7.2,639,639.0,2,2.0,60,60.0,,
+2023-09-01,KSPCB_Bengaluru_Lakes_2023-09.pdf,1,69,,HARALUR LAKE,,,,linked_report_month,"D (Propagation of wild life,fisheries)",6,6.0,5.4,5.4,7.2,7.2,1254,1254.0,6,6.0,51,51.0,,
+2023-09-01,KSPCB_Bengaluru_Lakes_2023-09.pdf,1,70,,KAIKONDANAHALLI LAKE,,,,linked_report_month,"D (Propagation of wild life,fisheries)",5,5.0,5.8,5.8,7.2,7.2,1280,1280.0,6,6.0,46,46.0,,
+2023-09-01,KSPCB_Bengaluru_Lakes_2023-09.pdf,1,71,,"Soulkere, Kaikondrahalli Vill,Bengaluru",,,,linked_report_month,"D (Propagation of wild life,fisheries)",5,5.0,5.9,5.9,6.7,6.7,1200,1200.0,7.8,7.8,40,40.0,,
+2023-09-01,KSPCB_Bengaluru_Lakes_2023-09.pdf,1,72,,DODDAKANNEHALLI LAKE,,,,linked_report_month,"D (Propagation of wild life,fisheries)",9,9.0,4.2,4.2,7.1,7.1,1237,1237.0,6,6.0,86,86.0,,
+2023-09-01,KSPCB_Bengaluru_Lakes_2023-09.pdf,1,73,,BELLANDUR LAKE,,,,linked_report_month,"E (Irrigation, industrial cooling and controlled waste)",129,129.0,0.3(BDL),,6.8,6.8,1030,1030.0,4.5,4.5,434,434.0,,
+2023-09-01,KSPCB_Bengaluru_Lakes_2023-09.pdf,1,74,,PATTANDUR AGRAHARA LAKE,,,,linked_report_month,"E (Irrigation, industrial cooling and controlled waste)",12,12.0,3.9,3.9,8,8.0,615,615.0,2,2.0,108,108.0,,
+2023-09-01,KSPCB_Bengaluru_Lakes_2023-09.pdf,1,75,,NALLURAHALLI LAKE,,,,linked_report_month,"D (Propagation of wild life,fisheries)",6,6.0,5.4,5.4,7.8,7.8,520,520.0,1.8,1.8,72,72.0,,
+2023-09-01,KSPCB_Bengaluru_Lakes_2023-09.pdf,1,76,,"Hoodi (Rajapalya Lake) Itpl Main Road, Near",,,,linked_report_month,"D (Propagation of wild life,fisheries)",8,8.0,4.5,4.5,7.2,7.2,627,627.0,2,2.0,96,96.0,,
+2023-09-01,KSPCB_Bengaluru_Lakes_2023-09.pdf,1,77,,"SHAoDoAdRi,BAeMnAgNalGurAuLA LAKE",,,,linked_report_month,"E (Irrigation, industrial cooling and controlled waste)",17,17.0,3.2,3.2,8.5,8.5,565,565.0,2,2.0,120,120.0,,
+2023-09-01,KSPCB_Bengaluru_Lakes_2023-09.pdf,1,78,,GARUDACHARPALYA TANK,,,,linked_report_month,"D (Propagation of wild life,fisheries)",7,7.0,5,5.0,8.2,8.2,995,995.0,3.4,3.4,88,88.0,,
+2023-09-01,KSPCB_Bengaluru_Lakes_2023-09.pdf,1,79,,"Mahadevpura Lake, K. R. Puram , Bangalore East Taluka",,,,linked_report_month,"E (Irrigation, industrial cooling and controlled waste)",3.2,3.2,3.2,3.2,8.7,8.7,563,563.0,2,2.0,132,132.0,,
+2023-09-01,KSPCB_Bengaluru_Lakes_2023-09.pdf,1,80,,TUBARAHALLI TANK,,,,linked_report_month,"D (Propagation of wild life,fisheries)",8,8.0,4.6,4.6,7.5,7.5,1025,1025.0,4,4.0,96,96.0,,
+2023-09-01,KSPCB_Bengaluru_Lakes_2023-09.pdf,1,81,,VEERAPURA TANK,,,,linked_report_month,"D (Propagation of wild life,fisheries)",5,5.0,5.8,5.8,7.5,7.5,878,878.0,4,4.0,48,48.0,,
+2023-09-01,KSPCB_Bengaluru_Lakes_2023-09.pdf,1,82,,MADHURE TANK,,,,linked_report_month,"D (Propagation of wild life,fisheries)",6,6.0,5.8,5.8,7.2,7.2,897,897.0,4,4.0,56,56.0,,
+2023-09-01,KSPCB_Bengaluru_Lakes_2023-09.pdf,1,83,,SEETHARAMPALYA LAKE,,,,linked_report_month,"D (Propagation of wild life,fisheries)",8,8.0,4.6,4.6,8.2,8.2,994,994.0,3.4,3.4,92,92.0,,
+2023-09-01,KSPCB_Bengaluru_Lakes_2023-09.pdf,1,84,,GUBBALAL LAKE,,,,linked_report_month,"D (Propagation of wild life,fisheries)",4,4.0,6.2,6.2,6.5,6.5,314,314.0,1.2,1.2,40,40.0,,
+2023-09-01,KSPCB_Bengaluru_Lakes_2023-09.pdf,2,1,,SUBRAMANYAPURA TANK,,,,linked_report_month,"D (Propagation of wild life,fisheries)",4,4.0,5.6,5.6,7.5,7.5,647,647.0,2.47,2.47,46,46.0,,
+2023-09-01,KSPCB_Bengaluru_Lakes_2023-09.pdf,2,2,,DEVARAKERE TANK,,,,linked_report_month,"D (Propagation of wild life,fisheries)",4,4.0,6.4,6.4,6.5,6.5,280,280.0,1.07,1.07,42,42.0,,
+2023-09-01,KSPCB_Bengaluru_Lakes_2023-09.pdf,2,3,,DHOREKERE TANK,,,,linked_report_month,"D (Propagation of wild life,fisheries)",4,4.0,6.1,6.1,7.2,7.2,351,351.0,1.34,1.34,44,44.0,,
+2023-09-01,KSPCB_Bengaluru_Lakes_2023-09.pdf,2,4,,HOSAKEREHALLI LAKE,,,,linked_report_month,"D (Propagation of wild life,fisheries)",5,5.0,4.8,4.8,8.5,8.5,845,845.0,3.24,3.24,52,52.0,,
+2023-09-01,KSPCB_Bengaluru_Lakes_2023-09.pdf,2,5,,UTTARAHALLI DORAIKERE,,,,linked_report_month,"D (Propagation of wild life,fisheries)",4,4.0,6.6,6.6,8.2,8.2,226,226.0,0.86,0.86,40,40.0,,
+2023-09-01,KSPCB_Bengaluru_Lakes_2023-09.pdf,2,6,,HOSKERE LAKE,,,,linked_report_month,"E (Irrigation, industrial cooling and controlled waste)",44,44.0,0.3(BDL),,6.7,6.7,839,839.0,3.22,3.22,210,210.0,,
+2023-09-01,KSPCB_Bengaluru_Lakes_2023-09.pdf,2,7,,SOMPURA LAKE,,,,linked_report_month,"D (Propagation of wild life,fisheries)",4,4.0,4.6,4.6,8.4,8.4,1457,1457.0,5.5,5.5,48,48.0,,
+2023-09-01,KSPCB_Bengaluru_Lakes_2023-09.pdf,2,8,,CHINNAKURCHI KERE,,,,linked_report_month,"D (Propagation of wild life,fisheries)",4,4.0,5.5,5.5,8.5,8.5,1230,1230.0,4.72,4.72,46,46.0,,
+2023-09-01,KSPCB_Bengaluru_Lakes_2023-09.pdf,2,9,,Kannur lake,,,,linked_report_month,"D (Propagation of wild life,fisheries)",8,8.0,4.4,4.4,6.5,6.5,483,483.0,2,2.0,77,77.0,,
+2023-09-01,KSPCB_Bengaluru_Lakes_2023-09.pdf,2,10,,Singasandra Lake,,,,linked_report_month,"D (Propagation of wild life,fisheries)",13,13.0,4.1,4.1,7.5,7.5,859,859.0,2.5,2.5,125,125.0,,
+2023-09-01,KSPCB_Bengaluru_Lakes_2023-09.pdf,2,11,,Jakkur Lake,,,,linked_report_month,"E (Irrigation, industrial cooling and controlled waste)",13,13.0,3,3.0,8.1,8.1,556,556.0,2,2.0,128,128.0,,
+2023-09-01,KSPCB_Bengaluru_Lakes_2023-09.pdf,2,12,,Yelahanka Lake,,,,linked_report_month,"D (Propagation of wild life,fisheries)",5,5.0,4.4,4.4,7.3,7.3,611,611.0,2,2.0,56,56.0,,
+2023-09-01,KSPCB_Bengaluru_Lakes_2023-09.pdf,2,13,,Kudlu Doddakere Village,,,,linked_report_month,"D (Propagation of wild life,fisheries)",4,4.0,5.9,5.9,1.9,1.9,860,860.0,3.28,3.28,48,48.0,,
+2023-09-01,KSPCB_Bengaluru_Lakes_2023-09.pdf,2,14,,Kudlu Chikkakere Village,,,,linked_report_month,"D (Propagation of wild life,fisheries)",4,4.0,6.1,6.1,8.1,8.1,864,864.0,3.3,3.3,44,44.0,,
+2023-09-01,KSPCB_Bengaluru_Lakes_2023-09.pdf,2,15,,Devarabesanahalli Lake,,,,linked_report_month,"D (Propagation of wild life,fisheries)",5,5.0,5.8,5.8,6.7,6.7,219,219.0,1.8,1.8,43,43.0,,
+2023-09-01,KSPCB_Bengaluru_Lakes_2023-09.pdf,2,16,,NAYANDANAHALLI TANK,,,,linked_report_month,"D (Propagation of wild life,fisheries)",4,4.0,5.8,5.8,7.9,7.9,648,648.0,2.47,2.47,44,44.0,,
+2023-10-01,KSPCB_Bengaluru_Lakes_2023-10.pdf,1,2,1388,ULSOOR LAKE TRAINING CENTRE OF FISH BREEDING,,,,linked_report_month,"D (Propagation of wild life,fisheries)",5,5.0,5.7,5.7,8.2,8.2,340,340.0,1,1.0,,,30,30.0
+2023-10-01,KSPCB_Bengaluru_Lakes_2023-10.pdf,1,3,3593,ULSOOR LAKE TEMPLE,,,,linked_report_month,"D (Propagation of wild life,fisheries)",7,7.0,5.1,5.1,8,8.0,344,344.0,1,1.0,,,30,30.0
+2023-10-01,KSPCB_Bengaluru_Lakes_2023-10.pdf,1,4,5568,"Ulsoor Lake Near Kalyani,Bengaluru",,,,linked_report_month,"D (Propagation of wild life,fisheries)",7,7.0,5,5.0,8.2,8.2,342,342.0,1,1.0,,,30,30.0
+2023-10-01,KSPCB_Bengaluru_Lakes_2023-10.pdf,1,5,5569,"Byrasandra Upper Lake,Bengaluru",,,,linked_report_month,"E (Irrigation, industrial cooling and controlled waste)",15,15.0,3.2,3.2,6.8,6.8,1190,1190.0,4,4.0,,,30,30.0
+2023-10-01,KSPCB_Bengaluru_Lakes_2023-10.pdf,1,6,3595,BYRASANDRA TANK,,,,linked_report_month,"D (Propagation of wild life,fisheries)",7,7.0,5.1,5.1,6.9,6.9,500,500.0,2,2.0,,,30,30.0
+2023-10-01,KSPCB_Bengaluru_Lakes_2023-10.pdf,1,7,4505,NELAMANGALA LAKE,,,,linked_report_month,"E (Irrigation, industrial cooling and controlled waste)",12,12.0,3.2,3.2,7.1,7.1,1156,1156.0,5,5.0,,,31,31.0
+2023-10-01,KSPCB_Bengaluru_Lakes_2023-10.pdf,1,8,3624,PUTTENAHALLI LAKE,,,,linked_report_month,"D (Propagation of wild life,fisheries)",6,6.0,5.2,5.2,7.5,7.5,497,497.0,2,2.0,,,28,28.0
+2023-10-01,KSPCB_Bengaluru_Lakes_2023-10.pdf,1,9,3625,HEBBAL LAKE,,,,linked_report_month,"D (Propagation of wild life,fisheries)",4,4.0,6.1,6.1,7.6,7.6,412,412.0,1,1.0,,,26,26.0
+2023-10-01,KSPCB_Bengaluru_Lakes_2023-10.pdf,1,10,3629,ALLALASANDRA LAKE,,,,linked_report_month,"E (Irrigation, industrial cooling and controlled waste)",20,20.0,3.2,3.2,6.6,6.6,592,592.0,2,2.0,,,28,28.0
+2023-10-01,KSPCB_Bengaluru_Lakes_2023-10.pdf,1,11,3630,YELAHANKA TANK,,,,linked_report_month,"D (Propagation of wild life,fisheries)",4,4.0,6.1,6.1,7.5,7.5,407,407.0,1,1.0,,,29,29.0
+2023-10-01,KSPCB_Bengaluru_Lakes_2023-10.pdf,1,12,3627,JAKKUR LAKE,,,,linked_report_month,"D (Propagation of wild life,fisheries)",6,6.0,5.3,5.3,6.7,6.7,588,588.0,2,2.0,,,29,29.0
+2023-10-01,KSPCB_Bengaluru_Lakes_2023-10.pdf,1,13,3626,NAGAVARA LAKE,,,,linked_report_month,"D (Propagation of wild life,fisheries)",4,4.0,6.1,6.1,6.9,6.9,666,666.0,2,2.0,,,28,28.0
+2023-10-01,KSPCB_Bengaluru_Lakes_2023-10.pdf,1,14,4507,CHELEKERE LAKE,,,,linked_report_month,"D (Propagation of wild life,fisheries)",4,4.0,6,6.0,7.5,7.5,412,412.0,1,1.0,,,28,28.0
+2023-10-01,KSPCB_Bengaluru_Lakes_2023-10.pdf,1,15,4510,RACHENAHALLI LAKE,,,,linked_report_month,"D (Propagation of wild life,fisheries)",5,5.0,4.2,4.2,7.6,7.6,509,509.0,2,2.0,,,29,29.0
+2023-10-01,KSPCB_Bengaluru_Lakes_2023-10.pdf,1,16,4511,KOGILU KERE,,,,linked_report_month,"D (Propagation of wild life,fisheries)",4,4.0,4.2,4.2,7.5,7.5,489,489.0,2,2.0,,,29,29.0
+2023-10-01,KSPCB_Bengaluru_Lakes_2023-10.pdf,1,17,4508,SINGAPURA LAKE,,,,linked_report_month,"D (Propagation of wild life,fisheries)",5,5.0,5.8,5.8,7.6,7.6,408,408.0,1,1.0,,,29,29.0
+2023-10-01,KSPCB_Bengaluru_Lakes_2023-10.pdf,1,18,4509,NARASIPURA LAKE,,,,linked_report_month,"D (Propagation of wild life,fisheries)",4,4.0,6.1,6.1,7.4,7.4,498,498.0,1,1.0,,,28,28.0
+2023-10-01,KSPCB_Bengaluru_Lakes_2023-10.pdf,1,19,2778,RIVER ARKAVATHI AT TIPPAGONDANAHALLI RESERVOIR,,,,linked_report_month,"D (Propagation of wild life,fisheries)",7.8,7.8,4.4,4.4,7.1,7.1,1116,1116.0,4.5,4.5,,,29,29.0
+2023-10-01,KSPCB_Bengaluru_Lakes_2023-10.pdf,1,20,3623,ANEKAL DODDAKERE TANK,,,,linked_report_month,"D (Propagation of wild life,fisheries)",6,6.0,5.8,5.8,7.9,7.9,1107,1107.0,4,4.0,,,28,28.0
+2023-10-01,KSPCB_Bengaluru_Lakes_2023-10.pdf,1,21,3642,JIGANI TANK,,,,linked_report_month,"D (Propagation of wild life,fisheries)",6,6.0,6.1,6.1,7.2,7.2,981,981.0,4,4.0,,,27,27.0
+2023-10-01,KSPCB_Bengaluru_Lakes_2023-10.pdf,1,22,4537,CHINNAKURCHI KERE,,,,linked_report_month,"D (Propagation of wild life,fisheries)",7,7.0,4.5,4.5,8.1,8.1,1210,1210.0,5,5.0,,,30,30.0
+2023-10-01,KSPCB_Bengaluru_Lakes_2023-10.pdf,1,23,4534,SOMPURA LAKE,,,,linked_report_month,"E (Irrigation, industrial cooling and controlled waste)",17,17.0,3.5,3.5,7,7.0,462,462.0,2,2.0,,,24.7,24.7
+2023-10-01,KSPCB_Bengaluru_Lakes_2023-10.pdf,1,24,3643,BENNIGANAHALLI LAKE,,,,linked_report_month,"D (Propagation of wild life,fisheries)",7,7.0,4.8,4.8,6.7,6.7,586,586.0,2,2.0,,,27,27.0
+2023-10-01,KSPCB_Bengaluru_Lakes_2023-10.pdf,1,25,3603,VENGAIYYANAKERE( KR PURAM LAKE ),,,,linked_report_month,"E (Irrigation, industrial cooling and controlled waste)",20,20.0,1.8,1.8,6.9,6.9,930,930.0,4,4.0,,,19,19.0
+2023-10-01,KSPCB_Bengaluru_Lakes_2023-10.pdf,1,26,4526,DEVASANDRA LAKE,,,,linked_report_month,"D (Propagation of wild life,fisheries)",8,8.0,4.2,4.2,6.5,6.5,378,378.0,2,2.0,,,20,20.0
+2023-10-01,KSPCB_Bengaluru_Lakes_2023-10.pdf,1,27,5563,"Segehalli Lake Baavanapura Road Battarahalli , Bangalore East",,,,linked_report_month,"D (Propagation of wild life,fisheries)",7,7.0,4.6,4.6,6.5,6.5,526,526.0,2,2.0,,,20,20.0
+2023-10-01,KSPCB_Bengaluru_Lakes_2023-10.pdf,1,28,3636,HOSKERE LAKE,,,,linked_report_month,"E (Irrigation, industrial cooling and controlled waste)",18,18.0,2.2,2.2,7.1,7.1,702,702.0,4.2,4.2,,,28,28.0
+2023-10-01,KSPCB_Bengaluru_Lakes_2023-10.pdf,1,29,5564,"Kannamangala Lake Hoskote Main Road , Bengalore",,,,linked_report_month,"D (Propagation of wild life,fisheries)",4,4.0,6.1,6.1,7.9,7.9,1237,1237.0,4,4.0,,,25.3,25.3
+2023-10-01,KSPCB_Bengaluru_Lakes_2023-10.pdf,1,30,5566,"Basavanapura Lake Ayyappa Nagr Main Road , K. R. Puram , Bengaluru",,,,linked_report_month,"D (Propagation of wild life,fisheries)",6,6.0,5.4,5.4,7,7.0,406,406.0,1,1.0,,,21,21.0
+2023-10-01,KSPCB_Bengaluru_Lakes_2023-10.pdf,1,31,3605,YELEMALLAPPA SHETTY LAKE,,,,linked_report_month,"E (Irrigation, industrial cooling and controlled waste)",12,12.0,3.9,3.9,7.2,7.2,1014,1014.0,4,4.0,,,21,21.0
+2023-10-01,KSPCB_Bengaluru_Lakes_2023-10.pdf,1,32,4515,BHATTARAHALLI LAKE,,,,linked_report_month,"D (Propagation of wild life,fisheries)",4,4.0,6.1,6.1,8,8.0,758,758.0,3,3.0,,,22,22.0
+2023-10-01,KSPCB_Bengaluru_Lakes_2023-10.pdf,1,33,3635,MALATHAHALLI LAKE,,,,linked_report_month,"D (Propagation of wild life,fisheries)",6,6.0,5.5,5.5,7.9,7.9,1072,1072.0,4,4.0,,,24,24.0
+2023-10-01,KSPCB_Bengaluru_Lakes_2023-10.pdf,1,34,4533,ULLALU LAKE,,,,linked_report_month,"E (Irrigation, industrial cooling and controlled waste)",17,17.0,3.2,3.2,6.6,6.6,972,972.0,3,3.0,,,26,26.0
+2023-10-01,KSPCB_Bengaluru_Lakes_2023-10.pdf,1,35,3618,SINGASANDRA LAKE,,,,linked_report_month,"D (Propagation of wild life,fisheries)",13,13.0,4.1,4.1,7.5,7.5,859,859.0,2.5,2.5,,,26,26.0
+2023-10-01,KSPCB_Bengaluru_Lakes_2023-10.pdf,1,36,3590,LALBAGH TANK,,,,linked_report_month,"D (Propagation of wild life,fisheries)",8,8.0,4.2,4.2,8.6,8.6,403,403.0,1.6,1.6,,,24,24.0
+2023-10-01,KSPCB_Bengaluru_Lakes_2023-10.pdf,1,37,3613,GOTTIGERE LAKE,,,,linked_report_month,"E (Irrigation, industrial cooling and controlled waste)",14,14.0,2.8,2.8,6.5,6.5,480,480.0,2,2.0,,,28,28.0
+2023-10-01,KSPCB_Bengaluru_Lakes_2023-10.pdf,1,38,3589,MADIWALA TANK,,,,linked_report_month,"E (Irrigation, industrial cooling and controlled waste)",14,14.0,2.6,2.6,6.9,6.9,566,566.0,2,2.0,,,28,28.0
+2023-10-01,KSPCB_Bengaluru_Lakes_2023-10.pdf,1,39,3616,KALENA AGRAHARA LAKE,,,,linked_report_month,"D (Propagation of wild life,fisheries)",7,7.0,4.9,4.9,7.4,7.4,492,492.0,2,2.0,,,27,27.0
+2023-10-01,KSPCB_Bengaluru_Lakes_2023-10.pdf,1,40,3615,ARAKERE LAKE,,,,linked_report_month,"D (Propagation of wild life,fisheries)",8,8.0,4.2,4.2,7.6,7.6,786,786.0,3,3.0,,,28,28.0
+2023-10-01,KSPCB_Bengaluru_Lakes_2023-10.pdf,1,41,3622,SOMASUNDRAPALYA LAKE,,,,linked_report_month,"D (Propagation of wild life,fisheries)",6,6.0,5.2,5.2,7.7,7.7,794,794.0,3,3.0,,,27,27.0
+2023-10-01,KSPCB_Bengaluru_Lakes_2023-10.pdf,1,42,3612,AGARAM LAKE,,,,linked_report_month,"D (Propagation of wild life,fisheries)",9,9.0,4.1,4.1,7.2,7.2,620,620.0,3,3.0,,,28,28.0
+2023-10-01,KSPCB_Bengaluru_Lakes_2023-10.pdf,1,43,3619,BEGUR TANK,,,,linked_report_month,"D (Propagation of wild life,fisheries)",9,9.0,4.1,4.1,7.7,7.7,791,791.0,3,3.0,,,28,28.0
+2023-10-01,KSPCB_Bengaluru_Lakes_2023-10.pdf,1,44,4544,KOTHANURU LAKE,,,,linked_report_month,"E (Irrigation, industrial cooling and controlled waste)",12,12.0,3.1,3.1,6.8,6.8,561,561.0,2,2.0,,,28,28.0
+2023-10-01,KSPCB_Bengaluru_Lakes_2023-10.pdf,1,45,3611,KAIKONDANAHALLI LAKE,,,,linked_report_month,"E (Irrigation, industrial cooling and controlled waste)",12,12.0,3.3,3.3,8,8.0,840,840.0,3,3.0,,,27,27.0
+2023-10-01,KSPCB_Bengaluru_Lakes_2023-10.pdf,1,46,4504,SARAKKI LAKE,,,,linked_report_month,"D (Propagation of wild life,fisheries)",4,4.0,5.7,5.7,7.5,7.5,711,711.0,2.73,2.73,,,25,25.0
+2023-10-01,KSPCB_Bengaluru_Lakes_2023-10.pdf,1,47,3638,YELACHENAHALLI LAKE,,,,linked_report_month,"D (Propagation of wild life,fisheries)",4,4.0,6.9,6.9,8.5,8.5,261,261.0,1,1.0,,,26,26.0
+2023-10-01,KSPCB_Bengaluru_Lakes_2023-10.pdf,1,48,3592,YEDIYUR TANK,,,,linked_report_month,"D (Propagation of wild life,fisheries)",4,4.0,6.8,6.8,8.4,8.4,261,261.0,0.9,0.9,,,26,26.0
+2023-10-01,KSPCB_Bengaluru_Lakes_2023-10.pdf,1,49,3591,KEMPAMBUDHI TANK,,,,linked_report_month,"E (Irrigation, industrial cooling and controlled waste)",22,22.0,2.1,2.1,7.9,7.9,362,362.0,1.38,1.38,,,26,26.0
+2023-10-01,KSPCB_Bengaluru_Lakes_2023-10.pdf,1,50,4529,KASAVANAHALLI LAKE,,,,linked_report_month,"D (Propagation of wild life,fisheries)",5,5.0,5.8,5.8,8,8.0,728,728.0,3,3.0,,,25,25.0
+2023-10-01,KSPCB_Bengaluru_Lakes_2023-10.pdf,1,51,3621,HARALUR LAKE,,,,linked_report_month,"D (Propagation of wild life,fisheries)",8,8.0,4.5,4.5,8.4,8.4,798,798.0,3,3.0,,,25,25.0
+2023-10-01,KSPCB_Bengaluru_Lakes_2023-10.pdf,1,52,4542,BASAVANAPURA LAKE,,,,linked_report_month,"D (Propagation of wild life,fisheries)",5,5.0,5.7,5.7,6.5,6.5,540,540.0,2,2.0,,,25,25.0
+2023-10-01,KSPCB_Bengaluru_Lakes_2023-10.pdf,1,53,4543,KODI SINGASANDRA LAKE,,,,linked_report_month,"D (Propagation of wild life,fisheries)",6,6.0,5.4,5.4,7.7,7.7,589,589.0,2,2.0,,,23,23.0
+2023-10-01,KSPCB_Bengaluru_Lakes_2023-10.pdf,1,54,3620,PARAPPANA AGRAHARA LAKE,,,,linked_report_month,"D (Propagation of wild life,fisheries)",6,6.0,5.5,5.5,8.2,8.2,800,800.0,3,3.0,,,22,22.0
+2023-10-01,KSPCB_Bengaluru_Lakes_2023-10.pdf,1,55,4547,MANGAMANAPALYA LAKE(SWARANA KUNTE),,,,linked_report_month,"D (Propagation of wild life,fisheries)",4,4.0,6,6.0,7.5,7.5,719,719.0,3,3.0,,,23,23.0
+2023-10-01,KSPCB_Bengaluru_Lakes_2023-10.pdf,1,56,3609,IBBALUR LAKE,,,,linked_report_month,"D (Propagation of wild life,fisheries)",4,4.0,6.1,6.1,7.6,7.6,595,595.0,2,2.0,,,23,23.0
+2023-10-01,KSPCB_Bengaluru_Lakes_2023-10.pdf,1,57,4528,DODDAKANNEHALLI LAKE,,,,linked_report_month,"D (Propagation of wild life,fisheries)",7,7.0,5,5.0,8.4,8.4,800,800.0,3,3.0,,,25,25.0
+2023-10-01,KSPCB_Bengaluru_Lakes_2023-10.pdf,1,58,3614,PUTTENAHALLI LAKE,,,,linked_report_month,"D (Propagation of wild life,fisheries)",5,5.0,5.7,5.7,7,7.0,346,346.0,1,1.0,,,25,25.0
+2023-10-01,KSPCB_Bengaluru_Lakes_2023-10.pdf,1,59,4521,DEVARABEESANAHALLI LAKE,,,,linked_report_month,"D (Propagation of wild life,fisheries)",6,6.0,4.4,4.4,7.9,7.9,679,679.0,3,3.0,,,24,24.0
+2023-10-01,KSPCB_Bengaluru_Lakes_2023-10.pdf,1,60,5570,"Soulkere, Kaikondrahalli Vill,Bengaluru",,,,linked_report_month,"D (Propagation of wild life,fisheries)",5,5.0,6,6.0,7.8,7.8,641,641.0,3,3.0,,,24,24.0
+2023-10-01,KSPCB_Bengaluru_Lakes_2023-10.pdf,1,61,5567,"Doddakallasandra Lake,Bengaluru",,,,linked_report_month,"D (Propagation of wild life,fisheries)",4,4.0,6,6.0,7.4,7.4,572,572.0,2,2.0,,,24,24.0
+2023-10-01,KSPCB_Bengaluru_Lakes_2023-10.pdf,1,62,5572,"Kudlu Chikkakere, Bgp Layout Kudlu Vill ,Bengaluru",,,,linked_report_month,"E (Irrigation, industrial cooling and controlled waste)",13,13.0,1.9,1.9,8.1,8.1,723,723.0,3,3.0,,,23,23.0
+2023-10-01,KSPCB_Bengaluru_Lakes_2023-10.pdf,1,63,5571,"Kudlu Doddakere, Kudlu Vill,Bengaluru",,,,linked_report_month,"E (Irrigation, industrial cooling and controlled waste)",13,13.0,3.5,3.5,8.1,8.1,724,724.0,3,3.0,,,24,24.0
+2023-10-01,KSPCB_Bengaluru_Lakes_2023-10.pdf,1,64,5574,"Anjanapura Lake ( Avala Halli Lake) Anjanapura,Bengaluru",,,,linked_report_month,"D (Propagation of wild life,fisheries)",6,6.0,4.5,4.5,6.9,6.9,530,530.0,2,2.0,,,23,23.0
+2023-10-01,KSPCB_Bengaluru_Lakes_2023-10.pdf,1,65,3602,BELLANDUR LAKE,,,,linked_report_month,"E (Irrigation, industrial cooling and controlled waste)",51,51.0,1.9,1.9,7.1,7.1,997,997.0,4,4.0,,,21,21.0
+2023-10-01,KSPCB_Bengaluru_Lakes_2023-10.pdf,1,66,3600,SHIVAPURA TANK,,,,linked_report_month,"E (Irrigation, industrial cooling and controlled waste)",27,27.0,1.8,1.8,7.3,7.3,2320,2320.0,8.89,8.89,,,25,25.0
+2023-10-01,KSPCB_Bengaluru_Lakes_2023-10.pdf,1,67,3601,KARIHOBANAHALLI LAKE,,,,linked_report_month,"E (Irrigation, industrial cooling and controlled waste)",17,17.0,2.1,2.1,7.1,7.1,1438,1438.0,5.47,5.47,,,24.5,24.5
+2023-10-01,KSPCB_Bengaluru_Lakes_2023-10.pdf,1,68,3607,KALKERE TANK,,,,linked_report_month,"E (Irrigation, industrial cooling and controlled waste)",15,15.0,2.8,2.8,6.7,6.7,866,866.0,3.32,3.32,,,25.5,25.5
+2023-10-01,KSPCB_Bengaluru_Lakes_2023-10.pdf,1,69,4519,RAMPURA LAKE,,,,linked_report_month,"E (Irrigation, industrial cooling and controlled waste)",77,77.0,0.3(BDL),,7.3,7.3,1457,1457.0,5.59,5.59,,,24,24.0
+2023-10-01,KSPCB_Bengaluru_Lakes_2023-10.pdf,1,70,3604,DODDANEKKUNDI LAKE,,,,linked_report_month,"D (Propagation of wild life,fisheries)",4,4.0,4.2,4.2,6.7,6.7,381,381.0,1.46,1.46,,,25.2,25.2
+2023-10-01,KSPCB_Bengaluru_Lakes_2023-10.pdf,1,71,4097,KACHOHALLI LAKE,,,,linked_report_month,"D (Propagation of wild life,fisheries)",8,8.0,4.8,4.8,6.8,6.8,508,508.0,1.5,1.5,,,25,25.0
+2023-10-01,KSPCB_Bengaluru_Lakes_2023-10.pdf,1,72,4538,MACHOHALLI LAKE,,,,linked_report_month,"D (Propagation of wild life,fisheries)",7.2,7.2,5,5.0,6.6,6.6,505,505.0,1.7,1.7,,,24,24.0
+2023-10-01,KSPCB_Bengaluru_Lakes_2023-10.pdf,1,73,4094,GANGONDANAHALLI LAKE,,,,linked_report_month,"E (Irrigation, industrial cooling and controlled waste)",72,72.0,0.3(BDL),,6.8,6.8,1493,1493.0,6,6.0,,,25,25.0
+2023-10-01,KSPCB_Bengaluru_Lakes_2023-10.pdf,1,74,3599,ANCHEPALYA LAKE,,,,linked_report_month,"E (Irrigation, industrial cooling and controlled waste)",62,62.0,0.3(BDL),,7,7.0,1289,1289.0,5,5.0,,,25,25.0
+2023-10-01,KSPCB_Bengaluru_Lakes_2023-10.pdf,1,75,4539,DODDABIDARAKALLU LAKE,,,,linked_report_month,"E (Irrigation, industrial cooling and controlled waste)",17,17.0,2.4,2.4,6.7,6.7,2191,2191.0,12,12.0,,,24,24.0
+2023-10-01,KSPCB_Bengaluru_Lakes_2023-10.pdf,1,76,3606,DASARAHALLI TANK,,,,linked_report_month,"E (Irrigation, industrial cooling and controlled waste)",18,18.0,2.6,2.6,6.7,6.7,602,602.0,1.5,1.5,,,25,25.0
+2023-10-01,KSPCB_Bengaluru_Lakes_2023-10.pdf,1,77,4540,KAMMAGONDANAHALLI LAKE,,,,linked_report_month,"E (Irrigation, industrial cooling and controlled waste)",18,18.0,2.5,2.5,7.8,7.8,550,550.0,1.8,1.8,,,25,25.0
+2023-10-01,KSPCB_Bengaluru_Lakes_2023-10.pdf,1,78,5559,"Shettihalli Lake, Mallasandra Gudde Lake Bengaluru",,,,linked_report_month,"D (Propagation of wild life,fisheries)",17,17.0,2.8,2.8,7.2,7.2,558,558.0,1.8,1.8,,,25,25.0
+2023-10-01,KSPCB_Bengaluru_Lakes_2023-10.pdf,1,79,4506,ABBIGERE LAKE,,,,linked_report_month,"D (Propagation of wild life,fisheries)",8,8.0,4.6,4.6,7,7.0,840,840.0,3,3.0,,,24,24.0
+2023-10-01,KSPCB_Bengaluru_Lakes_2023-10.pdf,1,80,4095,CHIKKABANAVARA LAKE,,,,linked_report_month,"D (Propagation of wild life,fisheries)",8,8.0,4.7,4.7,6.8,6.8,785,785.0,3,3.0,,,25,25.0
+2023-10-01,KSPCB_Bengaluru_Lakes_2023-10.pdf,1,81,3597,HESARAGHATTA LAKE,,,,linked_report_month,"D (Propagation of wild life,fisheries)",5,5.0,5.2,5.2,7.5,7.5,520,520.0,2,2.0,,,24,24.0
+2023-10-01,KSPCB_Bengaluru_Lakes_2023-10.pdf,1,82,4541,ALUR LAKE,,,,linked_report_month,"D (Propagation of wild life,fisheries)",4,4.0,6.1,6.1,7.3,7.3,528,528.0,2,2.0,,,24,24.0
+2023-10-01,KSPCB_Bengaluru_Lakes_2023-10.pdf,1,83,4513,RAMAMMANA KERE,,,,linked_report_month,"D (Propagation of wild life,fisheries)",5,5.0,5.2,5.2,7.3,7.3,520,520.0,2,2.0,,,24,24.0
+2023-10-01,KSPCB_Bengaluru_Lakes_2023-10.pdf,1,84,4535,GUBBALAL LAKE,,,,linked_report_month,"D (Propagation of wild life,fisheries)",4,4.0,5.8,5.8,6.5,6.5,384,384.0,1.14,1.14,,,25,25.0
+2023-10-01,KSPCB_Bengaluru_Lakes_2023-10.pdf,1,85,3596,NAYANDANAHALLI TANK,,,,linked_report_month,"D (Propagation of wild life,fisheries)",6,6.0,5.2,5.2,7.9,7.9,872,872.0,4,4.0,,,26,26.0
+2023-10-01,KSPCB_Bengaluru_Lakes_2023-10.pdf,1,86,3633,SUBRAMANYAPURA TANK,,,,linked_report_month,"D (Propagation of wild life,fisheries)",8,8.0,4.3,4.3,7.3,7.3,620,620.0,3,3.0,,,27,27.0
+2023-10-01,KSPCB_Bengaluru_Lakes_2023-10.pdf,1,87,3640,UTTARAHALLI DORAIKERE,,,,linked_report_month,"E (Irrigation, industrial cooling and controlled waste)",15,15.0,1.2,1.2,7.3,7.3,321,321.0,1.29,1.29,,,27,27.0
+2023-10-01,KSPCB_Bengaluru_Lakes_2023-10.pdf,1,88,4536,HOSAKEREHALLI LAKE,,,,linked_report_month,"D (Propagation of wild life,fisheries)",6,6.0,5.3,5.3,7.6,7.6,698,698.0,2,2.0,,,28,28.0
+2023-10-01,KSPCB_Bengaluru_Lakes_2023-10.pdf,1,89,3634,DEVARAKERE TANK,,,,linked_report_month,"D (Propagation of wild life,fisheries)",5,5.0,5.8,5.8,6.5,6.5,376,376.0,1.1,1.1,,,27,27.0
+2023-10-01,KSPCB_Bengaluru_Lakes_2023-10.pdf,1,90,3641,DHOREKERE TANK,,,,linked_report_month,"E (Irrigation, industrial cooling and controlled waste)",14,14.0,1.8,1.8,7,7.0,427,427.0,1.31,1.31,,,25,25.0
+2023-10-01,KSPCB_Bengaluru_Lakes_2023-10.pdf,1,91,4531,RAYASANDRA LAKE,,,,linked_report_month,"E (Irrigation, industrial cooling and controlled waste)",24,24.0,0.4,0.4,7,7.0,1286,1286.0,5.1,5.1,,,25,25.0
+2023-10-01,KSPCB_Bengaluru_Lakes_2023-10.pdf,1,92,4530,KAMMASANDRA LAKE,,,,linked_report_month,"E (Irrigation, industrial cooling and controlled waste)",67,67.0,0.3(BDL),,7,7.0,1952,1952.0,7.6,7.6,,,25,25.0
+2023-10-01,KSPCB_Bengaluru_Lakes_2023-10.pdf,1,93,4107,"RMIUVEGRA LDUARK,S BHEINNGA APLINUARKUINI NEAR MUGALUR BRIDGE",,,,linked_report_month,"E (Irrigation, industrial cooling and controlled waste)",16,16.0,2,2.0,7.2,7.2,1165,1165.0,4.2,4.2,,,22,22.0
+2023-10-01,KSPCB_Bengaluru_Lakes_2023-10.pdf,1,94,4532,CHANDAPURA LAKE,,,,linked_report_month,"E (Irrigation, industrial cooling and controlled waste)",10,10.0,3.5,3.5,7.3,7.3,1180,1180.0,5.6,5.6,,,25,25.0
+2023-10-01,KSPCB_Bengaluru_Lakes_2023-10.pdf,1,95,4527,SHEELAVANTA-WHITEFIELD LAKE,,,,linked_report_month,"D (Propagation of wild life,fisheries)",6,6.0,5.4,5.4,7.6,7.6,614,614.0,2,2.0,,,21,21.0
+2023-10-01,KSPCB_Bengaluru_Lakes_2023-10.pdf,1,96,4524,PATTANDUR AGRAHARA LAKE,,,,linked_report_month,"E (Irrigation, industrial cooling and controlled waste)",16,16.0,3.2,3.2,6.7,6.7,1572,1572.0,5,5.0,,,21,21.0
+2023-10-01,KSPCB_Bengaluru_Lakes_2023-10.pdf,1,97,4523,NALLURAHALLI LAKE,,,,linked_report_month,"D (Propagation of wild life,fisheries)",5,5.0,5.7,5.7,6.8,6.8,616,616.0,2,2.0,,,24,24.0
+2023-10-01,KSPCB_Bengaluru_Lakes_2023-10.pdf,1,98,5560,"Hoodi (Rajapalya Lake) Itpl Main Road, Near Hoodi,Bengaluru",,,,linked_report_month,"D (Propagation of wild life,fisheries)",7,7.0,5,5.0,6.7,6.7,1562,1562.0,5,5.0,,,24,24.0
+2023-10-01,KSPCB_Bengaluru_Lakes_2023-10.pdf,1,99,4525,SEETHARAMPALYA LAKE,,,,linked_report_month,"D (Propagation of wild life,fisheries)",4,4.0,6.1,6.1,7.4,7.4,489,489.0,1,1.0,,,23.5,23.5
+2023-10-01,KSPCB_Bengaluru_Lakes_2023-10.pdf,1,100,4514,SADARAMANGALA LAKE,,,,linked_report_month,"D (Propagation of wild life,fisheries)",4,4.0,6,6.0,6.5,6.5,774,774.0,3,3.0,,,25,25.0
+2023-10-01,KSPCB_Bengaluru_Lakes_2023-10.pdf,1,101,4518,GARUDACHARPALYA TANK,,,,linked_report_month,"D (Propagation of wild life,fisheries)",5,5.0,5.7,5.7,6.5,6.5,750,750.0,3,3.0,,,24.5,24.5
+2023-10-01,KSPCB_Bengaluru_Lakes_2023-10.pdf,1,102,3610,TUBARAHALLI TANK,,,,linked_report_month,"D (Propagation of wild life,fisheries)",6,6.0,5.4,5.4,7.2,7.2,575,575.0,2,2.0,,,25.2,25.2
+2023-10-01,KSPCB_Bengaluru_Lakes_2023-10.pdf,1,103,4503,MADHURE TANK,,,,linked_report_month,"D (Propagation of wild life,fisheries)",10,10.0,4.6,4.6,6.5,6.5,300,300.0,0.62,0.62,,,26,26.0
+2023-10-01,KSPCB_Bengaluru_Lakes_2023-10.pdf,1,104,4516,KUNDALAHALLI LAKE,,,,linked_report_month,"D (Propagation of wild life,fisheries)",8,8.0,4.9,4.9,7.8,7.8,1256,1256.0,5,5.0,,,25,25.0
+2023-10-01,KSPCB_Bengaluru_Lakes_2023-10.pdf,1,105,4520,CHINNAPPANAHALLI LAKE,,,,linked_report_month,"D (Propagation of wild life,fisheries)",5,5.0,6,6.0,7.7,7.7,614,614.0,2,2.0,,,25,25.0
+2023-10-01,KSPCB_Bengaluru_Lakes_2023-10.pdf,1,106,5561,"Munekolalu Lake ,Marathahalli, East Taluka ,Bengaluru",,,,linked_report_month,"D (Propagation of wild life,fisheries)",6,6.0,4.5,4.5,7.4,7.4,567,567.0,2,2.0,,,25,25.0
+2023-10-01,KSPCB_Bengaluru_Lakes_2023-10.pdf,1,107,5562,"Mahadevpura Lake, K. R. Puram , Bangalore East Taluka",,,,linked_report_month,"D (Propagation of wild life,fisheries)",8,8.0,4.4,4.4,8.2,8.2,580,580.0,2,2.0,,,25,25.0
+2023-10-01,KSPCB_Bengaluru_Lakes_2023-10.pdf,1,108,3608,VARTHUR LAKE,,,,linked_report_month,"E (Irrigation, industrial cooling and controlled waste)",30,30.0,0.3(BDL),,6.9,6.9,1303,1303.0,5,5.0,,,25,25.0
+2023-10-01,KSPCB_Bengaluru_Lakes_2023-10.pdf,1,109,3632,VEERAPURA TANK,,,,linked_report_month,"D (Propagation of wild life,fisheries)",10,10.0,4.4,4.4,7.1,7.1,520,520.0,1.7,1.7,,,27,27.0
+2023-10-01,KSPCB_Bengaluru_Lakes_2023-10.pdf,1,110,4522,VIBHUTHIPURA LAKE,,,,linked_report_month,"D (Propagation of wild life,fisheries)",8,8.0,4.6,4.6,6.6,6.6,624,624.0,3,3.0,,,25,25.0
+2023-10-01,KSPCB_Bengaluru_Lakes_2023-10.pdf,1,111,5565,Kannur Lake,,,,linked_report_month,"D (Propagation of wild life,fisheries)",4,4.0,4.2,4.2,6.7,6.7,381,381.0,1.46,1.46,,,20,20.0
+2023-10-01,KSPCB_Bengaluru_Lakes_2023-10.pdf,1,112,3594,SankeyTank,,,,linked_report_month,"D (Propagation of wild life,fisheries)",4,4.0,5.1,5.1,7.7,7.7,562,562.0,2,2.0,,,27,27.0
+2023-10-01,KSPCB_Bengaluru_Lakes_2023-10.pdf,1,113,4096,Andrahalli Lake,,,,linked_report_month,"E (Irrigation, industrial cooling and controlled waste)",39,39.0,0.5(BDL),,6.7,6.7,1185,1185.0,5,5.0,,,27,27.0
+2023-10-01,KSPCB_Bengaluru_Lakes_2023-10.pdf,1,114,3598,Herohalli Lake,,,,linked_report_month,"D (Propagation of wild life,fisheries)",5,5.0,6,6.0,7,7.0,423,423.0,2,2.0,,,25,25.0
+2023-10-01,KSPCB_Bengaluru_Lakes_2023-10.pdf,1,115,4512,Vishwaneedam dam Lake,,,,linked_report_month,"D (Propagation of wild life,fisheries)",4,4.0,6.1,6.1,6.8,6.8,470,470.0,2,2.0,,,23,23.0
+2023-10-01,KSPCB_Bengaluru_Lakes_2023-10.pdf,1,116,5558,Kannahalli Lake,,,,linked_report_month,"D (Propagation of wild life,fisheries)",9,9.0,4.8,4.8,7,7.0,1387,1387.0,6,6.0,,,25,25.0
+2023-12-01,KSPCB_Bengaluru_Lakes_2023-12.pdf,1,2,1388,UCLESNOTORRE OLAF KFEIS THR BARINEEINDGIN G,,,,linked_report_month,,8,8.0,4.6,4.6,8,8.0,332,332.0,1.15,1.15,96,96.0,,
+2023-12-01,KSPCB_Bengaluru_Lakes_2023-12.pdf,1,3,2778,RTIIPVPEARG AORNKDAAVNAATHHAI LALTI RESERVOIR,,,,linked_report_month,,21,21.0,1.8,1.8,7.5,7.5,1374,1374.0,5.3,5.3,168,168.0,,
+2023-12-01,KSPCB_Bengaluru_Lakes_2023-12.pdf,1,4,3589,MADIWALA TANK,,,,linked_report_month,,11,11.0,3.1,3.1,6.8,6.8,616,616.0,2,2.0,104,104.0,,
+2023-12-01,KSPCB_Bengaluru_Lakes_2023-12.pdf,1,5,3590,LALBAGH TANK,,,,linked_report_month,,6,6.0,6.6,6.6,8.4,8.4,448,448.0,2,2.0,56,56.0,,
+2023-12-01,KSPCB_Bengaluru_Lakes_2023-12.pdf,1,6,3591,KEMPAMBUDHI TANK,,,,linked_report_month,,15,15.0,3.2,3.2,7.3,7.3,462,462.0,1.77,1.77,121,121.0,,
+2023-12-01,KSPCB_Bengaluru_Lakes_2023-12.pdf,1,7,3592,YEDIYUR TANK,,,,linked_report_month,,5,5.0,4.7,4.7,6.8,6.8,271,271.0,1.04,1.04,121,121.0,,
+2023-12-01,KSPCB_Bengaluru_Lakes_2023-12.pdf,1,8,3593,ULSOOR LAKE TEMPLE,,,,linked_report_month,,7,7.0,5,5.0,8.1,8.1,333,333.0,1.16,1.16,84,84.0,,
+2023-12-01,KSPCB_Bengaluru_Lakes_2023-12.pdf,1,9,3594,SANKEY TANK,,,,linked_report_month,,8,8.0,4.4,4.4,7.76,7.76,491,491.0,1.1,1.1,96,96.0,,
+2023-12-01,KSPCB_Bengaluru_Lakes_2023-12.pdf,1,10,3595,BYRASANDRA TANK,,,,linked_report_month,,16,16.0,3.1,3.1,6.9,6.9,459,459.0,2,2.0,112,112.0,,
+2023-12-01,KSPCB_Bengaluru_Lakes_2023-12.pdf,1,11,3596,NAYANDANAHALLI TANK,,,,linked_report_month,,40,40.0,1.2,1.2,7.2,7.2,902,902.0,3.1,3.1,192,192.0,,
+2023-12-01,KSPCB_Bengaluru_Lakes_2023-12.pdf,1,12,3597,HESARAGHATTA LAKE,,,,linked_report_month,,9,9.0,4.3,4.3,7.8,7.8,281,281.0,1.8,1.8,91,91.0,,
+2023-12-01,KSPCB_Bengaluru_Lakes_2023-12.pdf,1,13,3598,HEROHALLI TANK,,,,linked_report_month,,5,5.0,4.3,4.3,7.5,7.5,390,390.0,0.85,0.85,67,67.0,,
+2023-12-01,KSPCB_Bengaluru_Lakes_2023-12.pdf,1,14,3599,ANCHEPALYA LAKE,,,,linked_report_month,,7,7.0,4.2,4.2,7.2,7.2,386,386.0,0.96,0.96,83,83.0,,
+2023-12-01,KSPCB_Bengaluru_Lakes_2023-12.pdf,1,15,3600,SHIVAPURA TANK,,,,linked_report_month,,10,10.0,4.1,4.1,8.2,8.2,589,589.0,2,2.0,120,120.0,,
+2023-12-01,KSPCB_Bengaluru_Lakes_2023-12.pdf,1,16,3601,KARIHOBANAHALLI LAKE,,,,linked_report_month,,9,9.0,4.3,4.3,7.06,7.06,2137,2137.0,7.4,7.4,107,107.0,,
+2023-12-01,KSPCB_Bengaluru_Lakes_2023-12.pdf,1,17,3602,BELLANDUR LAKE,,,,linked_report_month,,7,7.0,4.2,4.2,7.5,7.5,1061,1061.0,4.1,4.1,68,68.0,,
+2023-12-01,KSPCB_Bengaluru_Lakes_2023-12.pdf,1,18,3603,V( KENR GPAUIRYAYMA NLAAKKEER )E,,,,linked_report_month,,13,13.0,3.3,3.3,6.9,6.9,1463,1463.0,5.6,5.6,115,115.0,,
+2023-12-01,KSPCB_Bengaluru_Lakes_2023-12.pdf,1,19,3604,DODDANEKKUNDI LAKE,,,,linked_report_month,,8,8.0,4.6,4.6,7.2,7.2,1714,1714.0,7,7.0,92,92.0,,
+2023-12-01,KSPCB_Bengaluru_Lakes_2023-12.pdf,1,20,3605,SYHEELTEMTYA LLLAAKPEPA,,,,linked_report_month,,18,18.0,1,1.0,7.5,7.5,1315,1315.0,5,5.0,140,140.0,,
+2023-12-01,KSPCB_Bengaluru_Lakes_2023-12.pdf,1,21,3606,DASARAHALLI TANK,,,,linked_report_month,,6,6.0,4.4,4.4,7.5,7.5,424,424.0,0.92,0.92,74,74.0,,
+2023-12-01,KSPCB_Bengaluru_Lakes_2023-12.pdf,1,22,3607,KALKERE TANK,,,,linked_report_month,,17,17.0,2.3,2.3,7.9,7.9,926,926.0,3,3.0,NA,,,
+2023-12-01,KSPCB_Bengaluru_Lakes_2023-12.pdf,1,23,3608,VARTHUR LAKE,,,,linked_report_month,,21,21.0,1.2,1.2,6.8,6.8,1248,1248.0,4.8,4.8,164,164.0,,
+2023-12-01,KSPCB_Bengaluru_Lakes_2023-12.pdf,1,24,3609,IBBALUR LAKE,,,,linked_report_month,,8,8.0,4.2,4.2,7.3,7.3,588,588.0,NA,,72,72.0,,
+2023-12-01,KSPCB_Bengaluru_Lakes_2023-12.pdf,1,25,3610,TUBARAHALLI TANK,,,,linked_report_month,,4,4.0,6.2,6.2,7.8,7.8,571,571.0,2,2.0,40,40.0,,
+2023-12-01,KSPCB_Bengaluru_Lakes_2023-12.pdf,1,26,3611,KAIKONDANAHALLI LAKE,,,,linked_report_month,,18,18.0,2.9,2.9,7.2,7.2,1886,1886.0,7.2,7.2,133,133.0,,
+2023-12-01,KSPCB_Bengaluru_Lakes_2023-12.pdf,1,27,3612,AGARAM LAKE,,,,linked_report_month,,5,5.0,5.3,5.3,7.3,7.3,802,802.0,2.8,2.8,49,49.0,,
+2023-12-01,KSPCB_Bengaluru_Lakes_2023-12.pdf,1,28,3613,GOTTIGERE LAKE,,,,linked_report_month,,4,4.0,6.1,6.1,7.8,7.8,788,788.0,3,3.0,48,48.0,,
+2023-12-01,KSPCB_Bengaluru_Lakes_2023-12.pdf,1,29,3614,PUTTENAHALLI LAKE,,,,linked_report_month,,6,6.0,5.6,5.6,7.7,7.7,534,534.0,2.15,2.15,60,60.0,,
+2023-12-01,KSPCB_Bengaluru_Lakes_2023-12.pdf,1,30,3615,ARAKERE LAKE,,,,linked_report_month,,29,29.0,3,3.0,7,7.0,448,448.0,2,2.0,172,172.0,,
+2023-12-01,KSPCB_Bengaluru_Lakes_2023-12.pdf,1,31,3616,KALENA AGRAHARA LAKE,,,,linked_report_month,,13,13.0,4.2,4.2,7.4,7.4,539,539.0,2,2.0,116,116.0,,
+2023-12-01,KSPCB_Bengaluru_Lakes_2023-12.pdf,1,32,3617,HULIMAVU LAKE,,,,linked_report_month,,29,29.0,2.4,2.4,6.8,6.8,610,610.0,2,2.0,176,176.0,,
+2023-12-01,KSPCB_Bengaluru_Lakes_2023-12.pdf,1,33,3618,SINGASANDRA LAKE,,,,linked_report_month,,8,8.0,2.6,2.6,6.9,6.9,625,625.0,2.2,2.2,76,76.0,,
+2023-12-01,KSPCB_Bengaluru_Lakes_2023-12.pdf,1,34,3619,BEGUR TANK,,,,linked_report_month,,35,35.0,2.5,2.5,6.9,6.9,540,540.0,2,2.0,184,184.0,,
+2023-12-01,KSPCB_Bengaluru_Lakes_2023-12.pdf,1,35,3620,APAGRRAAPHPAARNAA L AKE,,,,linked_report_month,,8,8.0,2.6,2.6,7.5,7.5,863,863.0,3.6,3.6,83,83.0,,
+2023-12-01,KSPCB_Bengaluru_Lakes_2023-12.pdf,1,36,3621,HARALUR LAKE,,,,linked_report_month,,16,16.0,3.1,3.1,6.8,6.8,905,905.0,NA,,120,120.0,,
+2023-12-01,KSPCB_Bengaluru_Lakes_2023-12.pdf,1,37,3622,SOMASUNDRAPALYA LAKE,,,,linked_report_month,,6,6.0,4.8,4.8,7.8,7.8,748,748.0,3.2,3.2,55,55.0,,
+2023-12-01,KSPCB_Bengaluru_Lakes_2023-12.pdf,1,38,3623,ANEKAL DODDAKERE TANK,,,,linked_report_month,,8,8.0,4.7,4.7,7.1,7.1,827,827.0,3.3,3.3,79,79.0,,
+2023-12-01,KSPCB_Bengaluru_Lakes_2023-12.pdf,1,39,3624,PUTTENAHALLI LAKE,,,,linked_report_month,,5,5.0,5.1,5.1,7,7.0,459,459.0,1.76,1.76,49,49.0,,
+2023-12-01,KSPCB_Bengaluru_Lakes_2023-12.pdf,1,40,3625,HEBBAL LAKE,,,,linked_report_month,,4,4.0,5.3,5.3,6.9,6.9,462,462.0,1.79,1.79,44,44.0,,
+2023-12-01,KSPCB_Bengaluru_Lakes_2023-12.pdf,1,41,3626,NAGAVARA LAKE,,,,linked_report_month,,7.2,7.2,5,5.0,8.1,8.1,547,547.0,1.9,1.9,68,68.0,,
+2023-12-01,KSPCB_Bengaluru_Lakes_2023-12.pdf,1,42,3627,JAKKUR LAKE,,,,linked_report_month,,5,5.0,5.2,5.2,6.9,6.9,564,564.0,2.16,2.16,47,47.0,,
+2023-12-01,KSPCB_Bengaluru_Lakes_2023-12.pdf,1,43,3628,AMRUTHAHALLI LAKE,,,,linked_report_month,,7.3,7.3,5.1,5.1,7.9,7.9,565,565.0,1.9,1.9,68,68.0,,
+2023-12-01,KSPCB_Bengaluru_Lakes_2023-12.pdf,1,44,3629,ALLALASANDRA LAKE,,,,linked_report_month,,4,4.0,5.7,5.7,7.1,7.1,456,456.0,1.59,1.59,40,40.0,,
+2023-12-01,KSPCB_Bengaluru_Lakes_2023-12.pdf,1,45,3630,YELAHANKA TANK,,,,linked_report_month,,4,4.0,5.4,5.4,7,7.0,560,560.0,2.11,2.11,40,40.0,,
+2023-12-01,KSPCB_Bengaluru_Lakes_2023-12.pdf,1,46,3632,VEERAPURA TANK,,,,linked_report_month,,5,5.0,6,6.0,7.3,7.3,437,437.0,1.5,1.5,52,52.0,,
+2023-12-01,KSPCB_Bengaluru_Lakes_2023-12.pdf,1,47,3633,SUBRAMANYAPURA TANK,,,,linked_report_month,,4,4.0,5.5,5.5,8.2,8.2,788,788.0,2.7,2.7,52,52.0,,
+2023-12-01,KSPCB_Bengaluru_Lakes_2023-12.pdf,1,48,3634,DEVARAKERE TANK,,,,linked_report_month,,16,16.0,2.2,2.2,7.2,7.2,279,279.0,0.86,0.86,124,124.0,,
+2023-12-01,KSPCB_Bengaluru_Lakes_2023-12.pdf,1,49,3635,MALATHAHALLI LAKE,,,,linked_report_month,,9,9.0,4.3,4.3,7.9,7.9,913,913.0,2.09,2.09,104,104.0,,
+2023-12-01,KSPCB_Bengaluru_Lakes_2023-12.pdf,1,50,3636,HOSKERE LAKE,,,,linked_report_month,,7,7.0,4.6,4.6,6.9,6.9,582,582.0,1,1.0,75,75.0,,
+2023-12-01,KSPCB_Bengaluru_Lakes_2023-12.pdf,1,51,3638,YELACHENAHALLI LAKE,,,,linked_report_month,,NA,,,,,,,,NA,,NA,,,
+2023-12-01,KSPCB_Bengaluru_Lakes_2023-12.pdf,1,52,3640,UTTARAHALLI DORAIKERE,,,,linked_report_month,,6,6.0,5.4,5.4,8.6,8.6,268,268.0,0.75,0.75,56,56.0,,
+2023-12-01,KSPCB_Bengaluru_Lakes_2023-12.pdf,1,53,3641,DHOREKERE TANK,,,,linked_report_month,,7,7.0,4.8,4.8,8.7,8.7,356,356.0,1.1,1.1,84,84.0,,
+2023-12-01,KSPCB_Bengaluru_Lakes_2023-12.pdf,1,54,3642,JIGANI TANK,,,,linked_report_month,,8,8.0,4.8,4.8,7.1,7.1,851,851.0,3.2,3.2,74,74.0,,
+2023-12-01,KSPCB_Bengaluru_Lakes_2023-12.pdf,1,55,3643,BENNIGANAHALLI LAKE,,,,linked_report_month,,4,4.0,4.5,4.5,6.7,6.7,521,521.0,2.23,2.23,45,45.0,,
+2023-12-01,KSPCB_Bengaluru_Lakes_2023-12.pdf,1,56,3655,MATHIKERE TANK,,,,linked_report_month,,6,6.0,4.6,4.6,8.2,8.2,405,405.0,1,1.0,74,74.0,,
+2023-12-01,KSPCB_Bengaluru_Lakes_2023-12.pdf,1,57,4094,GANGONDANAHALLI LAKE,,,,linked_report_month,,51,51.0,0.3(BDL),,7.2,7.2,1996,1996.0,5,5.0,352,352.0,,
+2023-12-01,KSPCB_Bengaluru_Lakes_2023-12.pdf,1,58,4095,CHIKKABANAVARA LAKE,,,,linked_report_month,,12,12.0,3.4,3.4,7.3,7.3,1353,1353.0,3.9,3.9,122,122.0,,
+2023-12-01,KSPCB_Bengaluru_Lakes_2023-12.pdf,1,59,4096,ANDHRAHALLI LAKE,,,,linked_report_month,,45,45.0,3.6,3.6,7.3,7.3,2166,2166.0,9,9.0,236,236.0,,
+2023-12-01,KSPCB_Bengaluru_Lakes_2023-12.pdf,1,60,4097,KACHOHALLI LAKE,,,,linked_report_month,,7,7.0,4.3,4.3,6.8,6.8,1624,1624.0,3.9,3.9,87,87.0,,
+2023-12-01,KSPCB_Bengaluru_Lakes_2023-12.pdf,1,63,4525,SEETHARAMPALYA LAKE,,,,linked_report_month,,4,4.0,5.1,5.1,6.9,6.9,1023,1023.0,3.9,3.9,40,40.0,,
+2023-12-01,KSPCB_Bengaluru_Lakes_2023-12.pdf,1,64,4526,DEVASANDRA LAKE,,,,linked_report_month,,4,4.0,4.2,4.2,6.5,6.5,392,392.0,1.53,1.53,40,40.0,,
+2023-12-01,KSPCB_Bengaluru_Lakes_2023-12.pdf,1,65,4527,SWHHEIETLEAFVIEALNDT LAA-KE,,,,linked_report_month,,4,4.0,4.9,4.9,8.2,8.2,1165,1165.0,4.5,4.5,45,45.0,,
+2023-12-01,KSPCB_Bengaluru_Lakes_2023-12.pdf,1,66,4528,DODDAKANNEHALLI LAKE,,,,linked_report_month,,7,7.0,4.5,4.5,6.9,6.9,530,530.0,1.9,1.9,61,61.0,,
+2023-12-01,KSPCB_Bengaluru_Lakes_2023-12.pdf,1,67,4530,KAMMASANDRA LAKE,,,,linked_report_month,,17,17.0,2.1,2.1,7.7,7.7,2020,2020.0,8.7,8.7,112,112.0,,
+2023-12-01,KSPCB_Bengaluru_Lakes_2023-12.pdf,1,68,4531,RAYASANDRA LAKE,,,,linked_report_month,,20,20.0,1.6,1.6,7.7,7.7,1699,1699.0,6.9,6.9,137,137.0,,
+2023-12-01,KSPCB_Bengaluru_Lakes_2023-12.pdf,1,69,4532,CHANDAPURA LAKE,,,,linked_report_month,,18,18.0,2,2.0,7.8,7.8,1948,1948.0,8.6,8.6,117,117.0,,
+2023-12-01,KSPCB_Bengaluru_Lakes_2023-12.pdf,1,70,4533,ULLALU LAKE,,,,linked_report_month,,6,6.0,4.4,4.4,6.58,6.58,770,770.0,1.3,1.3,74,74.0,,
+2023-12-01,KSPCB_Bengaluru_Lakes_2023-12.pdf,1,71,4534,SOMPURA LAKE,,,,linked_report_month,,4,4.0,6.1,6.1,8.2,8.2,1090,1090.0,3.7,3.7,36,36.0,,
+2023-12-01,KSPCB_Bengaluru_Lakes_2023-12.pdf,1,72,4535,GUBBALAL LAKE,,,,linked_report_month,,39,39.0,2.6,2.6,6.8,6.8,302,302.0,1,1.0,116,116.0,,
+2023-12-01,KSPCB_Bengaluru_Lakes_2023-12.pdf,1,73,4536,HOSAKEREHALLI LAKE,,,,linked_report_month,,4,4.0,5.8,5.8,7.2,7.2,755,755.0,2.6,2.6,44,44.0,,
+2023-12-01,KSPCB_Bengaluru_Lakes_2023-12.pdf,1,74,4537,CHINNAKURCHI KERE,,,,linked_report_month,,7,7.0,4.5,4.5,8.2,8.2,1096,1096.0,2.5,2.5,74,74.0,,
+2023-12-01,KSPCB_Bengaluru_Lakes_2023-12.pdf,1,75,4538,MACHOHALLI LAKE,,,,linked_report_month,,6,6.0,4.2,4.2,7.38,7.38,2170,2170.0,5.7,5.7,74,74.0,,
+2023-12-01,KSPCB_Bengaluru_Lakes_2023-12.pdf,1,76,4539,DODDABIDARAKALLU LAKE,,,,linked_report_month,,20,20.0,0.3(BDL),,7.14,7.14,1485,1485.0,3.2,3.2,227,227.0,,
+2023-12-01,KSPCB_Bengaluru_Lakes_2023-12.pdf,1,77,4540,KLAAKMEMAGONDANAHALLI,,,,linked_report_month,,6,6.0,4.2,4.2,7.5,7.5,972,972.0,2.1,2.1,70,70.0,,
+2023-12-01,KSPCB_Bengaluru_Lakes_2023-12.pdf,1,78,4541,ALUR LAKE,,,,linked_report_month,,11,11.0,4.2,4.2,6.9,6.9,142,142.0,0.4,0.4,105,105.0,,
+2023-12-01,KSPCB_Bengaluru_Lakes_2023-12.pdf,1,79,4542,BASAVANAPURA LAKE,,,,linked_report_month,,5,5.0,5.7,5.7,7.8,7.8,409,409.0,1,1.0,60,60.0,,
+2023-12-01,KSPCB_Bengaluru_Lakes_2023-12.pdf,1,80,4543,KODI SINGASANDRA LAKE,,,,linked_report_month,,8,8.0,2.8,2.8,7.1,7.1,500,500.0,2.1,2.1,77,77.0,,
+2023-12-01,KSPCB_Bengaluru_Lakes_2023-12.pdf,1,81,4544,KOTHANURU LAKE,,,,linked_report_month,,7,7.0,5.1,5.1,7.1,7.1,422,422.0,2,2.0,64,64.0,,
+2023-12-01,KSPCB_Bengaluru_Lakes_2023-12.pdf,1,82,4547,M(SAWNAGRAAMNAAN KAUPNATLEY)A LAKE,,,,linked_report_month,,6,6.0,4.9,4.9,7.3,7.3,607,607.0,2.8,2.8,50,50.0,,
+2023-12-01,KSPCB_Bengaluru_Lakes_2023-12.pdf,1,83,5558,"BKeanngnaalhuarluli Lake Kannahalli,",,,,linked_report_month,,8,8.0,4.4,4.4,7.5,7.5,1168,1168.0,2.3,2.3,82,82.0,,
+2023-12-01,KSPCB_Bengaluru_Lakes_2023-12.pdf,1,84,5559,"GShuedtdtieh aLllai kLea kBee,n Mgaalullrausandra",,,,linked_report_month,,14,14.0,2.7,2.7,6.6,6.6,624,624.0,NA,,127,127.0,,
+2023-12-01,KSPCB_Bengaluru_Lakes_2023-12.pdf,1,85,5560,"Hoodi (Rajapalya Lake) Itpl Main Road, Near Hoodi,Bengaluru",,,,linked_report_month,,4,4.0,5.9,5.9,7.1,7.1,1049,1049.0,4,4.0,43,43.0,,
+2023-12-01,KSPCB_Bengaluru_Lakes_2023-12.pdf,1,86,5561,"EMausnt eTkaolulaklua L,Baekneg ,aMluarruathahalli,",,,,linked_report_month,,8,8.0,4.8,4.8,8.4,8.4,540,540.0,2,2.0,92,92.0,,
+2023-12-01,KSPCB_Bengaluru_Lakes_2023-12.pdf,1,87,5562,"MK.a Rha. dPeuvrpaumra ,ÂB a nLgaakleo,r e East Taluka",,,,linked_report_month,,10,10.0,4.1,4.1,8.2,8.2,589,589.0,2,2.0,120,120.0,,
+2023-12-01,KSPCB_Bengaluru_Lakes_2023-12.pdf,1,88,5563,"SBeagtteahraahllia lLlia ,k Be aBnagaavloarnea pEuarsat Road",,,,linked_report_month,,12,12.0,1.6,1.6,7.1,7.1,872,872.0,4,4.0,128,128.0,,
+2023-12-01,KSPCB_Bengaluru_Lakes_2023-12.pdf,1,89,5564,"KMaaninn aRmoaandg ,a lBae Lnagkaelo Hreoskote",,,,linked_report_month,,6,6.0,5.2,5.2,7.6,7.6,1781,1781.0,4,4.0,52,52.0,,
+2023-12-01,KSPCB_Bengaluru_Lakes_2023-12.pdf,1,90,5565,KHaennnnuurr LRaokaed NBeenarg aBlyo re,,,,linked_report_month,,8,8.0,5.4,5.4,8.2,8.2,662,662.0,1.9,1.9,77,77.0,,
+2023-12-01,KSPCB_Bengaluru_Lakes_2023-12.pdf,1,93,5571,"KKuuddlluu VDiolld,Bdeankgearelu, ru",,,,linked_report_month,,40,40.0,1.1,1.1,6.5,6.5,612,612.0,2.35,2.35,200,200.0,,
+2023-12-01,KSPCB_Bengaluru_Lakes_2023-12.pdf,1,94,5572,"KKuuddlluu CVhilli k,Bkaeknegraelu, rBugp Layout",,,,linked_report_month,,4,4.0,4.6,4.6,7.1,7.1,850,850.0,3.4,3.4,44,44.0,,
+2023-12-01,KSPCB_Bengaluru_Lakes_2023-12.pdf,1,95,5574,"AAnnjjaannaappuurraa ,LBaekneg a(l uArvuala Halli Lake)",,,,linked_report_month,,7,7.0,5,5.0,7,7.0,406,406.0,2,2.0,72,72.0,,
+2023-08-01,KSPCB_Bengaluru_Lakes_2023-08.pdf,1,1,4530,KAMMASANDRA LAKE,,,Aug,reported_month,"E (Irrigation, industrial cooling",28,28.0,0.3(BDL),,7.4,7.4,1394,1394.0,7.3,7.3,192,192.0,,
+2023-08-01,KSPCB_Bengaluru_Lakes_2023-08.pdf,1,2,5575,"Hanchanal Lake ,Hanchanal Vill,Bengaluru",,,Aug,reported_month,"D (Propagation of wild life,fisheries)",3.9,3.9,5.1,5.1,6.9,6.9,1187,1187.0,12,12.0,60,60.0,,
+2023-08-01,KSPCB_Bengaluru_Lakes_2023-08.pdf,1,3,3645,DEVARAYASAMUDRA LAKE,,,Aug,reported_month,"D (Propagation of wild life, fisheries)",7,7.0,4.1,4.1,7.4,7.4,466,466.0,8,8.0,72,72.0,,
+2023-08-01,KSPCB_Bengaluru_Lakes_2023-08.pdf,1,4,5589,"Mallapura Kere, Mallapura Vill, Nh-13, Hospet Road Chitradurga,Bengaluru",,,Aug,reported_month,"D (Propagation of wild life, fisheries)",28.2,28.2,0.3(BDL),,7.8,7.8,1480,1480.0,1.95,1.95,44,44.0,,
+2023-08-01,KSPCB_Bengaluru_Lakes_2023-08.pdf,1,5,3648,MYDALA TANK,,,Aug,reported_month,"D (Propagation of wild life, fisheries)",4,4.0,5.6,5.6,7,7.0,250,250.0,6,6.0,40,40.0,,
+2023-08-01,KSPCB_Bengaluru_Lakes_2023-08.pdf,1,6,3644,MULBAGALU LAKE,,,Aug,reported_month,industrial cooling and controlled,20,20.0,2.9,2.9,7.9,7.9,1196,1196.0,4,4.0,136,136.0,,
+2023-08-01,KSPCB_Bengaluru_Lakes_2023-08.pdf,1,7,3621,HARALUR LAKE,,,Aug,reported_month,industrial cooling and controlled,17,17.0,2,2.0,8.2,8.2,968,968.0,3.7,3.7,117,117.0,,
+2023-08-01,KSPCB_Bengaluru_Lakes_2023-08.pdf,1,8,5571,"Kudlu Doddakere, Kudlu Vill,Bengaluru",,,Aug,reported_month,"D (Propagation of wild life,fisheries)",10,10.0,4.1,4.1,8.5,8.5,708,708.0,3,3.0,99,99.0,,
+2023-08-01,KSPCB_Bengaluru_Lakes_2023-08.pdf,1,9,5572,"Kudlu Chikkakere, Bgp Layout Kudlu Vill ,Bengaluru",,,Aug,reported_month,"D (Propagation of wild life,fisheries)",11,11.0,4.1,4.1,8.5,8.5,710,710.0,3,3.0,104,104.0,,
+2023-08-01,KSPCB_Bengaluru_Lakes_2023-08.pdf,1,10,3611,KAIKONDANAHALLI LAKE,,,Aug,reported_month,"D (Propagation of wild life,fisheries)",9,9.0,4.4,4.4,8.5,8.5,762,762.0,3.3,3.3,88,88.0,,
+2023-08-01,KSPCB_Bengaluru_Lakes_2023-08.pdf,1,11,4529,KASAVANAHALLI LAKE,,,Aug,reported_month,"D (Propagation of wild life,fisheries)",8,8.0,4.6,4.6,7.5,7.5,630,630.0,2.9,2.9,74,74.0,,
+2023-08-01,KSPCB_Bengaluru_Lakes_2023-08.pdf,1,12,3620,PARAPPANA AGRAHARA LAKE,,,Aug,reported_month,industrial cooling and controlled,12,12.0,3.4,3.4,8,8.0,904,904.0,3.7,3.7,119,119.0,,
+2023-08-01,KSPCB_Bengaluru_Lakes_2023-08.pdf,1,13,4528,DODDAKANNEHALLI LAKE,,,Aug,reported_month,"D (Propagation of wild life,fisheries)",9,9.0,4.4,4.4,8.5,8.5,769,769.0,3,3.0,80,80.0,,
+2023-08-01,KSPCB_Bengaluru_Lakes_2023-08.pdf,1,14,4521,DEVARABEESANAHALLI LAKE,,,Aug,reported_month,"D (Propagation of wild life,fisheries)",7,7.0,5.2,5.2,7.7,7.7,1272,1272.0,5.9,5.9,69,69.0,,
+2023-08-01,KSPCB_Bengaluru_Lakes_2023-08.pdf,1,15,5570,"Soulkere, Kaikondrahalli Vill,Bengaluru",,,Aug,reported_month,"D (Propagation of wild life,fisheries)",8,8.0,4.5,4.5,7.5,7.5,1265,1265.0,5.9,5.9,73,73.0,,
+2023-08-01,KSPCB_Bengaluru_Lakes_2023-08.pdf,1,16,4542,BASAVANAPURA LAKE,,,Aug,reported_month,"D (Propagation of wild life,fisheries)",5,5.0,5.7,5.7,7.8,7.8,310,310.0,1,1.0,64,64.0,,
+2023-08-01,KSPCB_Bengaluru_Lakes_2023-08.pdf,1,17,3616,KALENA AGRAHARA LAKE,,,Aug,reported_month,"D (Propagation of wild life,fisheries)",5,5.0,5.8,5.8,7.7,7.7,338,338.0,1,1.0,60,60.0,,
+2023-08-01,KSPCB_Bengaluru_Lakes_2023-08.pdf,1,18,3613,GOTTIGERE LAKE,,,Aug,reported_month,"D (Propagation of wild life,fisheries)",5,5.0,5.8,5.8,7.7,7.7,833,833.0,3,3.0,68,68.0,,
+2023-08-01,KSPCB_Bengaluru_Lakes_2023-08.pdf,1,19,3615,ARAKERE LAKE,,,Aug,reported_month,"D (Propagation of wild life,fisheries)",5,5.0,5.7,5.7,7.8,7.8,332,332.0,1,1.0,48,48.0,,
+2023-08-01,KSPCB_Bengaluru_Lakes_2023-08.pdf,1,20,3619,BEGUR TANK,,,Aug,reported_month,"D (Propagation of wild life,fisheries)",6,6.0,5.4,5.4,7.7,7.7,825,825.0,3,3.0,56,56.0,,
+2023-08-01,KSPCB_Bengaluru_Lakes_2023-08.pdf,2,1,4543,KODI SINGASANDRA LAKE,,,Aug,reported_month,"D (Propagation of wild life,fisheries)",4,4.0,6.1,6.1,7.7,7.7,1012,1012.0,4,4.0,44,44.0,,
+2023-08-01,KSPCB_Bengaluru_Lakes_2023-08.pdf,2,2,3618,SINGASANDRA LAKE,,,Aug,reported_month,"D (Propagation of wild life,fisheries)",7,7.0,4.7,4.7,8,8.0,898,898.0,3,3.0,88,88.0,,
+2023-08-01,KSPCB_Bengaluru_Lakes_2023-08.pdf,2,3,3590,LALBAGH TANK,,,Aug,reported_month,"D (Propagation of wild life,fisheries)",12,12.0,4.1,4.1,6.7,6.7,495,495.0,1.4,1.4,116,116.0,,
+2023-08-01,KSPCB_Bengaluru_Lakes_2023-08.pdf,2,4,4504,SARAKKI LAKE,,,Aug,reported_month,"D (Propagation of wild life,fisheries)",7,7.0,5,5.0,7.4,7.4,813,813.0,2.4,2.4,68,68.0,,
+2023-08-01,KSPCB_Bengaluru_Lakes_2023-08.pdf,2,5,3638,YELACHENAHALLI LAKE,,,Aug,reported_month,"D (Propagation of wild life,fisheries)",10,10.0,4.4,4.4,7.1,7.1,333,333.0,1,1.0,102,102.0,,
+2023-08-01,KSPCB_Bengaluru_Lakes_2023-08.pdf,2,6,3592,YEDIYUR TANK,,,Aug,reported_month,"D (Propagation of wild life,fisheries)",11,11.0,4.2,4.2,7.4,7.4,251,251.0,0.73,0.73,109,109.0,,
+2023-08-01,KSPCB_Bengaluru_Lakes_2023-08.pdf,2,7,3591,KEMPAMBUDHI TANK,,,Aug,reported_month,industrial cooling and controlled,12,12.0,3.1,3.1,6.8,6.8,538,538.0,1.6,1.6,110,110.0,,
+2023-08-01,KSPCB_Bengaluru_Lakes_2023-08.pdf,2,8,5566,"Basavanapura Lake Ayyappa Nagr Main Road , K. R. Puram , Bengaluru",,,Aug,reported_month,"D (Propagation of wild life,fisheries)",6,6.0,4.8,4.8,6.5,6.5,1059,1059.0,1,1.0,56,56.0,,
+2023-08-01,KSPCB_Bengaluru_Lakes_2023-08.pdf,2,9,3605,YELEMALLAPPA SHETTY LAKE,,,Aug,reported_month,industrial cooling and controlled,13,13.0,2.8,2.8,6.5,6.5,1190,1190.0,2.38,2.38,116,116.0,,
+2023-08-01,KSPCB_Bengaluru_Lakes_2023-08.pdf,2,10,4515,BHATTARAHALLI LAKE,,,Aug,reported_month,"D (Propagation of wild life,fisheries)",7,7.0,4.8,4.8,7.7,7.7,815,815.0,2.14,2.14,60,60.0,,
+2023-08-01,KSPCB_Bengaluru_Lakes_2023-08.pdf,2,11,3643,BENNIGANAHALLI LAKE,,,Aug,reported_month,"D (Propagation of wild life,fisheries)",4,4.0,4.9,4.9,6.9,6.9,491,491.0,1.88,1.88,46,46.0,,
+2023-08-01,KSPCB_Bengaluru_Lakes_2023-08.pdf,2,12,3603,VENGAIYYANAKERE( KR PURAM LAKE ),,,Aug,reported_month,"D (Propagation of wild life,fisheries)",4,4.0,4.8,4.8,6.9,6.9,1420,1420.0,5.45,5.45,46,46.0,,
+2023-08-01,KSPCB_Bengaluru_Lakes_2023-08.pdf,2,13,4526,DEVASANDRA LAKE,,,Aug,reported_month,"D (Propagation of wild life,fisheries)",4,4.0,5,5.0,6.7,6.7,428,428.0,1.64,1.64,41,41.0,,
+2023-08-01,KSPCB_Bengaluru_Lakes_2023-08.pdf,2,14,5563,"Segehalli Lake Baavanapura Road Battarahalli , Bangalore East",,,Aug,reported_month,industrial cooling and controlled,18,18.0,2.9,2.9,7.2,7.2,840,840.0,3.22,3.22,156,156.0,,
+2023-08-01,KSPCB_Bengaluru_Lakes_2023-08.pdf,2,15,5564,"Kannamangala Lake Hoskote Main Road , Bengalore",,,Aug,reported_month,"D (Propagation of wild life,fisheries)",4,4.0,5.1,5.1,6.9,6.9,2041,2041.0,7.83,7.83,40,40.0,,
+2023-08-01,KSPCB_Bengaluru_Lakes_2023-08.pdf,2,16,3614,PUTTENAHALLI LAKE,,,Aug,reported_month,"D (Propagation of wild life,fisheries)",4,4.0,4.2,4.2,7.2,7.2,390,390.0,2,2.0,40,40.0,,
+2023-08-01,KSPCB_Bengaluru_Lakes_2023-08.pdf,2,17,5567,"Doddakallasandra Lake,Bengaluru",,,Aug,reported_month,"D (Propagation of wild life,fisheries)",4,4.0,4.3,4.3,6.9,6.9,410,410.0,2,2.0,44,44.0,,
+2023-08-01,KSPCB_Bengaluru_Lakes_2023-08.pdf,2,18,4544,KOTHANURU LAKE,,,Aug,reported_month,"D (Propagation of wild life,fisheries)",5,5.0,4.3,4.3,7.1,7.1,379,379.0,2,2.0,48,48.0,,
+2023-08-01,KSPCB_Bengaluru_Lakes_2023-08.pdf,2,19,5574,"Anjanapura Lake ( Avala Halli Lake) Anjanapura,Bengaluru",,,Aug,reported_month,"D (Propagation of wild life,fisheries)",9,9.0,4,4.0,6.9,6.9,416,416.0,2,2.0,88,88.0,,
+2023-08-01,KSPCB_Bengaluru_Lakes_2023-08.pdf,2,20,3602,BELLANDUR LAKE,,,Aug,reported_month,industrial cooling and controlled,18,18.0,0.3(BDL),,6.9,6.9,1186,1186.0,2.8,2.8,192,192.0,,
+2023-08-01,KSPCB_Bengaluru_Lakes_2023-08.pdf,2,21,3589,MADIWALA TANK,,,Aug,reported_month,"D (Propagation of wild life,fisheries)",8,8.0,4.8,4.8,7.3,7.3,1170,1170.0,3,3.0,95,95.0,,
+2023-08-01,KSPCB_Bengaluru_Lakes_2023-08.pdf,3,1,4547,MANGAMANAPALYA LAKE(SWARANA KUNTE),,,Aug,reported_month,"D (Propagation of wild life,fisheries)",7,7.0,4.3,4.3,7.3,7.3,1168,1168.0,3,3.0,89,89.0,,
+2023-08-01,KSPCB_Bengaluru_Lakes_2023-08.pdf,3,2,3622,SOMASUNDRAPALYA LAKE,,,Aug,reported_month,"D (Propagation of wild life,fisheries)",8,8.0,4.5,4.5,7.4,7.4,796,796.0,2,2.0,90,90.0,,
+2023-08-01,KSPCB_Bengaluru_Lakes_2023-08.pdf,3,3,3609,IBBALUR LAKE,,,Aug,reported_month,"D (Propagation of wild life,fisheries)",6,6.0,4.3,4.3,7.2,7.2,1027,1027.0,2.2,2.2,75,75.0,,
+2023-08-01,KSPCB_Bengaluru_Lakes_2023-08.pdf,3,4,3612,AGARAM LAKE,,,Aug,reported_month,"D (Propagation of wild life,fisheries)",6,6.0,4.4,4.4,7.3,7.3,795,795.0,2,2.0,75,75.0,,
+2023-08-01,KSPCB_Bengaluru_Lakes_2023-08.pdf,3,5,3642,JIGANI TANK,,,Aug,reported_month,"D (Propagation of wild life,fisheries)",9,9.0,4,4.0,7.7,7.7,896,896.0,4,4.0,84,84.0,,
+2023-08-01,KSPCB_Bengaluru_Lakes_2023-08.pdf,3,6,3594,SANKEY TANK,,,Aug,reported_month,"D (Propagation of wild life,fisheries)",7,7.0,4.9,4.9,7.6,7.6,549,549.0,1.6,1.6,69,69.0,,
+2023-08-01,KSPCB_Bengaluru_Lakes_2023-08.pdf,3,7,3624,PUTTENAHALLI LAKE,,,Aug,reported_month,"D (Propagation of wild life,fisheries)",11,11.0,4.1,4.1,7.1,7.1,754,754.0,2.2,2.2,112,112.0,,
+2023-08-01,KSPCB_Bengaluru_Lakes_2023-08.pdf,3,8,3625,HEBBAL LAKE,,,Aug,reported_month,"D (Propagation of wild life,fisheries)",11,11.0,4.2,4.2,7,7.0,750,750.0,2.2,2.2,107,107.0,,
+2023-08-01,KSPCB_Bengaluru_Lakes_2023-08.pdf,3,9,3629,ALLALASANDRA LAKE,,,Aug,reported_month,industrial cooling and controlled,13,13.0,3.2,3.2,6.9,6.9,1119,1119.0,3.2,3.2,129,129.0,,
+2023-08-01,KSPCB_Bengaluru_Lakes_2023-08.pdf,3,10,3630,YELAHANKA TANK,,,Aug,reported_month,industrial cooling and controlled,13,13.0,3,3.0,6.9,6.9,1207,1207.0,3.5,3.5,131,131.0,,
+2023-08-01,KSPCB_Bengaluru_Lakes_2023-08.pdf,3,11,3627,JAKKUR LAKE,,,Aug,reported_month,industrial cooling and controlled,23,23.0,2.8,2.8,7.2,7.2,1207,1207.0,4.63,4.63,160,160.0,,
+2023-08-01,KSPCB_Bengaluru_Lakes_2023-08.pdf,3,12,3626,NAGAVARA LAKE,,,Aug,reported_month,"D (Propagation of wild life,fisheries)",4,4.0,6.1,6.1,7.1,7.1,640,640.0,2.45,2.45,41,41.0,,
+2023-08-01,KSPCB_Bengaluru_Lakes_2023-08.pdf,3,13,4507,CHELEKERE LAKE,,,Aug,reported_month,"D (Propagation of wild life,fisheries)",4,4.0,6.6,6.6,6.7,6.7,559,559.0,2.14,2.14,40,40.0,,
+2023-08-01,KSPCB_Bengaluru_Lakes_2023-08.pdf,3,14,4508,SINGAPURA LAKE,,,Aug,reported_month,"D (Propagation of wild life,fisheries)",4,4.0,5.4,5.4,7.2,7.2,758,758.0,2.91,2.91,45,45.0,,
+2023-08-01,KSPCB_Bengaluru_Lakes_2023-08.pdf,3,15,4509,NARASIPURA LAKE,,,Aug,reported_month,"D (Propagation of wild life,fisheries)",4,4.0,6.5,6.5,6.9,6.9,589,589.0,2.26,2.26,44,44.0,,
+2023-08-01,KSPCB_Bengaluru_Lakes_2023-08.pdf,3,16,4510,RACHENAHALLI LAKE,,,Aug,reported_month,industrial cooling and controlled,17,17.0,3.1,3.1,7.1,7.1,1209,1209.0,4.73,4.73,136,136.0,,
+2023-08-01,KSPCB_Bengaluru_Lakes_2023-08.pdf,3,17,4511,KOGILU KERE,,,Aug,reported_month,"D (Propagation of wild life,fisheries)",4,4.0,6.4,6.4,7,7.0,522,522.0,2,2.0,40,40.0,,
+2023-08-01,KSPCB_Bengaluru_Lakes_2023-08.pdf,3,18,4505,NELAMANGALA LAKE,,,Aug,reported_month,"D (Propagation of wild life,fisheries)",9,9.0,4.1,4.1,7.3,7.3,1692,1692.0,6,6.0,96,96.0,,
+2023-08-01,KSPCB_Bengaluru_Lakes_2023-08.pdf,3,19,3600,SHIVAPURA TANK,,,Aug,reported_month,industrial cooling and controlled,70,70.0,0.3(BDL),,7,7.0,2620,2620.0,8.8,8.8,317,317.0,,
+2023-08-01,KSPCB_Bengaluru_Lakes_2023-08.pdf,3,20,3601,KARIHOBANAHALLI LAKE,,,Aug,reported_month,industrial cooling and controlled,66,66.0,0.3(BDL),,6.8,6.8,2163,2163.0,8.2,8.2,300,300.0,,
+2023-08-01,KSPCB_Bengaluru_Lakes_2023-08.pdf,3,21,3632,VEERAPURA TANK,,,Aug,reported_month,"D (Propagation of wild life,fisheries)",4,4.0,6.1,6.1,7.1,7.1,588,588.0,2,2.0,40,40.0,,
+2023-08-01,KSPCB_Bengaluru_Lakes_2023-08.pdf,4,1,4503,MADHURE TANK,,,Aug,reported_month,"D (Propagation of wild life,fisheries)",4,4.0,6,6.0,7,7.0,589,589.0,2,2.0,44,44.0,,
+2023-08-01,KSPCB_Bengaluru_Lakes_2023-08.pdf,4,2,3598,HEROHALLI TANK,,,Aug,reported_month,"D (Propagation of wild life,fisheries)",7,7.0,4.2,4.2,7.6,7.6,1613,1613.0,7,7.0,76,76.0,,
+2023-08-01,KSPCB_Bengaluru_Lakes_2023-08.pdf,4,3,4512,VISWANEEDAM LAKE,,,Aug,reported_month,industrial cooling and controlled,186,186.0,0.3(BDL),,7.3,7.3,1438,1438.0,6,6.0,665,665.0,,
+2023-08-01,KSPCB_Bengaluru_Lakes_2023-08.pdf,4,4,5558,"Kannahalli Lake Kannahalli, Bengaluru",,,Aug,reported_month,industrial cooling and controlled,24,24.0,1.3,1.3,7.2,7.2,1688,1688.0,7,7.0,162,162.0,,
+2023-08-01,KSPCB_Bengaluru_Lakes_2023-08.pdf,4,5,4097,KACHOHALLI LAKE,,,Aug,reported_month,industrial cooling and controlled,124,124.0,0.3(BDL),,7.4,7.4,1687,1687.0,7,7.0,480,480.0,,
+2023-08-01,KSPCB_Bengaluru_Lakes_2023-08.pdf,4,6,4538,MACHOHALLI LAKE,,,Aug,reported_month,industrial cooling and controlled,225,225.0,0.3(BDL),,7.3,7.3,1565,1565.0,6,6.0,752,752.0,,
+2023-08-01,KSPCB_Bengaluru_Lakes_2023-08.pdf,4,7,4094,GANGONDANAHALLI LAKE,,,Aug,reported_month,industrial cooling and controlled,105,105.0,0.3(BDL),,7.3,7.3,1589,1589.0,6,6.0,442,442.0,,
+2023-08-01,KSPCB_Bengaluru_Lakes_2023-08.pdf,4,8,4514,SADARAMANGALA LAKE,,,Aug,reported_month,"D (Propagation of wild life,fisheries)",9,9.0,4.7,4.7,6.9,6.9,566,566.0,1.1,1.1,115,115.0,,
+2023-08-01,KSPCB_Bengaluru_Lakes_2023-08.pdf,4,9,4518,GARUDACHARPALYA TANK,,,Aug,reported_month,"D (Propagation of wild life,fisheries)",6,6.0,4.4,4.4,6.8,6.8,535,535.0,1,1.0,75,75.0,,
+2023-08-01,KSPCB_Bengaluru_Lakes_2023-08.pdf,4,10,5562,"MahadevpuraÂ Lake, K. R. Puram",,,Aug,reported_month,"D (Propagation of , Bangalore East Taluka4.6 wild life,fisheries)",7,7.0,,,8.2,8.2,569,569.0,0.92,0.92,80,80.0,,
+2023-08-01,KSPCB_Bengaluru_Lakes_2023-08.pdf,4,11,3610,TUBARAHALLI TANK,,,Aug,reported_month,"D (Propagation of wild life,fisheries)",9,9.0,4.4,4.4,6.9,6.9,784,784.0,1.4,1.4,104,104.0,,
+2023-08-01,KSPCB_Bengaluru_Lakes_2023-08.pdf,4,12,4516,KUNDALAHALLI LAKE,,,Aug,reported_month,"D (Propagation of wild life,fisheries)",9,9.0,4.8,4.8,7,7.0,1465,1465.0,3.8,3.8,116,116.0,,
+2023-08-01,KSPCB_Bengaluru_Lakes_2023-08.pdf,4,13,5561,"Munekolalu Lake ,Marathahalli, East Taluka ,Bengaluru",,,Aug,reported_month,"D (Propagation of wild life,fisheries)",6,6.0,4.8,4.8,6.8,6.8,779,779.0,1.5,1.5,75,75.0,,
+2023-08-01,KSPCB_Bengaluru_Lakes_2023-08.pdf,4,14,4520,CHINNAPPANAHALLI LAKE,,,Aug,reported_month,"D (Propagation of wild life,fisheries)",6,6.0,4.4,4.4,7.1,7.1,650,650.0,1.44,1.44,79,79.0,,
+2023-08-01,KSPCB_Bengaluru_Lakes_2023-08.pdf,4,15,4531,RAYASANDRA LAKE,,,Aug,reported_month,industrial cooling and controlled,23,23.0,0.3(BDL),,8.2,8.2,2186,2186.0,8,8.0,271,271.0,,
+2023-08-01,KSPCB_Bengaluru_Lakes_2023-08.pdf,4,16,4107,"RIVER DAKSHINA PINAKINI NEAR MUGALUR BRIDGE MUGALUR, BENGALURU",,,Aug,reported_month,industrial cooling and controlled,30,30.0,0.3(BDL),,7.2,7.2,1544,1544.0,4,4.0,330,330.0,,
+2023-08-01,KSPCB_Bengaluru_Lakes_2023-08.pdf,4,17,4522,VIBHUTHIPURA LAKE,,,Aug,reported_month,industrial cooling and controlled,15,15.0,1.8,1.8,7.7,7.7,767,767.0,2,2.0,128,128.0,,
+2023-08-01,KSPCB_Bengaluru_Lakes_2023-08.pdf,4,18,3608,VARTHUR LAKE,,,Aug,reported_month,industrial cooling and controlled,52,52.0,0.3(BDL),,6.5,6.5,1157,1157.0,3,3.0,340,340.0,,
+2023-08-01,KSPCB_Bengaluru_Lakes_2023-08.pdf,4,19,4527,SHEELAVANTA-WHITEFIELD LAKE,,,Aug,reported_month,"D (Propagation of wild life,fisheries)",10,10.0,4.2,4.2,7.8,7.8,1060,1060.0,3,3.0,92,92.0,,
+2023-08-01,KSPCB_Bengaluru_Lakes_2023-08.pdf,5,1,4524,PATTANDUR AGRAHARA LAKE,,,Aug,reported_month,"D (Propagation of wild life,fisheries)",6,6.0,4.8,4.8,6.8,6.8,1576,1576.0,4,4.0,56,56.0,,
+2023-08-01,KSPCB_Bengaluru_Lakes_2023-08.pdf,5,2,4523,NALLURAHALLI LAKE,,,Aug,reported_month,"D (Propagation of wild life,fisheries)",6,6.0,5.2,5.2,6.8,6.8,1571,1571.0,4,4.0,52,52.0,,
+2023-08-01,KSPCB_Bengaluru_Lakes_2023-08.pdf,5,3,5560,"Hoodi (Rajapalya Lake) Itpl Main Road, Near Hoodi,Bengaluru",,,Aug,reported_month,"D (Propagation of wild life,fisheries)",5,5.0,5.3,5.3,7.1,7.1,1620,1620.0,4,4.0,44,44.0,,
+2023-08-01,KSPCB_Bengaluru_Lakes_2023-08.pdf,5,4,4525,SEETHARAMPALYA LAKE,,,Aug,reported_month,"D (Propagation of wild life,fisheries)",10,10.0,4.1,4.1,6.6,6.6,588,588.0,2,2.0,88,88.0,,
+2023-08-01,KSPCB_Bengaluru_Lakes_2023-08.pdf,5,5,4096,ANDHRAHALLI LAKE,,,Aug,reported_month,industrial cooling and controlled,18,18.0,0.8,0.8,7.3,7.3,1258,1258.0,4.9,4.9,120,120.0,,
+2023-08-01,KSPCB_Bengaluru_Lakes_2023-08.pdf,5,6,4540,KAMMAGONDANAHALLI LAKE,,,Aug,reported_month,industrial cooling and controlled,18,18.0,0.8,0.8,7,7.0,874,874.0,4.2,4.2,116,116.0,,
+2023-08-01,KSPCB_Bengaluru_Lakes_2023-08.pdf,5,7,3606,DASARAHALLI TANK,,,Aug,reported_month,"D (Propagation of wild life,fisheries)",7,7.0,5.6,5.6,7,7.0,626,626.0,1.3,1.3,62,62.0,,
+2023-08-01,KSPCB_Bengaluru_Lakes_2023-08.pdf,5,8,4539,DODDABIDARAKALLU LAKE,,,Aug,reported_month,industrial cooling and controlled,18,18.0,0.5,0.5,7,7.0,1096,1096.0,5.2,5.2,122,122.0,,
+2023-08-01,KSPCB_Bengaluru_Lakes_2023-08.pdf,5,9,3599,ANCHEPALYA LAKE,,,Aug,reported_month,"D (Propagation of wild life,fisheries)",8,8.0,4.6,4.6,6.8,6.8,343,343.0,1.3,1.3,80,80.0,,
+2023-08-01,KSPCB_Bengaluru_Lakes_2023-08.pdf,5,10,4541,ALUR LAKE,,,Aug,reported_month,"D (Propagation of wild life,fisheries)",7,7.0,5.5,5.5,7.3,7.3,340,340.0,1.2,1.2,70,70.0,,
+2023-08-01,KSPCB_Bengaluru_Lakes_2023-08.pdf,5,11,4095,CHIKKABANAVARA LAKE,,,Aug,reported_month,"D (Propagation of wild life,fisheries)",7.3,7.3,5.3,5.3,6.7,6.7,405,405.0,1.5,1.5,68,68.0,,
+2023-08-01,KSPCB_Bengaluru_Lakes_2023-08.pdf,5,12,4513,RAMAMMANA KERE,,,Aug,reported_month,"D (Propagation of wild life,fisheries)",7,7.0,5.4,5.4,7.3,7.3,603,603.0,1.1,1.1,69,69.0,,
+2023-08-01,KSPCB_Bengaluru_Lakes_2023-08.pdf,5,13,2778,RIVER ARKAVATHI AT TIPPAGONDANAHALLI RESERVOIR,,,Aug,reported_month,"D (Propagation of wild life,fisheries)",8,8.0,4,4.0,7.4,7.4,2082,2082.0,8,8.0,84,84.0,,
+2023-08-01,KSPCB_Bengaluru_Lakes_2023-08.pdf,5,14,3597,HESARAGHATTA LAKE,,,Aug,reported_month,"D (Propagation of wild life,fisheries)",7,7.0,4.8,4.8,7.2,7.2,402,402.0,1.4,1.4,66,66.0,,
+2023-08-01,KSPCB_Bengaluru_Lakes_2023-08.pdf,5,15,5559,"Shettihalli Lake, Mallasandra Gudde Lake Bengaluru",,,Aug,reported_month,industrial cooling and controlled,17,17.0,3.2,3.2,7.2,7.2,1193,1193.0,4,4.0,124,124.0,,
+2023-08-01,KSPCB_Bengaluru_Lakes_2023-08.pdf,5,16,3607,KALKERE TANK,,,Aug,reported_month,"D (Propagation of wild life,fisheries)",12,12.0,4.1,4.1,7.3,7.3,590,590.0,1.7,1.7,116,116.0,,
+2023-08-01,KSPCB_Bengaluru_Lakes_2023-08.pdf,5,17,4519,RAMPURA LAKE,,,Aug,reported_month,industrial cooling and controlled,23,23.0,0.3(BDL),,7.2,7.2,2231,2231.0,6.8,6.8,189,189.0,,
+2023-08-01,KSPCB_Bengaluru_Lakes_2023-08.pdf,5,18,4535,GUBBALAL LAKE,,,Aug,reported_month,industrial cooling and controlled,124,124.0,0.3(BDL),,6.5,6.5,645,645.0,3,3.0,418,418.0,,
+2023-08-01,KSPCB_Bengaluru_Lakes_2023-08.pdf,5,19,3633,SUBRAMANYAPURA TANK,,,Aug,reported_month,"D (Propagation of wild life,fisheries)",15,15.0,7.2,7.2,7.5,7.5,903,903.0,3,3.0,128,128.0,,
+2023-08-01,KSPCB_Bengaluru_Lakes_2023-08.pdf,5,20,3634,DEVARAKERE TANK,,,Aug,reported_month,"D (Propagation of wild life,fisheries)",7,7.0,5.4,5.4,8,8.0,431,431.0,2,2.0,68,68.0,,
+2023-08-01,KSPCB_Bengaluru_Lakes_2023-08.pdf,6,1,4534,SOMPURA LAKE,,,Aug,reported_month,"D (Propagation of wild life,fisheries)",8,8.0,4.5,4.5,7.6,7.6,855,855.0,3,3.0,80,80.0,,
+2023-08-01,KSPCB_Bengaluru_Lakes_2023-08.pdf,6,2,3641,DHOREKERE TANK,,,Aug,reported_month,"D (Propagation of wild life,fisheries)",5,5.0,4.2,4.2,8,8.0,517,517.0,2,2.0,48,48.0,,
+2023-08-01,KSPCB_Bengaluru_Lakes_2023-08.pdf,6,3,3640,UTTARAHALLI DORAIKERE,,,Aug,reported_month,industrial cooling and controlled,170,170.0,0.3(BDL),,7.7,7.7,471,471.0,2,2.0,594,594.0,,

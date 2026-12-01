@@ -1,0 +1,13 @@
+scope,model,n_total,n,coverage,critical_n,f1,precision,recall,brier
+identical_V2_known_labels,v2_hysteresis,21,21,1.0,8,0.631578947368421,0.5454545454545454,0.75,
+identical_V2_known_labels,v2_raw,21,21,1.0,8,0.75,0.75,0.75,
+identical_V2_known_labels,v3_raw_with_fallback,21,21,1.0,8,0.75,0.75,0.75,
+identical_V2_known_labels,persistence_same_extended_labels,21,21,1.0,8,0.6153846153846154,0.8,0.5,
+newly_supported_labels_only,v2_hysteresis,26,0,0.0,0,,,,
+newly_supported_labels_only,v2_raw,26,0,0.0,0,,,,
+newly_supported_labels_only,v3_raw_with_fallback,26,25,0.9615384615384616,0,0.0,0.0,0.0,
+newly_supported_labels_only,persistence_same_extended_labels,26,25,0.9615384615384616,0,0.0,0.0,0.0,
+expanded_proxy_labels,v2_hysteresis,47,21,0.44680851063829785,8,0.631578947368421,0.5454545454545454,0.75,
+expanded_proxy_labels,v2_raw,47,21,0.44680851063829785,8,0.75,0.75,0.75,
+expanded_proxy_labels,v3_raw_with_fallback,47,46,0.9787234042553191,8,0.7058823529411765,0.6666666666666666,0.75,
+expanded_proxy_labels,persistence_same_extended_labels,47,46,0.9787234042553191,8,0.5714285714285714,0.6666666666666666,0.5,

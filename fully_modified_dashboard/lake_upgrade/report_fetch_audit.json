@@ -1,0 +1,98 @@
+{
+  "index": "https://lakesofbendakaluru.filtercoffee.dev/sources",
+  "all_report_links": [
+    {
+      "url": "https://data.opencity.in/dataset/bengaluru-lakes-data-and-reports",
+      "label": "Lakes in BBMP Custody (opens in a new tab)"
+    },
+    {
+      "url": "https://citizenmatters.in/wp-content/uploads/2022/07/Lake-groups-Shilpa-190722.pdf",
+      "label": "Lake groups in Bengaluru (directory) (opens in a new tab)"
+    },
+    {
+      "url": "https://prod-qt-images.s3.amazonaws.com/indiawaterportal/import/sites/default/files/iwp2/report_of_the_expert_committee_for_preservation_restoration_or_otherwise_of_the_existing_tanks_in_bangalore_metropolitan_area_laxman_rau_1986.pdf",
+      "label": "Report of the Expert Committee for Preservation, Restoration or Otherwise of the Existing Tanks in Bangalore Metropolitan Area (opens in a new tab)"
+    },
+    {
+      "url": "https://kspcb.karnataka.gov.in/sites/default/files/inline-files/Bengaluru%20Lakes%20July%20-2026.pdf",
+      "label": "Water Quality Data of Bengaluru Lakes for the Month of July-2026 (opens in a new tab)"
+    },
+    {
+      "url": "https://kspcb.karnataka.gov.in/sites/default/files/inline-files/Water%20Qauality%20data%20of%20Bengaluru%20lakes%20March-24.pdf",
+      "label": "Water Quality Data of Bengaluru lakes for the Month of March- 2024 (opens in a new tab)"
+    },
+    {
+      "url": "https://kspcb.karnataka.gov.in/sites/default/files/inline-files/Feb_24.pdf",
+      "label": "Water Quality Data of Bengaluru lakes for the Month of February- 202 (opens in a new tab)"
+    },
+    {
+      "url": "https://kspcb.karnataka.gov.in/sites/default/files/inline-files/Jan-24.pdf",
+      "label": "Water Quality Data of Bengaluru lakes for the Month of January- 2024 (opens in a new tab)"
+    },
+    {
+      "url": "https://kspcb.karnataka.gov.in/sites/default/files/inline-files/Dec%2023.pdf",
+      "label": "Water Quality Data of Bengaluru lakes for the Month of December- 2023 (opens in a new tab)"
+    },
+    {
+      "url": "https://kspcb.karnataka.gov.in/sites/default/files/inline-files/Bengaluru%20lakes%20Oct-23%20-15-11-2023.pdf",
+      "label": "Water Quality Data of Bengaluru lakes for the Month of October 2023 (opens in a new tab)"
+    },
+    {
+      "url": "https://kspcb.karnataka.gov.in/sites/default/files/inline-files/WL%20data%20sept.pdf",
+      "label": "Water Quality Data of Bengaluru lakes for the Month of September 2023 (opens in a new tab)"
+    },
+    {
+      "url": "https://kspcb.karnataka.gov.in/sites/default/files/inline-files/August-2023.pdf",
+      "label": "PDF Water Quality Data of Bengaluru Lakes for the Month of August -2023 (opens in a new tab)"
+    },
+    {
+      "url": "https://kspcb.karnataka.gov.in/sites/default/files/inline-files/July%20Lakes.pdf",
+      "label": "PDF Water Quality Data of Benagaluru Lakes for the Month of July-2023 (opens in a new tab)"
+    },
+    {
+      "url": "https://data.opencity.in/dataset/bengaluru-lakes-data-and-reports",
+      "label": "Jakkur Lake: analysis 2016 (opens in a new tab)"
+    },
+    {
+      "url": "https://data.opencity.in/dataset/bengaluru-lakes-data-and-reports",
+      "label": "Bangalore Lakes - Water Quality (2015) (opens in a new tab)"
+    }
+  ],
+  "downloaded": [
+    {
+      "month": "2023-12",
+      "source_url": "https://kspcb.karnataka.gov.in/sites/default/files/inline-files/Dec%2023.pdf",
+      "sha256": "6d7fccd300994d6a9c6c471dbb53d65553c55184984c46f73c6423e6a06b2ab9",
+      "status": "downloaded",
+      "bytes": 84238
+    },
+    {
+      "month": "2023-10",
+      "source_url": "https://kspcb.karnataka.gov.in/sites/default/files/inline-files/Bengaluru%20lakes%20Oct-23%20-15-11-2023.pdf",
+      "sha256": "09397fd88030cbdb5ec5b98484075c6273ceaf5ff1843e9f4b6914ae89ae635d",
+      "status": "downloaded",
+      "bytes": 92966
+    },
+    {
+      "month": "2023-09",
+      "source_url": "https://kspcb.karnataka.gov.in/sites/default/files/inline-files/WL%20data%20sept.pdf",
+      "sha256": "396a591fca3e0c0f6dab63b316646f8e46118b6fc42f04200bb31cba8a81f65c",
+      "status": "downloaded",
+      "bytes": 540177
+    },
+    {
+      "month": "2023-08",
+      "source_url": "https://kspcb.karnataka.gov.in/sites/default/files/inline-files/August-2023.pdf",
+      "sha256": "3f3e9d8d352a952274baccd4a2407dadeeb180d08d77b001643ef89a8ed81e42",
+      "status": "downloaded",
+      "bytes": 711484
+    },
+    {
+      "month": "2023-07",
+      "source_url": "https://kspcb.karnataka.gov.in/sites/default/files/inline-files/July%20Lakes.pdf",
+      "sha256": "9076cddd3522cb13d6dbe2f8ad0c4dbaaeb65c903dad693fa7cbb2d707ae77c0",
+      "status": "downloaded",
+      "bytes": 32012
+    }
+  ]
+}

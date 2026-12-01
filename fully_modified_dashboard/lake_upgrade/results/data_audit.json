@@ -1,0 +1,17 @@
+{
+  "initial_rows": 4248,
+  "initial_stations": 102,
+  "added_rows": 1309,
+  "added_known_station_rows": 238,
+  "added_regional_station_rows": 1071,
+  "added_regional_stations": 33,
+  "total_rows": 5557,
+  "total_station_series": 135,
+  "latest_measurement": "2026-07-01",
+  "added_by_source": {
+    "CPCB_measured_historical": 736,
+    "KSPCB_measured_pdf": 573
+  },
+  "new_report_rows_extracted": 497,
+  "new_report_months": 5
+}

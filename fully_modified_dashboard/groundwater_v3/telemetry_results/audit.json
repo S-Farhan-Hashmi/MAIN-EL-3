@@ -1,0 +1,18 @@
+{
+  "source_daily_rows": 4543,
+  "source_sensor_ids": 10,
+  "focus": [
+    "Bang Uni Ars Ls_1",
+    "Thalaghattapurapz_1",
+    "010316",
+    "011116"
+  ],
+  "horizons": [
+    30,
+    90
+  ],
+  "train_cutoff": "2025-06-30",
+  "calibration_origins": "2025-07-01 to 2025-09-30, targets before 2026",
+  "test_origins": "2026-01-01 onwards",
+  "note": "Separate telemetry daily median target; no manual series splicing, no historical V2 benchmark changes. Model selection on 2024\u20132025 expanding folds; 2026 test results exclude unobserved target days. Serial dependence and long outages limit generalization."
+}

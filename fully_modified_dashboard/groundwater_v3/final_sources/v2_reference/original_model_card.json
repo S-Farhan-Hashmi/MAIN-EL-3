@@ -1,0 +1,220 @@
+{
+  "model_version": "seasonal_groundwater_v2",
+  "selected_candidate": {
+    "name": "hgb_direct",
+    "kind": "hgb",
+    "offset": "none"
+  },
+  "model_config": {
+    "quantiles": [
+      0.1,
+      0.5,
+      0.9
+    ],
+    "max_iter": 200,
+    "learning_rate": 0.05,
+    "max_leaf_nodes": 8,
+    "min_samples_leaf": 10,
+    "l2_regularization": 1.0,
+    "random_state": 42,
+    "early_stopping": false,
+    "min_training_rows": 30,
+    "min_calibration_rows": 10,
+    "nominal_coverage": 0.8
+  },
+  "classifier_config": {
+    "watch_percentile": 75.0,
+    "critical_percentile": 90.0,
+    "min_train_observations": 8,
+    "critical_probability": 0.5,
+    "watch_probability": 0.5,
+    "watch_if_critical_probability": 0.2,
+    "promote_steps": 1,
+    "demote_steps": 2,
+    "hysteresis_max_gap_days": 400,
+    "max_change_m_per_30d": null,
+    "absolute_critical_depth_m": null,
+    "recharge_escalation": null
+  },
+  "split": {
+    "train_rows": 272,
+    "calibration_rows": 96,
+    "test_rows": 47,
+    "train_stations": 8,
+    "calibration_stations": 8,
+    "test_stations": 6,
+    "train_target_min": "1987-11-25",
+    "train_target_max": "2012-11-05",
+    "calibration_target_min": "2013-01-05",
+    "calibration_target_max": "2020-11-30",
+    "test_target_min": "2021-01-10",
+    "test_target_max": "2024-08-25",
+    "gap_train_to_calibration_days": 61,
+    "gap_calibration_to_test_days": 41
+  },
+  "feature_manifest": {
+    "numeric_features": [
+      "depth_now_m",
+      "prev_depth_m",
+      "depth_change_1_m",
+      "depth_change_2_m",
+      "days_since_prev_obs",
+      "origin_month",
+      "rainfall_prev_1m_mm",
+      "rainfall_prev_3m_mm",
+      "rainfall_prev_6m_mm",
+      "rainfall_prev_12m_mm",
+      "rainfall_12m_coverage_months",
+      "station_hist_mean_depth_m",
+      "next_season_hist_mean_depth_m",
+      "depth_anomaly_vs_next_season_m",
+      "depth_percentile_next_season",
+      "depth_trend_last4_m_per_year",
+      "seasonal_change_hist_m",
+      "rainfall_prev_3m_anomaly_mm",
+      "rainfall_prev_12m_anomaly_mm",
+      "rainfall_prev_3m_z"
+    ],
+    "categorical_features": [
+      "station_id",
+      "well_type",
+      "origin_season",
+      "nominal_next_season"
+    ],
+    "levels": {
+      "station_id": [
+        "124510077304001",
+        "124510077305001",
+        "124800077192001",
+        "124800077261501",
+        "125100077250001",
+        "125210077322001",
+        "125430077290001",
+        "125610077304001"
+      ],
+      "well_type": [
+        "Bore Well",
+        "Dug Well"
+      ],
+      "origin_season": [
+        "Aug",
+        "Jan",
+        "May",
+        "Nov"
+      ],
+      "nominal_next_season": [
+        "Aug",
+        "Jan",
+        "May",
+        "Nov"
+      ]
+    },
+    "encoded_feature_count": 42,
+    "encoded_feature_names": [
+      "depth_now_m",
+      "prev_depth_m",
+      "depth_change_1_m",
+      "depth_change_2_m",
+      "days_since_prev_obs",
+      "origin_month",
+      "rainfall_prev_1m_mm",
+      "rainfall_prev_3m_mm",
+      "rainfall_prev_6m_mm",
+      "rainfall_prev_12m_mm",
+      "rainfall_12m_coverage_months",
+      "station_hist_mean_depth_m",
+      "next_season_hist_mean_depth_m",
+      "depth_anomaly_vs_next_season_m",
+      "depth_percentile_next_season",
+      "depth_trend_last4_m_per_year",
+      "seasonal_change_hist_m",
+      "rainfall_prev_3m_anomaly_mm",
+      "rainfall_prev_12m_anomaly_mm",
+      "rainfall_prev_3m_z",
+      "station_id=124510077304001",
+      "station_id=124510077305001",
+      "station_id=124800077192001",
+      "station_id=124800077261501",
+      "station_id=125100077250001",
+      "station_id=125210077322001",
+      "station_id=125430077290001",
+      "station_id=125610077304001",
+      "station_id=__UNKNOWN__",
+      "well_type=Bore Well",
+      "well_type=Dug Well",
+      "well_type=__UNKNOWN__",
+      "origin_season=Aug",
+      "origin_season=Jan",
+      "origin_season=May",
+      "origin_season=Nov",
+      "origin_season=__UNKNOWN__",
+      "nominal_next_season=Aug",
+      "nominal_next_season=Jan",
+      "nominal_next_season=May",
+      "nominal_next_season=Nov",
+      "nominal_next_season=__UNKNOWN__"
+    ]
+  },
+  "training_rows": 272,
+  "training_target_min": "1987-11-25",
+  "training_target_max": "2012-11-05",
+  "input_files": {
+    "gw_tidy.csv": {
+      "sha256": "1aead41c5ad057b9bc1f921ba531179b5879506c537a0e9bfcf68d3cac21e87a"
+    },
+    "gw_seasonal.csv": {
+      "sha256": "f42f798883728d6261cb5f4c3cfdaf8bb5f1b48f16edd2122defd502ab284995"
+    },
+    "chirps_monthly_1981_2024.csv": {
+      "sha256": "d75c1b1010b5291d2ecf9e5749d21479518b84232e5a61c3a8075cbe56540ccd"
+    }
+  },
+  "environment": {
+    "python": "3.11.9",
+    "pandas": "2.3.3",
+    "numpy": "2.3.5",
+    "scikit-learn": "1.8.0",
+    "scipy": "1.17.1",
+    "matplotlib": "3.10.8",
+    "joblib": "1.5.3"
+  },
+  "cli_args": {
+    "data_dir": "C:\\Users\\chenn\\Downloads\\MAIN-EL-CLAUDE\\MAIN-EL-CLAUDE\\data\\processed\\groundwater",
+    "out_dir": "C:\\Users\\chenn\\Downloads\\MAIN-EL-CLAUDE\\MAIN-EL-CLAUDE\\reports\\groundwater_quantile_forecast",
+    "rain_file": "chirps_monthly_1981_2024.csv",
+    "train_end": "2012-12-31",
+    "calib_start": "2013-01-01",
+    "calib_end": "2020-12-31",
+    "test_start": "2021-01-01",
+    "min_gap_days": 30,
+    "max_iter": 200,
+    "max_leaf_nodes": 8,
+    "min_samples_leaf": 10,
+    "random_state": 42,
+    "watch_percentile": 75.0,
+    "critical_percentile": 90.0,
+    "min_classifier_obs": 8,
+    "hysteresis_max_gap_days": 400,
+    "primary_max_horizon_days": 365,
+    "candidate": "auto",
+    "bootstrap": 2000,
+    "forecast_latest": true,
+    "as_of": null,
+    "save_model": true,
+    "no_plots": false
+  },
+  "intended_use": "Research prototype for station-level seasonal groundwater depth forecasting and scenario analysis; not an operational warning system.",
+  "known_limitations": [
+    "No verified watershed mapping; station-level only, watershed_id is null.",
+    "Monthly CHIRPS rainfall; there is no future-rainfall forecast.",
+    "Eight stations; small, temporally dependent test set (47 rows).",
+    "The model beats persistence and the best simple baseline only by a small point estimate; paired bootstrap intervals include zero.",
+    "Calibrated 80% intervals are wide (mean about 8.4-8.7 m).",
+    "Latest-origin target dates are nominal, not observed; only 1 of 8 current rows is usable as a live forecast.",
+    "Stress labels are project-defined index rules, not official CGWB classes.",
+    "Groundwater provenance, units and extraction data still require verification; no extraction or recharge values were invented.",
+    "Research prototype, not an operational warning system."
+  ],
+  "artifact": "artifacts/seasonal_groundwater_v2.joblib",
+  "artifact_sha256": "5285060f7e57c0d540569b75557acbad3deacb69103a515afcdcfe12ba6ba7d2"
+}

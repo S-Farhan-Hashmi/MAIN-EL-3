@@ -1,0 +1,16 @@
+{
+  "resource_id": "b9a76d29-078e-4551-8092-e22f0e60bb45",
+  "source_url": "https://nwdp.nwic.gov.in/dataset/resource/b9a76d29-078e-4551-8092-e22f0e60bb45",
+  "retrieved_utc": "2026-11-29T05:30:44.567726+00:00",
+  "statewide_rows": 279340,
+  "selection_method": "district_filter_then_exact_bbox",
+  "queried_rows": 16787,
+  "local_rows": 1021,
+  "bbox": [
+    77.272229,
+    12.702479,
+    77.588611,
+    12.986216
+  ],
+  "sha256": "9c23f808cc07cf559d5dc62d09b1d231e27e4d9aaeedc02cf27253c174d366e1"
+}

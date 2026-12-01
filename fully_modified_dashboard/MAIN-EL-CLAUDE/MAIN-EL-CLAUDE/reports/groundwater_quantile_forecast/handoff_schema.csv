@@ -1,0 +1,27 @@
+column,description
+watershed_id,null in prototype; requires verified spatial mapping
+spatial_unit_type,always 'station' in the current prototype
+spatial_unit_id,station identifier used for audit/threshold lookup
+station_id,project monitoring station identifier (string)
+station_name,monitoring station display name
+origin_date,date of the latest observed groundwater depth (forecast origin)
+target_date,date of the next available observed seasonal groundwater reading
+season,target seasonal category (Jan/May/Aug/Nov)
+origin_season,season category at the forecast origin
+depth_now,"observed depth to water at the origin, metres below ground"
+q10,"calibrated lower depth forecast, metres below ground"
+q50,"median depth forecast, metres below ground"
+q90,"calibrated upper depth forecast, metres below ground"
+horizon_weeks,elapsed weeks to target date; not a fixed weekly horizon model
+forecast_horizon_days,actual elapsed days from origin to target
+forecast_horizon_weeks,actual elapsed days / 7; audit only
+recharge_class,optional; null because no defensible recharge classification exists
+interval_nominal,nominal interval coverage (0.80)
+interval_calibrated,whether split-conformal calibration was applied
+model_version,prototype model identifier
+forecast_issue_note,scope and null-watershed explanation
+target_date_basis,'observed' for evaluation rows; 'nominal' for target-free latest inference
+horizon_basis,'observed' when the target date is known; 'nominal' for operational inference
+origin_age_days,days between the latest observation and the issue/as-of date
+stale_origin,true when the latest observation is older than the staleness limit
+forecast_status,"current, stale_origin, target_date_in_past or retrospective_evaluation"

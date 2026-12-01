@@ -1,0 +1,20 @@
+{
+  "period": "2025_1",
+  "resource_id": "3f61f64b-0bd1-49f9-b9cf-d1623409fb38",
+  "district_filter": [
+    "Bengaluru Urban",
+    "Bengaluru Rural",
+    "Ramanagara",
+    "Bangalore Urban",
+    "Bangalore Rural",
+    "Ramanagaram"
+  ],
+  "box": [
+    12.74,
+    12.95,
+    77.3,
+    77.55
+  ],
+  "district_rows": 82346,
+  "box_rows": 3645
+}

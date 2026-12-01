@@ -1,0 +1,9 @@
+stp_id,parameter,unit,sample_rows,median,p90,first_report_date,last_report_date,status
+BWSSB-VV-DOD-20,pH,pH units,809,7.28,7.28,2018-10-23,2022-12-31,archived training-source samples; not current reuse certification
+BWSSB-VV-DOD-20,BOD,mg/L,809,7.2,7.2,2018-10-23,2022-12-31,archived training-source samples; not current reuse certification
+BWSSB-VV-DOD-20,COD,mg/L,809,40.0,42.0,2018-10-23,2022-12-31,archived training-source samples; not current reuse certification
+BWSSB-VV-DOD-20,TSS,mg/L,809,5.0,6.0,2018-10-23,2022-12-31,archived training-source samples; not current reuse certification
+BWSSB-VV-DOD-40,pH,pH units,1036,7.25,7.25,2020-04-01,2023-01-31,archived training-source samples; not current reuse certification
+BWSSB-VV-DOD-40,BOD,mg/L,1036,6.4,7.6,2020-04-01,2023-01-31,archived training-source samples; not current reuse certification
+BWSSB-VV-DOD-40,COD,mg/L,1036,32.0,38.0,2020-04-01,2023-01-31,archived training-source samples; not current reuse certification
+BWSSB-VV-DOD-40,TSS,mg/L,1036,5.0,6.5,2020-04-01,2023-01-31,archived training-source samples; not current reuse certification

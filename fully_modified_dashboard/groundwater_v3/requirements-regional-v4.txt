@@ -1,0 +1,6 @@
+-r requirements.txt
+rasterio==1.4.4
+shapely==2.2.0
+pyproj==3.7.2
+requests==2.34.2
+threadpoolctl==3.6.0

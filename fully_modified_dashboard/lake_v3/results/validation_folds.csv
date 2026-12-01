@@ -1,0 +1,5 @@
+block_start,block_end_exclusive,train_rows,validation_rows,corridor_validation_rows
+2025-01-01,2025-07-01,2094,562,62
+2025-07-01,2025-12-01,2656,482,55
+2025-12-01,2026-04-01,3138,383,43
+2026-04-01,2026-07-01,3521,266,25

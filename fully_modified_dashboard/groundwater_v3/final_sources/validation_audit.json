@@ -1,0 +1,18 @@
+{
+  "original_artifact_sha256": "5285060f7e57c0d540569b75557acbad3deacb69103a515afcdcfe12ba6ba7d2",
+  "v2_reconstruction_note": "Rebuilt from verified original source/config and original data; archived forecast equality checked.",
+  "original_47_reproduction_max_abs_difference_m": 3.552713678800501e-15,
+  "new_provisional_evaluation_rounds": 5,
+  "years": [
+    2024,
+    2025
+  ],
+  "origins_before_targets": true,
+  "proxy_critical_targets": 4,
+  "notes": [
+    "Republished round dates rather than exact acquisition days. Not used in fitting, selection, or old benchmark.",
+    "Earlier accepted 2024/25 rounds are available as prior history only in this retrospective sequential check.",
+    "Original V2 rainfall input uses the preceding complete month convention; no target observation enters the model.",
+    "Too few independently source-verified new outcomes for model promotion."
+  ]
+}

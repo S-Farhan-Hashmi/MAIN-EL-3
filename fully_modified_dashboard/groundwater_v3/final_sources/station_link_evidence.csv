@@ -1,0 +1,11 @@
+atlas_name,lat,lon,atlas_rows,station_id,existing_station_name,overlapping_rounds,agreeing_rounds,agreement,new_rounds,cross_station_match_count,source_last
+Bang Uni Ars Ls,12.7528,77.5111,7,124510077304001,Bang Uni Ars Ls,6,6,1.0,1,0,2020-05-22
+Bang Uni Ars Us,12.7528,77.5139,3,124510077305001,Bang Uni Ars Us,0,0,,1,2,2024-05-10
+Bidadi,12.8,77.3944,27,cgwb_bidadi1_12.8_77.39444,Bidadi1,21,21,1.0,6,0,2001-01-05
+Bidadi,12.8,77.4375,10,124800077261501,Bidadi,6,6,1.0,4,0,2024-05-10
+Doddamaranahalli,12.9167,77.3417,11,cgwb_doddalamarapalya_12.91667_77.34167,Doddalamarapalya,11,11,1.0,0,0,2013-01-05
+Hejjala,12.85,77.4167,57,125100077250001,Hejjala,57,57,1.0,0,0,2016-05-25
+Kengeri,12.9083,77.4833,34,125430077290001,Kengeri1,34,34,1.0,0,0,2013-01-05
+Raghuvanahalli,12.85,77.5194,1,,,0,0,,0,0,1995-11-25
+Suggaunahalli,12.8,77.3222,89,124800077192001,Suggaunahalli,85,85,1.0,4,0,2025-08-27
+Thalaghattapurapz,12.8694,77.5389,6,125210077322001,Thalaghattapurapz,5,5,1.0,1,0,2024-05-10

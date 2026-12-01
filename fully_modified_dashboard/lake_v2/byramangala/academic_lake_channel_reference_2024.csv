@@ -1,0 +1,5 @@
+phase,sample_type,bod_mgl,cod_mgl,do_reported,nitrate_reported_mgl,ph,publication_year,sample_year,sample_month,source_table,source_doi,use_for_monthly_training,reason
+1,lake,108.0,1024.0,Absent,39.0,7.6,2024,,,Table 1,10.53555/AJBR.v27i4S.7554,False,phase dates and sampling coordinates not given; separate evidence; COD inconsistencies in summary Table 4
+1,channel,91.7,992.0,Absent,85.0,7.9,2024,,,Table 1,10.53555/AJBR.v27i4S.7554,False,phase dates and sampling coordinates not given; separate evidence; COD inconsistencies in summary Table 4
+2,lake,112.2,1008.0,Absent,41.0,7.6,2024,,,Table 2,10.53555/AJBR.v27i4S.7554,False,phase dates and sampling coordinates not given; separate evidence; COD inconsistencies in summary Table 4
+2,channel,108.0,976.0,Absent,87.0,7.9,2024,,,Table 2,10.53555/AJBR.v27i4S.7554,False,phase dates and sampling coordinates not given; separate evidence; COD inconsistencies in summary Table 4

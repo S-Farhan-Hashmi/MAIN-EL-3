@@ -1,0 +1,19 @@
+watershed_id,class,basis,model,spatial_class,previous_spatial_class,confidence,official_stress
+05-ARK-VV-01,elevated,local_model_nowcast,persistence,elevated,elevated,provisional local model,unknown
+05-ARK-VV-02,elevated,regional_spatial_model,forest,elevated,elevated,regional research estimate; not verified,unknown
+05-ARK-VV-03,elevated,regional_spatial_model,forest,elevated,elevated,regional research estimate; not verified,unknown
+05-ARK-VV-04,elevated,regional_spatial_model,forest,elevated,elevated,regional research estimate; not verified,unknown
+05-ARK-VV-05,elevated,regional_spatial_model,forest,elevated,watch,regional research estimate; not verified,unknown
+05-ARK-VV-06,elevated,local_model_nowcast,persistence,elevated,watch,provisional local model,unknown
+05-ARK-VV-07,elevated,regional_spatial_model,forest,elevated,watch,regional research estimate; not verified,unknown
+05-ARK-VV-08,elevated,regional_spatial_model,forest,elevated,watch,regional research estimate; not verified,unknown
+05-ARK-VV-09,elevated,regional_spatial_model,forest,elevated,watch,regional research estimate; not verified,unknown
+05-ARK-VV-10,elevated,regional_spatial_model,forest,elevated,watch,regional research estimate; not verified,unknown
+05-ARK-OUT-01,elevated,regional_spatial_model,forest,elevated,watch,regional research estimate; not verified,unknown
+05-ARK-VV-11,elevated,regional_spatial_model,forest,elevated,watch,regional research estimate; not verified,unknown
+05-ARK-OUT-02,elevated,regional_spatial_model,forest,elevated,watch,regional research estimate; not verified,unknown
+05-ARK-VV-12,normal,local_model_nowcast,persistence,elevated,watch,provisional local model,unknown
+05-ARK-AGR-01,elevated,regional_spatial_model,forest,elevated,watch,regional research estimate; not verified,unknown
+05-ARK-AGR-02,elevated,regional_spatial_model,forest,elevated,watch,regional research estimate; not verified,unknown
+05-ARK-AGR-03,elevated,regional_spatial_model,forest,elevated,watch,regional research estimate; not verified,unknown
+05-ARK-AGR-04,elevated,regional_spatial_model,forest,elevated,watch,regional research estimate; not verified,unknown

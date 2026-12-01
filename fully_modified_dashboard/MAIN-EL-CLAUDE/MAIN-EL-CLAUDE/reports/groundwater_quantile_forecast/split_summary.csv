@@ -1,0 +1,2 @@
+train_rows,calibration_rows,test_rows,train_stations,calibration_stations,test_stations,train_target_min,train_target_max,calibration_target_min,calibration_target_max,test_target_min,test_target_max,gap_train_to_calibration_days,gap_calibration_to_test_days
+272,96,47,8,8,6,1987-11-25,2012-11-05,2013-01-05,2020-11-30,2021-01-10,2024-08-25,61,41

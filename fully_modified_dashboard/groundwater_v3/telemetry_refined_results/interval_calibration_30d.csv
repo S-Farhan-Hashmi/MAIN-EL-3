@@ -1,0 +1,13 @@
+sensor,horizon,season,radius_m,n,source
+Bang Uni Ars Ls_1,30,dry,1.1172191323692928,137,pretest_seasonal_empirical
+Bang Uni Ars Ls_1,30,monsoon,2.2899999999999885,151,pretest_seasonal_empirical
+Bang Uni Ars Ls_1,30,post_monsoon,2.9957953281423713,109,pretest_seasonal_empirical
+Thalaghattapurapz_1,30,dry,0.34999999999999964,142,pretest_seasonal_empirical
+Thalaghattapurapz_1,30,monsoon,1.120000000000001,152,pretest_seasonal_empirical
+Thalaghattapurapz_1,30,post_monsoon,0.9500000000000002,109,pretest_seasonal_empirical
+010316,30,dry,0.1839999999999975,77,pretest_seasonal_empirical
+010316,30,monsoon,0.7970000000000024,50,pretest_seasonal_empirical
+010316,30,post_monsoon,1.8689999999999998,22,pretest_seasonal_empirical
+011116,30,dry,4.9795,74,pretest_seasonal_empirical
+011116,30,monsoon,1.7569999999999997,52,pretest_seasonal_empirical
+011116,30,post_monsoon,3.125,23,pretest_seasonal_empirical

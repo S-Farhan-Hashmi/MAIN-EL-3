@@ -1,0 +1,52 @@
+asset_id,asset_type,asset_name,lat,lon,capacity_mld,watershed_id,spatial_match
+124510077304001,well,Bang Uni Ars Ls,12.7528,77.5111,,05-ARK-VV-11,exact_within
+124510077305001,well,Bang Uni Ars Us,12.7528,77.5139,,05-ARK-VV-11,exact_within
+124800077261501,well,Bidadi,12.8,77.4375,,05-ARK-VV-08,exact_within
+125100077250001,well,Hejjala,12.85,77.4167,,05-ARK-VV-10,exact_within
+125610077304001,well,Jnanabharathi,12.9361,77.5111,,05-ARK-VV-01,exact_within
+125430077290001,well,Kengeri1,12.9083,77.4833,,05-ARK-VV-03,exact_within
+124800077192001,well,Suggaunahalli,12.8,77.3222,,05-ARK-AGR-03,exact_within
+125210077322001,well,Thalaghattapurapz,12.8694,77.5389,,05-ARK-VV-05,exact_within
+lalbaghtank,lake,Lalbaghtank,12.946154,77.581861,,05-ARK-VV-01,nearest_edge_snap
+kempambudhitank,lake,Kempambudhitank,12.951514,77.560386,,05-ARK-VV-01,exact_within
+yediyurtank,lake,Yediyurtank,12.933697,77.577689,,05-ARK-VV-01,exact_within
+byrasandratank,lake,Byrasandratank,12.930292,77.59508,,05-ARK-VV-01,nearest_edge_snap
+nayandanahallitank,lake,Nayandanahallitank,12.939988,77.521078,,05-ARK-VV-01,exact_within
+herohallitank,lake,Herohallitank,12.989261,77.492374,,05-ARK-VV-04,nearest_edge_snap
+sarakkilake,lake,Sarakkilake,12.899542,77.579895,,05-ARK-VV-02,nearest_edge_snap
+viswaneedamlake,lake,Viswaneedamlake,12.874936,77.336064,,05-ARK-AGR-03,exact_within
+sompuralake,lake,Sompuralake,12.874737,77.498511,,05-ARK-VV-03,exact_within
+gubbalallake,lake,Gubbalallake,12.880667,77.539722,,05-ARK-VV-02,exact_within
+hosakerehallilake,lake,Hosakerehallilake,12.925621,77.534005,,05-ARK-VV-01,exact_within
+chinnakurchikere,lake,Chinnakurchikere,12.819102,77.465121,,05-ARK-VV-08,exact_within
+basavanapuralake,lake,Basavanapuralake,12.844669,77.588939,,05-ARK-VV-05,nearest_edge_snap
+kothanurulake,lake,Kothanurulake,12.873691,77.579472,,05-ARK-VV-02,nearest_edge_snap
+kannahallilakekannahalli,lake,Kannahallilakekannahalli,12.96873,77.46087,,05-ARK-VV-04,exact_within
+doddakallasandralake,lake,Doddakallasandralake,12.881283,77.56179,,05-ARK-VV-05,exact_within
+anjanapuralakeanjanapura,lake,Anjanapuralakeanjanapura,12.866965,77.565735,,05-ARK-VV-05,exact_within
+gottigerelake,lake,Gottigerelake,12.851789,77.59079,,05-ARK-VV-05,nearest_edge_snap
+kalenaagraharalake,lake,Kalenaagraharalake,12.865578,77.590275,,05-ARK-VV-02,nearest_edge_snap
+yelachenahallilake,lake,Yelachenahallilake,12.900395,77.565308,,05-ARK-VV-02,exact_within
+hoskerelake,lake,Hoskerelake,12.937598,77.435837,,05-ARK-VV-06,exact_within
+subramanyapuratank,lake,Subramanyapuratank,12.896412,77.542849,,05-ARK-VV-02,exact_within
+devarakeretank,lake,Devarakeretank,12.897833,77.55502,,05-ARK-VV-02,exact_within
+dhorekeretank,lake,Dhorekeretank,12.901895,77.550029,,05-ARK-VV-02,exact_within
+malathahallilake,lake,Malathahallilake,12.965149,77.495334,,05-ARK-VV-03,exact_within
+kengeritank,lake,Kengeritank,12.916694,77.486671,,05-ARK-VV-03,exact_within
+uttarahallidoraikere,lake,Uttarahallidoraikere,12.90751,77.541164,,05-ARK-VV-02,exact_within
+ullalulake,lake,Ullalulake,12.960692,77.48058,,05-ARK-VV-03,exact_within
+chunchaghattalake,lake,Chunchaghattalake,12.886957,77.57537,,05-ARK-VV-02,nearest_edge_snap
+kembhatahalilake66,lake,Kembhatahalilake66,12.857679,77.576915,,05-ARK-VV-05,exact_within
+puttenahallilake_1,lake,Puttenahallilake 1,12.889557,77.587179,,05-ARK-VV-02,nearest_edge_snap
+lalbagh_stp_1_5_mld_,stp,Lalbagh STP (1.5 MLD),12.94517,77.5838,1.5,05-ARK-VV-01,nearest_edge_snap
+cubbon_park_stp_4_mld_,stp,Cubbon Park STP (4 MLD),12.979186,77.593603,4.0,05-ARK-VV-01,nearest_edge_snap
+sarakki_stp_5_mld_,stp,Sarakki STP (5 MLD),12.899414,77.579867,5.0,05-ARK-VV-02,nearest_edge_snap
+mailasandra_ph_i_stp_75_mld_,stp,Mailasandra Ph-I STP (75 MLD),12.921265,77.50262,75.0,05-ARK-VV-03,exact_within
+doddabele_stp_20_mld_,stp,Doddabele STP (20 MLD),12.898309,77.47753,20.0,05-ARK-VV-03,exact_within
+kengeri_stp_60_mld_,stp,Kengeri STP (60 MLD),12.916022,77.48988,60.0,05-ARK-VV-03,exact_within
+doddabele_stp_40_mld_,stp,Doddabele STP (40 MLD),12.898131,77.477566,40.0,05-ARK-VV-03,exact_within
+v_valley_stp_150_mld_,stp,V. Valley STP (150 MLD),12.934804,77.519659,150.0,05-ARK-VV-01,exact_within
+kempambudhi_iti_colony_stp_1_mld_,stp,Kempambudhi (ITI Colony) STP (1 MLD),12.952544,77.557659,1.0,05-ARK-VV-01,exact_within
+mallathahalli_stp_5_mld_,stp,Mallathahalli STP (5 MLD),12.967846,77.495002,5.0,05-ARK-VV-03,exact_within
+v_valley_stp_180_mld_secondary_file_c_,stp,V. Valley STP - 180 MLD secondary (File C),12.934804,77.519659,180.0,05-ARK-VV-01,exact_within
+v_valley_stp_60_mld_tertiary_file_c_,stp,V. Valley STP - 60 MLD tertiary (File C),12.934804,77.519659,60.0,05-ARK-VV-01,exact_within

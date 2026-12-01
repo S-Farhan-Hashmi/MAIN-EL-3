@@ -1,0 +1,2 @@
+original_id,reported_state_code,original_station_name,distance_km,valid_rows,first,last,evidence
+124510077304001,W124510077304001,Bang Uni Ars Ls,0.0,948,2024-08-05 06:00:00,2025-11-15 23:00:00,identical_numeric_id_after_W_prefix_and_coordinates; sensor/datum not independently verified

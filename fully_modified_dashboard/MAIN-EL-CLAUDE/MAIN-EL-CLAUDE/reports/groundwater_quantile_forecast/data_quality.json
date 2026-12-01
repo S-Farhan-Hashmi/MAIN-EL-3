@@ -1,0 +1,228 @@
+{
+  "tidy_rows": 440,
+  "tidy_stations": 8,
+  "tidy_date_min": "1987-05-25",
+  "tidy_date_max": "2024-08-25",
+  "tidy_is_imputed_true": 0,
+  "seasonal_rows": 431,
+  "seasonal_stations": 8,
+  "season_counts": {
+    "Nov": 120,
+    "Jan": 110,
+    "May": 101,
+    "Aug": 100
+  },
+  "seasonal_aggregated_groups": 9,
+  "rainfall_rows": 4224,
+  "rainfall_stations": 8,
+  "rainfall_years": "1981-2024",
+  "rainfall_missing_values": 0,
+  "rainfall_invalid_flags": 0,
+  "rainfall_duplicate_keys": 0,
+  "rainfall_identical_pairs": [
+    {
+      "station_a": "124510077304001",
+      "station_b": "124510077305001",
+      "max_abs_difference": 0.0
+    }
+  ],
+  "rainfall_coverage": [
+    {
+      "station_id": "124510077304001",
+      "station_name": "Bang Uni Ars Ls",
+      "first_year": 1981,
+      "last_year": 2024,
+      "expected_months": 528,
+      "observed_rows": 528,
+      "valid_months": 528,
+      "missing_or_invalid_months": 0
+    },
+    {
+      "station_id": "124510077305001",
+      "station_name": "Bang Uni Ars Us",
+      "first_year": 1981,
+      "last_year": 2024,
+      "expected_months": 528,
+      "observed_rows": 528,
+      "valid_months": 528,
+      "missing_or_invalid_months": 0
+    },
+    {
+      "station_id": "124800077192001",
+      "station_name": "Suggaunahalli",
+      "first_year": 1981,
+      "last_year": 2024,
+      "expected_months": 528,
+      "observed_rows": 528,
+      "valid_months": 528,
+      "missing_or_invalid_months": 0
+    },
+    {
+      "station_id": "124800077261501",
+      "station_name": "Bidadi",
+      "first_year": 1981,
+      "last_year": 2024,
+      "expected_months": 528,
+      "observed_rows": 528,
+      "valid_months": 528,
+      "missing_or_invalid_months": 0
+    },
+    {
+      "station_id": "125100077250001",
+      "station_name": "Hejjala",
+      "first_year": 1981,
+      "last_year": 2024,
+      "expected_months": 528,
+      "observed_rows": 528,
+      "valid_months": 528,
+      "missing_or_invalid_months": 0
+    },
+    {
+      "station_id": "125210077322001",
+      "station_name": "Thalaghattapurapz",
+      "first_year": 1981,
+      "last_year": 2024,
+      "expected_months": 528,
+      "observed_rows": 528,
+      "valid_months": 528,
+      "missing_or_invalid_months": 0
+    },
+    {
+      "station_id": "125430077290001",
+      "station_name": "Kengeri1",
+      "first_year": 1981,
+      "last_year": 2024,
+      "expected_months": 528,
+      "observed_rows": 528,
+      "valid_months": 528,
+      "missing_or_invalid_months": 0
+    },
+    {
+      "station_id": "125610077304001",
+      "station_name": "Jnanabharathi",
+      "first_year": 1981,
+      "last_year": 2024,
+      "expected_months": 528,
+      "observed_rows": 528,
+      "valid_months": 528,
+      "missing_or_invalid_months": 0
+    }
+  ],
+  "panel_rows": 431,
+  "transition_rows": 423,
+  "qualified_rows": 415,
+  "suspect_jump_count": 10,
+  "suspect_jumps": [
+    {
+      "station_id": "124510077304001",
+      "station_name": "Bang Uni Ars Ls",
+      "obs_date": "2006-11-05",
+      "target_date": "2007-08-25",
+      "depth_now_m": 11.8,
+      "target_depth_m": 28.8,
+      "target_change_m": 17.0,
+      "horizon_days": 293.0
+    },
+    {
+      "station_id": "124510077304001",
+      "station_name": "Bang Uni Ars Ls",
+      "obs_date": "2009-08-25",
+      "target_date": "2009-11-05",
+      "depth_now_m": 28.81,
+      "target_depth_m": 10.71,
+      "target_change_m": -18.099999999999998,
+      "horizon_days": 72.0
+    },
+    {
+      "station_id": "124510077304001",
+      "station_name": "Bang Uni Ars Ls",
+      "obs_date": "2009-11-05",
+      "target_date": "2012-11-05",
+      "depth_now_m": 10.71,
+      "target_depth_m": 29.35,
+      "target_change_m": 18.64,
+      "horizon_days": 1096.0
+    },
+    {
+      "station_id": "124510077304001",
+      "station_name": "Bang Uni Ars Ls",
+      "obs_date": "2017-05-15",
+      "target_date": "2017-08-25",
+      "depth_now_m": 35.1,
+      "target_depth_m": 12.23,
+      "target_change_m": -22.87,
+      "horizon_days": 102.0
+    },
+    {
+      "station_id": "124510077304001",
+      "station_name": "Bang Uni Ars Ls",
+      "obs_date": "2020-08-25",
+      "target_date": "2020-11-30",
+      "depth_now_m": 25.91,
+      "target_depth_m": 11.13,
+      "target_change_m": -14.78,
+      "horizon_days": 97.0
+    },
+    {
+      "station_id": "124510077305001",
+      "station_name": "Bang Uni Ars Us",
+      "obs_date": "2008-01-05",
+      "target_date": "2014-11-05",
+      "depth_now_m": 8.17,
+      "target_depth_m": 26.54,
+      "target_change_m": 18.369999999999997,
+      "horizon_days": 2496.0
+    },
+    {
+      "station_id": "124800077261501",
+      "station_name": "Bidadi",
+      "obs_date": "2012-05-15",
+      "target_date": "2013-05-15",
+      "depth_now_m": 8.94,
+      "target_depth_m": 27.12,
+      "target_change_m": 18.18,
+      "horizon_days": 365.0
+    },
+    {
+      "station_id": "124800077261501",
+      "station_name": "Bidadi",
+      "obs_date": "2017-01-05",
+      "target_date": "2017-11-05",
+      "depth_now_m": 24.5,
+      "target_depth_m": 7.22,
+      "target_change_m": -17.28,
+      "horizon_days": 304.0
+    },
+    {
+      "station_id": "125210077322001",
+      "station_name": "Thalaghattapurapz",
+      "obs_date": "2017-08-25",
+      "target_date": "2017-11-05",
+      "depth_now_m": 16.76,
+      "target_depth_m": 4.15,
+      "target_change_m": -12.610000000000001,
+      "horizon_days": 72.0
+    },
+    {
+      "station_id": "125610077304001",
+      "station_name": "Jnanabharathi",
+      "obs_date": "2013-08-25",
+      "target_date": "2023-05-25",
+      "depth_now_m": 38.9,
+      "target_depth_m": 11.39,
+      "target_change_m": -27.509999999999998,
+      "horizon_days": 3560.0
+    }
+  ],
+  "stations": [
+    "Bang Uni Ars Ls",
+    "Bang Uni Ars Us",
+    "Bidadi",
+    "Hejjala",
+    "Jnanabharathi",
+    "Kengeri1",
+    "Suggaunahalli",
+    "Thalaghattapurapz"
+  ],
+  "has_watershed_mapping": false
+}

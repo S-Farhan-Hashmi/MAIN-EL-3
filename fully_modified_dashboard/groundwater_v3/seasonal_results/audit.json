@@ -1,0 +1,35 @@
+{
+  "panel_observations": 898,
+  "pairs": 875,
+  "original_pairs": 423,
+  "rainfall_months": 550,
+  "rainfall_first": "1981-01-01",
+  "rainfall_last": "2026-10-01",
+  "pairs_with_rain12": 875,
+  "development_n": 52,
+  "calibration_n": 36,
+  "test_n": 47,
+  "selected_regression": {
+    "scope": "original",
+    "model": "elastic_delta",
+    "train_n": 276,
+    "n": 52,
+    "mae_m": 3.656879739207384,
+    "rmse_m": 5.59696471931707,
+    "r2": 0.49788643645197583
+  },
+  "selected_stress": {
+    "scope": "original",
+    "model": "reg_median",
+    "threshold": 0.5,
+    "n": 51,
+    "coverage": 0.9807692307692307,
+    "critical_n": 33,
+    "f1": 0.847457627118644,
+    "precision": 0.9615384615384616,
+    "recall": 0.7575757575757576,
+    "brier": 0.17647058823529413
+  },
+  "conformal_radius_m": 0.08126717342747902,
+  "note": "Old 2021\u201324 test was inspected in previous project work; this is a post-development retrospective comparison. No new original-well measurements after 2024."
+}

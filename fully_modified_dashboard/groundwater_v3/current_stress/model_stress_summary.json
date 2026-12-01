@@ -1,0 +1,786 @@
+{
+  "as_of": "2026-11-29",
+  "rainfall_through": "2026-10-31",
+  "model_family": "Frozen hybrid 30-day nowcasts + standardized temporal extension + trained spatial classifier",
+  "spatial_model": "logistic",
+  "spatial_train_rows": 1172,
+  "spatial_train_stations": 32,
+  "spatial_train_watersheds": 14,
+  "spatial_development": {
+    "logistic": {
+      "n": 257,
+      "accuracy": 0.6147859922178989,
+      "macro_f1": 0.43537790928605413,
+      "balanced_accuracy": 0.4831481971259808
+    },
+    "forest": {
+      "n": 257,
+      "accuracy": 0.7120622568093385,
+      "macro_f1": 0.4279776203039923,
+      "balanced_accuracy": 0.423274266067178
+    }
+  },
+  "spatial_holdout": {
+    "n": 285,
+    "accuracy": 0.3298245614035088,
+    "macro_f1": 0.2911428440840205,
+    "balanced_accuracy": 0.3498694427265856
+  },
+  "spatial_baseline": {
+    "n": 285,
+    "accuracy": 0.6877192982456141,
+    "macro_f1": 0.27165627165627165,
+    "balanced_accuracy": 0.3333333333333333
+  },
+  "spatial_holdout_watersheds": 13,
+  "temporal_extension_metrics": [
+    {
+      "sensor": "Rajarajeshwari Nagara Pattanagere",
+      "model": "persistence",
+      "development_n": 167,
+      "test_n": 243,
+      "test_mae": 0.14420781893004112,
+      "persistence_test_mae": 0.14420781893004112,
+      "interval_radius_m": 1.3808
+    },
+    {
+      "sensor": "Tavarekere_1",
+      "model": "persistence",
+      "development_n": 177,
+      "test_n": 240,
+      "test_mae": 1.1007041666666666,
+      "persistence_test_mae": 1.1007041666666666,
+      "interval_radius_m": 2.256300000000002
+    }
+  ],
+  "local_forecasts": [
+    {
+      "sensor": "010316",
+      "watershed_id": "05-ARK-VV-01",
+      "source": "existing_refined_hybrid",
+      "model": "persistence",
+      "origin_date": "2026-10-30",
+      "target_date": "2026-11-29",
+      "q50_m": 17.77,
+      "q10_m": 15.901,
+      "q90_m": 19.639,
+      "p75_m": 17.743125,
+      "p90_m": 17.82945,
+      "threshold_rule": "limited_station_history_fallback",
+      "class": "watch",
+      "interval_crosses_class": true,
+      "challenger_model": "hgb_rain",
+      "challenger_depth_m": 17.564161955901834,
+      "challenger_class": "normal",
+      "lat": 12.92915,
+      "lon": 77.51733
+    },
+    {
+      "sensor": "011116",
+      "watershed_id": "05-ARK-VV-12",
+      "source": "existing_refined_hybrid",
+      "model": "persistence",
+      "origin_date": "2026-10-30",
+      "target_date": "2026-11-29",
+      "q50_m": 8.786,
+      "q10_m": 5.661,
+      "q90_m": 11.911,
+      "p75_m": 15.29275,
+      "p90_m": 16.78565,
+      "threshold_rule": "limited_station_history_fallback",
+      "class": "normal",
+      "interval_crosses_class": false,
+      "challenger_model": "ridge_rain",
+      "challenger_depth_m": 7.0498237291964045,
+      "challenger_class": "normal",
+      "lat": 12.80546,
+      "lon": 77.40537
+    },
+    {
+      "sensor": "Rajarajeshwari Nagara Pattanagere",
+      "watershed_id": "05-ARK-VV-01",
+      "source": "new_standardized_temporal_extension",
+      "model": "persistence",
+      "origin_date": "2026-10-30",
+      "target_date": "2026-11-29",
+      "q50_m": 17.77,
+      "q10_m": 16.3892,
+      "q90_m": 19.1508,
+      "p75_m": 16.0435,
+      "p90_m": 17.4578,
+      "threshold_rule": "same_month_prior_daily_depth",
+      "class": "elevated",
+      "interval_crosses_class": true,
+      "challenger_model": "ridge_rain",
+      "challenger_depth_m": 18.081416807191903,
+      "challenger_class": "elevated",
+      "lat": 12.92,
+      "lon": 77.52
+    },
+    {
+      "sensor": "Tavarekere_1",
+      "watershed_id": "05-ARK-VV-06",
+      "source": "new_standardized_temporal_extension",
+      "model": "persistence",
+      "origin_date": "2026-10-30",
+      "target_date": "2026-11-29",
+      "q50_m": 22.1565,
+      "q10_m": 19.900199999999998,
+      "q90_m": 24.412800000000004,
+      "p75_m": 18.237125,
+      "p90_m": 20.43285,
+      "threshold_rule": "same_month_prior_daily_depth",
+      "class": "elevated",
+      "interval_crosses_class": true,
+      "challenger_model": "ridge_rain",
+      "challenger_depth_m": 24.45875392827658,
+      "challenger_class": "elevated",
+      "lat": 12.96,
+      "lon": 77.41
+    }
+  ],
+  "zones": {
+    "05-ARK-VV-01": {
+      "class": "elevated",
+      "basis": "local_model_nowcast",
+      "model": "persistence",
+      "local_forecast": {
+        "sensor": "Rajarajeshwari Nagara Pattanagere",
+        "watershed_id": "05-ARK-VV-01",
+        "source": "new_standardized_temporal_extension",
+        "model": "persistence",
+        "origin_date": "2026-10-30",
+        "target_date": "2026-11-29",
+        "q50_m": 17.77,
+        "q10_m": 16.3892,
+        "q90_m": 19.1508,
+        "p75_m": 16.0435,
+        "p90_m": 17.4578,
+        "threshold_rule": "same_month_prior_daily_depth",
+        "class": "elevated",
+        "interval_crosses_class": true,
+        "challenger_model": "ridge_rain",
+        "challenger_depth_m": 18.081416807191903,
+        "challenger_class": "elevated",
+        "lat": 12.92,
+        "lon": 77.52
+      },
+      "local_forecasts": [
+        {
+          "sensor": "010316",
+          "watershed_id": "05-ARK-VV-01",
+          "source": "existing_refined_hybrid",
+          "model": "persistence",
+          "origin_date": "2026-10-30",
+          "target_date": "2026-11-29",
+          "q50_m": 17.77,
+          "q10_m": 15.901,
+          "q90_m": 19.639,
+          "p75_m": 17.743125,
+          "p90_m": 17.82945,
+          "threshold_rule": "limited_station_history_fallback",
+          "class": "watch",
+          "interval_crosses_class": true,
+          "challenger_model": "hgb_rain",
+          "challenger_depth_m": 17.564161955901834,
+          "challenger_class": "normal",
+          "lat": 12.92915,
+          "lon": 77.51733
+        },
+        {
+          "sensor": "Rajarajeshwari Nagara Pattanagere",
+          "watershed_id": "05-ARK-VV-01",
+          "source": "new_standardized_temporal_extension",
+          "model": "persistence",
+          "origin_date": "2026-10-30",
+          "target_date": "2026-11-29",
+          "q50_m": 17.77,
+          "q10_m": 16.3892,
+          "q90_m": 19.1508,
+          "p75_m": 16.0435,
+          "p90_m": 17.4578,
+          "threshold_rule": "same_month_prior_daily_depth",
+          "class": "elevated",
+          "interval_crosses_class": true,
+          "challenger_model": "ridge_rain",
+          "challenger_depth_m": 18.081416807191903,
+          "challenger_class": "elevated",
+          "lat": 12.92,
+          "lon": 77.52
+        }
+      ],
+      "spatial_class": "elevated",
+      "spatial_scores": {
+        "elevated": 0.4112233244472128,
+        "normal": 0.29806467415767185,
+        "watch": 0.2907120013951154
+      },
+      "official_stress": "unknown",
+      "observed_signal": "elevated",
+      "features": {
+        "lat": 12.947588153641544,
+        "lon": 77.53970436548563,
+        "sin_month": -0.5000000000000004,
+        "cos_month": 0.8660254037844384,
+        "ahp_recharge": 66.7,
+        "ahp_risk": 81.7,
+        "rain1_ratio": 0.8016252111683768,
+        "rain3_ratio": 0.8726676149572735,
+        "rain6_ratio": 0.758712413830944
+      },
+      "confidence": "provisional local model"
+    },
+    "05-ARK-VV-02": {
+      "class": "elevated",
+      "basis": "spatial_classifier",
+      "model": "logistic",
+      "local_forecast": null,
+      "local_forecasts": [],
+      "spatial_class": "elevated",
+      "spatial_scores": {
+        "elevated": 0.4969988026585483,
+        "normal": 0.19615087428836087,
+        "watch": 0.3068503230530908
+      },
+      "official_stress": "unknown",
+      "observed_signal": "unknown",
+      "features": {
+        "lat": 12.898792464896491,
+        "lon": 77.5390843899626,
+        "sin_month": -0.5000000000000004,
+        "cos_month": 0.8660254037844384,
+        "ahp_recharge": 80.2,
+        "ahp_risk": 82.4,
+        "rain1_ratio": 0.7865773104728607,
+        "rain3_ratio": 0.8328301212143085,
+        "rain6_ratio": 0.7517402833461228
+      },
+      "confidence": "low \u2014 spatial model extrapolation"
+    },
+    "05-ARK-VV-03": {
+      "class": "elevated",
+      "basis": "spatial_classifier",
+      "model": "logistic",
+      "local_forecast": null,
+      "local_forecasts": [],
+      "spatial_class": "elevated",
+      "spatial_scores": {
+        "elevated": 0.41163336376212617,
+        "normal": 0.3046013793920796,
+        "watch": 0.2837652568457942
+      },
+      "official_stress": "unknown",
+      "observed_signal": "unknown",
+      "features": {
+        "lat": 12.917202564964443,
+        "lon": 77.48691091917544,
+        "sin_month": -0.5000000000000004,
+        "cos_month": 0.8660254037844384,
+        "ahp_recharge": 65.3,
+        "ahp_risk": 80.9,
+        "rain1_ratio": 0.7620754342366518,
+        "rain3_ratio": 0.7970854905617101,
+        "rain6_ratio": 0.7485057792382046
+      },
+      "confidence": "low \u2014 spatial model extrapolation"
+    },
+    "05-ARK-VV-04": {
+      "class": "elevated",
+      "basis": "spatial_classifier",
+      "model": "logistic",
+      "local_forecast": null,
+      "local_forecasts": [],
+      "spatial_class": "elevated",
+      "spatial_scores": {
+        "elevated": 0.34490473860056303,
+        "normal": 0.3187735740935545,
+        "watch": 0.3363216873058824
+      },
+      "official_stress": "unknown",
+      "observed_signal": "unknown",
+      "features": {
+        "lat": 12.942053564168404,
+        "lon": 77.46044943191609,
+        "sin_month": -0.5000000000000004,
+        "cos_month": 0.8660254037844384,
+        "ahp_recharge": 51.3,
+        "ahp_risk": 58.4,
+        "rain1_ratio": 0.7620754342366518,
+        "rain3_ratio": 0.7970854905617101,
+        "rain6_ratio": 0.7485057792382046
+      },
+      "confidence": "low \u2014 spatial model extrapolation"
+    },
+    "05-ARK-VV-05": {
+      "class": "watch",
+      "basis": "spatial_classifier",
+      "model": "logistic",
+      "local_forecast": null,
+      "local_forecasts": [],
+      "spatial_class": "watch",
+      "spatial_scores": {
+        "elevated": 0.35929068560362765,
+        "normal": 0.25100674533126566,
+        "watch": 0.38970256906510664
+      },
+      "official_stress": "unknown",
+      "observed_signal": "unknown",
+      "features": {
+        "lat": 12.833952803624017,
+        "lon": 77.54077333481968,
+        "sin_month": -0.5000000000000004,
+        "cos_month": 0.8660254037844384,
+        "ahp_recharge": 55.1,
+        "ahp_risk": 58.5,
+        "rain1_ratio": 0.7767445047698959,
+        "rain3_ratio": 0.807587712500456,
+        "rain6_ratio": 0.7453270418293824
+      },
+      "confidence": "low \u2014 spatial model extrapolation"
+    },
+    "05-ARK-VV-06": {
+      "class": "elevated",
+      "basis": "local_model_nowcast",
+      "model": "persistence",
+      "local_forecast": {
+        "sensor": "Tavarekere_1",
+        "watershed_id": "05-ARK-VV-06",
+        "source": "new_standardized_temporal_extension",
+        "model": "persistence",
+        "origin_date": "2026-10-30",
+        "target_date": "2026-11-29",
+        "q50_m": 22.1565,
+        "q10_m": 19.900199999999998,
+        "q90_m": 24.412800000000004,
+        "p75_m": 18.237125,
+        "p90_m": 20.43285,
+        "threshold_rule": "same_month_prior_daily_depth",
+        "class": "elevated",
+        "interval_crosses_class": true,
+        "challenger_model": "ridge_rain",
+        "challenger_depth_m": 24.45875392827658,
+        "challenger_class": "elevated",
+        "lat": 12.96,
+        "lon": 77.41
+      },
+      "local_forecasts": [
+        {
+          "sensor": "Tavarekere_1",
+          "watershed_id": "05-ARK-VV-06",
+          "source": "new_standardized_temporal_extension",
+          "model": "persistence",
+          "origin_date": "2026-10-30",
+          "target_date": "2026-11-29",
+          "q50_m": 22.1565,
+          "q10_m": 19.900199999999998,
+          "q90_m": 24.412800000000004,
+          "p75_m": 18.237125,
+          "p90_m": 20.43285,
+          "threshold_rule": "same_month_prior_daily_depth",
+          "class": "elevated",
+          "interval_crosses_class": true,
+          "challenger_model": "ridge_rain",
+          "challenger_depth_m": 24.45875392827658,
+          "challenger_class": "elevated",
+          "lat": 12.96,
+          "lon": 77.41
+        }
+      ],
+      "spatial_class": "watch",
+      "spatial_scores": {
+        "elevated": 0.311889085958928,
+        "normal": 0.29072284864318815,
+        "watch": 0.39738806539788385
+      },
+      "official_stress": "unknown",
+      "observed_signal": "elevated",
+      "features": {
+        "lat": 12.93540602505955,
+        "lon": 77.4276213738048,
+        "sin_month": -0.5000000000000004,
+        "cos_month": 0.8660254037844384,
+        "ahp_recharge": 42.2,
+        "ahp_risk": 39.0,
+        "rain1_ratio": 0.7638108596078884,
+        "rain3_ratio": 0.7891927372003996,
+        "rain6_ratio": 0.7255137882931992
+      },
+      "confidence": "provisional local model"
+    },
+    "05-ARK-VV-07": {
+      "class": "watch",
+      "basis": "spatial_classifier",
+      "model": "logistic",
+      "local_forecast": null,
+      "local_forecasts": [],
+      "spatial_class": "watch",
+      "spatial_scores": {
+        "elevated": 0.21694084284116952,
+        "normal": 0.3264163884405735,
+        "watch": 0.4566427687182568
+      },
+      "official_stress": "unknown",
+      "observed_signal": "unknown",
+      "features": {
+        "lat": 12.881141060813704,
+        "lon": 77.4484501342836,
+        "sin_month": -0.5000000000000004,
+        "cos_month": 0.8660254037844384,
+        "ahp_recharge": 21.2,
+        "ahp_risk": 18.4,
+        "rain1_ratio": 0.8190669221079768,
+        "rain3_ratio": 0.7911562767846135,
+        "rain6_ratio": 0.7308184637856022
+      },
+      "confidence": "low \u2014 spatial model extrapolation"
+    },
+    "05-ARK-VV-08": {
+      "class": "watch",
+      "basis": "spatial_classifier",
+      "model": "logistic",
+      "local_forecast": null,
+      "local_forecasts": [],
+      "spatial_class": "watch",
+      "spatial_scores": {
+        "elevated": 0.3036735705842491,
+        "normal": 0.24159936130588694,
+        "watch": 0.45472706810986396
+      },
+      "official_stress": "unknown",
+      "observed_signal": "unknown",
+      "features": {
+        "lat": 12.83724584693201,
+        "lon": 77.47494097137356,
+        "sin_month": -0.5000000000000004,
+        "cos_month": 0.8660254037844384,
+        "ahp_recharge": 42.1,
+        "ahp_risk": 33.4,
+        "rain1_ratio": 0.8084407317620593,
+        "rain3_ratio": 0.8223385110681026,
+        "rain6_ratio": 0.7469589143045869
+      },
+      "confidence": "low \u2014 spatial model extrapolation"
+    },
+    "05-ARK-VV-09": {
+      "class": "watch",
+      "basis": "spatial_classifier",
+      "model": "logistic",
+      "local_forecast": null,
+      "local_forecasts": [],
+      "spatial_class": "watch",
+      "spatial_scores": {
+        "elevated": 0.2766732380059063,
+        "normal": 0.20296646738337426,
+        "watch": 0.5203602946107194
+      },
+      "official_stress": "unknown",
+      "observed_signal": "unknown",
+      "features": {
+        "lat": 12.764876850329456,
+        "lon": 77.55086246168652,
+        "sin_month": -0.5000000000000004,
+        "cos_month": 0.8660254037844384,
+        "ahp_recharge": 38.5,
+        "ahp_risk": 27.9,
+        "rain1_ratio": 0.7351966413382692,
+        "rain3_ratio": 0.7902480271432092,
+        "rain6_ratio": 0.71502228848762
+      },
+      "confidence": "low \u2014 spatial model extrapolation"
+    },
+    "05-ARK-VV-10": {
+      "class": "watch",
+      "basis": "spatial_classifier",
+      "model": "logistic",
+      "local_forecast": null,
+      "local_forecasts": [],
+      "spatial_class": "watch",
+      "spatial_scores": {
+        "elevated": 0.30616791552203226,
+        "normal": 0.2614514489554773,
+        "watch": 0.4323806355224904
+      },
+      "official_stress": "unknown",
+      "observed_signal": "unknown",
+      "features": {
+        "lat": 12.86366054553282,
+        "lon": 77.42239127189131,
+        "sin_month": -0.5000000000000004,
+        "cos_month": 0.8660254037844384,
+        "ahp_recharge": 40.7,
+        "ahp_risk": 33.3,
+        "rain1_ratio": 0.8190669221079768,
+        "rain3_ratio": 0.7911562767846135,
+        "rain6_ratio": 0.7308184637856022
+      },
+      "confidence": "low \u2014 spatial model extrapolation"
+    },
+    "05-ARK-OUT-01": {
+      "class": "watch",
+      "basis": "spatial_classifier",
+      "model": "logistic",
+      "local_forecast": null,
+      "local_forecasts": [],
+      "spatial_class": "watch",
+      "spatial_scores": {
+        "elevated": 0.28366647554454066,
+        "normal": 0.30119805292470253,
+        "watch": 0.41513547153075686
+      },
+      "official_stress": "unknown",
+      "observed_signal": "unknown",
+      "features": {
+        "lat": 12.940513219013997,
+        "lon": 77.33504682627631,
+        "sin_month": -0.5000000000000004,
+        "cos_month": 0.8660254037844384,
+        "ahp_recharge": 32.8,
+        "ahp_risk": 24.8,
+        "rain1_ratio": 0.7589980010904823,
+        "rain3_ratio": 0.7391220937709513,
+        "rain6_ratio": 0.6950728054667789
+      },
+      "confidence": "low \u2014 spatial model extrapolation"
+    },
+    "05-ARK-VV-11": {
+      "class": "watch",
+      "basis": "spatial_classifier",
+      "model": "logistic",
+      "local_forecast": null,
+      "local_forecasts": [],
+      "spatial_class": "watch",
+      "spatial_scores": {
+        "elevated": 0.28143232764958986,
+        "normal": 0.20322381697868291,
+        "watch": 0.5153438553717272
+      },
+      "official_stress": "unknown",
+      "observed_signal": "unknown",
+      "features": {
+        "lat": 12.745089939285904,
+        "lon": 77.48727443726621,
+        "sin_month": -0.5000000000000004,
+        "cos_month": 0.8660254037844384,
+        "ahp_recharge": 37.3,
+        "ahp_risk": 25.0,
+        "rain1_ratio": 0.7166878535422403,
+        "rain3_ratio": 0.7742848990394443,
+        "rain6_ratio": 0.7043296544495091
+      },
+      "confidence": "low \u2014 spatial model extrapolation"
+    },
+    "05-ARK-OUT-02": {
+      "class": "watch",
+      "basis": "spatial_classifier",
+      "model": "logistic",
+      "local_forecast": null,
+      "local_forecasts": [],
+      "spatial_class": "watch",
+      "spatial_scores": {
+        "elevated": 0.2679139279821786,
+        "normal": 0.3247152378807478,
+        "watch": 0.4073708341370736
+      },
+      "official_stress": "unknown",
+      "observed_signal": "unknown",
+      "features": {
+        "lat": 12.944152826643434,
+        "lon": 77.29306243059887,
+        "sin_month": -0.5000000000000004,
+        "cos_month": 0.8660254037844384,
+        "ahp_recharge": 27.5,
+        "ahp_risk": 21.9,
+        "rain1_ratio": 0.7249080827297707,
+        "rain3_ratio": 0.7014767440806415,
+        "rain6_ratio": 0.6602353782120727
+      },
+      "confidence": "low \u2014 spatial model extrapolation"
+    },
+    "05-ARK-VV-12": {
+      "class": "normal",
+      "basis": "local_model_nowcast",
+      "model": "persistence",
+      "local_forecast": {
+        "sensor": "011116",
+        "watershed_id": "05-ARK-VV-12",
+        "source": "existing_refined_hybrid",
+        "model": "persistence",
+        "origin_date": "2026-10-30",
+        "target_date": "2026-11-29",
+        "q50_m": 8.786,
+        "q10_m": 5.661,
+        "q90_m": 11.911,
+        "p75_m": 15.29275,
+        "p90_m": 16.78565,
+        "threshold_rule": "limited_station_history_fallback",
+        "class": "normal",
+        "interval_crosses_class": false,
+        "challenger_model": "ridge_rain",
+        "challenger_depth_m": 7.0498237291964045,
+        "challenger_class": "normal",
+        "lat": 12.80546,
+        "lon": 77.40537
+      },
+      "local_forecasts": [
+        {
+          "sensor": "011116",
+          "watershed_id": "05-ARK-VV-12",
+          "source": "existing_refined_hybrid",
+          "model": "persistence",
+          "origin_date": "2026-10-30",
+          "target_date": "2026-11-29",
+          "q50_m": 8.786,
+          "q10_m": 5.661,
+          "q90_m": 11.911,
+          "p75_m": 15.29275,
+          "p90_m": 16.78565,
+          "threshold_rule": "limited_station_history_fallback",
+          "class": "normal",
+          "interval_crosses_class": false,
+          "challenger_model": "ridge_rain",
+          "challenger_depth_m": 7.0498237291964045,
+          "challenger_class": "normal",
+          "lat": 12.80546,
+          "lon": 77.40537
+        }
+      ],
+      "spatial_class": "watch",
+      "spatial_scores": {
+        "elevated": 0.30355659327950774,
+        "normal": 0.2503380265056122,
+        "watch": 0.44610538021487994
+      },
+      "official_stress": "unknown",
+      "observed_signal": "unknown",
+      "features": {
+        "lat": 12.838972333707382,
+        "lon": 77.37969042715623,
+        "sin_month": -0.5000000000000004,
+        "cos_month": 0.8660254037844384,
+        "ahp_recharge": 38.5,
+        "ahp_risk": 27.9,
+        "rain1_ratio": 0.722807994467839,
+        "rain3_ratio": 0.7311244582272791,
+        "rain6_ratio": 0.7155207457833037
+      },
+      "confidence": "provisional local model"
+    },
+    "05-ARK-AGR-01": {
+      "class": "watch",
+      "basis": "spatial_classifier",
+      "model": "logistic",
+      "local_forecast": null,
+      "local_forecasts": [],
+      "spatial_class": "watch",
+      "spatial_scores": {
+        "elevated": 0.3086141343251526,
+        "normal": 0.2140681748496051,
+        "watch": 0.4773176908252423
+      },
+      "official_stress": "unknown",
+      "observed_signal": "unknown",
+      "features": {
+        "lat": 12.776218304964846,
+        "lon": 77.43731253806902,
+        "sin_month": -0.5000000000000004,
+        "cos_month": 0.8660254037844384,
+        "ahp_recharge": 41.3,
+        "ahp_risk": 29.5,
+        "rain1_ratio": 0.6767392080454321,
+        "rain3_ratio": 0.7500014954139845,
+        "rain6_ratio": 0.7088413700217208
+      },
+      "confidence": "low \u2014 spatial model extrapolation"
+    },
+    "05-ARK-AGR-02": {
+      "class": "watch",
+      "basis": "spatial_classifier",
+      "model": "logistic",
+      "local_forecast": null,
+      "local_forecasts": [],
+      "spatial_class": "watch",
+      "spatial_scores": {
+        "elevated": 0.28368837299260113,
+        "normal": 0.23196837878997506,
+        "watch": 0.4843432482174238
+      },
+      "official_stress": "unknown",
+      "observed_signal": "unknown",
+      "features": {
+        "lat": 12.729017214196576,
+        "lon": 77.40838217684464,
+        "sin_month": -0.5000000000000004,
+        "cos_month": 0.8660254037844384,
+        "ahp_recharge": 34.6,
+        "ahp_risk": 25.8,
+        "rain1_ratio": 0.6166488478955019,
+        "rain3_ratio": 0.7282940069901468,
+        "rain6_ratio": 0.6961563741903678
+      },
+      "confidence": "low \u2014 spatial model extrapolation"
+    },
+    "05-ARK-AGR-03": {
+      "class": "watch",
+      "basis": "spatial_classifier",
+      "model": "logistic",
+      "local_forecast": null,
+      "local_forecasts": [],
+      "spatial_class": "watch",
+      "spatial_scores": {
+        "elevated": 0.34714716762199543,
+        "normal": 0.2172671254882494,
+        "watch": 0.4355857068897552
+      },
+      "official_stress": "unknown",
+      "observed_signal": "unknown",
+      "features": {
+        "lat": 12.827293473604325,
+        "lon": 77.31214115681145,
+        "sin_month": -0.5000000000000004,
+        "cos_month": 0.8660254037844384,
+        "ahp_recharge": 44.5,
+        "ahp_risk": 29.0,
+        "rain1_ratio": 0.689865263474578,
+        "rain3_ratio": 0.7332424064017881,
+        "rain6_ratio": 0.6837962805389517
+      },
+      "confidence": "low \u2014 spatial model extrapolation"
+    },
+    "05-ARK-AGR-04": {
+      "class": "watch",
+      "basis": "spatial_classifier",
+      "model": "logistic",
+      "local_forecast": null,
+      "local_forecasts": [],
+      "spatial_class": "watch",
+      "spatial_scores": {
+        "elevated": 0.3203719096998084,
+        "normal": 0.2332856573596232,
+        "watch": 0.4463424329405684
+      },
+      "official_stress": "unknown",
+      "observed_signal": "unknown",
+      "features": {
+        "lat": 12.751212713826778,
+        "lon": 77.3235680897639,
+        "sin_month": -0.5000000000000004,
+        "cos_month": 0.8660254037844384,
+        "ahp_recharge": 39.7,
+        "ahp_risk": 28.6,
+        "rain1_ratio": 0.6602477177151737,
+        "rain3_ratio": 0.7404694313503646,
+        "rain6_ratio": 0.6995560567228638
+      },
+      "confidence": "low \u2014 spatial model extrapolation"
+    }
+  },
+  "counts": {
+    "watersheds": 18,
+    "local_based": 3,
+    "spatial_based": 15,
+    "normal": 1,
+    "watch": 12,
+    "elevated": 5
+  },
+  "limitations": "Forecast labels are relative depth research targets, not official stress. Local forecasts are sensor-specific, spatial classifier predicts relative class not metres; uncalibrated class scores; historical and geographic holdout is not independent prospective validation."
+}

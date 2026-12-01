@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Water Intelligence — Vrishabhavathi Valley</title>
+  <meta name="description" content="A station-level water resource research platform for the Vrishabhavathi Valley corridor: groundwater, lake quality, and wastewater treatment.">
+  <link rel="stylesheet" href="landing.css">
+  <link rel="stylesheet" href="motion.css">
+  <link rel="stylesheet" href="polish.css">
+  <link rel="stylesheet" href="portals.css">
+  <script src="polish.js"></script>
+  <script src="landing_preview.js" defer></script>
+  <script src="landing.js" defer></script>
+  <script src="motion.js" defer></script>
+</head>
+<body class="page-motion landing-page">
+  <div id="cursor-pattern" class="cursor-pattern" aria-hidden="true"></div>
+  <a class="skip" href="#main">Skip to content</a>
+  <header class="site-header">
+    <div class="shell header-inner">
+      <a class="brand" href="index.html" aria-label="Water Intelligence home"><span class="brand-icon"><svg viewBox="0 0 32 32" fill="none" aria-hidden="true"><path d="M16 3C12 9 6 14 6 21a10 10 0 0 0 20 0c0-7-6-12-10-18Z" stroke="currentColor" stroke-width="2"/><path d="M9 21c4-5 10 5 14 0" stroke="currentColor" stroke-width="2"/></svg></span><span><strong>Water Intelligence</strong><small>VRISHABHAVATHI VALLEY</small></span></a>
+      <nav class="main-nav" aria-label="Primary navigation"><a href="#project">Project</a><a href="#models">Models</a><a href="#methodology">Methodology</a><a href="#data">Data</a><a href="user.html">Maps</a></nav>
+      <div class="header-actions"><button class="theme-toggle icon-button" id="themeToggle" aria-label="Switch to dark mode" title="Switch to dark mode"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><path d="M20.6 15.1A8.8 8.8 0 0 1 8.9 3.4a8.9 8.9 0 1 0 11.7 11.7Z"/></svg></button><a class="button primary header-cta" href="login.html">Login</a></div>
+    </div>
+  </header>
+
+  <main id="main">
+    <section class="hero" id="project">
+      <svg class="water-contours" viewBox="0 0 1440 820" preserveAspectRatio="xMidYMid slice" aria-hidden="true"><defs><path id="waterContour" d="M-206 -25C-210-151-80-223 72-202S248-112 225 12 135 192-21 200-211 103-206-25Z"/></defs><g class="contour-group contour-left" transform="translate(80 210)"><g><use href="#waterContour" transform="scale(.55)"/><use href="#waterContour" transform="scale(.76)"/><use href="#waterContour" transform="scale(.98)"/><use href="#waterContour" transform="scale(1.2)"/><use href="#waterContour" transform="scale(1.44)"/><use href="#waterContour" transform="scale(1.7)"/><use href="#waterContour" transform="scale(1.96)"/></g></g><g class="contour-group contour-right" transform="translate(1360 590)"><g transform="rotate(-25)"><use href="#waterContour" transform="scale(.45)"/><use href="#waterContour" transform="scale(.67)"/><use href="#waterContour" transform="scale(.9)"/><use href="#waterContour" transform="scale(1.13)"/><use href="#waterContour" transform="scale(1.37)"/><use href="#waterContour" transform="scale(1.62)"/><use href="#waterContour" transform="scale(1.88)"/></g></g></svg>
+      <div class="shell hero-inner">
+        <div class="hero-copy">
+          <h1>Intelligence for a<br class="desktop-break"> healthier water corridor.</h1>
+          <p class="hero-lede">One research platform for groundwater availability, lake water quality and wastewater reuse across the Vrishabhavathi Valley corridor.</p>
+          <div class="actions"><a class="button primary" href="user.html">User portal</a><a class="button secondary" href="login.html?role=developer"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><rect x="3" y="3" width="7" height="7" rx="1"/><rect x="14" y="3" width="7" height="7" rx="1"/><rect x="3" y="14" width="7" height="7" rx="1"/><rect x="14" y="14" width="7" height="7" rx="1"/></svg> Developer portal</a><a class="button secondary" href="login.html?role=farmer">Farmer portal</a></div>
+          <p class="micro hero-note">Public map explorer · Separate farmer and developer accounts</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="source-strip" id="data" aria-label="Primary data sources">
+      <div class="shell source-inner"><span class="eyebrow">DATA SOURCES</span><div class="source-list"><span>CGWB / NWIC</span><span>KGWA</span><span>KSPCB / CPCB</span><span>CHIRPS v3</span><span>ERA5</span><span>BWSSB</span></div><a href="dashboard.html#data">Source catalogue</a></div>
+    </section>
+
+    <section class="section models" id="models">
+      <div class="shell">
+        <div class="section-heading"><div class="eyebrow">MODELLING FRAMEWORK</div><h2>Three connected water systems.</h2><p>Explore the corridor through separate models, each with its own data, target, validation metrics and uncertainty.</p></div>
+        <div class="model-grid">
+          <article class="model"><div class="model-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><path d="M3 5h18M3 11h18M3 17h18M8 5v16M16 5v16m-10-2 2 2 2-2m4 0 2 2 2-2"/></svg></div><h3>Groundwater availability</h3><p>Historical well depths, seasonal quantile forecasts, stress classification and separate telemetry research forecasts.</p><ul><li>Retained V2 seasonal forecast and regional V4 stress classifier</li><li>Rainfall sensitivity and 30/90-day telemetry</li></ul><a class="model-link" href="dashboard.html#groundwater">Explore groundwater</a></article>
+          <article class="model"><div class="model-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><path d="M2 8c4 0 4-3 8-3s4 3 8 3 4-1 4-1M2 14c4 0 4-3 8-3s4 3 8 3 4-1 4-1M2 20c4 0 4-3 8-3s4 3 8 3 4 1 4 1"/></svg></div><h3>Lake water quality</h3><p>Measured BOD and water chemistry, hybrid pollution forecasts and unseen-lake prediction benchmarks.</p><ul><li>Retained hybrid temporal and expanded spatial BOD models</li><li>Separate Byramangala historical evidence</li></ul><a class="model-link" href="dashboard.html#lakes">Explore lake quality</a></article>
+          <article class="model"><div class="model-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><path d="M3 21V9l7-4v5l6-4v15M3 21h18V4h-4M7 14h2m-2 4h2m4-4h2m-2 4h2"/></svg></div><h3>Wastewater &amp; reuse</h3><p>Estimate Doddabele treatment plant inflow, capacity utilization, overflow risk and potential hydraulic reuse.</p><ul><li>Interactive 20 and 40 MLD plant predictor</li><li>Weather and operational scenarios</li></ul><a class="model-link" href="dashboard.html#stp">Explore treatment plants</a></article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section method" id="methodology">
+      <div class="shell method-grid">
+        <div class="method-copy"><div class="eyebrow">RESEARCH WORKFLOW</div><h2>From data collection<br>to model evaluation.</h2><p>The dashboard connects the packaged observations, model outputs and validation results without replacing missing information with invented readings.</p><ul class="method-list"><li><svg viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><circle cx="10" cy="10" r="7.5"/><path d="m6.5 10 2 2 5-5"/></svg>Coordinate-filtered groundwater station inventory</li><li><svg viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><circle cx="10" cy="10" r="7.5"/><path d="m6.5 10 2 2 5-5"/></svg>Historical and retrospective model comparisons</li><li><svg viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><circle cx="10" cy="10" r="7.5"/><path d="m6.5 10 2 2 5-5"/></svg>Explicit model assumptions and forecast freshness</li></ul><a class="button secondary" href="dashboard.html#models">See evaluation results</a></div>
+        <div class="registry"><div class="registry-header"><span>Research model registry</span><span class="registry-badge">SNAPSHOT</span></div><div class="registry-body"><div class="registry-label">MODEL / SELECTED VERSION <span>USE</span></div><div class="registry-line"><div><strong>seasonal_groundwater</strong><small>V2 quantile · regional V4 stress</small></div><span class="registry-status">Retrospective</span></div><div class="registry-line"><div><strong>telemetry_groundwater</strong><small>Refined 30 / 90-day candidates</small></div><span class="registry-status blue">Research</span></div><div class="registry-line"><div><strong>lake_water_quality</strong><small>Retained hybrid · expanded spatial BOD</small></div><span class="registry-status">Retrospective</span></div><div class="registry-line"><div><strong>doddabele_stp</strong><small>Ridge · overflow &amp; hydraulic reuse</small></div><span class="registry-status green">Scenario</span></div></div><div class="registry-footer"><span>01 · Source data</span><span>02 · Models</span><span>03 · Evaluation</span></div></div>
+      </div>
+    </section>
+
+    <section class="coverage" aria-label="Research data coverage"><div class="shell"><div class="metric-grid"><div><strong id="well-count">8</strong><span>Seasonal groundwater wells</span><small>Original manual network</small></div><div><strong id="sensor-count">10</strong><span>Telemetry sensors</span><small>Separate daily records</small></div><div><strong id="lake-count">102</strong><span>Lake monitoring stations</span><small>11 original corridor sites</small></div><div><strong id="rain-count">44</strong><span>Rainfall location IDs</span><small>CHIRPS monthly grid</small></div></div></div></section>
+
+    <section class="section final-cta"><div class="shell"><div class="eyebrow">PROJECT WORKSPACE</div><h2>Explore the corridor.</h2><p>Inspect the monitoring network, compare models and explore water resource scenarios in one place.</p><div class="actions"><a class="button primary" href="user.html">User portal</a><a class="button secondary" href="login.html?role=farmer">Farmer portal</a><a class="button secondary" href="login.html?role=developer">Developer portal</a></div><p class="micro">Research and educational use · Not an operational water-safety advisory</p></div></section>
+  </main>
+
+  <footer class="site-footer"><div class="shell footer-grid"><div><a class="brand footer-brand" href="index.html"><span class="brand-icon"><svg viewBox="0 0 32 32" fill="none" aria-hidden="true"><path d="M16 3C12 9 6 14 6 21a10 10 0 0 0 20 0c0-7-6-12-10-18Z" stroke="currentColor" stroke-width="2"/><path d="M9 21c4-5 10 5 14 0" stroke="currentColor" stroke-width="2"/></svg></span><strong>Water Intelligence</strong></a><p>Vrishabhavathi Valley corridor<br>Bengaluru, Karnataka</p></div><div><h3>Research</h3><a href="#project">Project overview</a><a href="#models">Model framework</a><a href="#methodology">Methodology</a></div><div><h3>Dashboard</h3><a href="dashboard.html#groundwater">Groundwater</a><a href="dashboard.html#lakes">Lake quality</a><a href="dashboard.html#stp">Treatment plants</a></div><div><h3>Resources</h3><a href="dashboard.html#models">Model benchmarks</a><a href="dashboard.html#data">Source catalogue</a><a href="FULLY_MODIFIED_README.md">Project documentation</a></div></div><div class="shell footer-bottom"><span>Vrishabhavathi Water Intelligence · Student research project</span><span>Data snapshot: 27 November 2026</span></div></footer>
+</body>
+</html>

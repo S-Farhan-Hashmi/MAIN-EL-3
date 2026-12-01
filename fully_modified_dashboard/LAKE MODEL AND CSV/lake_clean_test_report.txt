@@ -1,0 +1,7 @@
+loaded 131 rows, 131 lakes from out/lake_test.csv
+dropped river stations: 0, ambiguous-name rows: 0, junk ids: 0
+rows after basic cleaning: 131 (from 131)
+dropped 0 rows with no coordinates/population (0 lakes)
+wrote out/lake_clean_test.csv: 131 rows x 46 columns, 131 lakes
+months: 2026-07
+columns: date, lake_id, year, month, lat, lon, month_sin, month_cos, log_pop_1km, log_pop_2km, stp_nearest_dist_km, stp_nearest_capacity_mld, log_stp_capacity_3km, log_stp_capacity_5km, stp_count_5km, log_rainfall_mm, is_dry_month, temperature_c_was_missing, temperature_c, do_mgl_was_missing, do_mgl, ph, conductivity_was_missing, log_conductivity, bod_mgl, nitrate_n_was_missing, log_nitrate_n, fecal_coliform_was_missing, log_fecal_coliform, total_coliform_was_missing, log_total_coliform, turbidity_ntu_was_missing, log_turbidity_ntu, cod_mgl_was_missing, log_cod_mgl, ammonia_n_was_missing, log_ammonia_n, chloride_was_missing, log_chloride, tds_was_missing, log_tds, tss_was_missing, log_tss, ortho_phosphate_was_missing, log_ortho_phosphate, log_bod_mgl

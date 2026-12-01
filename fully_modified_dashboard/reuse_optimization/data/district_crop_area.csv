@@ -1,0 +1,13 @@
+district,report_year,crop,area_ha,source,source_pdf_page,scope,fao_midseason_kc,kc_note
+Ramanagara,2021-22,Finger millet,50310,NABARD Ramanagara PLP 2025-26 Table 3,23,district_not_watershed,1.00,FAO generic millet analogue
+Ramanagara,2021-22,Rice,3170,NABARD Ramanagara PLP 2025-26 Table 3,23,district_not_watershed,1.20,FAO rice reference coefficient
+Ramanagara,2021-22,Maize,3330,NABARD Ramanagara PLP 2025-26 Table 3,23,district_not_watershed,1.20,FAO field maize reference coefficient
+Ramanagara,2021-22,Pulses,10020,NABARD Ramanagara PLP 2025-26 Table 3,23,district_not_watershed,1.15,FAO dry beans and pulses reference coefficient
+Ramanagara,2022-23,Finger millet,69420,NABARD Ramanagara PLP 2025-26 Table 3,23,district_not_watershed,1.00,FAO generic millet analogue
+Ramanagara,2022-23,Rice,3620,NABARD Ramanagara PLP 2025-26 Table 3,23,district_not_watershed,1.20,FAO rice reference coefficient
+Ramanagara,2022-23,Maize,4760,NABARD Ramanagara PLP 2025-26 Table 3,23,district_not_watershed,1.20,FAO field maize reference coefficient
+Ramanagara,2022-23,Pulses,8110,NABARD Ramanagara PLP 2025-26 Table 3,23,district_not_watershed,1.15,FAO dry beans and pulses reference coefficient
+Ramanagara,2023-24,Finger millet,75310,NABARD Ramanagara PLP 2025-26 Table 3,23,district_not_watershed,1.00,FAO generic millet analogue
+Ramanagara,2023-24,Rice,3180,NABARD Ramanagara PLP 2025-26 Table 3,23,district_not_watershed,1.20,FAO rice reference coefficient
+Ramanagara,2023-24,Maize,4050,NABARD Ramanagara PLP 2025-26 Table 3,23,district_not_watershed,1.20,FAO field maize reference coefficient
+Ramanagara,2023-24,Pulses,7390,NABARD Ramanagara PLP 2025-26 Table 3,23,district_not_watershed,1.15,FAO dry beans and pulses reference coefficient

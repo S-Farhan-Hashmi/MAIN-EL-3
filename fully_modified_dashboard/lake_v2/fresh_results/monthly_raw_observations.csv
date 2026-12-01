@@ -1,0 +1,909 @@
+date,source_pdf,source_page,table_row,station_code,lake_name,sampling_month_raw,lat_raw,lon_raw,use_class,bod_mgl_raw,bod_mgl,cod_mgl_raw,cod_mgl,do_mgl_raw,do_mgl,ph_raw,ph,nitrate_n_raw,nitrate_n,temperature_c_raw,temperature_c,conductivity_raw,conductivity
+2025-12-01,KSPCB_Bengaluru_Lakes_2025-12.pdf,1,3,1388,Ulsoor Lake Training Centre Of Fish,Dec,,,D,4,4.0,48,48.0,5.5,5.5,8.4,8.4,1.3,1.3,30,30.0,338,338.0
+2025-12-01,KSPCB_Bengaluru_Lakes_2025-12.pdf,1,4,3589,BMraedeidwinagla Tank,Dec,,,D,6,6.0,64,64.0,6,6.0,7.9,7.9,2.7,2.7,20,20.0,705,705.0
+2025-12-01,KSPCB_Bengaluru_Lakes_2025-12.pdf,1,5,3590,Lalbagh Tank,Dec,,,D,6,6.0,52,52.0,5.4,5.4,8,8.0,1.4,1.4,28,28.0,429,429.0
+2025-12-01,KSPCB_Bengaluru_Lakes_2025-12.pdf,1,6,3591,Kempambudhi Tank,Dec,,,E,27,27.0,192,192.0,3,3.0,6.9,6.9,1.2,1.2,20,20.0,380,380.0
+2025-12-01,KSPCB_Bengaluru_Lakes_2025-12.pdf,1,7,3592,Yediyur Tank,Dec,,,D,7,7.0,68,68.0,5,5.0,6.8,6.8,1.3,1.3,28,28.0,300,300.0
+2025-12-01,KSPCB_Bengaluru_Lakes_2025-12.pdf,1,8,3593,Ulsoor Lake Temple,Dec,,,D,4,4.0,44,44.0,5.9,5.9,8.3,8.3,1.2,1.2,20,20.0,337,337.0
+2025-12-01,KSPCB_Bengaluru_Lakes_2025-12.pdf,1,9,3594,Sankey Tank,Dec,,,D,4,4.0,44,44.0,6.4,6.4,7.2,7.2,2,2.0,27,27.0,504,504.0
+2025-12-01,KSPCB_Bengaluru_Lakes_2025-12.pdf,1,10,3595,Byrasandra Tank,Dec,,,D,6,6.0,64,64.0,4.8,4.8,7.8,7.8,4.6,4.6,29,29.0,1202,1202.0
+2025-12-01,KSPCB_Bengaluru_Lakes_2025-12.pdf,1,11,3596,Nayandanahalli Tank,Dec,,,D,6,6.0,68,68.0,5.9,5.9,7.9,7.9,2.7,2.7,26.7,26.7,702,702.0
+2025-12-01,KSPCB_Bengaluru_Lakes_2025-12.pdf,1,12,3597,Hesaraghatta Lake,Dec,,,D,4,4.0,48,48.0,6.1,6.1,7.1,7.1,1.1,1.1,22,22.0,386,386.0
+2025-12-01,KSPCB_Bengaluru_Lakes_2025-12.pdf,1,13,3598,Herohalli Tank,Dec,,,D,4,4.0,44,44.0,5.9,5.9,8.2,8.2,2.34,2.34,20,20.0,610,610.0
+2025-12-01,KSPCB_Bengaluru_Lakes_2025-12.pdf,1,14,3599,Anchepalya Lake,Dec,,,D,8,8.0,88,88.0,4.4,4.4,7,7.0,1.7,1.7,20,20.0,612,612.0
+2025-12-01,KSPCB_Bengaluru_Lakes_2025-12.pdf,1,15,3600,Shivapura Tank,Dec,,,D,7,7.0,68,68.0,5.1,5.1,7.6,7.6,2,2.0,26,26.0,554,554.0
+2025-12-01,KSPCB_Bengaluru_Lakes_2025-12.pdf,1,16,3601,Karihobanahalli Lake,Dec,,,D,8,8.0,76,76.0,4.5,4.5,8.5,8.5,3.1,3.1,26,26.0,894,894.0
+2025-12-01,KSPCB_Bengaluru_Lakes_2025-12.pdf,1,17,3602,Bellandur Lake,Dec,,,D,7,7.0,72,72.0,5.9,5.9,8.4,8.4,2.3,2.3,22,22.0,602,602.0
+2025-12-01,KSPCB_Bengaluru_Lakes_2025-12.pdf,1,18,3603,Vengaiyyanakere( Kr Puram Lake ),Dec,,,D,5,5.0,56,56.0,6,6.0,8.2,8.2,1.5,1.5,20,20.0,404,404.0
+2025-12-01,KSPCB_Bengaluru_Lakes_2025-12.pdf,1,19,3604,Doddanekkundi Lake,Dec,,,D,4,4.0,44,44.0,5.2,5.2,7,7.0,1.83,1.83,22,22.0,476,476.0
+2025-12-01,KSPCB_Bengaluru_Lakes_2025-12.pdf,1,20,3605,Yelemallappa Shetty Lake,Dec,,,E,27,27.0,192,192.0,2,2.0,7.8,7.8,4.9,4.9,20,20.0,1302,1302.0
+2025-12-01,KSPCB_Bengaluru_Lakes_2025-12.pdf,1,21,3606,Dasarahalli Tank,Dec,,,D,8,8.0,92,92.0,4.4,4.4,7.9,7.9,1.6,1.6,22,22.0,479,479.0
+2025-12-01,KSPCB_Bengaluru_Lakes_2025-12.pdf,1,22,3607,Kalkere Tank,Dec,,,E,17,17.0,120,120.0,2,2.0,7.9,7.9,6,6.0,26,26.0,1538,1538.0
+2025-12-01,KSPCB_Bengaluru_Lakes_2025-12.pdf,1,23,3608,Varthur Lake,Dec,,,E,29,29.0,200,200.0,2.6,2.6,7.5,7.5,3.8,3.8,20,20.0,1307,1307.0
+2025-12-01,KSPCB_Bengaluru_Lakes_2025-12.pdf,1,24,3609,Ibbalur Lake,Dec,,,D,5,5.0,52,52.0,6.3,6.3,8.5,8.5,2.3,2.3,20,20.0,605,605.0
+2025-12-01,KSPCB_Bengaluru_Lakes_2025-12.pdf,1,25,3610,Tubarahalli Tank,Dec,,,E,20,20.0,244,244.0,1.5,1.5,8.2,8.2,23,23.0,25,25.0,603,603.0
+2025-12-01,KSPCB_Bengaluru_Lakes_2025-12.pdf,1,26,3611,Kaikondanahalli Lake,Dec,,,D,7,7.0,76,76.0,5.8,5.8,8.5,8.5,3.3,3.3,26,26.0,860,860.0
+2025-12-01,KSPCB_Bengaluru_Lakes_2025-12.pdf,1,27,3612,Agaram Lake,Dec,,,D,4,4.0,48,48.0,6.9,6.9,8.4,8.4,3.3,3.3,25,25.0,863,863.0
+2025-12-01,KSPCB_Bengaluru_Lakes_2025-12.pdf,1,28,3613,Gottigere Lake,Dec,,,D,4,4.0,44,44.0,6.4,6.4,7.5,7.5,1.4,1.4,20,20.0,362,362.0
+2025-12-01,KSPCB_Bengaluru_Lakes_2025-12.pdf,1,29,3614,Puttenahalli Lake,Dec,,,D,4,4.0,44,44.0,6.4,6.4,7.5,7.5,1.4,1.4,20,20.0,360,360.0
+2025-12-01,KSPCB_Bengaluru_Lakes_2025-12.pdf,1,30,3615,Arakere Lake,Dec,,,D,5,5.0,56,56.0,6.2,6.2,6.7,6.7,2.1,2.1,20,20.0,551,551.0
+2025-12-01,KSPCB_Bengaluru_Lakes_2025-12.pdf,1,31,3616,Kalena Agrahara Lake,Dec,,,D,4,4.0,48,48.0,6.3,6.3,6.9,6.9,1.9,1.9,25,25.0,493,493.0
+2025-12-01,KSPCB_Bengaluru_Lakes_2025-12.pdf,1,32,3617,Hulimavu Lake,Dec,,,D,6,6.0,64,64.0,5.8,5.8,7.3,7.3,1.6,1.6,26,26.0,424,424.0
+2025-12-01,KSPCB_Bengaluru_Lakes_2025-12.pdf,1,33,3618,Singasandra Lake,Dec,,,D,4,4.0,48,48.0,6.2,6.2,7.4,7.4,1.1,1.1,20,20.0,285,285.0
+2025-12-01,KSPCB_Bengaluru_Lakes_2025-12.pdf,1,34,3619,Begur Tank,Dec,,,D,4,4.0,48,48.0,6.3,6.3,7.5,7.5,1.1,1.1,20,20.0,285,285.0
+2025-12-01,KSPCB_Bengaluru_Lakes_2025-12.pdf,1,35,3620,Parappana Agrahara Lake,Dec,,,D,4,4.0,48,48.0,6.2,6.2,7.5,7.5,1.1,1.1,26,26.0,286,286.0
+2025-12-01,KSPCB_Bengaluru_Lakes_2025-12.pdf,1,36,3621,Haralur Lake,Dec,,,E,9,9.0,104,104.0,3,3.0,8,8.0,3.4,3.4,22,22.0,820,820.0
+2025-12-01,KSPCB_Bengaluru_Lakes_2025-12.pdf,1,37,3622,Somasundrapalya Lake,Dec,,,D,4,4.0,40,40.0,5.5,5.5,8,8.0,2.6,2.6,22,22.0,673,673.0
+2025-12-01,KSPCB_Bengaluru_Lakes_2025-12.pdf,1,38,3623,Anekal Doddakere Tank,Dec,,,D,7,7.0,80,80.0,4.8,4.8,6.9,6.9,4,4.0,22,22.0,839,839.0
+2025-12-01,KSPCB_Bengaluru_Lakes_2025-12.pdf,1,39,3624,Puttenahalli Lake,Dec,,,E,26,26.0,196,196.0,2.9,2.9,7.1,7.1,3.2,3.2,30,30.0,786,786.0
+2025-12-01,KSPCB_Bengaluru_Lakes_2025-12.pdf,1,40,3625,Hebbal Lake,Dec,,,D,6,6.0,60,60.0,5.8,5.8,7.2,7.2,2.3,2.3,20,20.0,664,664.0
+2025-12-01,KSPCB_Bengaluru_Lakes_2025-12.pdf,1,41,3626,Nagavara Lake,Dec,,,D,4,4.0,44,44.0,6.1,6.1,7.3,7.3,2.3,2.3,26,26.0,663,663.0
+2025-12-01,KSPCB_Bengaluru_Lakes_2025-12.pdf,1,42,3627,Jakkur Lake,Dec,,,E,38,38.0,280,280.0,1.5,1.5,7.1,7.1,4.5,4.5,28,28.0,1121,1121.0
+2025-12-01,KSPCB_Bengaluru_Lakes_2025-12.pdf,1,43,3628,Amruthahalli Lake,Dec,,,E,14,14.0,124,124.0,2.6,2.6,6.9,6.9,2.6,2.6,26,26.0,660,660.0
+2025-12-01,KSPCB_Bengaluru_Lakes_2025-12.pdf,1,44,3629,Allalasandra Lake,Dec,,,E,39,39.0,272,272.0,1.8,1.8,7.2,7.2,4.5,4.5,27,27.0,1122,1122.0
+2025-12-01,KSPCB_Bengaluru_Lakes_2025-12.pdf,1,45,3630,Yelahanka Tank,Dec,,,E,41,41.0,288,288.0,1.4,1.4,7.3,7.3,4.6,4.6,26,26.0,1130,1130.0
+2025-12-01,KSPCB_Bengaluru_Lakes_2025-12.pdf,1,46,3633,Subramanyapura Tank,Dec,,,E,14,14.0,144,144.0,2.6,2.6,8,8.0,2.36,2.36,20.2,20.2,520,520.0
+2025-12-01,KSPCB_Bengaluru_Lakes_2025-12.pdf,1,47,3634,Devarakere Tank,Dec,,,E,13,13.0,136,136.0,3.1,3.1,8.2,8.2,2.73,2.73,20,20.0,710,710.0
+2025-12-01,KSPCB_Bengaluru_Lakes_2025-12.pdf,1,48,3635,Malathahalli Lake,Dec,,,D,4,4.0,44,44.0,6.6,6.6,7.4,7.4,2.5,2.5,20.7,20.7,650,650.0
+2025-12-01,KSPCB_Bengaluru_Lakes_2025-12.pdf,1,49,3636,Hoskere Lake,Dec,,,E,23,23.0,184,184.0,1.7,1.7,6.6,6.6,1.5,1.5,20,20.0,397,397.0
+2025-12-01,KSPCB_Bengaluru_Lakes_2025-12.pdf,1,50,3638,Yelachenahalli Lake,Dec,,,E,18,18.0,124,124.0,3.2,3.2,6.6,6.6,1.8,1.8,28,28.0,508,508.0
+2025-12-01,KSPCB_Bengaluru_Lakes_2025-12.pdf,1,51,3639,Kengeri Tank,Dec,,,D,7,7.0,76,76.0,4.5,4.5,6.7,6.7,2.2,2.2,26.9,26.9,568,568.0
+2025-12-01,KSPCB_Bengaluru_Lakes_2025-12.pdf,1,52,3640,Uttarahalli Doraikere,Dec,,,D,4,4.0,44,44.0,6.1,6.1,8,8.0,2.05,2.05,20.9,20.9,534,534.0
+2025-12-01,KSPCB_Bengaluru_Lakes_2025-12.pdf,1,53,3641,Dhorekere Tank,Dec,,,D,5,5.0,48,48.0,5.2,5.2,8.5,8.5,2.4,2.4,20.6,20.6,624,624.0
+2025-12-01,KSPCB_Bengaluru_Lakes_2025-12.pdf,1,54,3642,Jigani Tank,Dec,,,D,8,8.0,88,88.0,5,5.0,6.9,6.9,4.1,4.1,25,25.0,847,847.0
+2025-12-01,KSPCB_Bengaluru_Lakes_2025-12.pdf,1,55,3643,Benniganahalli Lake,Dec,,,D,6,6.0,60,60.0,5.4,5.4,7.3,7.3,2.33,2.33,22,22.0,607,607.0
+2025-12-01,KSPCB_Bengaluru_Lakes_2025-12.pdf,1,56,3655,Mathikere Tank,Dec,,,D,4,4.0,40,40.0,6.5,6.5,7.4,7.4,1.3,1.3,27,27.0,339,339.0
+2025-12-01,KSPCB_Bengaluru_Lakes_2025-12.pdf,1,57,4094,Gangondanahalli Lake,Dec,,,E,5,5.0,68,68.0,5.9,5.9,7.5,7.5,8,8.0,20,20.0,2370,2370.0
+2025-12-01,KSPCB_Bengaluru_Lakes_2025-12.pdf,1,58,4095,Chikkabanavara Lake,Dec,,,D,4,4.0,56,56.0,6,6.0,7.4,7.4,2,2.0,26,26.0,582,582.0
+2025-12-01,KSPCB_Bengaluru_Lakes_2025-12.pdf,1,59,4096,Andhrahalli Lake,Dec,,,D,5,5.0,48,48.0,6.2,6.2,8.3,8.3,2.73,2.73,26,26.0,712,712.0
+2025-12-01,KSPCB_Bengaluru_Lakes_2025-12.pdf,1,60,4097,Kachohalli Lake,Dec,,,E,28,28.0,204,204.0,1.6,1.6,6.8,6.8,5.2,5.2,22,22.0,1624,1624.0
+2025-12-01,KSPCB_Bengaluru_Lakes_2025-12.pdf,1,61,4504,Sarakki Lake,Dec,,,D,8,8.0,76,76.0,4.8,4.8,8.2,8.2,2.5,2.5,24,24.0,644,644.0
+2025-12-01,KSPCB_Bengaluru_Lakes_2025-12.pdf,1,62,4505,Nelamangala Lake,Dec,,,E,21,21.0,132,132.0,3,3.0,7.1,7.1,2.4,2.4,22,22.0,1515,1515.0
+2025-12-01,KSPCB_Bengaluru_Lakes_2025-12.pdf,1,63,4506,Abbigere Lake,Dec,,,E,34,34.0,168,168.0,2,2.0,7.3,7.3,3.2,3.2,26,26.0,838,838.0
+2025-12-01,KSPCB_Bengaluru_Lakes_2025-12.pdf,1,64,4507,Chelekere Lake,Dec,,,E,25,25.0,188,188.0,2.9,2.9,7,7.0,2.9,2.9,26,26.0,714,714.0
+2025-12-01,KSPCB_Bengaluru_Lakes_2025-12.pdf,1,65,4508,Singapura Lake,Dec,,,D,6,6.0,56,56.0,6,6.0,7.2,7.2,2.3,2.3,26,26.0,665,665.0
+2025-12-01,KSPCB_Bengaluru_Lakes_2025-12.pdf,1,66,4509,Narasipura Lake,Dec,,,D,6,6.0,68,68.0,5.3,5.3,7.1,7.1,2.2,2.2,26,26.0,565,565.0
+2025-12-01,KSPCB_Bengaluru_Lakes_2025-12.pdf,1,67,4510,Rachenahalli Lake,Dec,,,E,17,17.0,164,164.0,1.8,1.8,7.1,7.1,4.3,4.3,28,28.0,1129,1129.0
+2025-12-01,KSPCB_Bengaluru_Lakes_2025-12.pdf,1,68,4511,Kogilu Kere,Dec,,,E,15,15.0,128,128.0,2.5,2.5,6.8,6.8,2.5,2.5,28,28.0,659,659.0
+2025-12-01,KSPCB_Bengaluru_Lakes_2025-12.pdf,1,69,4512,Viswaneedam Lake,Dec,,,E,22,22.0,168,168.0,2,2.0,7.4,7.4,3.4,3.4,26,26.0,1066,1066.0
+2025-12-01,KSPCB_Bengaluru_Lakes_2025-12.pdf,1,70,4513,Ramammana Kere,Dec,,,E,22,22.0,144,144.0,2.4,2.4,6.9,6.9,5.7,5.7,26,26.0,1498,1498.0
+2025-12-01,KSPCB_Bengaluru_Lakes_2025-12.pdf,1,71,4514,Sadaramangala Lake,Dec,,,E,10,10.0,108,108.0,1.5,1.5,7.5,7.5,4.35,4.35,22,22.0,1133,1133.0
+2025-12-01,KSPCB_Bengaluru_Lakes_2025-12.pdf,1,72,4515,Bhattarahalli Lake,Dec,,,D,6,6.0,56,56.0,5.3,5.3,8.5,8.5,2.46,2.46,22,22.0,691,691.0
+2025-12-01,KSPCB_Bengaluru_Lakes_2025-12.pdf,1,73,4516,Kundalahalli Lake,Dec,,,E,11,11.0,112,112.0,1.9,1.9,7.4,7.4,3.85,3.85,22,22.0,1003,1003.0
+2025-12-01,KSPCB_Bengaluru_Lakes_2025-12.pdf,1,74,4517,Kowdhenahalli Tank,Dec,,,E,9,9.0,84,84.0,1.5,1.5,8.3,8.3,3.4,3.4,25,25.0,872,872.0
+2025-12-01,KSPCB_Bengaluru_Lakes_2025-12.pdf,1,75,4518,Garudacharpalya Tank,Dec,,,E,12,12.0,116,116.0,1.3,1.3,7.6,7.6,4.07,4.07,22,22.0,1060,1060.0
+2025-12-01,KSPCB_Bengaluru_Lakes_2025-12.pdf,1,76,4519,Rampura Lake,Dec,,,E,7,7.0,80,80.0,2.6,2.6,8.2,8.2,3.4,3.4,25,25.0,886,886.0
+2025-12-01,KSPCB_Bengaluru_Lakes_2025-12.pdf,2,1,4520,Chinnappanahalli Lake,Dec,,,E,13,13.0,136,136.0,1.8,1.8,7.5,7.5,3.13,3.13,22,22.0,816,816.0
+2025-12-01,KSPCB_Bengaluru_Lakes_2025-12.pdf,2,2,4521,Devarabeesanahalli Lake,Dec,,,D,6,6.0,68,68.0,6,6.0,8.5,8.5,3.2,3.2,26,26.0,844,844.0
+2025-12-01,KSPCB_Bengaluru_Lakes_2025-12.pdf,2,3,4522,Vibhuthipura Lake,Dec,,,D,8,8.0,84,84.0,6.1,6.1,7.3,7.3,1.9,1.9,20,20.0,614,614.0
+2025-12-01,KSPCB_Bengaluru_Lakes_2025-12.pdf,2,4,4523,Nallurahalli Lake,Dec,,,D,8,8.0,88,88.0,4.2,4.2,6.9,6.9,1.3,1.3,26,26.0,448,448.0
+2025-12-01,KSPCB_Bengaluru_Lakes_2025-12.pdf,2,5,4524,Pattandur Agrahara Lake,Dec,,,E,27,27.0,176,176.0,1.5,1.5,7,7.0,2.3,2.3,20,20.0,691,691.0
+2025-12-01,KSPCB_Bengaluru_Lakes_2025-12.pdf,2,6,4525,Seetharampalya Lake,Dec,,,E,27,27.0,192,192.0,3.2,3.2,7,7.0,3.7,3.7,26,26.0,1033,1033.0
+2025-12-01,KSPCB_Bengaluru_Lakes_2025-12.pdf,2,7,4526,Devasandra Lake,Dec,,,D,5,5.0,48,48.0,5.5,5.5,7.5,7.5,2.64,2.64,26,26.0,688,688.0
+2025-12-01,KSPCB_Bengaluru_Lakes_2025-12.pdf,2,8,4527,Sheelavanta-Whitefield Lake,Dec,,,E,58,58.0,312,312.0,1.1,1.1,7.1,7.1,5,5.0,20,20.0,1550,1550.0
+2025-12-01,KSPCB_Bengaluru_Lakes_2025-12.pdf,2,9,4528,Doddakannehalli Lake,Dec,,,D,5,5.0,60,60.0,6.6,6.6,8.4,8.4,4.2,4.2,22,22.0,1103,1103.0
+2025-12-01,KSPCB_Bengaluru_Lakes_2025-12.pdf,2,10,4529,Kasavanahalli Lake,Dec,,,D,4,4.0,44,44.0,5.7,5.7,8.1,8.1,2.6,2.6,26,26.0,669,669.0
+2025-12-01,KSPCB_Bengaluru_Lakes_2025-12.pdf,2,11,4531,Rayasandra Lake,Dec,,,E,52,52.0,284,284.0,1.3,1.3,7.1,7.1,6.4,6.4,20,20.0,1672,1672.0
+2025-12-01,KSPCB_Bengaluru_Lakes_2025-12.pdf,2,12,4532,Chandapura Lake,Dec,,,E,39,39.0,256,256.0,1.4,1.4,7.1,7.1,5.7,5.7,20,20.0,1693,1693.0
+2025-12-01,KSPCB_Bengaluru_Lakes_2025-12.pdf,2,13,4533,Ullalu Lake,Dec,,,D,7,7.0,84,84.0,5.7,5.7,6.6,6.6,1,1.0,25.4,25.4,250,250.0
+2025-12-01,KSPCB_Bengaluru_Lakes_2025-12.pdf,2,14,4534,Sompura Lake,Dec,,,D,5,5.0,48,48.0,6.2,6.2,7.9,7.9,2.69,2.69,22.7,22.7,702,702.0
+2025-12-01,KSPCB_Bengaluru_Lakes_2025-12.pdf,2,15,4535,Gubbalal Lake,Dec,,,D,5,5.0,52,52.0,6,6.0,8.2,8.2,1.63,1.63,25.3,25.3,424,424.0
+2025-12-01,KSPCB_Bengaluru_Lakes_2025-12.pdf,2,16,4536,Hosakerehalli Lake,Dec,,,E,15,15.0,156,156.0,1.7,1.7,7.8,7.8,4.32,4.32,21.5,21.5,1125,1125.0
+2025-12-01,KSPCB_Bengaluru_Lakes_2025-12.pdf,2,17,4537,Chinnakurchi Kere,Dec,,,D,4,4.0,40,40.0,7,7.0,7.6,7.6,1.1,1.1,22.7,22.7,286,286.0
+2025-12-01,KSPCB_Bengaluru_Lakes_2025-12.pdf,2,18,4538,Machohalli Lake,Dec,,,E,58,58.0,312,312.0,0.8,0.8,7.1,7.1,7.6,7.6,26,26.0,2320,2320.0
+2025-12-01,KSPCB_Bengaluru_Lakes_2025-12.pdf,2,19,4539,Doddabidarakallu Lake,Dec,,,D,6,6.0,52,52.0,5.4,5.4,7.3,7.3,1.7,1.7,26,26.0,516,516.0
+2025-12-01,KSPCB_Bengaluru_Lakes_2025-12.pdf,2,20,4540,Kammagondanahalli Lake,Dec,,,E,23,23.0,152,152.0,2.2,2.2,7.5,7.5,3.3,3.3,26,26.0,880,880.0
+2025-12-01,KSPCB_Bengaluru_Lakes_2025-12.pdf,2,21,4541,Alur Lake,Dec,,,D,5,5.0,56,56.0,5.9,5.9,7.1,7.1,0.6,0.6,26,26.0,287,287.0
+2025-12-01,KSPCB_Bengaluru_Lakes_2025-12.pdf,2,22,4542,Basavanapura Lake,Dec,,,D,4,4.0,44,44.0,6.4,6.4,7.5,7.5,1.4,1.4,22,22.0,362,362.0
+2025-12-01,KSPCB_Bengaluru_Lakes_2025-12.pdf,2,23,4543,Kodi Singasandra Lake,Dec,,,D,16,16.0,100,100.0,4.9,4.9,7.3,7.3,2.9,2.9,26,26.0,768,768.0
+2025-12-01,KSPCB_Bengaluru_Lakes_2025-12.pdf,2,24,4544,Kothanuru Lake,Dec,,,D,4,4.0,48,48.0,6.3,6.3,6.9,6.9,2.6,2.6,24,24.0,690,690.0
+2025-12-01,KSPCB_Bengaluru_Lakes_2025-12.pdf,2,25,4547,Mangamanapalya Lake(Swarana,Dec,,,D,7,7.0,72,72.0,5.7,5.7,7.3,7.3,3.8,3.8,22,22.0,985,985.0
+2025-12-01,KSPCB_Bengaluru_Lakes_2025-12.pdf,2,26,5558,"KKuannntea)halli Lake Kannahalli,",Dec,,,E,16,16.0,120,120.0,3.2,3.2,7.1,7.1,5.4,5.4,26,26.0,1655,1655.0
+2025-12-01,KSPCB_Bengaluru_Lakes_2025-12.pdf,2,27,5560,BHeonogdai l(uRruajapalya Lake) Itpl Main,Dec,,,E,29,29.0,220,220.0,1.5,1.5,7.4,7.4,3.6,3.6,22,22.0,921,921.0
+2025-12-01,KSPCB_Bengaluru_Lakes_2025-12.pdf,2,28,5561,"RMouande, kNoelaalru H Loaokdei ,,BMeanrgaathluarhualli, East",Dec,,,D,5,5.0,48,48.0,5.6,5.6,7.2,7.2,2.23,2.23,20,20.0,582,582.0
+2025-12-01,KSPCB_Bengaluru_Lakes_2025-12.pdf,2,29,5562,"TMaaluhkada e,vBpeunrgaaâl u Lruake, K. R. Puram ,",Dec,,,E,12,12.0,124,124.0,1.8,1.8,7.6,7.6,4.18,4.18,26,26.0,1090,1090.0
+2025-12-01,KSPCB_Bengaluru_Lakes_2025-12.pdf,2,30,5563,BSeagneghaalollrie L Eaakset BTaaaluvkaanapura Road,Dec,,,E,38,38.0,284,284.0,1.5,1.5,7.3,7.3,5.09,5.09,20,20.0,1262,1262.0
+2025-12-01,KSPCB_Bengaluru_Lakes_2025-12.pdf,2,31,5564,"BKaatntnaraamhaanllgi a,l Ba aLnagkael oHreo sEkaostte Main",Dec,,,D,6,6.0,60,60.0,5.4,5.4,7,7.0,1.82,1.82,20,20.0,473,473.0
+2025-12-01,KSPCB_Bengaluru_Lakes_2025-12.pdf,2,32,5565,"RKoaandn u, rB Leankgea lNoreear By Hennur Road",Dec,,,E,45,45.0,272,272.0,1.8,1.8,7.6,7.6,29,29.0,20,20.0,7640,7640.0
+2025-12-01,KSPCB_Bengaluru_Lakes_2025-12.pdf,2,33,5566,BBeansagvaalonraepura Lake Ayyappa Nagr,Dec,,,D,5,5.0,52,52.0,5.2,5.2,7,7.0,2.13,2.13,26,26.0,554,554.0
+2025-12-01,KSPCB_Bengaluru_Lakes_2025-12.pdf,2,34,5567,"MDoadind aRkoaallda s, aKnd. rRa. LPaukrea,mB e, nBgeanlugrauluru",Dec,,,D,5,5.0,52,52.0,6.5,6.5,7.4,7.4,2,2.0,26,26.0,519,519.0
+2025-12-01,KSPCB_Bengaluru_Lakes_2025-12.pdf,2,35,5568,"Ulsoor Lake Near Kalyani,Bengaluru",Dec,,,D,4,4.0,48,48.0,5.4,5.4,8.4,8.4,1.3,1.3,20,20.0,338,338.0
+2025-12-01,KSPCB_Bengaluru_Lakes_2025-12.pdf,2,36,5569,"Byrasandra Upper Lake,Bengaluru",Dec,,,E,11,11.0,112,112.0,2.1,2.1,7,7.0,3.2,3.2,22,22.0,830,830.0
+2025-12-01,KSPCB_Bengaluru_Lakes_2025-12.pdf,2,37,5570,"Soulkere, Kaikondrahalli",Dec,,,D,5,5.0,48,48.0,6.2,6.2,8,8.0,4.2,4.2,27,27.0,1094,1094.0
+2025-12-01,KSPCB_Bengaluru_Lakes_2025-12.pdf,2,38,5571,"VKiuldl,lBue Dngoadlduarkuere, Kudlu",Dec,,,D,5,5.0,52,52.0,4.3,4.3,8,8.0,3.4,3.4,26,26.0,807,807.0
+2025-12-01,KSPCB_Bengaluru_Lakes_2025-12.pdf,2,39,5572,"VKiuldl,lBue Cnhgaiklukraukere, Bgp Layout Kudlu",Dec,,,D,4,4.0,48,48.0,6,6.0,8.2,8.2,1.6,1.6,21,21.0,470,470.0
+2025-12-01,KSPCB_Bengaluru_Lakes_2025-12.pdf,2,40,5573,"VDioldl d,Batehnoggaulru rLuake , Doddathoguru",Dec,,,D,6,6.0,68,68.0,5.8,5.8,7.3,7.3,2.7,2.7,26,26.0,716,716.0
+2025-12-01,KSPCB_Bengaluru_Lakes_2025-12.pdf,2,41,5574,"VAniljla,Bnaepnugraalu Lruake ( Avala Halli Lake)",Dec,,,D,4,4.0,48,48.0,6.7,6.7,7.5,7.5,2.1,2.1,22,22.0,518,518.0
+2025-12-01,KSPCB_Bengaluru_Lakes_2025-12.pdf,2,42,5820,"AChnujanncahpaugrhaa,Bttae nLgaaklue,r uChunchaghatta",Dec,,,D,4,4.0,44,44.0,6.4,6.4,7.5,7.5,1.3,1.3,24,24.0,348,348.0
+2025-12-01,KSPCB_Bengaluru_Lakes_2025-12.pdf,2,43,5821,"PKheamseb h7a, tJa hPa lNi aLgaakre, -B66en, gKaoluthraunnur, 1St",Dec,,,D,6,6.0,64,64.0,6.3,6.3,7.5,7.5,2.1,2.1,26,26.0,520,520.0
+2025-12-01,KSPCB_Bengaluru_Lakes_2025-12.pdf,2,44,5822,"PDhoadsdea ,k Bamenmgaanluarhualli Lake,",Dec,,,D,6,6.0,68,68.0,5.5,5.5,7.5,7.5,2.5,2.5,26,26.0,670,670.0
+2025-12-01,KSPCB_Bengaluru_Lakes_2025-12.pdf,2,45,5823,"DBaosdsdpaukraam Lmakaen,a Ahaisllhiw Pahraysae 2C,rystal",Dec,,,D,8,8.0,88,88.0,5.4,5.4,7.3,7.3,2.4,2.4,26,26.0,629,629.0
+2025-12-01,KSPCB_Bengaluru_Lakes_2025-12.pdf,2,46,5825,"LLaoywoeurt ,A Bmebgluirp,u Brae nLgaakleu,r uPwd",Dec,,,D,4,4.0,48,48.0,6.3,6.3,7,7.0,1.6,1.6,26,26.0,431,431.0
+2025-12-01,KSPCB_Bengaluru_Lakes_2025-12.pdf,2,47,5826,"QBhuoagrtaenrhs,a1lSlit LSaekceto, rB, hHosgra Lnahyaollui,t,",Dec,,,D,9,9.0,96,96.0,4.9,4.9,7.1,7.1,2.8,2.8,26,26.0,742,742.0
+2025-12-01,KSPCB_Bengaluru_Lakes_2025-12.pdf,2,48,5828,"BPaernagpaplaunrua Agrahara Chikka Kere, Near",Dec,,,D,4,4.0,40,40.0,6.3,6.3,7.4,7.4,1.1,1.1,26,26.0,283,283.0
+2025-12-01,KSPCB_Bengaluru_Lakes_2025-12.pdf,2,49,5829,"CVeitntatrsaaln Jdarial, LSaakie S, rVeeit tLaasyaonudtr aP,arappana",Dec,,,D,7,7.0,76,76.0,5.4,5.4,7.2,7.2,2.7,2.7,26,26.0,704,704.0
+2025-12-01,KSPCB_Bengaluru_Lakes_2025-12.pdf,2,50,5830,"Akshyanagara Lake, Akshyanagara",Dec,,,D,4,4.0,40,40.0,6.3,6.3,6.8,6.8,2.1,2.1,24,24.0,558,558.0
+2025-12-01,KSPCB_Bengaluru_Lakes_2025-12.pdf,2,51,5831,"WYaelslet,n Baheanlglia lLuarkue, Begur-Koppa Rd,",Dec,,,D,4,4.0,44,44.0,6.4,6.4,7.5,7.5,1.4,1.4,26,26.0,356,356.0
+2025-12-01,KSPCB_Bengaluru_Lakes_2025-12.pdf,2,52,5833,"ADkosdhdaaygaunbabgia Lraa,k Beengaluru",Dec,,,E,30,30.0,208,208.0,3.2,3.2,8,8.0,13.5,13.5,25,25.0,3520,3520.0
+2025-12-01,KSPCB_Bengaluru_Lakes_2025-12.pdf,2,53,5834,Chikkagubi Lake,Dec,,,E,22,22.0,152,152.0,3,3.0,8.2,8.2,13.6,13.6,26,26.0,3250,3250.0
+2025-12-01,KSPCB_Bengaluru_Lakes_2025-12.pdf,2,54,5835,Vijanapura Lake,Dec,,,D,8,8.0,76,76.0,4.2,4.2,8.2,8.2,3.13,3.13,24,24.0,778,778.0
+2025-12-01,KSPCB_Bengaluru_Lakes_2025-12.pdf,2,55,5836,Cheemasandra,Dec,,,D,4,4.0,44,44.0,5.3,5.3,7.3,7.3,2,2.0,25,25.0,522,522.0
+2025-12-01,KSPCB_Bengaluru_Lakes_2025-12.pdf,2,56,5837,Leghumenahalli Lake,Dec,,,D,5,5.0,56,56.0,5.4,5.4,6.9,6.9,1.84,1.84,25,25.0,479,479.0
+2025-12-01,KSPCB_Bengaluru_Lakes_2025-12.pdf,2,57,5838,Varanasi Lake,Dec,,,D,4,4.0,44,44.0,6,6.0,8.4,8.4,1,1.0,25,25.0,288,288.0
+2025-12-01,KSPCB_Bengaluru_Lakes_2025-12.pdf,2,58,5839,Gangashetty Lake,Dec,,,E,36,36.0,256,256.0,1.6,1.6,7.3,7.3,4.51,4.51,25,25.0,1119,1119.0
+2025-12-01,KSPCB_Bengaluru_Lakes_2025-12.pdf,2,59,5840,Panathur Lake,Dec,,,E,41,41.0,216,216.0,1.1,1.1,7.3,7.3,3.8,3.8,26,26.0,1247,1247.0
+2025-12-01,KSPCB_Bengaluru_Lakes_2025-12.pdf,2,60,5841,Garudacharpalya Lake-2,Dec,,,E,41,41.0,216,216.0,1.2,1.2,7.3,7.3,3.5,3.5,25,25.0,1128,1128.0
+2025-12-01,KSPCB_Bengaluru_Lakes_2025-12.pdf,2,61,5842,Mahadevapura Lake-2,Dec,,,E,28,28.0,196,196.0,1.5,1.5,7.2,7.2,3.3,3.3,26,26.0,1119,1119.0
+2025-12-01,KSPCB_Bengaluru_Lakes_2025-12.pdf,2,62,5843,B- Narayannapura Lake-2,Dec,,,E,54,54.0,256,256.0,1.3,1.3,7.3,7.3,3.1,3.1,26,26.0,1077,1077.0
+2025-12-01,KSPCB_Bengaluru_Lakes_2025-12.pdf,2,63,5844,Halnayakanahalli Lake,Dec,,,E,16,16.0,128,128.0,2,2.0,8,8.0,4,4.0,25,25.0,1044,1044.0
+2026-01-01,KSPCB_Bengaluru_Lakes_2026-01.pdf,1,3,1388,Ulsoor Lake Training Centre Of Fish Breeding,Jan,12.983269,77.62,D,5,5.0,60,60.0,5.4,5.4,8.4,8.4,1,1.0,22,22.0,245,245.0
+2026-01-01,KSPCB_Bengaluru_Lakes_2026-01.pdf,1,4,3589,Madiwala Tank,Jan,12.908501,77.615365,D,6,6.0,60,60.0,4.5,4.5,7.2,7.2,1.84,1.84,27,27.0,479,479.0
+2026-01-01,KSPCB_Bengaluru_Lakes_2026-01.pdf,1,5,3590,Lalbagh Tank,Jan,12.946154,77.581861,D,5,5.0,56,56.0,5.7,5.7,7.8,7.8,1.6,1.6,22,22.0,484,484.0
+2026-01-01,KSPCB_Bengaluru_Lakes_2026-01.pdf,1,6,3591,Kempambudhi Tank,Jan,12.951514,77.560386,E,38,38.0,192,192.0,2.2,2.2,7.5,7.5,2.1,2.1,22,22.0,560,560.0
+2026-01-01,KSPCB_Bengaluru_Lakes_2026-01.pdf,1,7,3592,Yediyur Tank,Jan,12.933697,77.577689,D,5,5.0,64,64.0,5.9,5.9,7,7.0,0.8,0.8,24,24.0,325,325.0
+2026-01-01,KSPCB_Bengaluru_Lakes_2026-01.pdf,1,8,3593,Ulsoor Lake Temple,Jan,12.984907,77.61867,D,4,4.0,48,48.0,5.9,5.9,8.5,8.5,1.3,1.3,22,22.0,344,344.0
+2026-01-01,KSPCB_Bengaluru_Lakes_2026-01.pdf,1,9,3594,Sankey Tank,Jan,13.008775,77.574124,D,6,6.0,60,60.0,5.9,5.9,7.2,7.2,2.1,2.1,24,24.0,622,622.0
+2026-01-01,KSPCB_Bengaluru_Lakes_2026-01.pdf,1,10,3595,Byrasandra Tank,Jan,12.930292,77.59508,E,18,18.0,120,120.0,3.2,3.2,7,7.0,3.9,3.9,22,22.0,1022,1022.0
+2026-01-01,KSPCB_Bengaluru_Lakes_2026-01.pdf,1,11,3596,Nayandanahalli Tank,Jan,12.939988,77.521078,D,4,4.0,40,40.0,6.2,6.2,7.4,7.4,2.9,2.9,24.2,24.2,785,785.0
+2026-01-01,KSPCB_Bengaluru_Lakes_2026-01.pdf,1,12,3597,Hesaraghatta Lake,Jan,13.143235,77.486649,D,5,5.0,52,52.0,5.3,5.3,7.9,7.9,1.18,1.18,26,26.0,307,307.0
+2026-01-01,KSPCB_Bengaluru_Lakes_2026-01.pdf,1,13,3598,Herohalli Tank,Jan,12.989261,77.492374,E,38,38.0,192,192.0,2.8,2.8,6.7,6.7,1.8,1.8,22,22.0,494,494.0
+2026-01-01,KSPCB_Bengaluru_Lakes_2026-01.pdf,1,14,3599,Anchepalya Lake,Jan,13.052523,77.481882,E,28,28.0,212,212.0,1.7,1.7,6.6,6.6,3.6,3.6,24,24.0,892,892.0
+2026-01-01,KSPCB_Bengaluru_Lakes_2026-01.pdf,1,15,3600,Shivapura Tank,Jan,13.026112,77.504431,D,6,6.0,72,72.0,5.8,5.8,7,7.0,2.4,2.4,24,24.0,629,629.0
+2026-01-01,KSPCB_Bengaluru_Lakes_2026-01.pdf,1,16,3601,Karihobanahalli Lake,Jan,13.02092,77.495848,E,117,117.0,392,392.0,BDL,,6.9,6.9,9.9,9.9,22,22.0,2590,2590.0
+2026-01-01,KSPCB_Bengaluru_Lakes_2026-01.pdf,1,17,3602,Bellandur Lake,Jan,12.935903,77.670072,D,6,6.0,60,60.0,6.3,6.3,8,8.0,2.8,2.8,23,23.0,745,745.0
+2026-01-01,KSPCB_Bengaluru_Lakes_2026-01.pdf,1,18,3603,Vengaiyyanakere( Kr Puram Lake ),Jan,13.014692,77.699247,E,28,28.0,196,196.0,1.2,1.2,7.9,7.9,4.7,4.7,24,24.0,1240,1240.0
+2026-01-01,KSPCB_Bengaluru_Lakes_2026-01.pdf,1,19,3604,Doddanekkundi Lake,Jan,12.971789,77.686788,D,5,5.0,52,52.0,5.3,5.3,6.7,6.7,2.2,2.2,22,22.0,572,572.0
+2026-01-01,KSPCB_Bengaluru_Lakes_2026-01.pdf,1,20,3605,Yelemallappa Shetty Lake,Jan,13.024035,77.732746,D,5,5.0,48,48.0,5,5.0,7.2,7.2,5.12,5.12,22,22.0,1335,1335.0
+2026-01-01,KSPCB_Bengaluru_Lakes_2026-01.pdf,1,21,3606,Dasarahalli Tank,Jan,13.040072,77.512103,E,38,38.0,268,268.0,1.8,1.8,7,7.0,2.7,2.7,20,20.0,667,667.0
+2026-01-01,KSPCB_Bengaluru_Lakes_2026-01.pdf,1,22,3607,Kalkere Tank,Jan,13.046684,77.660034,E,31,31.0,208,208.0,0.8,0.8,7.7,7.7,5.5,5.5,26,26.0,1443,1443.0
+2026-01-01,KSPCB_Bengaluru_Lakes_2026-01.pdf,1,23,3608,Varthur Lake,Jan,12.945136,77.746339,D,5,5.0,48,48.0,5.9,5.9,7.5,7.5,2.7,2.7,24,24.0,674,674.0
+2026-01-01,KSPCB_Bengaluru_Lakes_2026-01.pdf,1,24,3609,Ibbalur Lake,Jan,12.922487,77.667833,D,4,4.0,44,44.0,7.2,7.2,8.1,8.1,3.6,3.6,23,23.0,923,923.0
+2026-01-01,KSPCB_Bengaluru_Lakes_2026-01.pdf,1,25,3610,Tubarahalli Tank,Jan,12.958628,77.724734,E,21,21.0,164,164.0,3.3,3.3,6.9,6.9,7.95,7.95,24,24.0,1971,1971.0
+2026-01-01,KSPCB_Bengaluru_Lakes_2026-01.pdf,1,26,3611,Kaikondanahalli Lake,Jan,12.912366,77.673722,D,5,5.0,56,56.0,5.5,5.5,8.4,8.4,3.7,3.7,24,24.0,947,947.0
+2026-01-01,KSPCB_Bengaluru_Lakes_2026-01.pdf,1,27,3612,Agaram Lake,Jan,12.921688,77.643863,D,4,4.0,48,48.0,7.1,7.1,8,8.0,3.5,3.5,23,23.0,921,921.0
+2026-01-01,KSPCB_Bengaluru_Lakes_2026-01.pdf,1,28,3613,Gottigere Lake,Jan,12.851789,77.59079,D,5,5.0,52,52.0,5.4,5.4,7.6,7.6,4.74,4.74,22,22.0,1445,1445.0
+2026-01-01,KSPCB_Bengaluru_Lakes_2026-01.pdf,1,29,3614,Puttenahalli Lake,Jan,12.889557,77.587179,D,4,4.0,48,48.0,6.1,6.1,7.2,7.2,1.7,1.7,24,24.0,560,560.0
+2026-01-01,KSPCB_Bengaluru_Lakes_2026-01.pdf,1,30,3615,Arakere Lake,Jan,12.88373,77.598226,D,4,4.0,44,44.0,6.1,6.1,6.8,6.8,1.9,1.9,20,20.0,475,475.0
+2026-01-01,KSPCB_Bengaluru_Lakes_2026-01.pdf,1,31,3616,Kalena Agrahara Lake,Jan,12.865578,77.590275,D,5,5.0,48,48.0,6,6.0,7.4,7.4,1.5,1.5,20,20.0,379,379.0
+2026-01-01,KSPCB_Bengaluru_Lakes_2026-01.pdf,1,32,3617,Hulimavu Lake,Jan,12.870088,77.603031,D,6,6.0,60,60.0,5.9,5.9,7.3,7.3,1.5,1.5,22,22.0,377,377.0
+2026-01-01,KSPCB_Bengaluru_Lakes_2026-01.pdf,1,33,3618,Singasandra Lake,Jan,12.881982,77.644816,D,5,5.0,52,52.0,5.3,5.3,7.8,7.8,3.59,3.59,22,22.0,934,934.0
+2026-01-01,KSPCB_Bengaluru_Lakes_2026-01.pdf,1,34,3619,Begur Tank,Jan,12.877734,77.629061,D,7,7.0,80,80.0,5.8,5.8,7.3,7.3,1.8,1.8,22,22.0,578,578.0
+2026-01-01,KSPCB_Bengaluru_Lakes_2026-01.pdf,1,35,3620,Parappana Agrahara Lake,Jan,12.879105,77.662235,E,17,17.0,116,116.0,3,3.0,7.5,7.5,2.4,2.4,22,22.0,620,620.0
+2026-01-01,KSPCB_Bengaluru_Lakes_2026-01.pdf,1,36,3621,Haralur Lake,Jan,12.89517,77.662593,E,20,20.0,128,128.0,2.6,2.6,8.5,8.5,2.9,2.9,22,22.0,751,751.0
+2026-01-01,KSPCB_Bengaluru_Lakes_2026-01.pdf,1,37,3622,Somasundrapalya Lake,Jan,12.899249,77.647505,E,29,29.0,148,148.0,1.9,1.9,7.8,7.8,4.6,4.6,22,22.0,1200,1200.0
+2026-01-01,KSPCB_Bengaluru_Lakes_2026-01.pdf,1,38,3623,Anekal Doddakere Tank,Jan,12.713112,77.685162,D,12,12.0,96,96.0,4.7,4.7,7.6,7.6,7,7.0,22,22.0,1863,1863.0
+2026-01-01,KSPCB_Bengaluru_Lakes_2026-01.pdf,1,39,3624,Puttenahalli Lake,Jan,13.111748,77.576109,E,22,22.0,192,192.0,3.3,3.3,6.7,6.7,4.1,4.1,22,22.0,1057,1057.0
+2026-01-01,KSPCB_Bengaluru_Lakes_2026-01.pdf,1,40,3625,Hebbal Lake,Jan,13.048774,77.587205,D,5,5.0,52,52.0,4.9,4.9,7,7.0,2.35,2.35,24,24.0,613,613.0
+2026-01-01,KSPCB_Bengaluru_Lakes_2026-01.pdf,1,41,3626,Nagavara Lake,Jan,13.045455,77.609574,D,6,6.0,60,60.0,5.6,5.6,8,8.0,2.3,2.3,24,24.0,601,601.0
+2026-01-01,KSPCB_Bengaluru_Lakes_2026-01.pdf,1,42,3627,Jakkur Lake,Jan,13.089447,77.610713,D,5,5.0,48,48.0,4.5,4.5,7.2,7.2,4.8,4.8,22,22.0,1258,1258.0
+2026-01-01,KSPCB_Bengaluru_Lakes_2026-01.pdf,1,43,3628,Amruthahalli Lake,Jan,13.061563,77.597823,E,14,14.0,196,196.0,1.8,1.8,8.2,8.2,2.7,2.7,24,24.0,706,706.0
+2026-01-01,KSPCB_Bengaluru_Lakes_2026-01.pdf,1,44,3629,Allalasandra Lake,Jan,13.090595,77.585206,D,6,6.0,64,64.0,4.7,4.7,7.3,7.3,4.88,4.88,24,24.0,1271,1271.0
+2026-01-01,KSPCB_Bengaluru_Lakes_2026-01.pdf,1,45,3630,Yelahanka Tank,Jan,13.110944,77.596232,D,6,6.0,64,64.0,4.8,4.8,7.3,7.3,3.17,3.17,24,24.0,826,826.0
+2026-01-01,KSPCB_Bengaluru_Lakes_2026-01.pdf,1,46,3633,Subramanyapura Tank,Jan,12.896412,77.542849,D,6,6.0,60,60.0,6.1,6.1,7.7,7.7,2.5,2.5,22,22.0,689,689.0
+2026-01-01,KSPCB_Bengaluru_Lakes_2026-01.pdf,1,47,3634,Devarakere Tank,Jan,12.897833,77.55502,D,5,5.0,52,52.0,6,6.0,8.1,8.1,1.8,1.8,23.9,23.9,548,548.0
+2026-01-01,KSPCB_Bengaluru_Lakes_2026-01.pdf,1,48,3635,Malathahalli Lake,Jan,12.965149,77.495334,D,5,5.0,56,56.0,6.5,6.5,7.5,7.5,25,25.0,24,24.0,663,663.0
+2026-01-01,KSPCB_Bengaluru_Lakes_2026-01.pdf,1,49,3636,Hoskere Lake,Jan,12.937598,77.435837,D,5,5.0,52,52.0,5,5.0,6.9,6.9,1.3,1.3,24,24.0,358,358.0
+2026-01-01,KSPCB_Bengaluru_Lakes_2026-01.pdf,1,50,3638,Yelachenahalli Lake,Jan,12.900395,77.565308,D,8,8.0,80,80.0,5.6,5.6,7.5,7.5,2,2.0,24,24.0,527,527.0
+2026-01-01,KSPCB_Bengaluru_Lakes_2026-01.pdf,1,51,3639,Kengeri Tank,Jan,12.916694,77.486671,D,6,6.0,64,64.0,5.2,5.2,6.9,6.9,2.5,2.5,22,22.0,658,658.0
+2026-01-01,KSPCB_Bengaluru_Lakes_2026-01.pdf,1,52,3640,Uttarahalli Doraikere,Jan,12.90751,77.541164,D,4,4.0,44,44.0,6.1,6.1,8.3,8.3,0.6,0.6,24.9,24.9,313,313.0
+2026-01-01,KSPCB_Bengaluru_Lakes_2026-01.pdf,1,53,3641,Dhorekere Tank,Jan,12.901895,77.550029,D,6,6.0,56,56.0,5,5.0,7.6,7.6,1.1,1.1,24,24.0,377,377.0
+2026-01-01,KSPCB_Bengaluru_Lakes_2026-01.pdf,1,54,3642,Jigani Tank,Jan,12.793052,77.635403,D,12,12.0,100,100.0,4.6,4.6,7.2,7.2,3.5,3.5,22,22.0,915,915.0
+2026-01-01,KSPCB_Bengaluru_Lakes_2026-01.pdf,1,55,3643,Benniganahalli Lake,Jan,12.996955,77.667953,D,6,6.0,60,60.0,5.3,5.3,7.2,7.2,5.04,5.04,22,22.0,1313,1313.0
+2026-01-01,KSPCB_Bengaluru_Lakes_2026-01.pdf,1,56,3655,Mathikere Tank,Jan,13.034957,77.550552,E,18,18.0,152,152.0,1.2,1.2,7.1,7.1,1.6,1.6,22,22.0,407,407.0
+2026-01-01,KSPCB_Bengaluru_Lakes_2026-01.pdf,1,57,4094,Gangondanahalli Lake,Jan,13.016906,77.475409,E,5,5.0,52,52.0,6,6.0,7.7,7.7,11.2,11.2,22,22.0,2770,2770.0
+2026-01-01,KSPCB_Bengaluru_Lakes_2026-01.pdf,1,58,4095,Chikkabanavara Lake,Jan,13.082452,77.506749,D,7,7.0,76,76.0,5.3,5.3,7.2,7.2,2,2.0,22,22.0,522,522.0
+2026-01-01,KSPCB_Bengaluru_Lakes_2026-01.pdf,1,59,4096,Andhrahalli Lake,Jan,13.011089,77.48633,E,80,80.0,264,264.0,0.8,0.8,6.5,6.5,2.7,2.7,22,22.0,811,811.0
+2026-01-01,KSPCB_Bengaluru_Lakes_2026-01.pdf,1,60,4097,Kachohalli Lake,Jan,13.00012,77.465986,E,66,66.0,348,348.0,0.9,0.9,6.8,6.8,7.1,7.1,22,22.0,1751,1751.0
+2026-01-01,KSPCB_Bengaluru_Lakes_2026-01.pdf,1,61,4504,Sarakki Lake,Jan,12.899542,77.579895,D,4,4.0,56,56.0,6,6.0,7.5,7.5,2.7,2.7,24,24.0,714,714.0
+2026-01-01,KSPCB_Bengaluru_Lakes_2026-01.pdf,1,62,4505,Nelamangala Lake,Jan,13.081006,77.399543,E,17,17.0,196,196.0,1.5,1.5,6.8,6.8,6.7,6.7,29,29.0,1751,1751.0
+2026-01-01,KSPCB_Bengaluru_Lakes_2026-01.pdf,1,63,4506,Abbigere Lake,Jan,13.079588,77.528603,E,22,22.0,144,144.0,2.3,2.3,7.3,7.3,3.4,3.4,22,22.0,910,910.0
+2026-01-01,KSPCB_Bengaluru_Lakes_2026-01.pdf,1,64,4507,Chelekere Lake,Jan,13.026463,77.6453,D,5,5.0,56,56.0,5.8,5.8,8.1,8.1,2.11,2.11,24,24.0,594,594.0
+2026-01-01,KSPCB_Bengaluru_Lakes_2026-01.pdf,1,65,4508,Singapura Lake,Jan,13.084724,77.538512,D,6,6.0,64,64.0,5,5.0,8,8.0,2.38,2.38,24,24.0,602,602.0
+2026-01-01,KSPCB_Bengaluru_Lakes_2026-01.pdf,1,66,4509,Narasipura Lake,Jan,13.072139,77.558333,E,5,5.0,116,116.0,3.3,3.3,8,8.0,2.27,2.27,24,24.0,594,594.0
+2026-01-01,KSPCB_Bengaluru_Lakes_2026-01.pdf,1,67,4510,Rachenahalli Lake,Jan,13.06242,77.614212,E,16,16.0,128,128.0,3,3.0,8,8.0,4.82,4.82,24,24.0,1261,1261.0
+2026-01-01,KSPCB_Bengaluru_Lakes_2026-01.pdf,1,68,4511,Kogilu Kere,Jan,13.108177,77.618517,E,23,23.0,176,176.0,2,2.0,8,8.0,3.61,3.61,25,25.0,944,944.0
+2026-01-01,KSPCB_Bengaluru_Lakes_2026-01.pdf,1,69,4512,Viswaneedam Lake,Jan,12.874936,77.336064,E,12,12.0,120,120.0,3.5,3.5,7.1,7.1,4.1,4.1,22,22.0,1089,1089.0
+2026-01-01,KSPCB_Bengaluru_Lakes_2026-01.pdf,1,70,4513,Ramammana Kere,Jan,12.661463,77.193771,D,6,6.0,60,60.0,5.4,5.4,7.4,7.4,2.11,2.11,22,22.0,550,550.0
+2026-01-01,KSPCB_Bengaluru_Lakes_2026-01.pdf,1,71,4514,Sadaramangala Lake,Jan,12.999495,77.728367,E,16,16.0,112,112.0,3.4,3.4,7.3,7.3,8,8.0,24,24.0,1973,1973.0
+2026-01-01,KSPCB_Bengaluru_Lakes_2026-01.pdf,1,72,4515,Bhattarahalli Lake,Jan,13.024513,77.708911,D,5,5.0,56,56.0,5.4,5.4,7.5,7.5,4.64,4.64,22,22.0,1208,1208.0
+2026-01-01,KSPCB_Bengaluru_Lakes_2026-01.pdf,1,73,4516,Kundalahalli Lake,Jan,12.969471,77.720501,E,70,70.0,156,156.0,1.3,1.3,8.1,8.1,6.08,6.08,25,25.0,1584,1584.0
+2026-01-01,KSPCB_Bengaluru_Lakes_2026-01.pdf,1,74,4517,Kowdhenahalli Tank,Jan,13.012553,77.684723,E,24,24.0,176,176.0,2.3,2.3,7,7.0,5,5.0,24,24.0,1234,1234.0
+2026-01-01,KSPCB_Bengaluru_Lakes_2026-01.pdf,1,75,4518,Garudacharpalya Tank,Jan,12.990298,77.696344,D,4,4.0,52,52.0,6,6.0,7.2,7.2,3,3.0,24,24.0,637,637.0
+2026-01-01,KSPCB_Bengaluru_Lakes_2026-01.pdf,1,76,4519,Rampura Lake,Jan,13.045,77.690556,D,5,5.0,48,48.0,5.3,5.3,7.6,7.6,5.21,5.21,23,23.0,1356,1356.0
+2026-01-01,KSPCB_Bengaluru_Lakes_2026-01.pdf,1,77,4520,Chinnappanahalli Lake,Jan,12.96589,77.706923,E,11,11.0,112,112.0,2.1,2.1,8,8.0,3.07,3.07,24,24.0,801,801.0
+2026-01-01,KSPCB_Bengaluru_Lakes_2026-01.pdf,1,78,4521,Devarabeesanahalli Lake,Jan,12.923262,77.686892,D,4,4.0,44,44.0,7.2,7.2,8.1,8.1,3.5,3.5,23,23.0,922,922.0
+2026-01-01,KSPCB_Bengaluru_Lakes_2026-01.pdf,1,79,4522,Vibhuthipura Lake,Jan,12.967863,77.675603,D,5,5.0,56,56.0,5.5,5.5,7,7.0,2.94,2.94,22,22.0,766,766.0
+2026-01-01,KSPCB_Bengaluru_Lakes_2026-01.pdf,1,80,4523,Nallurahalli Lake,Jan,12.974353,77.735542,D,5,5.0,56,56.0,6,6.0,7.4,7.4,2,2.0,24,24.0,632,632.0
+2026-01-01,KSPCB_Bengaluru_Lakes_2026-01.pdf,1,81,4524,Pattandur Agrahara Lake,Jan,12.980196,77.738402,E,17,17.0,112,112.0,3.3,3.3,7.5,7.5,7,7.0,24,24.0,1966,1966.0
+2026-01-01,KSPCB_Bengaluru_Lakes_2026-01.pdf,1,82,4525,Seetharampalya Lake,Jan,12.982262,77.713189,E,18,18.0,116,116.0,3.3,3.3,7.1,7.1,5,5.0,25,25.0,1273,1273.0
+2026-01-01,KSPCB_Bengaluru_Lakes_2026-01.pdf,1,83,4526,Devasandra Lake,Jan,13.002584,77.704595,E,13,13.0,144,144.0,3.5,3.5,7.6,7.6,4.73,4.73,22,22.0,1233,1233.0
+2026-01-01,KSPCB_Bengaluru_Lakes_2026-01.pdf,1,84,4527,Sheelavanta-Whitefield Lake,Jan,12.964,77.741667,E,17,17.0,116,116.0,3.2,3.2,7.2,7.2,8,8.0,24,24.0,1982,1982.0
+2026-01-01,KSPCB_Bengaluru_Lakes_2026-01.pdf,2,3,4528,Doddakannehalli Lake,Jan,12.912238,77.693333,D,4,4.0,48,48.0,7.1,7.1,8.2,8.2,3.4,3.4,23,23.0,918,918.0
+2026-01-01,KSPCB_Bengaluru_Lakes_2026-01.pdf,2,4,4529,Kasavanahalli Lake,Jan,12.903816,77.667176,D,5,5.0,52,52.0,6.1,6.1,8,8.0,2.8,2.8,24,24.0,746,746.0
+2026-01-01,KSPCB_Bengaluru_Lakes_2026-01.pdf,2,5,4531,Rayasandra Lake,Jan,12.870364,77.677283,E,38,38.0,188,188.0,0.7,0.7,7.1,7.1,8,8.0,20,20.0,2258,2258.0
+2026-01-01,KSPCB_Bengaluru_Lakes_2026-01.pdf,2,6,4532,Chandapura Lake,Jan,12.805571,77.704791,D,8,8.0,88,88.0,5,5.0,7,7.0,7,7.0,22,22.0,1826,1826.0
+2026-01-01,KSPCB_Bengaluru_Lakes_2026-01.pdf,2,7,4533,Ullalu Lake,Jan,12.960692,77.48058,D,6,6.0,64,64.0,4,4.0,6.8,6.8,1.4,1.4,28.5,28.5,364,364.0
+2026-01-01,KSPCB_Bengaluru_Lakes_2026-01.pdf,2,8,4534,Sompura Lake,Jan,12.874737,77.498511,D,4,4.0,40,40.0,6.2,6.2,7.5,7.5,2,2.0,24,24.0,582,582.0
+2026-01-01,KSPCB_Bengaluru_Lakes_2026-01.pdf,2,9,4535,Gubbalal Lake,Jan,12.880667,77.539722,D,6,6.0,64,64.0,5.8,5.8,7.1,7.1,1.1,1.1,24,24.0,381,381.0
+2026-01-01,KSPCB_Bengaluru_Lakes_2026-01.pdf,2,10,4536,Hosakerehalli Lake,Jan,12.925621,77.534005,E,39,39.0,216,216.0,1.2,1.2,6.5,6.5,2.9,2.9,22.4,22.4,783,783.0
+2026-01-01,KSPCB_Bengaluru_Lakes_2026-01.pdf,2,11,4537,Chinnakurchi Kere,Jan,12.819102,77.465121,D,4,4.0,48,48.0,6,6.0,7.1,7.1,1.2,1.2,22,22.0,314,314.0
+2026-01-01,KSPCB_Bengaluru_Lakes_2026-01.pdf,2,12,4538,Machohalli Lake,Jan,13.012473,77.454819,E,69,69.0,376,376.0,0.6,0.6,7.7,7.7,9.8,9.8,20,20.0,2440,2440.0
+2026-01-01,KSPCB_Bengaluru_Lakes_2026-01.pdf,2,13,4539,Doddabidarakallu Lake,Jan,13.043337,77.495637,D,6,6.0,64,64.0,5.5,5.5,7.4,7.4,2.4,2.4,22,22.0,602,602.0
+2026-01-01,KSPCB_Bengaluru_Lakes_2026-01.pdf,2,14,4540,Kammagondanahalli Lake,Jan,13.068814,77.525008,E,35,35.0,180,180.0,1.4,1.4,7.3,7.3,5.2,5.2,22,22.0,1377,1377.0
+2026-01-01,KSPCB_Bengaluru_Lakes_2026-01.pdf,2,15,4541,Alur Lake,Jan,13.097908,77.458539,D,5,5.0,56,56.0,5.5,5.5,8.1,8.1,1.2,1.2,22,22.0,313,313.0
+2026-01-01,KSPCB_Bengaluru_Lakes_2026-01.pdf,2,16,4542,Basavanapura Lake,Jan,12.844669,77.588939,D,5,5.0,48,48.0,5,5.0,7.3,7.3,2.91,2.91,22,22.0,1236,1236.0
+2026-01-01,KSPCB_Bengaluru_Lakes_2026-01.pdf,2,17,4543,Kodi Singasandra Lake,Jan,12.877959,77.641832,D,4,4.0,48,48.0,5.9,5.9,6.8,6.8,1.9,1.9,22,22.0,570,570.0
+2026-01-01,KSPCB_Bengaluru_Lakes_2026-01.pdf,2,18,4544,Kothanuru Lake,Jan,12.873691,77.579472,D,6,6.0,60,60.0,5.3,5.3,7.5,7.5,2.91,2.91,24,24.0,758,758.0
+2026-01-01,KSPCB_Bengaluru_Lakes_2026-01.pdf,2,19,4547,Mangamanapalya Lake(Swarana Kunte),Jan,12.902831,77.638852,D,9,9.0,92,92.0,5,5.0,6.9,6.9,3.5,3.5,22,22.0,905,905.0
+2026-01-01,KSPCB_Bengaluru_Lakes_2026-01.pdf,2,20,5558,"Kannahalli Lake Kannahalli, Bengaluru",Jan,12.96873,77.46087,E,46,46.0,236,236.0,2.7,2.7,7.1,7.1,7.1,7.1,22,22.0,1758,1758.0
+2026-01-01,KSPCB_Bengaluru_Lakes_2026-01.pdf,2,21,5560,"Hoodi (Rajapalya Lake) Itpl Main Road, Near Hoodi,Bengaluru",Jan,12.9867,77.7227,D,6,6.0,64,64.0,5.9,5.9,7.2,7.2,2,2.0,25,25.0,639,639.0
+2026-01-01,KSPCB_Bengaluru_Lakes_2026-01.pdf,2,22,5561,"Munekolalu Lake ,Marathahalli, East Taluka ,Bengaluru",Jan,12.9609,77.7083,E,12,12.0,140,140.0,2,2.0,8.2,8.2,2.13,2.13,24,24.0,554,554.0
+2026-01-01,KSPCB_Bengaluru_Lakes_2026-01.pdf,2,23,5562,"Mahadevpuraâ Lake, K. R. Puram , Bangalore East Taluka",Jan,12.9874,77.6917,D,5,5.0,48,48.0,5.5,5.5,8.1,8.1,1.81,1.81,24,24.0,471,471.0
+2026-01-01,KSPCB_Bengaluru_Lakes_2026-01.pdf,2,24,5563,"Segehalli Lake Baavanapura Road Battarahalli , Bangalore East",Jan,13.0167,77.7129,E,12,12.0,124,124.0,3.6,3.6,7.8,7.8,5.19,5.19,22,22.0,1351,1351.0
+2026-01-01,KSPCB_Bengaluru_Lakes_2026-01.pdf,2,25,5564,"Kannamangala Lake Hoskote Main Road , Bengalore",Jan,13.0279,77.7742,E,32,32.0,216,216.0,0.8,0.8,7.8,7.8,5.4,5.4,24,24.0,1377,1377.0
+2026-01-01,KSPCB_Bengaluru_Lakes_2026-01.pdf,2,26,5565,Kannur Lake Near By Hennur Road Bengalore,Jan,13.1012,77.6532,E,39,39.0,288,288.0,BDL,,7.6,7.6,33,33.0,24,24.0,8600,8600.0
+2026-01-01,KSPCB_Bengaluru_Lakes_2026-01.pdf,2,27,5566,"Basavanapura Lake Ayyappa Nagr Main Road , K. R. Puram , Bengaluru",Jan,13.0097,77.71278,D,5,5.0,52,52.0,5.4,5.4,7.4,7.4,5.27,5.27,22,22.0,1373,1373.0
+2026-01-01,KSPCB_Bengaluru_Lakes_2026-01.pdf,2,28,5567,"Doddakallasandra Lake,Bengaluru",Jan,12.881283,77.56179,D,5,5.0,48,48.0,5.3,5.3,7.3,7.3,1.45,1.45,27,27.0,379,379.0
+2026-01-01,KSPCB_Bengaluru_Lakes_2026-01.pdf,2,29,5568,"Ulsoor Lake Near Kalyani,Bengaluru",Jan,12.585892,77.371154,D,4,4.0,56,56.0,5.9,5.9,7.8,7.8,1.3,1.3,22,22.0,394,394.0
+2026-01-01,KSPCB_Bengaluru_Lakes_2026-01.pdf,2,30,5569,"Byrasandra Upper Lake,Bengaluru",Jan,12.554835,77.354549,E,34,34.0,168,168.0,2.6,2.6,7,7.0,3.9,3.9,22,22.0,1024,1024.0
+2026-01-01,KSPCB_Bengaluru_Lakes_2026-01.pdf,2,31,5570,"Soulkere, Kaikondrahalli Vill,Bengaluru",Jan,12.917471,77.67881,E,14,14.0,116,116.0,2.1,2.1,8.5,8.5,2.8,2.8,23,23.0,734,734.0
+2026-01-01,KSPCB_Bengaluru_Lakes_2026-01.pdf,2,32,5571,"Kudlu Doddakere, Kudlu Vill,Bengaluru",Jan,12.886024,77.66597,E,29,29.0,152,152.0,1.9,1.9,8.3,8.3,2.9,2.9,23,23.0,762,762.0
+2026-01-01,KSPCB_Bengaluru_Lakes_2026-01.pdf,2,33,5572,"Kudlu Chikkakere, Bgp Layout Kudlu Vill ,Bengaluru",Jan,12.893066,77.655959,E,20,20.0,132,132.0,2.6,2.6,7.9,7.9,4.7,4.7,22,22.0,1220,1220.0
+2026-01-01,KSPCB_Bengaluru_Lakes_2026-01.pdf,2,34,5573,"Doddathogur Lake , Doddathoguru Vill,Bengaluru",Jan,12.850254,77.645186,D,4,4.0,56,56.0,6,6.0,7.4,7.4,1.7,1.7,22,22.0,568,568.0
+2026-01-01,KSPCB_Bengaluru_Lakes_2026-01.pdf,2,35,5574,"Anjanapura Lake ( Avala Halli Lake) Anjanapura,Bengaluru",Jan,12.866965,77.565735,D,5,5.0,56,56.0,5.4,5.4,7,7.0,1.85,1.85,27,27.0,481,481.0
+2026-01-01,KSPCB_Bengaluru_Lakes_2026-01.pdf,2,36,5820,"Chunchaghatta Lake, Chunchaghatta Phase 7, J P Nagar, Bengaluru",Jan,"""12.88 6957""","""77.57 537""",D,4,4.0,40,40.0,6,6.0,7.2,7.2,1.7,1.7,22,22.0,568,568.0
+2026-01-01,KSPCB_Bengaluru_Lakes_2026-01.pdf,2,37,5821,"Kembhatahali Lake-66, Kothannur, 1St Phase , Bengaluru",Jan,"""12.85 7679""","""77.57 6915""",D,4,4.0,40,40.0,6.2,6.2,6.8,6.8,2.1,2.1,22,22.0,514,514.0
+2026-01-01,KSPCB_Bengaluru_Lakes_2026-01.pdf,2,38,5822,"Doddakammanahalli Lake, Doddakammanahalli Phase2, Tejaswini Nagar",Jan,"""12.85 471""","""77.60 3625""",D,6,6.0,56,56.0,5.6,5.6,7.2,7.2,1.5,1.5,22,22.0,376,376.0
+2026-01-01,KSPCB_Bengaluru_Lakes_2026-01.pdf,2,39,5823,"Basspura Lake, Aishwarya Crystal Layout, Begur, Bengaluru",Jan,"""12.86 9068""","""77.64 4611""",D,5,5.0,56,56.0,5.9,5.9,7.2,7.2,1.8,1.8,22,22.0,570,570.0
+2026-01-01,KSPCB_Bengaluru_Lakes_2026-01.pdf,2,40,5825,"Lower Amblipura Lake, Pwd Quarters,1St Sector, Hsr Layout Bengaluru",Jan,"""12.91 6873""","""77.66 5277""",E,30,30.0,140,140.0,1.8,1.8,7.8,7.8,4.6,4.6,23,23.0,1211,1211.0
+2026-01-01,KSPCB_Bengaluru_Lakes_2026-01.pdf,2,41,5826,"Bhoganhalli Lake, Bhoganhalli,, Bengaluru",Jan,"""12.92 429""","""77.69 9344""",D,8,8.0,96,96.0,5,5.0,7.5,7.5,3.5,3.5,20,20.0,920,920.0
+2026-01-01,KSPCB_Bengaluru_Lakes_2026-01.pdf,2,42,5828,"Parappana Agrahara Chikka Kere, Near Central Jail, Sai Sree Layout Parappana Agrahara,",Jan,"""12.87 8062""","""77.66 8637""",E,18,18.0,120,120.0,3,3.0,8.1,8.1,3.9,3.9,22,22.0,1008,1008.0
+2026-01-01,KSPCB_Bengaluru_Lakes_2026-01.pdf,2,43,5829,"Vittasandra Lake, Vittasandra,",Jan,"""12.85 4362""","""77.63 3857""",D,4,4.0,40,40.0,6.1,6.1,6.9,6.9,1.9,1.9,22,22.0,569,569.0
+2026-01-01,KSPCB_Bengaluru_Lakes_2026-01.pdf,2,44,5830,"Akshyanagara Lake, Akshyanagara West, Bengaluru",Jan,"""12.87 1633""","""77.61 4944""",D,5,5.0,56,56.0,5.5,5.5,7.6,7.6,4.79,4.79,22,22.0,1248,1248.0
+2026-01-01,KSPCB_Bengaluru_Lakes_2026-01.pdf,2,45,5831,"Yallenahalli Lake, Begur-Koppa Rd, Akshayanagara, Bengaluru",Jan,"""12.86 6293""","""77.61 4589""",D,6,6.0,60,60.0,5.4,5.4,7.4,7.4,3.63,3.63,20,20.0,945,945.0
+2026-01-01,KSPCB_Bengaluru_Lakes_2026-01.pdf,2,46,5833,Doddagubbi Lake,Jan,"""13.07 4598""","""77.67 2604""",D,5,5.0,56,56.0,6,6.0,8,8.0,4.5,4.5,24,24.0,1238,1238.0
+2026-01-01,KSPCB_Bengaluru_Lakes_2026-01.pdf,2,47,5834,Chikkagubi Lake,Jan,"""13.08 7485""","""77.66 5332""",E,44,44.0,356,356.0,BDL,,8,8.0,34.6,34.6,25,25.0,9000,9000.0
+2026-01-01,KSPCB_Bengaluru_Lakes_2026-01.pdf,2,48,5835,Vijanapura Lake,Jan,"""13.00 9167""","""77.67 6764""",E,26,26.0,184,184.0,1,1.0,7.9,7.9,5,5.0,24,24.0,1242,1242.0
+2026-01-01,KSPCB_Bengaluru_Lakes_2026-01.pdf,2,49,5836,Cheemasandra,Jan,"""13.04 4000""","""77.74 0272""",E,22,22.0,164,164.0,2.5,2.5,7.9,7.9,5.2,5.2,24,24.0,1357,1357.0
+2026-01-01,KSPCB_Bengaluru_Lakes_2026-01.pdf,2,50,5837,Leghumenahalli Lake,Jan,"""13.07 31""","""77.75 573""",E,30,30.0,204,204.0,0.9,0.9,7.8,7.8,5.2,5.2,24,24.0,1368,1368.0
+2026-01-01,KSPCB_Bengaluru_Lakes_2026-01.pdf,2,51,5838,Varanasi Lake,Jan,"""13.02 7121""","""77.68 6976""",D,4,4.0,40,40.0,6.1,6.1,7.4,7.4,2.71,2.71,24,24.0,673,673.0
+2026-01-01,KSPCB_Bengaluru_Lakes_2026-01.pdf,2,52,5839,Gangashetty Lake,Jan,"""13.00 502""","""77.69 3716""",D,4,4.0,44,44.0,6,6.0,7.3,7.3,2.72,2.72,24,24.0,674,674.0
+2026-01-01,KSPCB_Bengaluru_Lakes_2026-01.pdf,2,53,5840,Panathur Lake,Jan,"""12.93 252""","""77.70 6813""",D,4,4.0,40,40.0,6,6.0,7.2,7.2,2.73,2.73,24,24.0,678,678.0
+2026-01-01,KSPCB_Bengaluru_Lakes_2026-01.pdf,2,54,5841,Garudacharpalya Lake-2,Jan,"""12.98 6692""","""77.69 7785""",D,5,5.0,60,60.0,6,6.0,7.2,7.2,2,2.0,24,24.0,643,643.0
+2026-01-01,KSPCB_Bengaluru_Lakes_2026-01.pdf,2,55,5842,Mahadevapura Lake-2,Jan,"""12.97 5948""","""77.68 9396""",D,8,8.0,84,84.0,5.7,5.7,7.5,7.5,1,1.0,24,24.0,274,274.0
+2026-01-01,KSPCB_Bengaluru_Lakes_2026-01.pdf,2,56,5843,B- Narayannapura Lake-2,Jan,"""12.99 6322""","""77.68 2721""",E,19,19.0,124,124.0,3,3.0,6.7,6.7,7,7.0,24,24.0,1955,1955.0
+2026-01-01,KSPCB_Bengaluru_Lakes_2026-01.pdf,2,57,5844,Halnayakanahalli Lake,Jan,"""12.89 9842""","""77.69 1732""",D,4,4.0,40,40.0,6.1,6.1,7.3,7.3,2.73,2.73,24,24.0,679,679.0
+2026-02-01,KSPCB_Bengaluru_Lakes_2026-02.pdf,1,2,1388,Ulsoor Lake Training Centre Of Fish Breeding,Feb,12.983269,77.62,D,5,5.0,56,56.0,5,5.0,7.1,7.1,1.83,1.83,26,26.0,477,477.0
+2026-02-01,KSPCB_Bengaluru_Lakes_2026-02.pdf,1,3,3589,Madiwala Tank,Feb,12.908501,77.615365,D,5,5.0,56,56.0,6.1,6.1,7.6,7.6,3.3,3.3,24,24.0,851,851.0
+2026-02-01,KSPCB_Bengaluru_Lakes_2026-02.pdf,1,4,3590,Lalbagh Tank,Feb,12.946154,77.581861,D,6,6.0,56,56.0,5.8,5.8,7.8,7.8,1.8,1.8,29,29.0,581,581.0
+2026-02-01,KSPCB_Bengaluru_Lakes_2026-02.pdf,1,5,3591,Kempambudhi Tank,Feb,12.951514,77.560386,D,7,7.0,72,72.0,4.3,4.3,7.3,7.3,2.4,2.4,29,29.0,641,641.0
+2026-02-01,KSPCB_Bengaluru_Lakes_2026-02.pdf,1,6,3592,Yediyur Tank,Feb,12.933697,77.577689,D,8,8.0,80,80.0,5.2,5.2,6.8,6.8,0.9,0.9,29,29.0,440,440.0
+2026-02-01,KSPCB_Bengaluru_Lakes_2026-02.pdf,1,7,3593,Ulsoor Lake Temple,Feb,12.984907,77.61867,E,13,13.0,128,128.0,2.5,2.5,7.1,7.1,1.85,1.85,27,27.0,481,481.0
+2026-02-01,KSPCB_Bengaluru_Lakes_2026-02.pdf,1,8,3594,Sankey Tank,Feb,13.008775,77.574124,D,6,6.0,68,68.0,4.8,4.8,7.2,7.2,2.17,2.17,27,27.0,566,566.0
+2026-02-01,KSPCB_Bengaluru_Lakes_2026-02.pdf,1,9,3595,Byrasandra Tank,Feb,12.930292,77.59508,D,5,5.0,64,64.0,5.2,5.2,7.4,7.4,4.03,4.03,26,26.0,1050,1050.0
+2026-02-01,KSPCB_Bengaluru_Lakes_2026-02.pdf,1,10,3596,Nayandanahalli Tank,Feb,12.939988,77.521078,D,7,7.0,80,80.0,5.4,5.4,8.2,8.2,3,3.0,24.7,24.7,767,767.0
+2026-02-01,KSPCB_Bengaluru_Lakes_2026-02.pdf,1,11,3597,Hesaraghatta Lake,Feb,13.143235,77.486649,D,4,4.0,44,44.0,6.4,6.4,7.6,7.6,1.3,1.3,33,33.0,353,353.0
+2026-02-01,KSPCB_Bengaluru_Lakes_2026-02.pdf,1,12,3598,Herohalli Tank,Feb,12.989261,77.492374,E,27,27.0,180,180.0,2.1,2.1,7.4,7.4,1.68,1.68,26,26.0,438,438.0
+2026-02-01,KSPCB_Bengaluru_Lakes_2026-02.pdf,1,13,3599,Anchepalya Lake,Feb,13.052523,77.481882,D,6,6.0,64,64.0,5.2,5.2,7.8,7.8,2,2.0,27,27.0,432,432.0
+2026-02-01,KSPCB_Bengaluru_Lakes_2026-02.pdf,1,14,3600,Shivapura Tank,Feb,13.026112,77.504431,E,36,36.0,180,180.0,2.2,2.2,7,7.0,2.7,2.7,26,26.0,718,718.0
+2026-02-01,KSPCB_Bengaluru_Lakes_2026-02.pdf,1,15,3601,Karihobanahalli Lake,Feb,13.02092,77.495848,E,70,70.0,232,232.0,2.4,2.4,7.2,7.2,11.5,11.5,26,26.0,2970,2970.0
+2026-02-01,KSPCB_Bengaluru_Lakes_2026-02.pdf,1,16,3602,Bellandur Lake,Feb,12.935903,77.670072,D,4,4.0,44,44.0,6,6.0,8.1,8.1,4,4.0,24,24.0,1000,1000.0
+2026-02-01,KSPCB_Bengaluru_Lakes_2026-02.pdf,1,17,3603,Vengaiyyanakere( Kr Puram Lake ),Feb,13.014692,77.699247,E,50,50.0,168,168.0,2,2.0,7.9,7.9,5.6,5.6,26,26.0,1449,1449.0
+2026-02-01,KSPCB_Bengaluru_Lakes_2026-02.pdf,1,18,3604,Doddanekkundi Lake,Feb,12.971789,77.686788,E,15,15.0,128,128.0,1.1,1.1,7,7.0,1.99,1.99,25,25.0,518,518.0
+2026-02-01,KSPCB_Bengaluru_Lakes_2026-02.pdf,1,19,3605,Yelemallappa Shetty Lake,Feb,13.024035,77.732746,E,6,6.0,60,60.0,4.6,4.6,8.2,8.2,14.93,14.93,26,26.0,3890,3890.0
+2026-02-01,KSPCB_Bengaluru_Lakes_2026-02.pdf,1,20,3606,Dasarahalli Tank,Feb,13.040072,77.512103,D,11,11.0,96,96.0,4.8,4.8,7.5,7.5,3.5,3.5,33,33.0,923,923.0
+2026-02-01,KSPCB_Bengaluru_Lakes_2026-02.pdf,1,21,3607,Kalkere Tank,Feb,13.046684,77.660034,E,51,51.0,168,168.0,3,3.0,8.5,8.5,6,6.0,26,26.0,1458,1458.0
+2026-02-01,KSPCB_Bengaluru_Lakes_2026-02.pdf,1,22,3608,Varthur Lake,Feb,12.945136,77.746339,E,17,17.0,128,128.0,2.4,2.4,7.4,7.4,2.5,2.5,25,25.0,647,647.0
+2026-02-01,KSPCB_Bengaluru_Lakes_2026-02.pdf,1,23,3609,Ibbalur Lake,Feb,12.922487,77.667833,D,5,5.0,48,48.0,5.9,5.9,8.2,8.2,4.1,4.1,24,24.0,1006,1006.0
+2026-02-01,KSPCB_Bengaluru_Lakes_2026-02.pdf,1,24,3610,Tubarahalli Tank,Feb,12.958628,77.724734,E,35,35.0,168,168.0,1.8,1.8,7.4,7.4,3.8,3.8,25,25.0,1020,1020.0
+2026-02-01,KSPCB_Bengaluru_Lakes_2026-02.pdf,1,25,3611,Kaikondanahalli Lake,Feb,12.912366,77.673722,D,4,4.0,44,44.0,7.1,7.1,8.4,8.4,4.1,4.1,25,25.0,1090,1090.0
+2026-02-01,KSPCB_Bengaluru_Lakes_2026-02.pdf,1,26,3612,Agaram Lake,Feb,12.921688,77.643863,D,5,5.0,52,52.0,5.8,5.8,7.9,7.9,4,4.0,23,23.0,1005,1005.0
+2026-02-01,KSPCB_Bengaluru_Lakes_2026-02.pdf,1,27,3613,Gottigere Lake,Feb,12.851789,77.59079,D,5,5.0,64,64.0,5.9,5.9,7.9,7.9,4.4,4.4,25,25.0,1263,1263.0
+2026-02-01,KSPCB_Bengaluru_Lakes_2026-02.pdf,1,28,3614,Puttenahalli Lake,Feb,12.889557,77.587179,D,7,7.0,72,72.0,5.4,5.4,7.6,7.6,2.8,2.8,24,24.0,732,732.0
+2026-02-01,KSPCB_Bengaluru_Lakes_2026-02.pdf,1,29,3615,Arakere Lake,Feb,12.88373,77.598226,D,6,6.0,68,68.0,5.6,5.6,7.6,7.6,2.8,2.8,24,24.0,738,738.0
+2026-02-01,KSPCB_Bengaluru_Lakes_2026-02.pdf,1,30,3616,Kalena Agrahara Lake,Feb,12.865578,77.590275,D,5,5.0,56,56.0,5.9,5.9,7.5,7.5,2.3,2.3,24,24.0,606,606.0
+2026-02-01,KSPCB_Bengaluru_Lakes_2026-02.pdf,1,31,3617,Hulimavu Lake,Feb,12.870088,77.603031,D,6,6.0,68,68.0,5.5,5.5,7.4,7.4,2.5,2.5,24,24.0,669,669.0
+2026-02-01,KSPCB_Bengaluru_Lakes_2026-02.pdf,1,32,3618,Singasandra Lake,Feb,12.881982,77.644816,D,6,6.0,52,52.0,5.4,5.4,8.2,8.2,2.3,2.3,25,25.0,648,648.0
+2026-02-01,KSPCB_Bengaluru_Lakes_2026-02.pdf,1,33,3619,Begur Tank,Feb,12.877734,77.629061,D,7,7.0,68,68.0,5.2,5.2,7.8,7.8,4.3,4.3,25,25.0,1242,1242.0
+2026-02-01,KSPCB_Bengaluru_Lakes_2026-02.pdf,1,34,3620,Parappana Agrahara Lake,Feb,12.879105,77.662235,D,5,5.0,56,56.0,5.3,5.3,7.5,7.5,3.2,3.2,24,24.0,829,829.0
+2026-02-01,KSPCB_Bengaluru_Lakes_2026-02.pdf,1,35,3621,Haralur Lake,Feb,12.89517,77.662593,D,4,4.0,44,44.0,6.9,6.9,8.5,8.5,4.1,4.1,24,24.0,1089,1089.0
+2026-02-01,KSPCB_Bengaluru_Lakes_2026-02.pdf,1,36,3622,Somasundrapalya Lake,Feb,12.899249,77.647505,D,6,6.0,56,56.0,5.6,5.6,8.1,8.1,1.7,1.7,26,26.0,479,479.0
+2026-02-01,KSPCB_Bengaluru_Lakes_2026-02.pdf,1,37,3623,Anekal Doddakere Tank,Feb,12.713112,77.685162,E,25,25.0,132,132.0,3.5,3.5,7.2,7.2,7.2,7.2,19,19.0,1915,1915.0
+2026-02-01,KSPCB_Bengaluru_Lakes_2026-02.pdf,1,38,3624,Puttenahalli Lake,Feb,13.111748,77.576109,D,5,5.0,48,48.0,5.2,5.2,7.2,7.2,4.22,4.22,29,29.0,1099,1099.0
+2026-02-01,KSPCB_Bengaluru_Lakes_2026-02.pdf,1,39,3625,Hebbal Lake,Feb,13.048774,77.587205,E,17,17.0,136,136.0,1.6,1.6,7.3,7.3,2.74,2.74,26,26.0,714,714.0
+2026-02-01,KSPCB_Bengaluru_Lakes_2026-02.pdf,1,40,3627,Jakkur Lake,Feb,13.089447,77.610713,E,54,54.0,272,272.0,0.5,0.5,7.7,7.7,5.22,5.22,27,27.0,1360,1360.0
+2026-02-01,KSPCB_Bengaluru_Lakes_2026-02.pdf,1,41,3628,Amruthahalli Lake,Feb,13.061563,77.597823,E,42,42.0,208,208.0,1.9,1.9,7,7.0,4.9,4.9,28,28.0,1263,1263.0
+2026-02-01,KSPCB_Bengaluru_Lakes_2026-02.pdf,1,42,3629,Allalasandra Lake,Feb,13.090595,77.585206,E,51,51.0,260,260.0,0.5,0.5,7.7,7.7,5.12,5.12,29,29.0,1333,1333.0
+2026-02-01,KSPCB_Bengaluru_Lakes_2026-02.pdf,1,43,3630,Yelahanka Tank,Feb,13.110944,77.596232,E,60,60.0,304,304.0,0.4,0.4,7.6,7.6,5.09,5.09,29,29.0,1327,1327.0
+2026-02-01,KSPCB_Bengaluru_Lakes_2026-02.pdf,1,44,3633,Subramanyapura Tank,Feb,12.896412,77.542849,E,38,38.0,192,192.0,2,2.0,7.6,7.6,2.4,2.4,27.4,27.4,637,637.0
+2026-02-01,KSPCB_Bengaluru_Lakes_2026-02.pdf,1,45,3634,Devarakere Tank,Feb,12.897833,77.55502,E,37,37.0,184,184.0,2.8,2.8,6.9,6.9,1.3,1.3,29.6,29.6,386,386.0
+2026-02-01,KSPCB_Bengaluru_Lakes_2026-02.pdf,1,46,3635,Malathahalli Lake,Feb,12.965149,77.495334,D,4,4.0,44,44.0,6,6.0,7.2,7.2,2.9,2.9,24.7,24.7,718,718.0
+2026-02-01,KSPCB_Bengaluru_Lakes_2026-02.pdf,1,47,3636,Hoskere Lake,Feb,12.937598,77.435837,E,48,48.0,256,256.0,2.7,2.7,6.5,6.5,1.8,1.8,25.3,25.3,536,536.0
+2026-02-01,KSPCB_Bengaluru_Lakes_2026-02.pdf,1,48,3638,Yelachenahalli Lake,Feb,12.900395,77.565308,D,7,7.0,72,72.0,5.3,5.3,7.3,7.3,2.3,2.3,25,25.0,660,660.0
+2026-02-01,KSPCB_Bengaluru_Lakes_2026-02.pdf,1,49,3639,Kengeri Tank,Feb,12.916694,77.486671,D,4,4.0,44,44.0,5.2,5.2,7,7.0,2.4,2.4,29.8,29.8,710,710.0
+2026-02-01,KSPCB_Bengaluru_Lakes_2026-02.pdf,1,50,3640,Uttarahalli Doraikere,Feb,12.90751,77.541164,E,24,24.0,160,160.0,2,2.0,6.5,6.5,1.1,1.1,25.9,25.9,276,276.0
+2026-02-01,KSPCB_Bengaluru_Lakes_2026-02.pdf,1,51,3641,Dhorekere Tank,Feb,12.901895,77.550029,E,23,23.0,152,152.0,2.5,2.5,6.8,6.8,1.8,1.8,28.7,28.7,492,492.0
+2026-02-01,KSPCB_Bengaluru_Lakes_2026-02.pdf,1,52,3642,Jigani Tank,Feb,12.793052,77.635403,D,7,7.0,76,76.0,5.6,5.6,7.1,7.1,3.4,3.4,27,27.0,885,885.0
+2026-02-01,KSPCB_Bengaluru_Lakes_2026-02.pdf,1,53,3643,Benniganahalli Lake,Feb,12.996955,77.667953,E,12,12.0,116,116.0,2.3,2.3,8.2,8.2,15.2,15.2,25,25.0,3960,3960.0
+2026-02-01,KSPCB_Bengaluru_Lakes_2026-02.pdf,1,54,4094,Gangondanahalli Lake,Feb,13.016906,77.475409,E,31,31.0,156,156.0,2,2.0,6.9,6.9,2.7,2.7,28,28.0,715,715.0
+2026-02-01,KSPCB_Bengaluru_Lakes_2026-02.pdf,1,55,4095,Chikkabanavara Lake,Feb,13.082452,77.506749,D,7,7.0,76,76.0,5.8,5.8,7.5,7.5,2.1,2.1,34,34.0,559,559.0
+2026-02-01,KSPCB_Bengaluru_Lakes_2026-02.pdf,1,56,4096,Andhrahalli Lake,Feb,13.011089,77.48633,E,50,50.0,256,256.0,0.5,0.5,6.5,6.5,5.31,5.31,27,27.0,1382,1382.0
+2026-02-01,KSPCB_Bengaluru_Lakes_2026-02.pdf,1,57,4097,Kachohalli Lake,Feb,13.00012,77.465986,E,78,78.0,260,260.0,1.8,1.8,6.8,6.8,6.6,6.6,27.6,27.6,1737,1737.0
+2026-02-01,KSPCB_Bengaluru_Lakes_2026-02.pdf,1,58,4504,Sarakki Lake,Feb,12.899542,77.579895,D,6,6.0,60,60.0,5.3,5.3,8,8.0,3.1,3.1,29,29.0,969,969.0
+2026-02-01,KSPCB_Bengaluru_Lakes_2026-02.pdf,1,59,4505,Nelamangala Lake,Feb,13.081006,77.399543,E,8.7,8.7,88,88.0,1.6,1.6,8.1,8.1,7,7.0,21,21.0,1820,1820.0
+2026-02-01,KSPCB_Bengaluru_Lakes_2026-02.pdf,1,60,4506,Abbigere Lake,Feb,13.079588,77.528603,D,12,12.0,96,96.0,4.7,4.7,7.4,7.4,3.5,3.5,34,34.0,920,920.0
+2026-02-01,KSPCB_Bengaluru_Lakes_2026-02.pdf,1,61,4507,Chelekere Lake,Feb,13.026463,77.6453,E,28,28.0,192,192.0,0.4,0.4,7.4,7.4,3.47,3.47,29,29.0,905,905.0
+2026-02-01,KSPCB_Bengaluru_Lakes_2026-02.pdf,1,62,4508,Singapura Lake,Feb,13.084724,77.538512,D,4,4.0,56,56.0,6,6.0,7.5,7.5,2.7,2.7,29,29.0,701,701.0
+2026-02-01,KSPCB_Bengaluru_Lakes_2026-02.pdf,1,63,4509,Narasipura Lake,Feb,13.072139,77.558333,D,8,8.0,80,80.0,4.8,4.8,7.4,7.4,2.7,2.7,24,24.0,686,686.0
+2026-02-01,KSPCB_Bengaluru_Lakes_2026-02.pdf,1,64,4510,Rachenahalli Lake,Feb,13.06242,77.614212,E,58,58.0,192,192.0,2.1,2.1,7.5,7.5,5.1,5.1,26,26.0,1366,1366.0
+2026-02-01,KSPCB_Bengaluru_Lakes_2026-02.pdf,1,65,4511,Kogilu Kere,Feb,13.108177,77.618517,E,50,50.0,168,168.0,2.5,2.5,7.1,7.1,3.3,3.3,30,30.0,880,880.0
+2026-02-01,KSPCB_Bengaluru_Lakes_2026-02.pdf,1,66,4512,Viswaneedam Lake,Feb,12.874936,77.336064,E,21,21.0,140,140.0,3.2,3.2,7,7.0,7.25,7.25,27,27.0,1888,1888.0
+2026-02-01,KSPCB_Bengaluru_Lakes_2026-02.pdf,1,67,4513,Ramammana Kere,Feb,12.661463,77.193771,D,4,4.0,44,44.0,6.4,6.4,7.8,7.8,2.2,2.2,33,33.0,578,578.0
+2026-02-01,KSPCB_Bengaluru_Lakes_2026-02.pdf,1,68,4514,Sadaramangala Lake,Feb,12.999495,77.728367,D,6,6.0,38,38.0,4.3,4.3,7.5,7.5,5.3,5.3,25,25.0,1393,1393.0
+2026-02-01,KSPCB_Bengaluru_Lakes_2026-02.pdf,1,69,4515,Bhattarahalli Lake,Feb,13.024513,77.708911,E,13,13.0,128,128.0,2.9,2.9,7.9,7.9,5.65,5.65,24,24.0,1473,1473.0
+2026-02-01,KSPCB_Bengaluru_Lakes_2026-02.pdf,1,70,4516,Kundalahalli Lake,Feb,12.969471,77.720501,D,6,6.0,68,68.0,4.8,4.8,7.4,7.4,4.3,4.3,25,25.0,1133,1133.0
+2026-02-01,KSPCB_Bengaluru_Lakes_2026-02.pdf,1,71,4517,Kowdhenahalli Tank,Feb,13.012553,77.684723,E,11,11.0,112,112.0,2.5,2.5,8.2,8.2,15.05,15.05,25,25.0,3920,3920.0
+2026-02-01,KSPCB_Bengaluru_Lakes_2026-02.pdf,1,72,4518,Garudacharpalya Tank,Feb,12.990298,77.696344,D,6,6.0,60,60.0,4.8,4.8,7.6,7.6,4,4.0,26,26.0,1055,1055.0
+2026-02-01,KSPCB_Bengaluru_Lakes_2026-02.pdf,1,73,4519,Rampura Lake,Feb,13.045,77.690556,E,40,40.0,228,228.0,1.3,1.3,7.3,7.3,5.5,5.5,25,25.0,1434,1434.0
+2026-02-01,KSPCB_Bengaluru_Lakes_2026-02.pdf,1,74,4520,Chinnappanahalli Lake,Feb,12.96589,77.706923,D,6,6.0,68,68.0,4.2,4.2,7.4,7.4,4.3,4.3,24,24.0,1143,1143.0
+2026-02-01,KSPCB_Bengaluru_Lakes_2026-02.pdf,1,75,4521,Devarabeesanahalli Lake,Feb,12.923262,77.686892,D,5,5.0,60,60.0,5.8,5.8,8.2,8.2,1.7,1.7,25,25.0,500,500.0
+2026-02-01,KSPCB_Bengaluru_Lakes_2026-02.pdf,1,76,4522,Vibhuthipura Lake,Feb,12.967863,77.675603,E,14,14.0,116,116.0,1.2,1.2,7.2,7.2,2.68,2.68,25,25.0,698,698.0
+2026-02-01,KSPCB_Bengaluru_Lakes_2026-02.pdf,1,77,4523,Nallurahalli Lake,Feb,12.974353,77.735542,E,35,35.0,164,164.0,1.9,1.9,7.3,7.3,3.8,3.8,25,25.0,1003,1003.0
+2026-02-01,KSPCB_Bengaluru_Lakes_2026-02.pdf,1,78,4524,Pattandur Agrahara Lake,Feb,12.980196,77.738402,E,35,35.0,168,168.0,1.8,1.8,7.3,7.3,3.8,3.8,25,25.0,1026,1026.0
+2026-02-01,KSPCB_Bengaluru_Lakes_2026-02.pdf,2,1,4525,Seetharampalya Lake,Feb,12.982262,77.713189,E,29,29.0,148,148.0,2.4,2.4,7.4,7.4,5,5.0,25,25.0,1312,1312.0
+2026-02-01,KSPCB_Bengaluru_Lakes_2026-02.pdf,2,2,4526,Devasandra Lake,Feb,13.002584,77.704595,E,5,5.0,48,48.0,5.2,5.2,8.2,8.2,15.05,15.05,26,26.0,3920,3920.0
+2026-02-01,KSPCB_Bengaluru_Lakes_2026-02.pdf,2,3,4527,Sheelavanta-Whitefield Lake,Feb,12.964,77.741667,E,60,60.0,200,200.0,1.9,1.9,8,8.0,6,6.0,25,25.0,1458,1458.0
+2026-02-01,KSPCB_Bengaluru_Lakes_2026-02.pdf,2,4,4528,Doddakannehalli Lake,Feb,12.912238,77.693333,D,6,6.0,60,60.0,5.6,5.6,8.5,8.5,4.2,4.2,24,24.0,1094,1094.0
+2026-02-01,KSPCB_Bengaluru_Lakes_2026-02.pdf,2,5,4529,Kasavanahalli Lake,Feb,12.903816,77.667176,D,4,4.0,48,48.0,7,7.0,7.9,7.9,3.8,3.8,24,24.0,1007,1007.0
+2026-02-01,KSPCB_Bengaluru_Lakes_2026-02.pdf,2,6,4531,Rayasandra Lake,Feb,12.870364,77.677283,E,48,48.0,212,212.0,1.2,1.2,7.2,7.2,8.6,8.6,20,20.0,2276,2276.0
+2026-02-01,KSPCB_Bengaluru_Lakes_2026-02.pdf,2,7,4532,Chandapura Lake,Feb,12.805571,77.704791,D,4,4.0,44,44.0,6.5,6.5,7.5,7.5,7.4,7.4,24,24.0,1962,1962.0
+2026-02-01,KSPCB_Bengaluru_Lakes_2026-02.pdf,2,8,4533,Ullalu Lake,Feb,12.960692,77.48058,E,44,44.0,232,232.0,2.7,2.7,6.5,6.5,1.3,1.3,24.9,24.9,427,427.0
+2026-02-01,KSPCB_Bengaluru_Lakes_2026-02.pdf,2,9,4534,Sompura Lake,Feb,12.874737,77.498511,D,4,4.0,40,40.0,6.2,6.2,6.9,6.9,2.5,2.5,24,24.0,620,620.0
+2026-02-01,KSPCB_Bengaluru_Lakes_2026-02.pdf,2,10,4535,Gubbalal Lake,Feb,12.880667,77.539722,E,28,28.0,184,184.0,2.5,2.5,7,7.0,1.5,1.5,25.9,25.9,423,423.0
+2026-02-01,KSPCB_Bengaluru_Lakes_2026-02.pdf,2,11,4536,Hosakerehalli Lake,Feb,12.925621,77.534005,E,56,56.0,308,308.0,1.7,1.7,6.5,6.5,2.9,2.9,24.7,24.7,711,711.0
+2026-02-01,KSPCB_Bengaluru_Lakes_2026-02.pdf,2,12,4537,Chinnakurchi Kere,Feb,12.819102,77.465121,D,4,4.0,40,40.0,6.1,6.1,7.1,7.1,1.4,1.4,29.7,29.7,454,454.0
+2026-02-01,KSPCB_Bengaluru_Lakes_2026-02.pdf,2,13,4538,Machohalli Lake,Feb,13.012473,77.454819,E,108,108.0,360,360.0,BDL,,7.3,7.3,8.8,8.8,28.4,28.4,2300,2300.0
+2026-02-01,KSPCB_Bengaluru_Lakes_2026-02.pdf,2,14,4539,Doddabidarakallu Lake,Feb,13.043337,77.495637,E,24,24.0,120,120.0,2.8,2.8,6.9,6.9,11,11.0,28,28.0,2810,2810.0
+2026-02-01,KSPCB_Bengaluru_Lakes_2026-02.pdf,2,15,4540,Kammagondanahalli Lake,Feb,13.068814,77.525008,E,19,19.0,132,132.0,2.3,2.3,8.1,8.1,4.2,4.2,33,33.0,1109,1109.0
+2026-02-01,KSPCB_Bengaluru_Lakes_2026-02.pdf,2,16,4541,Alur Lake,Feb,13.097908,77.458539,D,4,4.0,40,40.0,6.5,6.5,7.5,7.5,1.3,1.3,32,32.0,350,350.0
+2026-02-01,KSPCB_Bengaluru_Lakes_2026-02.pdf,2,17,4542,Basavanapura Lake,Feb,12.844669,77.588939,D,5,5.0,60,60.0,5.8,5.8,8.2,8.2,1.7,1.7,24,24.0,500,500.0
+2026-02-01,KSPCB_Bengaluru_Lakes_2026-02.pdf,2,18,4543,Kodi Singasandra Lake,Feb,12.877959,77.641832,D,8,8.0,92,92.0,4.8,4.8,8,8.0,1.7,1.7,25,25.0,502,502.0
+2026-02-01,KSPCB_Bengaluru_Lakes_2026-02.pdf,2,19,4544,Kothanuru Lake,Feb,12.873691,77.579472,D,6,6.0,52,52.0,5.4,5.4,7.9,7.9,4.7,4.7,24,24.0,1270,1270.0
+2026-02-01,KSPCB_Bengaluru_Lakes_2026-02.pdf,2,20,4547,Mangamanapalya Lake (Swarana Kunte),Feb,12.902831,77.638852,D,9,9.0,96,96.0,4.4,4.4,7.5,7.5,1.8,1.8,27,27.0,506,506.0
+2026-02-01,KSPCB_Bengaluru_Lakes_2026-02.pdf,2,21,5558,"Kannahalli Lake Kannahalli, Bengaluru",Feb,12.96873,77.46087,D,7,7.0,82,82.0,5,5.0,7.3,7.3,7.2,7.2,27,27.0,1885,1885.0
+2026-02-01,KSPCB_Bengaluru_Lakes_2026-02.pdf,2,22,5560,"Hoodi (Rajapalya Lake) Itpl Main Road, Near Hoodi,Bengaluru",Feb,12.9867,77.7227,D,4,4.0,44,44.0,6.5,6.5,7.7,7.7,2.7,2.7,26,26.0,696,696.0
+2026-02-01,KSPCB_Bengaluru_Lakes_2026-02.pdf,2,23,5561,"Munekolalu Lake ,Marathahalli, East Taluka ,Bengaluru",Feb,12.9609,77.7083,D,5,5.0,52,52.0,5,5.0,7.5,7.5,4.4,4.4,24,24.0,1158,1158.0
+2026-02-01,KSPCB_Bengaluru_Lakes_2026-02.pdf,2,24,5562,"Mahadevpuraâ Lake, K. R. Puram , Bangalore East Taluka",Feb,12.9874,77.6917,E,13,13.0,116,116.0,3.3,3.3,7.5,7.5,5.3,5.3,26,26.0,1376,1376.0
+2026-02-01,KSPCB_Bengaluru_Lakes_2026-02.pdf,2,25,5563,"Segehalli Lake Baavanapura Road Battarahalli , Bangalore East",Feb,13.0167,77.7129,E,11,11.0,112,112.0,3.5,3.5,8,8.0,5.83,5.83,25,25.0,1520,1520.0
+2026-02-01,KSPCB_Bengaluru_Lakes_2026-02.pdf,2,26,5564,"Kannamangala Lake Hoskote Main Road , Bengalore",Feb,13.0279,77.7742,E,70,70.0,232,232.0,3,3.0,8.5,8.5,15,15.0,25,25.0,3910,3910.0
+2026-02-01,KSPCB_Bengaluru_Lakes_2026-02.pdf,2,27,5565,Kannur Lake Near By Hennur Road Bengalore,Feb,13.1012,77.6532,E,105,105.0,352,352.0,BDL,,8.5,8.5,74,74.0,26,26.0,9780,9780.0
+2026-02-01,KSPCB_Bengaluru_Lakes_2026-02.pdf,2,28,5566,"Basavanapura Lake Ayyappa Nagr Main Road , K. R. Puram , Bengaluru",Feb,13.0097,77.71278,E,5,5.0,64,64.0,5.3,5.3,8.2,8.2,15.09,15.09,26,26.0,3930,3930.0
+2026-02-01,KSPCB_Bengaluru_Lakes_2026-02.pdf,2,29,5567,"Doddakallasandra Lake,Bengaluru",Feb,12.881283,77.56179,D,5,5.0,56,56.0,6.4,6.4,7.6,7.6,2.3,2.3,24,24.0,591,591.0
+2026-02-01,KSPCB_Bengaluru_Lakes_2026-02.pdf,2,30,5568,"Ulsoor Lake Near Kalyani,Bengaluru",Feb,12.585892,77.371154,E,12,12.0,124,124.0,2.6,2.6,7.2,7.2,1.85,1.85,26,26.0,483,483.0
+2026-02-01,KSPCB_Bengaluru_Lakes_2026-02.pdf,2,31,5569,"Byrasandra Upper Lake,Bengaluru",Feb,12.554835,77.354549,D,6,6.0,76,76.0,4.8,4.8,7.6,7.6,3.82,3.82,26,26.0,995,995.0
+2026-02-01,KSPCB_Bengaluru_Lakes_2026-02.pdf,2,32,5570,"Soulkere, Kaikondrahalli Vill,Bengaluru",Feb,12.917471,77.67881,D,5,5.0,56,56.0,6.2,6.2,8.3,8.3,3.9,3.9,24,24.0,1041,1041.0
+2026-02-01,KSPCB_Bengaluru_Lakes_2026-02.pdf,2,33,5571,"Kudlu Doddakere, Kudlu Vill,Bengaluru",Feb,12.886024,77.66597,D,6,6.0,64,64.0,6,6.0,7.6,7.6,3,3.0,24,24.0,792,792.0
+2026-02-01,KSPCB_Bengaluru_Lakes_2026-02.pdf,2,34,5572,"Kudlu Chikkakere, Bgp Layout Kudlu Vill ,Bengaluru",Feb,12.893066,77.655959,D,7,7.0,72,72.0,4.9,4.9,6.8,6.8,4.2,4.2,24,24.0,1100,1100.0
+2026-02-01,KSPCB_Bengaluru_Lakes_2026-02.pdf,2,35,5573,"Doddathogur Lake , Doddathoguru Vill,Bengaluru",Feb,12.850254,77.645186,D,4,4.0,40,40.0,6,6.0,7.9,7.9,5.1,5.1,26,26.0,1252,1252.0
+2026-02-01,KSPCB_Bengaluru_Lakes_2026-02.pdf,2,36,5574,"Anjanapura Lake ( Avala Halli Lake) Anjanapura,Bengaluru",Feb,12.866965,77.565735,D,7,7.0,72,72.0,5.3,5.3,7.7,7.7,2.5,2.5,23,23.0,662,662.0
+2026-02-01,KSPCB_Bengaluru_Lakes_2026-02.pdf,2,37,5820,"Chunchaghatta Lake, Chunchaghatta Phase 7, J P Nagar, Bengaluru",Feb,"""12.88 6957""","""77.57 537""",D,4,4.0,48,48.0,6.3,6.3,7.4,7.4,2,2.0,24,24.0,527,527.0
+2026-02-01,KSPCB_Bengaluru_Lakes_2026-02.pdf,2,38,5821,"Kembhatahali Lake-66, Kothannur, 1St Phase , Bengaluru",Feb,"""12.85 7679""","""77.57 6915""",D,6,6.0,64,64.0,5.8,5.8,7.1,7.1,2,2.0,24,24.0,533,533.0
+2026-02-01,KSPCB_Bengaluru_Lakes_2026-02.pdf,2,39,5822,"Doddakammanahalli Lake, Doddakammanahalli Phase2, Tejaswini Nagar",Feb,"""12.85 471""","""77.60 3625""",D,6,6.0,60,60.0,6,6.0,6.7,6.7,1.5,1.5,24,24.0,405,405.0
+2026-02-01,KSPCB_Bengaluru_Lakes_2026-02.pdf,2,40,5823,"Basspura Lake, Aishwarya Crystal Layout, Begur, Bengaluru",Feb,"""12.86 9068""","""77.64 4611""",D,5.6,5.6,56,56.0,6,6.0,7.5,7.5,3.3,3.3,26,26.0,824,824.0
+2026-02-01,KSPCB_Bengaluru_Lakes_2026-02.pdf,2,41,5825,"Lower Amblipura Lake, Pwd Quarters,1St Sector, Hsr Layout Bengaluru",Feb,"""12.91 6873""","""77.66 5277""",D,6,6.0,76,76.0,4.5,4.5,7,7.0,2.45,2.45,24,24.0,637,637.0
+2026-02-01,KSPCB_Bengaluru_Lakes_2026-02.pdf,2,42,5826,"Bhoganhalli Lake, Bhoganhalli,, Bengaluru",Feb,"""12.92 429""","""77.69 9344""",D,6,6.0,68,68.0,5.9,5.9,7.8,7.8,2.3,2.3,24,24.0,611,611.0
+2026-02-01,KSPCB_Bengaluru_Lakes_2026-02.pdf,2,43,5828,"Parappana Agrahara Chikka Kere, Near Central Jail, Sai Sree Layout Parappana Agrahara,",Feb,"""12.87 8062""","""77.66 8637""",D,6,6.0,60,60.0,5.4,5.4,7,7.0,3.3,3.3,24,24.0,863,863.0
+2026-02-01,KSPCB_Bengaluru_Lakes_2026-02.pdf,2,44,5829,"Vittasandra Lake, Vittasandra,",Feb,"""12.85 4362""","""77.63 3857""",D,8,8.0,84,84.0,4.8,4.8,7.1,7.1,3.2,3.2,26,26.0,882,882.0
+2026-02-01,KSPCB_Bengaluru_Lakes_2026-02.pdf,2,45,5830,"Akshyanagara Lake, Akshyanagara West, Bengaluru",Feb,"""12.87 1633""","""77.61 4944""",D,4,4.0,44,44.0,6,6.0,8.2,8.2,1.7,1.7,25,25.0,490,490.0
+2026-02-01,KSPCB_Bengaluru_Lakes_2026-02.pdf,2,46,5831,"Yallenahalli Lake, Begur-Koppa Rd, Akshayanagara, Bengaluru",Feb,"""12.86 6293""","""77.61 4589""",D,6,6.0,56,56.0,5.6,5.6,8.2,8.2,1.7,1.7,25,25.0,496,496.0
+2026-02-01,KSPCB_Bengaluru_Lakes_2026-02.pdf,2,47,5833,Doddagubbi Lake,Feb,"""13.07 4598""","""77.67 2604""",E,114,114.0,384,384.0,BDL,,8.5,8.5,76,76.0,25,25.0,9860,9860.0
+2026-02-01,KSPCB_Bengaluru_Lakes_2026-02.pdf,2,48,5834,Chikkagubi Lake,Feb,"""13.08 7485""","""77.66 5332""",E,68,68.0,224,224.0,2.6,2.6,8.5,8.5,15,15.0,25,25.0,3960,3960.0
+2026-02-01,KSPCB_Bengaluru_Lakes_2026-02.pdf,2,49,5835,Vijanapura Lake,Feb,"""13.00 9167""","""77.67 6764""",E,90,90.0,296,296.0,2.8,2.8,8.5,8.5,15.3,15.3,24,24.0,3990,3990.0
+2026-02-01,KSPCB_Bengaluru_Lakes_2026-02.pdf,2,50,5836,Cheemasandra,Feb,"""13.04 4000""","""77.74 0272""",E,66,66.0,216,216.0,3.1,3.1,8.5,8.5,15,15.0,25,25.0,3900,3900.0
+2026-02-01,KSPCB_Bengaluru_Lakes_2026-02.pdf,2,51,5837,Leghumenahalli Lake,Feb,"""13.07 31""","""77.75 573""",E,53,53.0,176,176.0,1.7,1.7,7.8,7.8,6,6.0,26,26.0,1441,1441.0
+2026-02-01,KSPCB_Bengaluru_Lakes_2026-02.pdf,2,52,5838,Varanasi Lake,Feb,"""13.02 7121""","""77.68 6976""",E,38,38.0,192,192.0,0.5,0.5,7.5,7.5,5.44,5.44,25,25.0,1417,1417.0
+2026-02-01,KSPCB_Bengaluru_Lakes_2026-02.pdf,2,53,5839,Gangashetty Lake,Feb,"""13.00 502""","""77.69 3716""",D,5,5.0,64,64.0,5.1,5.1,7.8,7.8,2.69,2.69,25,25.0,702,702.0
+2026-02-01,KSPCB_Bengaluru_Lakes_2026-02.pdf,2,54,5840,Panathur Lake,Feb,"""12.93 252""","""77.70 6813""",D,4,4.0,44,44.0,6.4,6.4,7.7,7.7,2.5,2.5,25,25.0,632,632.0
+2026-02-01,KSPCB_Bengaluru_Lakes_2026-02.pdf,2,55,5841,Garudacharpalya Lake-2,Feb,"""12.98 6692""","""77.69 7785""",E,35,35.0,168,168.0,1.8,1.8,7.4,7.4,3.8,3.8,26,26.0,1012,1012.0
+2026-02-01,KSPCB_Bengaluru_Lakes_2026-02.pdf,2,56,5842,Mahadevapura Lake-2,Feb,"""12.97 5948""","""77.68 9396""",E,38,38.0,172,172.0,1.6,1.6,7.4,7.4,5,5.0,25,25.0,1323,1323.0
+2026-02-01,KSPCB_Bengaluru_Lakes_2026-02.pdf,2,57,5843,B- Narayannapura Lake-2,Feb,"""12.99 6322""","""77.68 2721""",E,29,29.0,144,144.0,2.1,2.1,7.4,7.4,5,5.0,26,26.0,1300,1300.0
+2026-02-01,KSPCB_Bengaluru_Lakes_2026-02.pdf,2,58,5844,Halnayakanahalli Lake,Feb,"""12.89 9842""","""77.69 1732""",D,4,4.0,44,44.0,6.4,6.4,7.7,7.7,2.5,2.5,25,25.0,641,641.0
+2026-03-01,KSPCB_Bengaluru_Lakes_2026-03.pdf,1,2,3589,Madiwala Tank,Mar,12.908501,77.615365,D,4,4.0,40,40.0,6.1,6.1,8.5,8.5,3.1,3.1,27,27.0,876,876.0
+2026-03-01,KSPCB_Bengaluru_Lakes_2026-03.pdf,1,3,3590,Lalbagh Tank,Mar,12.946154,77.581861,E,40,40.0,208,208.0,1,1.0,7.1,7.1,1.9,1.9,29,29.0,502,502.0
+2026-03-01,KSPCB_Bengaluru_Lakes_2026-03.pdf,1,4,3591,Kempambudhi Tank,Mar,12.951514,77.560386,E,18,18.0,168,168.0,2.4,2.4,7,7.0,2.5,2.5,30,30.0,657,657.0
+2026-03-01,KSPCB_Bengaluru_Lakes_2026-03.pdf,1,5,3592,Yediyur Tank,Mar,12.933697,77.577689,E,16,16.0,164,164.0,2.5,2.5,6.9,6.9,1,1.0,29,29.0,258,258.0
+2026-03-01,KSPCB_Bengaluru_Lakes_2026-03.pdf,1,6,3594,Sankey Tank,Mar,13.008775,77.574124,D,4,4.0,48,48.0,6,6.0,7.6,7.6,2.2,2.2,27,27.0,621,621.0
+2026-03-01,KSPCB_Bengaluru_Lakes_2026-03.pdf,1,7,3595,Byrasandra Tank,Mar,12.930292,77.59508,D,5,5.0,56,56.0,5.2,5.2,7.4,7.4,4.73,4.73,27,27.0,1223,1223.0
+2026-03-01,KSPCB_Bengaluru_Lakes_2026-03.pdf,1,8,3596,Nayandanahalli Tank,Mar,12.939988,77.521078,E,23,23.0,196,196.0,1.6,1.6,7.2,7.2,3.4,3.4,29.7,29.7,897,897.0
+2026-03-01,KSPCB_Bengaluru_Lakes_2026-03.pdf,1,9,3597,Hesaraghatta Lake,Mar,13.143235,77.486649,D,6,6.0,60,60.0,5.8,5.8,7.5,7.5,1.4,1.4,35,35.0,448,448.0
+2026-03-01,KSPCB_Bengaluru_Lakes_2026-03.pdf,1,10,3598,Herohalli Tank,Mar,12.989261,77.492374,E,15,15.0,151,151.0,1.7,1.7,7.2,7.2,1.9,1.9,32,32.0,491,491.0
+2026-03-01,KSPCB_Bengaluru_Lakes_2026-03.pdf,1,11,3599,Anchepalya Lake,Mar,13.052523,77.481882,E,28,28.0,212,212.0,2,2.0,7.1,7.1,5.3,5.3,33,33.0,1516,1516.0
+2026-03-01,KSPCB_Bengaluru_Lakes_2026-03.pdf,1,12,3600,Shivapura Tank,Mar,13.026112,77.504431,E,9,9.0,86,86.0,3,3.0,7.1,7.1,3.44,3.44,31,31.0,904,904.0
+2026-03-01,KSPCB_Bengaluru_Lakes_2026-03.pdf,1,13,3601,Karihobanahalli Lake,Mar,13.02092,77.495848,D,4,4.0,47,47.0,5.1,5.1,7.1,7.1,14.5,14.5,31,31.0,3770,3770.0
+2026-03-01,KSPCB_Bengaluru_Lakes_2026-03.pdf,1,14,3602,Bellandur Lake,Mar,12.935903,77.670072,D,6,6.0,52,52.0,5.4,5.4,7.7,7.7,3.7,3.7,28,28.0,1054,1054.0
+2026-03-01,KSPCB_Bengaluru_Lakes_2026-03.pdf,1,15,3603,Vengaiyyanakere( Kr Puram Lake ),Mar,13.014692,77.699247,D,5,5.0,48,48.0,5.1,5.1,7.7,7.7,4.92,4.92,26,26.0,1281,1281.0
+2026-03-01,KSPCB_Bengaluru_Lakes_2026-03.pdf,1,16,3604,Doddanekkundi Lake,Mar,12.971789,77.686788,D,5,5.0,64,64.0,5.1,5.1,7,7.0,3.78,3.78,25,25.0,985,985.0
+2026-03-01,KSPCB_Bengaluru_Lakes_2026-03.pdf,1,17,3605,Yelemallappa Shetty Lake,Mar,13.024035,77.732746,E,37,37.0,188,188.0,1.7,1.7,7.5,7.5,5.9,5.9,25,25.0,1518,1518.0
+2026-03-01,KSPCB_Bengaluru_Lakes_2026-03.pdf,1,18,3606,Dasarahalli Tank,Mar,13.040072,77.512103,E,21,21.0,136,136.0,3,3.0,7.2,7.2,3.2,3.2,33,33.0,933,933.0
+2026-03-01,KSPCB_Bengaluru_Lakes_2026-03.pdf,1,19,3607,Kalkere Tank,Mar,13.046684,77.660034,D,5,5.0,76,76.0,5.4,5.4,7.6,7.6,6.66,6.66,25,25.0,1734,1734.0
+2026-03-01,KSPCB_Bengaluru_Lakes_2026-03.pdf,1,20,3608,Varthur Lake,Mar,12.945136,77.746339,D,5,5.0,76,76.0,5.3,5.3,7,7.0,2.82,2.82,25,25.0,734,734.0
+2026-03-01,KSPCB_Bengaluru_Lakes_2026-03.pdf,1,21,3609,Ibbalur Lake,Mar,12.922487,77.667833,E,27,27.0,176,176.0,2.8,2.8,7.2,7.2,2.2,2.2,28,28.0,687,687.0
+2026-03-01,KSPCB_Bengaluru_Lakes_2026-03.pdf,1,22,3610,Tubarahalli Tank,Mar,12.958628,77.724734,D,5,5.0,56,56.0,5.1,5.1,7.5,7.5,3.04,3.04,25,25.0,791,791.0
+2026-03-01,KSPCB_Bengaluru_Lakes_2026-03.pdf,1,23,3611,Kaikondanahalli Lake,Mar,12.912366,77.673722,D,7,7.0,68,68.0,5.2,5.2,7.8,7.8,3.7,3.7,29,29.0,1070,1070.0
+2026-03-01,KSPCB_Bengaluru_Lakes_2026-03.pdf,1,24,3612,Agaram Lake,Mar,12.921688,77.643863,D,6,6.0,64,64.0,5.4,5.4,7.8,7.8,3.4,3.4,29,29.0,1049,1049.0
+2026-03-01,KSPCB_Bengaluru_Lakes_2026-03.pdf,1,25,3613,Gottigere Lake,Mar,12.851789,77.59079,D,5,5.0,60,60.0,5.8,5.8,8.5,8.5,3.1,3.1,28,28.0,881,881.0
+2026-03-01,KSPCB_Bengaluru_Lakes_2026-03.pdf,1,26,3614,Puttenahalli Lake,Mar,12.889557,77.587179,D,5,5.0,52,52.0,5.5,5.5,7.5,7.5,1.7,1.7,29,29.0,447,447.0
+2026-03-01,KSPCB_Bengaluru_Lakes_2026-03.pdf,1,27,3615,Arakere Lake,Mar,12.88373,77.598226,D,7,7.0,68,68.0,5.2,5.2,7.5,7.5,1.7,1.7,29,29.0,436,436.0
+2026-03-01,KSPCB_Bengaluru_Lakes_2026-03.pdf,1,28,3616,Kalena Agrahara Lake,Mar,12.865578,77.590275,D,6,6.0,56,56.0,5.8,5.8,7.7,7.7,1.7,1.7,28,28.0,480,480.0
+2026-03-01,KSPCB_Bengaluru_Lakes_2026-03.pdf,1,29,3618,Singasandra Lake,Mar,12.881982,77.644816,D,8,8.0,76,76.0,4.7,4.7,7.9,7.9,4.2,4.2,29,29.0,1047,1047.0
+2026-03-01,KSPCB_Bengaluru_Lakes_2026-03.pdf,1,30,3619,Begur Tank,Mar,12.877734,77.629061,D,5,5.0,48,48.0,5.7,5.7,7.4,7.4,1.7,1.7,29,29.0,447,447.0
+2026-03-01,KSPCB_Bengaluru_Lakes_2026-03.pdf,1,31,3620,Parappana Agrahara Lake,Mar,12.879105,77.662235,D,8,8.0,84,84.0,4.9,4.9,7.2,7.2,1.7,1.7,29,29.0,482,482.0
+2026-03-01,KSPCB_Bengaluru_Lakes_2026-03.pdf,1,32,3621,Haralur Lake,Mar,12.89517,77.662593,D,8,8.0,84,84.0,4.2,4.2,7.1,7.1,1.7,1.7,29,29.0,490,490.0
+2026-03-01,KSPCB_Bengaluru_Lakes_2026-03.pdf,1,33,3622,Somasundrapalya Lake,Mar,12.899249,77.647505,D,6,6.0,68,68.0,5.6,5.6,7.8,7.8,1.7,1.7,29,29.0,585,585.0
+2026-03-01,KSPCB_Bengaluru_Lakes_2026-03.pdf,1,34,3623,Anekal Doddakere Tank,Mar,12.713112,77.685162,D,6,6.0,72,72.0,5.6,5.6,7.3,7.3,4.2,4.2,25,25.0,1121,1121.0
+2026-03-01,KSPCB_Bengaluru_Lakes_2026-03.pdf,1,35,3624,Puttenahalli Lake,Mar,13.111748,77.576109,D,9,9.0,96,96.0,4.4,4.4,6.8,6.8,4.7,4.7,30,30.0,1354,1354.0
+2026-03-01,KSPCB_Bengaluru_Lakes_2026-03.pdf,1,36,3627,Jakkur Lake,Mar,13.089447,77.610713,E,20,20.0,144,144.0,2.8,2.8,7.3,7.3,5.2,5.2,28,28.0,1483,1483.0
+2026-03-01,KSPCB_Bengaluru_Lakes_2026-03.pdf,1,37,3628,Amruthahalli Lake,Mar,13.061563,77.597823,D,6,6.0,60,60.0,5.8,5.8,7.8,7.8,3.2,3.2,28,28.0,788,788.0
+2026-03-01,KSPCB_Bengaluru_Lakes_2026-03.pdf,1,38,3629,Allalasandra Lake,Mar,13.090595,77.585206,E,42,42.0,232,232.0,1.8,1.8,7.3,7.3,4.9,4.9,30,30.0,1467,1467.0
+2026-03-01,KSPCB_Bengaluru_Lakes_2026-03.pdf,1,39,3630,Yelahanka Tank,Mar,13.110944,77.596232,E,56,56.0,260,260.0,1.2,1.2,7.2,7.2,5.2,5.2,30,30.0,1481,1481.0
+2026-03-01,KSPCB_Bengaluru_Lakes_2026-03.pdf,1,40,3633,Subramanyapura Tank,Mar,12.896412,77.542849,E,8,8.0,80,80.0,3.3,3.3,7.1,7.1,2.9,2.9,27,27.0,746,746.0
+2026-03-01,KSPCB_Bengaluru_Lakes_2026-03.pdf,1,41,3634,Devarakere Tank,Mar,12.897833,77.55502,E,11,11.0,117,117.0,1.1,1.1,7,7.0,1.47,1.47,29.4,29.4,385,385.0
+2026-03-01,KSPCB_Bengaluru_Lakes_2026-03.pdf,1,42,3635,Malathahalli Lake,Mar,12.965149,77.495334,D,5,5.0,56,56.0,6.5,6.5,7.8,7.8,2.9,2.9,25.4,25.4,774,774.0
+2026-03-01,KSPCB_Bengaluru_Lakes_2026-03.pdf,1,43,3636,Hoskere Lake,Mar,12.937598,77.435837,E,23,23.0,176,176.0,3.2,3.2,7.2,7.2,2.3,2.3,29.8,29.8,593,593.0
+2026-03-01,KSPCB_Bengaluru_Lakes_2026-03.pdf,1,44,3638,Yelachenahalli Lake,Mar,12.900395,77.565308,E,20,20.0,176,176.0,1.7,1.7,6.6,6.6,3.6,3.6,30,30.0,934,934.0
+2026-03-01,KSPCB_Bengaluru_Lakes_2026-03.pdf,1,45,3639,Kengeri Tank,Mar,12.916694,77.486671,D,26,26.0,196,196.0,1.7,1.7,7.4,7.4,2.9,2.9,27,27.0,758,758.0
+2026-03-01,KSPCB_Bengaluru_Lakes_2026-03.pdf,1,46,3640,Uttarahalli Doraikere,Mar,12.90751,77.541164,E,11,11.0,120,120.0,1.2,1.2,6.8,6.8,1.62,1.62,27.8,27.8,426,426.0
+2026-03-01,KSPCB_Bengaluru_Lakes_2026-03.pdf,1,47,3641,Dhorekere Tank,Mar,12.901895,77.550029,E,10,10.0,102,102.0,2.3,2.3,7.5,7.5,1.96,1.96,29.3,29.3,516,516.0
+2026-03-01,KSPCB_Bengaluru_Lakes_2026-03.pdf,1,48,3642,Jigani Tank,Mar,12.793052,77.635403,D,8,8.0,80,80.0,5.4,5.4,7.3,7.3,4.3,4.3,31,31.0,1115,1115.0
+2026-03-01,KSPCB_Bengaluru_Lakes_2026-03.pdf,1,49,3643,Benniganahalli Lake,Mar,12.996955,77.667953,E,35,35.0,192,192.0,1.8,1.8,7.6,7.6,5.9,5.9,26,26.0,1524,1524.0
+2026-03-01,KSPCB_Bengaluru_Lakes_2026-03.pdf,1,50,4095,Chikkabanavara Lake,Mar,13.082452,77.506749,D,7,7.0,72,72.0,4.1,4.1,7.3,7.3,2.5,2.5,34,34.0,784,784.0
+2026-03-01,KSPCB_Bengaluru_Lakes_2026-03.pdf,1,51,4097,Kachohalli Lake,Mar,13.00012,77.465986,E,30,30.0,220,220.0,1.4,1.4,6.9,6.9,5.7,5.7,32,32.0,1771,1771.0
+2026-03-01,KSPCB_Bengaluru_Lakes_2026-03.pdf,1,52,4504,Sarakki Lake,Mar,12.899542,77.579895,D,7,7.0,72,72.0,4,4.0,7.5,7.5,3.2,3.2,30,30.0,833,833.0
+2026-03-01,KSPCB_Bengaluru_Lakes_2026-03.pdf,1,53,4505,Nelamangala Lake,Mar,13.081006,77.399543,E,20,20.0,144,144.0,3.3,3.3,7,7.0,6.9,6.9,28,28.0,1970,1970.0
+2026-03-01,KSPCB_Bengaluru_Lakes_2026-03.pdf,1,54,4506,Abbigere Lake,Mar,13.079588,77.528603,E,38,38.0,272,272.0,1.3,1.3,7.2,7.2,4.6,4.6,34,34.0,1150,1150.0
+2026-03-01,KSPCB_Bengaluru_Lakes_2026-03.pdf,1,55,4507,Chelekere Lake,Mar,13.026463,77.6453,D,8,8.0,92,92.0,4.6,4.6,6.9,6.9,4.7,4.7,28,28.0,1360,1360.0
+2026-03-01,KSPCB_Bengaluru_Lakes_2026-03.pdf,1,56,4508,Singapura Lake,Mar,13.084724,77.538512,D,4,4.0,40,40.0,6.2,6.2,7.6,7.6,5.5,5.5,31,31.0,1362,1362.0
+2026-03-01,KSPCB_Bengaluru_Lakes_2026-03.pdf,1,57,4509,Narasipura Lake,Mar,13.072139,77.558333,E,21,21.0,152,152.0,3.3,3.3,7.7,7.7,5.4,5.4,30,30.0,1350,1350.0
+2026-03-01,KSPCB_Bengaluru_Lakes_2026-03.pdf,1,58,4510,Rachenahalli Lake,Mar,13.06242,77.614212,E,48,48.0,268,268.0,1.1,1.1,7.7,7.7,6,6.0,28,28.0,1487,1487.0
+2026-03-01,KSPCB_Bengaluru_Lakes_2026-03.pdf,1,59,4511,Kogilu Kere,Mar,13.108177,77.618517,D,5,5.0,48,48.0,6,6.0,7.8,7.8,3.2,3.2,30,30.0,783,783.0
+2026-03-01,KSPCB_Bengaluru_Lakes_2026-03.pdf,1,60,4512,Viswaneedam Lake,Mar,12.874936,77.336064,E,11,11.0,118,118.0,2.5,2.5,7,7.0,5,5.0,32,32.0,1310,1310.0
+2026-03-01,KSPCB_Bengaluru_Lakes_2026-03.pdf,1,61,4513,Ramammana Kere,Mar,12.661463,77.193771,E,26,26.0,208,208.0,2.5,2.5,7.2,7.2,4.6,4.6,35,35.0,1138,1138.0
+2026-03-01,KSPCB_Bengaluru_Lakes_2026-03.pdf,1,62,4514,Sadaramangala Lake,Mar,12.999495,77.728367,D,9,9.0,96,96.0,4.9,4.9,7.2,7.2,2.7,2.7,25,25.0,707,707.0
+2026-03-01,KSPCB_Bengaluru_Lakes_2026-03.pdf,1,63,4515,Bhattarahalli Lake,Mar,13.024513,77.708911,E,35,35.0,192,192.0,1.7,1.7,7.5,7.5,5.9,5.9,26,26.0,1515,1515.0
+2026-03-01,KSPCB_Bengaluru_Lakes_2026-03.pdf,1,64,4516,Kundalahalli Lake,Mar,12.969471,77.720501,D,9,9.0,92,92.0,4.9,4.9,7.3,7.3,2.7,2.7,25,25.0,710,710.0
+2026-03-01,KSPCB_Bengaluru_Lakes_2026-03.pdf,1,65,4517,Kowdhenahalli Tank,Mar,13.012553,77.684723,D,6,6.0,54,54.0,4.5,4.5,7.7,7.7,4.8,4.8,26,26.0,1250,1250.0
+2026-03-01,KSPCB_Bengaluru_Lakes_2026-03.pdf,1,66,4518,Garudacharpalya Tank,Mar,12.990298,77.696344,E,31,31.0,148,148.0,1.9,1.9,7.2,7.2,1.8,1.8,26,26.0,508,508.0
+2026-03-01,KSPCB_Bengaluru_Lakes_2026-03.pdf,1,67,4519,Rampura Lake,Mar,13.045,77.690556,E,25,25.0,168,168.0,BDL,,7.8,7.8,5.65,5.65,25,25.0,1472,1472.0
+2026-03-01,KSPCB_Bengaluru_Lakes_2026-03.pdf,1,68,4520,Chinnappanahalli Lake,Mar,12.96589,77.706923,D,4,4.0,44,44.0,6.2,6.2,7.5,7.5,3,3.0,24,24.0,784,784.0
+2026-03-01,KSPCB_Bengaluru_Lakes_2026-03.pdf,1,69,4521,Devarabeesanahalli Lake,Mar,12.923262,77.686892,D,6,6.0,56,56.0,5.6,5.6,7.8,7.8,3.4,3.4,28,28.0,1042,1042.0
+2026-03-01,KSPCB_Bengaluru_Lakes_2026-03.pdf,1,70,4522,Vibhuthipura Lake,Mar,12.967863,77.675603,D,5,5.0,68,68.0,5.2,5.2,6.7,6.7,2.3,2.3,25,25.0,600,600.0
+2026-03-01,KSPCB_Bengaluru_Lakes_2026-03.pdf,1,71,4523,Nallurahalli Lake,Mar,12.974353,77.735542,E,33,33.0,168,168.0,1.9,1.9,7.2,7.2,3.4,3.4,26,26.0,880,880.0
+2026-03-01,KSPCB_Bengaluru_Lakes_2026-03.pdf,1,72,4524,Pattandur Agrahara Lake,Mar,12.980196,77.738402,E,33,33.0,164,164.0,1.8,1.8,7.2,7.2,3.4,3.4,26,26.0,884,884.0
+2026-03-01,KSPCB_Bengaluru_Lakes_2026-03.pdf,1,73,4525,Seetharampalya Lake,Mar,12.982262,77.713189,E,32,32.0,168,168.0,1.8,1.8,7.2,7.2,3.4,3.4,25,25.0,876,876.0
+2026-03-01,KSPCB_Bengaluru_Lakes_2026-03.pdf,2,2,4526,Devasandra Lake,Mar,13.002584,77.704595,E,35,35.0,196,196.0,1.8,1.8,7.5,7.5,5.6,5.6,26,26.0,1500,1500.0
+2026-03-01,KSPCB_Bengaluru_Lakes_2026-03.pdf,2,3,4527,Sheelavanta-Whitefield Lake,Mar,12.964,77.741667,E,32,32.0,164,164.0,1.8,1.8,7.2,7.2,3.4,3.4,25,25.0,882,882.0
+2026-03-01,KSPCB_Bengaluru_Lakes_2026-03.pdf,2,4,4528,Doddakannehalli Lake,Mar,12.912238,77.693333,D,5,5.0,60,60.0,5.7,5.7,7.8,7.8,3.6,3.6,29,29.0,1051,1051.0
+2026-03-01,KSPCB_Bengaluru_Lakes_2026-03.pdf,2,5,4529,Kasavanahalli Lake,Mar,12.903816,77.667176,D,7,7.0,76,76.0,5,5.0,7.7,7.7,3.7,3.7,28,28.0,1071,1071.0
+2026-03-01,KSPCB_Bengaluru_Lakes_2026-03.pdf,2,6,4531,Rayasandra Lake,Mar,12.870364,77.677283,E,77,77.0,256,256.0,1,1.0,7.5,7.5,9.7,9.7,25,25.0,2540,2540.0
+2026-03-01,KSPCB_Bengaluru_Lakes_2026-03.pdf,2,7,4532,Chandapura Lake,Mar,12.805571,77.704791,E,30,30.0,152,152.0,2,2.0,7.3,7.3,7.6,7.6,24,24.0,2000,2000.0
+2026-03-01,KSPCB_Bengaluru_Lakes_2026-03.pdf,2,8,4533,Ullalu Lake,Mar,12.960692,77.48058,E,79,79.0,356,356.0,BDL,,6.5,6.5,3.4,3.4,25.8,25.8,887,887.0
+2026-03-01,KSPCB_Bengaluru_Lakes_2026-03.pdf,2,9,4534,Sompura Lake,Mar,12.874737,77.498511,D,4,4.0,48,48.0,5.6,5.6,7.1,7.1,3.79,3.79,27.9,27.9,988,988.0
+2026-03-01,KSPCB_Bengaluru_Lakes_2026-03.pdf,2,10,4536,Hosakerehalli Lake,Mar,12.925621,77.534005,E,54,54.0,272,272.0,BDL,,7.1,7.1,5.17,5.17,26.8,26.8,1348,1348.0
+2026-03-01,KSPCB_Bengaluru_Lakes_2026-03.pdf,2,11,4537,Chinnakurchi Kere,Mar,12.819102,77.465121,D,6,6.0,60,60.0,5.8,5.8,7.7,7.7,1.6,1.6,25,25.0,414,414.0
+2026-03-01,KSPCB_Bengaluru_Lakes_2026-03.pdf,2,12,4538,Machohalli Lake,Mar,13.012473,77.454819,E,90,90.0,304,304.0,0.8,0.8,7,7.0,8.9,8.9,33,33.0,2500,2500.0
+2026-03-01,KSPCB_Bengaluru_Lakes_2026-03.pdf,2,13,4540,Kammagondanahalli Lake,Mar,13.068814,77.525008,E,34,34.0,256,256.0,1.8,1.8,7.5,7.5,5.5,5.5,34,34.0,1295,1295.0
+2026-03-01,KSPCB_Bengaluru_Lakes_2026-03.pdf,2,14,4541,Alur Lake,Mar,13.097908,77.458539,D,8,8.0,80,80.0,4.6,4.6,7.2,7.2,2.5,2.5,35,35.0,720,720.0
+2026-03-01,KSPCB_Bengaluru_Lakes_2026-03.pdf,2,15,4542,Basavanapura Lake,Mar,12.844669,77.588939,D,6,6.0,52,52.0,5.4,5.4,8.5,8.5,3.2,3.2,29,29.0,882,882.0
+2026-03-01,KSPCB_Bengaluru_Lakes_2026-03.pdf,2,16,4543,Kodi Singasandra Lake,Mar,12.877959,77.641832,D,7,7.0,72,72.0,4.7,4.7,7.8,7.8,1.7,1.7,29,29.0,497,497.0
+2026-03-01,KSPCB_Bengaluru_Lakes_2026-03.pdf,2,17,4544,Kothanuru Lake,Mar,12.873691,77.579472,D,5,5.0,52,52.0,5.7,5.7,7.5,7.5,1.7,1.7,29,29.0,449,449.0
+2026-03-01,KSPCB_Bengaluru_Lakes_2026-03.pdf,2,18,4547,Mangamanapalya Lake(Swarana Kunte),Mar,12.902831,77.638852,D,5,5.0,48,48.0,5.3,5.3,7.7,7.7,4.1,4.1,29,29.0,1018,1018.0
+2026-03-01,KSPCB_Bengaluru_Lakes_2026-03.pdf,2,19,5558,"Kannahalli Lake Kannahalli, Bengaluru",Mar,12.96873,77.46087,E,27,27.0,176,176.0,2.2,2.2,7.5,7.5,7.8,7.8,32,32.0,2050,2050.0
+2026-03-01,KSPCB_Bengaluru_Lakes_2026-03.pdf,2,20,5560,"Hoodi (Rajapalya Lake) Itpl Main Road, Near Hoodi,Bengaluru",Mar,12.9867,77.7227,D,6,6.0,68,68.0,5.9,5.9,7.5,7.5,2.9,2.9,26,26.0,753,753.0
+2026-03-01,KSPCB_Bengaluru_Lakes_2026-03.pdf,2,21,5561,"Munekolalu Lake ,Marathahalli, East Taluka ,Bengaluru",Mar,12.9609,77.7083,D,9,9.0,96,96.0,5,5.0,7.4,7.4,2.7,2.7,24,24.0,707,707.0
+2026-03-01,KSPCB_Bengaluru_Lakes_2026-03.pdf,2,22,5562,"Mahadevpuraâ Lake, K. R. Puram , Bangalore East Taluka",Mar,12.9874,77.6917,D,9,9.0,96,96.0,5,5.0,7.3,7.3,2.7,2.7,25,25.0,709,709.0
+2026-03-01,KSPCB_Bengaluru_Lakes_2026-03.pdf,2,23,5563,"Segehalli Lake Baavanapura Road Battarahalli , Bangalore",Mar,13.0167,77.7129,E,36,36.0,188,188.0,1.8,1.8,7.6,7.6,5.9,5.9,26,26.0,1521,1521.0
+2026-03-01,KSPCB_Bengaluru_Lakes_2026-03.pdf,2,24,5564,"EKaasntnamangala Lake Hoskote Main Road , Bengalore",Mar,13.0279,77.7742,D,6,6.0,76,76.0,4.3,4.3,7.7,7.7,5.46,5.46,25,25.0,1423,1423.0
+2026-03-01,KSPCB_Bengaluru_Lakes_2026-03.pdf,2,25,5565,Kannur Lake Near By Hennur Road Bengalore,Mar,13.1012,77.6532,E,96,96.0,396,396.0,BDL,,8.4,8.4,39.54,39.54,26,26.0,10300,10300.0
+2026-03-01,KSPCB_Bengaluru_Lakes_2026-03.pdf,2,26,5566,"Basavanapura Lake Ayyappa Nagr Main Road , K. R. Puram , Bengaluru",Mar,13.0097,77.71278,E,36,36.0,192,192.0,1.7,1.7,7.6,7.6,5.6,5.6,26,26.0,1512,1512.0
+2026-03-01,KSPCB_Bengaluru_Lakes_2026-03.pdf,2,27,5567,"Doddakallasandra Lake,Bengaluru",Mar,12.881283,77.56179,D,4,4.0,44,44.0,6,6.0,7.5,7.5,2.3,2.3,28,28.0,610,610.0
+2026-03-01,KSPCB_Bengaluru_Lakes_2026-03.pdf,2,28,5569,Byrasandra Upper,Mar,12.554835,77.354549,E,15,15.0,152,152.0,3.5,3.5,7.4,7.4,4.3,4.3,27,27.0,1120,1120.0
+2026-03-01,KSPCB_Bengaluru_Lakes_2026-03.pdf,2,29,5570,"LSoakuelk,Bereen, gKalauikruondrahalli Vill,Bengaluru",Mar,12.917471,77.67881,D,7,7.0,72,72.0,5.1,5.1,7.8,7.8,3.7,3.7,28,28.0,1074,1074.0
+2026-03-01,KSPCB_Bengaluru_Lakes_2026-03.pdf,2,30,5571,"Kudlu Doddakere, Kudlu Vill,Bengaluru",Mar,12.886024,77.66597,D,6,6.0,56,56.0,5.4,5.4,7.9,7.9,2.7,2.7,29,29.0,662,662.0
+2026-03-01,KSPCB_Bengaluru_Lakes_2026-03.pdf,2,31,5572,"Kudlu Chikkakere, Bgp Layout Kudlu Vill ,Bengaluru",Mar,12.893066,77.655959,D,5,5.0,48,48.0,4.8,4.8,7.2,7.2,1.7,1.7,29,29.0,484,484.0
+2026-03-01,KSPCB_Bengaluru_Lakes_2026-03.pdf,2,32,5573,"Doddathogur Lake , Doddathoguru Vill,Bengaluru",Mar,12.850254,77.645186,D,6,6.0,68,68.0,4,4.0,7.3,7.3,2.6,2.6,29,29.0,690,690.0
+2026-03-01,KSPCB_Bengaluru_Lakes_2026-03.pdf,2,33,5574,"Anjanapura Lake ( Avala Halli Lake) Anjanapura,Bengaluru",Mar,12.866965,77.565735,D,6,6.0,56,56.0,5.6,5.6,7.4,7.4,1.5,1.5,28,28.0,438,438.0
+2026-03-01,KSPCB_Bengaluru_Lakes_2026-03.pdf,2,34,5820,"Chunchaghatta Lake, Chunchaghatta Phase 7, J P",Mar,"""12.88 6957""","""77.57 537""",D,8,8.0,76,76.0,4.5,4.5,8.5,8.5,3.4,3.4,27,27.0,836,836.0
+2026-03-01,KSPCB_Bengaluru_Lakes_2026-03.pdf,2,35,5821,"NKaegmabr,h Bateanhgaalil uLrauke-66, Kothannur, 1St Phase ,",Mar,"""12.85 7679""","""77.57 6915""",D,7,7.0,68,68.0,5.1,5.1,7.1,7.1,2.2,2.2,29,29.0,686,686.0
+2026-03-01,KSPCB_Bengaluru_Lakes_2026-03.pdf,2,36,5822,"BDeondgdaalkuarummanahalli Lake, Doddakammanahalli Phase2,",Mar,"""12.85 471""","""77.60 3625""",D,6,6.0,52,52.0,5.4,5.4,7.5,7.5,2,2.0,29,29.0,605,605.0
+2026-03-01,KSPCB_Bengaluru_Lakes_2026-03.pdf,2,37,5823,"TBeajsasspwuirnai LNaakgea, rAishwarya Crystal Layout, Begur, Bengaluru",Mar,"""12.86 9068""","""77.64 4611""",D,7,7.0,68,68.0,4.8,4.8,7.6,7.6,2.4,2.4,29,29.0,584,584.0
+2026-03-01,KSPCB_Bengaluru_Lakes_2026-03.pdf,2,38,5825,"Lower Amblipura Lake, Pwd Quarters,1St Sector, Hsr Layout",Mar,"""12.91 6873""","""77.66 5277""",D,6,6.0,56,56.0,5,5.0,8,8.0,2.7,2.7,29,29.0,665,665.0
+2026-03-01,KSPCB_Bengaluru_Lakes_2026-03.pdf,2,39,5826,"BBehnoggaalnuhrualli Lake, Bhoganhalli,, Bengaluru",Mar,"""12.92 429""","""77.69 9344""",D,7,7.0,72,72.0,4.6,4.6,7.8,7.8,1.8,1.8,29,29.0,558,558.0
+2026-03-01,KSPCB_Bengaluru_Lakes_2026-03.pdf,2,40,5828,"Parappana Agrahara Chikka Kere, Near Central Jail, Sai Sree",Mar,"""12.87 8062""","""77.66 8637""",D,6,6.0,64,64.0,4.8,4.8,7,7.0,2.7,2.7,29,29.0,663,663.0
+2026-03-01,KSPCB_Bengaluru_Lakes_2026-03.pdf,2,41,5829,"LVaitytaosuatn Pdarraa Lppakane,a V Aitgtraashaanrdar,a,",Mar,"""12.85 4362""","""77.63 3857""",D,6,6.0,56,56.0,5.8,5.8,7.5,7.5,1.7,1.7,29,29.0,480,480.0
+2026-03-01,KSPCB_Bengaluru_Lakes_2026-03.pdf,2,42,5830,"Akshyanagara Lake, Akshyanagara West, Bengaluru",Mar,"""12.87 1633""","""77.61 4944""",D,8,8.0,80,80.0,4.5,4.5,7.3,7.3,2.3,2.3,28,28.0,579,579.0
+2026-03-01,KSPCB_Bengaluru_Lakes_2026-03.pdf,2,43,5831,"Yallenahalli Lake, Begur-Koppa Rd, Akshayanagara, Bengaluru",Mar,"""12.86 6293""","""77.61 4589""",D,7,7.0,72,72.0,4.8,4.8,7.3,7.3,2.3,2.3,29,29.0,582,582.0
+2026-03-01,KSPCB_Bengaluru_Lakes_2026-03.pdf,2,44,5833,Doddagubbi Lake,Mar,"""13.07 4598""","""77.67 2604""",E,34,34.0,168,168.0,2.4,2.4,8,8.0,6.4,6.4,25,25.0,1677,1677.0
+2026-03-01,KSPCB_Bengaluru_Lakes_2026-03.pdf,2,45,5834,Chikkagubi Lake,Mar,"""13.08 7485""","""77.66 5332""",E,96,96.0,388,388.0,BDL,,8.4,8.4,39.73,39.73,25,25.0,10350,10350.0
+2026-03-01,KSPCB_Bengaluru_Lakes_2026-03.pdf,2,46,5835,Vijanapura Lake,Mar,"""13.00 9167""","""77.67 6764""",D,6,6.0,84,84.0,4.7,4.7,7.7,7.7,4.73,4.73,26,26.0,1231,1231.0
+2026-03-01,KSPCB_Bengaluru_Lakes_2026-03.pdf,2,47,5836,Cheemasandra,Mar,"""13.04 4000""","""77.74 0272""",D,5,5.0,64,64.0,5.3,5.3,7.6,7.6,6.56,6.56,25,25.0,1710,1710.0
+2026-03-01,KSPCB_Bengaluru_Lakes_2026-03.pdf,2,48,5837,Leghumenahalli Lake,Mar,"""13.07 31""","""77.75 573""",D,6,6.0,88,88.0,4.6,4.6,7.6,7.6,4.74,4.74,25,25.0,1234,1234.0
+2026-03-01,KSPCB_Bengaluru_Lakes_2026-03.pdf,2,49,5838,Varanasi Lake,Mar,"""13.02 7121""","""77.68 6976""",E,32,32.0,160,160.0,2.5,2.5,8,8.0,6.3,6.3,26,26.0,1675,1675.0
+2026-03-01,KSPCB_Bengaluru_Lakes_2026-03.pdf,2,50,5839,Gangashetty Lake,Mar,"""13.00 502""","""77.69 3716""",E,32,32.0,160,160.0,2.5,2.5,7.9,7.9,6,6.0,26,26.0,1686,1686.0
+2026-03-01,KSPCB_Bengaluru_Lakes_2026-03.pdf,2,51,5840,Panathur Lake,Mar,"""12.93 252""","""77.70 6813""",D,5,5.0,72,72.0,5.6,5.6,7.6,7.6,3.03,3.03,25,25.0,789,789.0
+2026-03-01,KSPCB_Bengaluru_Lakes_2026-03.pdf,2,52,5841,Garudacharpalya Lake-2,Mar,"""12.98 6692""","""77.69 7785""",D,5,5.0,76,76.0,5,5.0,8,8.0,3.07,3.07,26,26.0,800,800.0
+2026-03-01,KSPCB_Bengaluru_Lakes_2026-03.pdf,2,53,5842,Mahadevapura Lake-2,Mar,"""12.97 5948""","""77.68 9396""",D,5,5.0,88,88.0,5.1,5.1,6.8,6.8,2.33,2.33,25,25.0,606,606.0
+2026-03-01,KSPCB_Bengaluru_Lakes_2026-03.pdf,2,54,5843,B- Narayannapura Lake-2,Mar,"""12.99 6322""","""77.68 2721""",D,5,5.0,84,84.0,5.2,5.2,6.8,6.8,2.29,2.29,25,25.0,597,597.0
+2026-03-01,KSPCB_Bengaluru_Lakes_2026-03.pdf,2,55,5844,Halnayakanahalli Lake,Mar,"""12.89 9842""","""77.69 1732""",D,5,5.0,64,64.0,5.5,5.5,6.8,6.8,2.31,2.31,25,25.0,602,602.0
+2026-04-01,KSPCB_Bengaluru_Lakes_2026-04.pdf,1,3,3589,Madiwala Tank,Apr,12.908501,77.615365,D,6,6.0,64,64.0,5.6,5.6,7.4,7.4,3,3.0,30,30.0,787,787.0
+2026-04-01,KSPCB_Bengaluru_Lakes_2026-04.pdf,1,4,3590,Lalbagh Tank,Apr,12.946154,77.581861,E,13,13.0,136,136.0,2,2.0,6.8,6.8,2,2.0,30,30.0,519,519.0
+2026-04-01,KSPCB_Bengaluru_Lakes_2026-04.pdf,1,5,3591,Kempambudhi Tank,Apr,12.951514,77.560386,E,16,16.0,164,164.0,0.8,0.8,7.6,7.6,2.2,2.2,30,30.0,584,584.0
+2026-04-01,KSPCB_Bengaluru_Lakes_2026-04.pdf,1,6,3592,Yediyur Tank,Apr,12.933697,77.577689,E,12,12.0,136,136.0,2.3,2.3,6.5,6.5,1,1.0,30,30.0,264,264.0
+2026-04-01,KSPCB_Bengaluru_Lakes_2026-04.pdf,1,7,3594,Sankey Tank,Apr,13.008775,77.574124,D,4,4.0,40,40.0,6,6.0,8,8.0,2.2,2.2,27,27.0,592,592.0
+2026-04-01,KSPCB_Bengaluru_Lakes_2026-04.pdf,1,8,3595,Byrasandra Tank,Apr,12.930292,77.59508,E,27,27.0,144,144.0,2,2.0,7.6,7.6,4.3,4.3,30,30.0,1120,1120.0
+2026-04-01,KSPCB_Bengaluru_Lakes_2026-04.pdf,1,9,3596,Nayandanahalli Tank,Apr,12.939988,77.521078,D,8,8.0,80,80.0,5.5,5.5,8,8.0,3.3,3.3,29.3,29.3,852,852.0
+2026-04-01,KSPCB_Bengaluru_Lakes_2026-04.pdf,1,10,3597,Hesaraghatta Lake,Apr,13.143235,77.486649,D,6,6.0,64,64.0,5.6,5.6,7.1,7.1,1.4,1.4,35,35.0,354,354.0
+2026-04-01,KSPCB_Bengaluru_Lakes_2026-04.pdf,1,11,3598,Herohalli Tank,Apr,12.989261,77.492374,D,7,7.0,76,76.0,5.2,5.2,7.3,7.3,2.3,2.3,30,30.0,614,614.0
+2026-04-01,KSPCB_Bengaluru_Lakes_2026-04.pdf,1,12,3599,Anchepalya Lake,Apr,13.052523,77.481882,D,8,8.0,92,92.0,4.8,4.8,7.9,7.9,4.5,4.5,34,34.0,1315,1315.0
+2026-04-01,KSPCB_Bengaluru_Lakes_2026-04.pdf,1,13,3600,Shivapura Tank,Apr,13.026112,77.504431,D,8,8.0,84,84.0,5,5.0,6.9,6.9,3.1,3.1,28,28.0,812,812.0
+2026-04-01,KSPCB_Bengaluru_Lakes_2026-04.pdf,1,14,3601,Karihobanahalli Lake,Apr,13.02092,77.495848,E,7,7.0,80,80.0,5.1,5.1,7.6,7.6,15.6,15.6,28,28.0,4069,4069.0
+2026-04-01,KSPCB_Bengaluru_Lakes_2026-04.pdf,1,15,3602,Bellandur Lake,Apr,12.935903,77.670072,D,6,6.0,56,56.0,5.7,5.7,6.9,6.9,1.8,1.8,30,30.0,448,448.0
+2026-04-01,KSPCB_Bengaluru_Lakes_2026-04.pdf,1,16,3603,Vengaiyyanakere( Kr Puram Lake ),Apr,13.014692,77.699247,D,5,5.0,60,60.0,5.8,5.8,7.7,7.7,4.9,4.9,26,26.0,1400,1400.0
+2026-04-01,KSPCB_Bengaluru_Lakes_2026-04.pdf,1,17,3604,Doddanekkundi Lake,Apr,12.971789,77.686788,E,42,42.0,208,208.0,2,2.0,6.8,6.8,2.3,2.3,25,25.0,667,667.0
+2026-04-01,KSPCB_Bengaluru_Lakes_2026-04.pdf,1,18,3605,Yelemallappa Shetty Lake,Apr,13.024035,77.732746,E,29,29.0,192,192.0,2.6,2.6,7.4,7.4,4.7,4.7,27,27.0,1340,1340.0
+2026-04-01,KSPCB_Bengaluru_Lakes_2026-04.pdf,1,19,3606,Dasarahalli Tank,Apr,13.040072,77.512103,D,7,7.0,80,80.0,5.2,5.2,7,7.0,3,3.0,30,30.0,794,794.0
+2026-04-01,KSPCB_Bengaluru_Lakes_2026-04.pdf,1,20,3607,Kalkere Tank,Apr,13.046684,77.660034,D,5,5.0,56,56.0,5.2,5.2,7.2,7.2,5.55,5.55,25,25.0,1446,1446.0
+2026-04-01,KSPCB_Bengaluru_Lakes_2026-04.pdf,1,21,3608,Varthur Lake,Apr,12.945136,77.746339,D,6,6.0,60,60.0,4.3,4.3,7.9,7.9,4.15,4.15,25,25.0,1082,1082.0
+2026-04-01,KSPCB_Bengaluru_Lakes_2026-04.pdf,1,22,3609,Ibbalur Lake,Apr,12.922487,77.667833,D,5,5.0,48,48.0,4.2,4.2,7.3,7.3,2.9,2.9,31,31.0,773,773.0
+2026-04-01,KSPCB_Bengaluru_Lakes_2026-04.pdf,1,23,3610,Tubarahalli Tank,Apr,12.958628,77.724734,E,26,26.0,128,128.0,1.8,1.8,6.6,6.6,2.7,2.7,25,25.0,712,712.0
+2026-04-01,KSPCB_Bengaluru_Lakes_2026-04.pdf,1,24,3611,Kaikondanahalli Lake,Apr,12.912366,77.673722,D,9,9.0,88,88.0,4.1,4.1,7.7,7.7,4.3,4.3,31,31.0,1103,1103.0
+2026-04-01,KSPCB_Bengaluru_Lakes_2026-04.pdf,1,25,3612,Agaram Lake,Apr,12.921688,77.643863,D,7,7.0,72,72.0,5.1,5.1,8.2,8.2,3.7,3.7,30,30.0,973,973.0
+2026-04-01,KSPCB_Bengaluru_Lakes_2026-04.pdf,1,26,3613,Gottigere Lake,Apr,12.851789,77.59079,D,8,8.0,92,92.0,5.1,5.1,7,7.0,1.8,1.8,29,29.0,470,470.0
+2026-04-01,KSPCB_Bengaluru_Lakes_2026-04.pdf,1,27,3614,Puttenahalli Lake,Apr,12.889557,77.587179,D,9,9.0,96,96.0,5,5.0,6.9,6.9,2,2.0,29,29.0,512,512.0
+2026-04-01,KSPCB_Bengaluru_Lakes_2026-04.pdf,1,28,3616,Kalena Agrahara Lake,Apr,12.865578,77.590275,D,8,8.0,88,88.0,5.2,5.2,7.3,7.3,1.6,1.6,29,29.0,441,441.0
+2026-04-01,KSPCB_Bengaluru_Lakes_2026-04.pdf,1,29,3618,Singasandra Lake,Apr,12.881982,77.644816,D,6,6.0,76,76.0,4.5,4.5,7.3,7.3,3.88,3.88,21,21.0,1011,1011.0
+2026-04-01,KSPCB_Bengaluru_Lakes_2026-04.pdf,1,30,3619,Begur Tank,Apr,12.877734,77.629061,D,5,5.0,52,52.0,5.5,5.5,6.8,6.8,1.8,1.8,31,31.0,544,544.0
+2026-04-01,KSPCB_Bengaluru_Lakes_2026-04.pdf,1,31,3620,Parappana Agrahara Lake,Apr,12.879105,77.662235,D,5,5.0,56,56.0,5.5,5.5,7.2,7.2,3.11,3.11,32,32.0,810,810.0
+2026-04-01,KSPCB_Bengaluru_Lakes_2026-04.pdf,1,32,3621,Haralur Lake,Apr,12.89517,77.662593,D,6,6.0,68,68.0,4.4,4.4,8.5,8.5,4.2,4.2,30,30.0,1094,1094.0
+2026-04-01,KSPCB_Bengaluru_Lakes_2026-04.pdf,1,33,3622,Somasundrapalya Lake,Apr,12.899249,77.647505,D,8,8.0,84,84.0,4.8,4.8,6.9,6.9,2.7,2.7,30,30.0,782,782.0
+2026-04-01,KSPCB_Bengaluru_Lakes_2026-04.pdf,1,34,3623,Anekal Doddakere Tank,Apr,12.713112,77.685162,E,55,55.0,184,184.0,BDL,,7.3,7.3,9.7,9.7,26,26.0,2520,2520.0
+2026-04-01,KSPCB_Bengaluru_Lakes_2026-04.pdf,1,35,3624,Puttenahalli Lake,Apr,13.111748,77.576109,E,38,38.0,288,288.0,1.6,1.6,7.2,7.2,4.6,4.6,30,30.0,1147,1147.0
+2026-04-01,KSPCB_Bengaluru_Lakes_2026-04.pdf,1,36,3627,Jakkur Lake,Apr,13.089447,77.610713,E,16,16.0,128,128.0,3.4,3.4,8.7,8.7,3,3.0,30,30.0,755,755.0
+2026-04-01,KSPCB_Bengaluru_Lakes_2026-04.pdf,1,37,3628,Amruthahalli Lake,Apr,13.061563,77.597823,E,38,38.0,280,280.0,1.9,1.9,7.1,7.1,3.7,3.7,28,28.0,910,910.0
+2026-04-01,KSPCB_Bengaluru_Lakes_2026-04.pdf,1,38,3629,Allalasandra Lake,Apr,13.090595,77.585206,E,27,27.0,216,216.0,2.7,2.7,8.1,8.1,2.2,2.2,30,30.0,595,595.0
+2026-04-01,KSPCB_Bengaluru_Lakes_2026-04.pdf,1,39,3630,Yelahanka Tank,Apr,13.110944,77.596232,E,26,26.0,200,200.0,2.4,2.4,8.8,8.8,3,3.0,30,30.0,746,746.0
+2026-04-01,KSPCB_Bengaluru_Lakes_2026-04.pdf,1,40,3633,Subramanyapura Tank,Apr,12.896412,77.542849,D,8,8.0,80,80.0,5.6,5.6,7,7.0,4,4.0,30.1,30.1,838,838.0
+2026-04-01,KSPCB_Bengaluru_Lakes_2026-04.pdf,1,41,3634,Devarakere Tank,Apr,12.897833,77.55502,E,30,30.0,148,148.0,1.9,1.9,6.5,6.5,1.8,1.8,29.8,29.8,425,425.0
+2026-04-01,KSPCB_Bengaluru_Lakes_2026-04.pdf,1,42,3635,Malathahalli Lake,Apr,12.965149,77.495334,D,6,6.0,64,64.0,5.5,5.5,8,8.0,3.1,3.1,29.5,29.5,795,795.0
+2026-04-01,KSPCB_Bengaluru_Lakes_2026-04.pdf,1,43,3638,Yelachenahalli Lake,Apr,12.900395,77.565308,D,7,7.0,72,72.0,4,4.0,6.7,6.7,3.3,3.3,30,30.0,862,862.0
+2026-04-01,KSPCB_Bengaluru_Lakes_2026-04.pdf,1,44,3639,Kengeri Tank,Apr,12.916694,77.486671,D,8,8.0,80,80.0,5.6,5.6,7.3,7.3,3.6,3.6,28.7,28.7,930,930.0
+2026-04-01,KSPCB_Bengaluru_Lakes_2026-04.pdf,1,45,3640,Uttarahalli Doraikere,Apr,12.90751,77.541164,E,93,93.0,312,312.0,BDL,,6.5,6.5,4,4.0,26.7,26.7,788,788.0
+2026-04-01,KSPCB_Bengaluru_Lakes_2026-04.pdf,1,46,3641,Dhorekere Tank,Apr,12.901895,77.550029,E,66,66.0,224,224.0,1,1.0,7.7,7.7,2.2,2.2,28.7,28.7,551,551.0
+2026-04-01,KSPCB_Bengaluru_Lakes_2026-04.pdf,1,47,3642,Jigani Tank,Apr,12.793052,77.635403,D,6,6.0,64,64.0,5.8,5.8,7.6,7.6,4.5,4.5,31,31.0,1174,1174.0
+2026-04-01,KSPCB_Bengaluru_Lakes_2026-04.pdf,1,48,3643,Benniganahalli Lake,Apr,12.996955,77.667953,D,6,6.0,52,52.0,5.4,5.4,7.2,7.2,1.9,1.9,26,26.0,540,540.0
+2026-04-01,KSPCB_Bengaluru_Lakes_2026-04.pdf,1,49,4095,Chikkabanavara Lake,Apr,13.082452,77.506749,D,7,7.0,72,72.0,4.6,4.6,7,7.0,2.5,2.5,34,34.0,640,640.0
+2026-04-01,KSPCB_Bengaluru_Lakes_2026-04.pdf,1,50,4097,Kachohalli Lake,Apr,13.00012,77.465986,E,48,48.0,192,192.0,BDL,,7.2,7.2,6.5,6.5,32,32.0,1730,1730.0
+2026-04-01,KSPCB_Bengaluru_Lakes_2026-04.pdf,1,51,4504,Sarakki Lake,Apr,12.899542,77.579895,D,6,6.0,64,64.0,4.7,4.7,7,7.0,3,3.0,30,30.0,784,784.0
+2026-04-01,KSPCB_Bengaluru_Lakes_2026-04.pdf,1,52,4505,Nelamangala Lake,Apr,13.081006,77.399543,E,9,9.0,88,88.0,1,1.0,7.6,7.6,7.6,7.6,29,29.0,1995,1995.0
+2026-04-01,KSPCB_Bengaluru_Lakes_2026-04.pdf,1,53,4506,Abbigere Lake,Apr,13.079588,77.528603,E,11,11.0,104,104.0,2.8,2.8,6.9,6.9,4.8,4.8,34,34.0,1240,1240.0
+2026-04-01,KSPCB_Bengaluru_Lakes_2026-04.pdf,1,54,4507,Chelekere Lake,Apr,13.026463,77.6453,D,5,5.0,59,59.0,5.1,5.1,6.5,6.5,1.49,1.49,28,28.0,388,388.0
+2026-04-01,KSPCB_Bengaluru_Lakes_2026-04.pdf,1,55,4508,Singapura Lake,Apr,13.084724,77.538512,E,22,22.0,176,176.0,1.7,1.7,7.2,7.2,4.3,4.3,30,30.0,1062,1062.0
+2026-04-01,KSPCB_Bengaluru_Lakes_2026-04.pdf,1,56,4509,Narasipura Lake,Apr,13.072139,77.558333,D,6,6.0,56,56.0,5.4,5.4,7.3,7.3,2.2,2.2,30,30.0,584,584.0
+2026-04-01,KSPCB_Bengaluru_Lakes_2026-04.pdf,1,57,4510,Rachenahalli Lake,Apr,13.06242,77.614212,E,39,39.0,296,296.0,1.5,1.5,7.2,7.2,5.5,5.5,28,28.0,1368,1368.0
+2026-04-01,KSPCB_Bengaluru_Lakes_2026-04.pdf,1,58,4511,Kogilu Kere,Apr,13.108177,77.618517,E,36,36.0,276,276.0,2.2,2.2,7.3,7.3,4.6,4.6,28,28.0,1141,1141.0
+2026-04-01,KSPCB_Bengaluru_Lakes_2026-04.pdf,1,59,4512,Viswaneedam Lake,Apr,12.874936,77.336064,E,48,48.0,196,196.0,BDL,,7.2,7.2,4.7,4.7,31,31.0,1243,1243.0
+2026-04-01,KSPCB_Bengaluru_Lakes_2026-04.pdf,1,60,4513,Ramammana Kere,Apr,12.661463,77.193771,D,5,5.0,64,64.0,5.9,5.9,7.4,7.4,1.2,1.2,35,35.0,365,365.0
+2026-04-01,KSPCB_Bengaluru_Lakes_2026-04.pdf,1,61,4514,Sadaramangala Lake,Apr,12.999495,77.728367,D,6,6.0,76,76.0,4.2,4.2,8,8.0,4.15,4.15,26,26.0,1081,1081.0
+2026-04-01,KSPCB_Bengaluru_Lakes_2026-04.pdf,1,62,4515,Bhattarahalli Lake,Apr,13.024513,77.708911,D,7,7.0,68,68.0,5.2,5.2,7.5,7.5,2.9,2.9,26,26.0,843,843.0
+2026-04-01,KSPCB_Bengaluru_Lakes_2026-04.pdf,1,63,4516,Kundalahalli Lake,Apr,12.969471,77.720501,D,9,9.0,96,96.0,4.5,4.5,8.2,8.2,5.9,5.9,25,25.0,1708,1708.0
+2026-04-01,KSPCB_Bengaluru_Lakes_2026-04.pdf,1,64,4517,Kowdhenahalli Tank,Apr,13.012553,77.684723,D,6,6.0,52,52.0,5.4,5.4,7.6,7.6,3.5,3.5,26,26.0,994,994.0
+2026-04-01,KSPCB_Bengaluru_Lakes_2026-04.pdf,1,65,4518,Garudacharpalya Tank,Apr,12.990298,77.696344,D,6,6.0,56,56.0,5.4,5.4,8.1,8.1,3.8,3.8,26,26.0,1076,1076.0
+2026-04-01,KSPCB_Bengaluru_Lakes_2026-04.pdf,1,66,4519,Rampura Lake,Apr,13.045,77.690556,E,42,42.0,232,232.0,2,2.0,7.5,7.5,5,5.0,25,25.0,1438,1438.0
+2026-04-01,KSPCB_Bengaluru_Lakes_2026-04.pdf,1,67,4520,Chinnappanahalli Lake,Apr,12.96589,77.706923,D,6,6.0,52,52.0,5.4,5.4,8,8.0,3.5,3.5,25,25.0,1087,1087.0
+2026-04-01,KSPCB_Bengaluru_Lakes_2026-04.pdf,1,68,4521,Devarabeesanahalli Lake,Apr,12.923262,77.686892,E,30,30.0,152,152.0,1.5,1.5,7,7.0,2,2.0,33,33.0,646,646.0
+2026-04-01,KSPCB_Bengaluru_Lakes_2026-04.pdf,1,69,4522,Vibhuthipura Lake,Apr,12.967863,77.675603,E,26,26.0,176,176.0,1.7,1.7,7.3,7.3,4.2,4.2,25,25.0,1195,1195.0
+2026-04-01,KSPCB_Bengaluru_Lakes_2026-04.pdf,1,70,4523,Nallurahalli Lake,Apr,12.974353,77.735542,D,5,5.0,56,56.0,5.3,5.3,7.7,7.7,4.17,4.17,26,26.0,1087,1087.0
+2026-04-01,KSPCB_Bengaluru_Lakes_2026-04.pdf,1,71,4524,Pattandur Agrahara Lake,Apr,12.980196,77.738402,D,6,6.0,60,60.0,4.8,4.8,7.9,7.9,4.17,4.17,26,26.0,1086,1086.0
+2026-04-01,KSPCB_Bengaluru_Lakes_2026-04.pdf,1,72,4525,Seetharampalya Lake,Apr,12.982262,77.713189,D,5,5.0,56,56.0,5.2,5.2,7.8,7.8,4.16,4.16,26,26.0,1083,1083.0
+2026-04-01,KSPCB_Bengaluru_Lakes_2026-04.pdf,1,73,4526,Devasandra Lake,Apr,13.002584,77.704595,D,5,5.0,64,64.0,5.9,5.9,7.3,7.3,2.5,2.5,27,27.0,724,724.0
+2026-04-01,KSPCB_Bengaluru_Lakes_2026-04.pdf,1,74,4527,Sheelavanta-Whitefield Lake,Apr,12.964,77.741667,D,6,6.0,64,64.0,4.8,4.8,7.8,7.8,4.18,4.18,25,25.0,1088,1088.0
+2026-04-01,KSPCB_Bengaluru_Lakes_2026-04.pdf,2,2,4528,Doddakannehalli Lake,Apr,12.912238,77.693333,E,32,32.0,160,160.0,3.1,3.1,8,8.0,3.8,3.8,30,30.0,991,991.0
+2026-04-01,KSPCB_Bengaluru_Lakes_2026-04.pdf,2,3,4529,Kasavanahalli Lake,Apr,12.903816,77.667176,D,6,6.0,72,72.0,4.6,4.6,8.5,8.5,3.56,3.56,31,31.0,927,927.0
+2026-04-01,KSPCB_Bengaluru_Lakes_2026-04.pdf,2,4,4531,Rayasandra Lake,Apr,12.870364,77.677283,E,63,63.0,344,344.0,0.5,0.5,7.5,7.5,9.9,9.9,20,20.0,2580,2580.0
+2026-04-01,KSPCB_Bengaluru_Lakes_2026-04.pdf,2,5,4532,Chandapura Lake,Apr,12.805571,77.704791,E,51,51.0,288,288.0,0.6,0.6,7.7,7.7,9.5,9.5,24,24.0,2470,2470.0
+2026-04-01,KSPCB_Bengaluru_Lakes_2026-04.pdf,2,6,4536,Hosakerehalli Lake,Apr,12.925621,77.534005,E,58,58.0,192,192.0,1.2,1.2,6.8,6.8,4.7,4.7,28.8,28.8,1228,1228.0
+2026-04-01,KSPCB_Bengaluru_Lakes_2026-04.pdf,2,7,4537,Chinnakurchi Kere,Apr,12.819102,77.465121,D,8,8.0,80,80.0,5.6,5.6,7.5,7.5,1.8,1.8,28.4,28.4,456,456.0
+2026-04-01,KSPCB_Bengaluru_Lakes_2026-04.pdf,2,8,4538,Machohalli Lake,Apr,13.012473,77.454819,E,48,48.0,188,188.0,BDL,,7.5,7.5,8.8,8.8,32,32.0,2304,2304.0
+2026-04-01,KSPCB_Bengaluru_Lakes_2026-04.pdf,2,9,4541,Alur Lake,Apr,13.097908,77.458539,D,7,7.0,76,76.0,4.5,4.5,6.9,6.9,2.4,2.4,35,35.0,639,639.0
+2026-04-01,KSPCB_Bengaluru_Lakes_2026-04.pdf,2,10,4542,Basavanapura Lake,Apr,12.844669,77.588939,D,10,10.0,92,92.0,5,5.0,7.3,7.3,1.6,1.6,28,28.0,423,423.0
+2026-04-01,KSPCB_Bengaluru_Lakes_2026-04.pdf,2,11,4543,Kodi Singasandra Lake,Apr,12.877959,77.641832,D,4,4.0,48,48.0,6,6.0,7.5,7.5,3.2,3.2,30,30.0,805,805.0
+2026-04-01,KSPCB_Bengaluru_Lakes_2026-04.pdf,2,12,4544,Kothanuru Lake,Apr,12.873691,77.579472,D,7,7.0,84,84.0,5.4,5.4,8.2,8.2,3.1,3.1,29,29.0,846,846.0
+2026-04-01,KSPCB_Bengaluru_Lakes_2026-04.pdf,2,13,4547,Mangamanapalya Lake(Swarana Kunte),Apr,12.902831,77.638852,D,8,8.0,76,76.0,4.7,4.7,7.6,7.6,3.9,3.9,31,31.0,978,978.0
+2026-04-01,KSPCB_Bengaluru_Lakes_2026-04.pdf,2,14,5558,"Kannahalli Lake Kannahalli, Bengaluru",Apr,12.96873,77.46087,E,50,50.0,192,192.0,BDL,,7.2,7.2,6.5,6.5,31,31.0,1733,1733.0
+2026-04-01,KSPCB_Bengaluru_Lakes_2026-04.pdf,2,15,5560,"Hoodi (Rajapalya Lake) Itpl Main Road, Near Hoodi,Bengaluru",Apr,12.9867,77.7227,D,6,6.0,72,72.0,4.3,4.3,7.8,7.8,4.17,4.17,26,26.0,1085,1085.0
+2026-04-01,KSPCB_Bengaluru_Lakes_2026-04.pdf,2,16,5561,"Munekolalu Lake ,Marathahalli, East Taluka , Bengaluru",Apr,12.9609,77.7083,D,7,7.0,68,68.0,5.1,5.1,6.8,6.8,2.5,2.5,25,25.0,708,708.0
+2026-04-01,KSPCB_Bengaluru_Lakes_2026-04.pdf,2,17,5562,"Mahadevpuraâ Lake, K. R. Puram , Bangalore East Taluka",Apr,12.9874,77.6917,D,5,5.0,64,64.0,5.9,5.9,8,8.0,3.7,3.7,25,25.0,1069,1069.0
+2026-04-01,KSPCB_Bengaluru_Lakes_2026-04.pdf,2,18,5563,"Segehalli Lake Baavanapura Road Battarahalli , Bangalore East",Apr,13.0167,77.7129,E,28,28.0,212,212.0,2.9,2.9,7.5,7.5,4.7,4.7,27,27.0,1397,1397.0
+2026-04-01,KSPCB_Bengaluru_Lakes_2026-04.pdf,2,19,5564,"Kannamangala Lake Hoskote Main Road , Bengalore",Apr,13.0279,77.7742,E,25,25.0,192,192.0,2.2,2.2,8.5,8.5,15.2,15.2,26,26.0,4590,4590.0
+2026-04-01,KSPCB_Bengaluru_Lakes_2026-04.pdf,2,20,5565,Kannur Lake Near By Hennur Road Bengalore,Apr,13.1012,77.6532,E,32,32.0,336,336.0,BDL,,8.5,8.5,35.35,35.35,25,25.0,9210,9210.0
+2026-04-01,KSPCB_Bengaluru_Lakes_2026-04.pdf,2,21,5566,"Basavanapura Lake Ayyappa Nagr Main Road , K. R. Puram , Bengaluru",Apr,13.0097,77.71278,D,7,7.0,80,80.0,5.1,5.1,8.2,8.2,1.6,1.6,27,27.0,464,464.0
+2026-04-01,KSPCB_Bengaluru_Lakes_2026-04.pdf,2,22,5567,"Doddakallasandra Lake,Bengaluru",Apr,12.881283,77.56179,D,5.1,5.1,54,54.0,4,4.0,7.4,7.4,2.2,2.2,31,31.0,566,566.0
+2026-04-01,KSPCB_Bengaluru_Lakes_2026-04.pdf,2,23,5569,"Byrasandra Upper Lake,Bengaluru",Apr,12.554835,77.354549,E,29,29.0,156,156.0,1.9,1.9,7.8,7.8,3.8,3.8,30,30.0,1012,1012.0
+2026-04-01,KSPCB_Bengaluru_Lakes_2026-04.pdf,2,24,5570,"Soulkere, Kaikondrahalli Vill,Bengaluru",Apr,12.917471,77.67881,E,16,16.0,124,124.0,3.7,3.7,6.8,6.8,3.1,3.1,31,31.0,873,873.0
+2026-04-01,KSPCB_Bengaluru_Lakes_2026-04.pdf,2,25,5571,"Kudlu Doddakere, Kudlu Vill,Bengaluru",Apr,12.886024,77.66597,D,8,8.0,80,80.0,5,5.0,8.1,8.1,3.8,3.8,31,31.0,977,977.0
+2026-04-01,KSPCB_Bengaluru_Lakes_2026-04.pdf,2,26,5572,"Kudlu Chikkakere, Bgp Layout Kudlu Vill ,Bengaluru",Apr,12.893066,77.655959,D,6,6.0,72,72.0,5.2,5.2,8.2,8.2,3.6,3.6,30,30.0,989,989.0
+2026-04-01,KSPCB_Bengaluru_Lakes_2026-04.pdf,2,27,5573,"Doddathogur Lake , Doddathoguru Vill,Bengaluru",Apr,12.850254,77.645186,E,8,8.0,80,80.0,4.5,4.5,6.7,6.7,2.8,2.8,30,30.0,687,687.0
+2026-04-01,KSPCB_Bengaluru_Lakes_2026-04.pdf,2,28,5574,"Anjanapura Lake ( Avala Halli Lake) Anjanapura,Bengaluru",Apr,12.866965,77.565735,D,8,8.0,88,88.0,5.2,5.2,7.3,7.3,2,2.0,30,30.0,553,553.0
+2026-04-01,KSPCB_Bengaluru_Lakes_2026-04.pdf,2,29,5820,"Chunchaghatta Lake, Chunchaghatta Phase 7, J P Nagar, Bengaluru",Apr,"""12.88 6957""","""77.57 537""",D,5,5.0,48,48.0,5,5.0,7,7.0,2.2,2.2,29,29.0,580,580.0
+2026-04-01,KSPCB_Bengaluru_Lakes_2026-04.pdf,2,30,5821,"Kembhatahali Lake-66, Kothannur, 1St Phase , Bengaluru",Apr,"""12.85 7679""","""77.57 6915""",D,5,5.0,51,51.0,5.7,5.7,8,8.0,3.6,3.6,31,31.0,934,934.0
+2026-04-01,KSPCB_Bengaluru_Lakes_2026-04.pdf,2,31,5822,"Doddakammanahalli Lake, Doddakammanahalli Phase2, Tejaswini Nagar",Apr,"""12.85 471""","""77.60 3625""",E,30,30.0,152,152.0,2.7,2.7,7.1,7.1,4,4.0,30,30.0,1017,1017.0
+2026-04-01,KSPCB_Bengaluru_Lakes_2026-04.pdf,2,32,5823,"Basspura Lake, Aishwarya Crystal Layout, Begur, Bengaluru",Apr,"""12.86 9068""","""77.64 4611""",E,12,12.0,116,116.0,3.1,3.1,7.7,7.7,3.98,3.98,26,26.0,1037,1037.0
+2026-04-01,KSPCB_Bengaluru_Lakes_2026-04.pdf,2,33,5825,"Lower Amblipura Lake, Pwd Quarters,1St Sector, Hsr Layout Bengaluru",Apr,"""12.91 6873""","""77.66 5277""",D,4,4.0,43,43.0,4,4.0,7,7.0,2.5,2.5,30,30.0,662,662.0
+2026-04-01,KSPCB_Bengaluru_Lakes_2026-04.pdf,2,34,5826,"Bhoganhalli Lake, Bhoganhalli,, Bengaluru",Apr,"""12.92 429""","""77.69 9344""",E,32,32.0,160,160.0,3,3.0,8,8.0,3.8,3.8,33,33.0,990,990.0
+2026-04-01,KSPCB_Bengaluru_Lakes_2026-04.pdf,2,35,5828,"Parappana Agrahara Chikka Kere, Near Central Jail, Sai Sree Layout Parappana Agrahara,",Apr,"""12.87 8062""","""77.66 8637""",E,12,12.0,116,116.0,3.2,3.2,6.8,6.8,4.04,4.04,32,32.0,1052,1052.0
+2026-04-01,KSPCB_Bengaluru_Lakes_2026-04.pdf,2,36,5829,"Vittasandra Lake, Vittasandra,",Apr,"""12.85 4362""","""77.63 3857""",D,5,5.0,64,64.0,5.8,5.8,7.2,7.2,3.8,3.8,29,29.0,998,998.0
+2026-04-01,KSPCB_Bengaluru_Lakes_2026-04.pdf,2,37,5830,"Akshyanagara Lake, Akshyanagara West, Bengaluru",Apr,"""12.87 1633""","""77.61 4944""",D,8,8.0,80,80.0,5.6,5.6,7.3,7.3,3.9,3.9,29,29.0,999,999.0
+2026-04-01,KSPCB_Bengaluru_Lakes_2026-04.pdf,2,38,5831,"Yallenahalli Lake, Begur-Koppa Rd, Akshayanagara, Bengaluru",Apr,"""12.86 6293""","""77.61 4589""",D,6,6.0,72,72.0,5.8,5.8,7.4,7.4,3.9,3.9,29,29.0,995,995.0
+2026-04-01,KSPCB_Bengaluru_Lakes_2026-04.pdf,2,39,5833,Doddagubbi Lake,Apr,"""13.07 4598""","""77.67 2604""",E,26,26.0,272,272.0,BDL,,8.4,8.4,31.5,31.5,25,25.0,8205,8205.0
+2026-04-01,KSPCB_Bengaluru_Lakes_2026-04.pdf,2,40,5834,Chikkagubi Lake,Apr,"""13.08 7485""","""77.66 5332""",E,21,21.0,216,216.0,BDL,,8.5,8.5,17.73,17.73,25,25.0,4620,4620.0
+2026-04-01,KSPCB_Bengaluru_Lakes_2026-04.pdf,2,41,5835,Vijanapura Lake,Apr,"""13.00 9167""","""77.67 6764""",E,18,18.0,180,180.0,BDL,,7.6,7.6,6.22,6.22,26,26.0,1620,1620.0
+2026-04-01,KSPCB_Bengaluru_Lakes_2026-04.pdf,2,42,5836,Cheemasandra,Apr,"""13.04 4000""","""77.74 0272""",E,25,25.0,256,256.0,BDL,,7.5,7.5,11.71,11.71,26,26.0,3050,3050.0
+2026-04-01,KSPCB_Bengaluru_Lakes_2026-04.pdf,2,43,5837,Leghumenahalli Lake,Apr,"""13.07 31""","""77.75 573""",D,6,6.0,60,60.0,5,5.0,8.5,8.5,1.79,1.79,27,27.0,467,467.0
+2026-04-01,KSPCB_Bengaluru_Lakes_2026-04.pdf,2,44,5838,Varanasi Lake,Apr,"""13.02 7121""","""77.68 6976""",D,5,5.0,72,72.0,5.3,5.3,7.2,7.2,1.79,1.79,27,27.0,467,467.0
+2026-04-01,KSPCB_Bengaluru_Lakes_2026-04.pdf,2,45,5839,Gangashetty Lake,Apr,"""13.00 502""","""77.69 3716""",D,6,6.0,72,72.0,4.2,4.2,7.9,7.9,4.22,4.22,26,26.0,1099,1099.0
+2026-04-01,KSPCB_Bengaluru_Lakes_2026-04.pdf,2,46,5840,Panathur Lake,Apr,"""12.93 252""","""77.70 6813""",E,48,48.0,160,160.0,1.5,1.5,7.9,7.9,4,4.0,25,25.0,1053,1053.0
+2026-04-01,KSPCB_Bengaluru_Lakes_2026-04.pdf,2,47,5841,Garudacharpalya Lake-2,Apr,"""12.98 6692""","""77.69 7785""",D,6,6.0,76,76.0,4.7,4.7,7.9,7.9,4.13,4.13,26,26.0,1077,1077.0
+2026-04-01,KSPCB_Bengaluru_Lakes_2026-04.pdf,2,48,5842,Mahadevapura Lake-2,Apr,"""12.97 5948""","""77.68 9396""",D,5,5.0,56,56.0,5.7,5.7,7.9,7.9,4.14,4.14,25,25.0,1078,1078.0
+2026-04-01,KSPCB_Bengaluru_Lakes_2026-04.pdf,2,49,5843,B- Narayannapura Lake-2,Apr,"""12.99 6322""","""77.68 2721""",D,6,6.0,64,64.0,4.2,4.2,7.6,7.6,4.14,4.14,25,25.0,1078,1078.0
+2026-04-01,KSPCB_Bengaluru_Lakes_2026-04.pdf,2,50,5844,Halnayakanahalli Lake,Apr,"""12.89 9842""","""77.69 1732""",E,24,24.0,120,120.0,1.6,1.6,8,8.0,4,4.0,25,25.0,1071,1071.0
+2026-05-01,KSPCB_Bengaluru_Lakes_2026-05.pdf,1,2,3589,Madiwala Tank,May,12.908501,77.615365,E,27,27.0,136,136.0,1.6,1.6,7.5,7.5,2.9,2.9,30,30.0,730,730.0
+2026-05-01,KSPCB_Bengaluru_Lakes_2026-05.pdf,1,3,3590,Lalbagh Tank,May,12.946154,77.581861,D,5,5.0,56,56.0,5.3,5.3,6.6,6.6,2.17,2.17,31,31.0,564,564.0
+2026-05-01,KSPCB_Bengaluru_Lakes_2026-05.pdf,1,4,3591,Kempambudhi Tank,May,12.951514,77.560386,D,5,5.0,56,56.0,5.2,5.2,6.6,6.6,2.61,2.61,31,31.0,681,681.0
+2026-05-01,KSPCB_Bengaluru_Lakes_2026-05.pdf,1,5,3592,Yediyur Tank,May,12.933697,77.577689,D,5,5.0,52,52.0,5.1,5.1,7.7,7.7,1.63,1.63,31,31.0,425,425.0
+2026-05-01,KSPCB_Bengaluru_Lakes_2026-05.pdf,1,6,3594,Sankey Tank,May,13.008775,77.574124,D,6,6.0,72,72.0,4.2,4.2,6.7,6.7,2.19,2.19,27,27.0,570,570.0
+2026-05-01,KSPCB_Bengaluru_Lakes_2026-05.pdf,1,7,3595,Byrasandra Tank,May,12.930292,77.59508,E,13,13.0,128,128.0,2.8,2.8,7.7,7.7,5.07,5.07,31,31.0,1322,1322.0
+2026-05-01,KSPCB_Bengaluru_Lakes_2026-05.pdf,1,8,3596,Nayandanahalli Tank,May,12.939988,77.521078,D,9,9.0,96,96.0,5.2,5.2,7.7,7.7,2.7,2.7,24.8,24.8,716,716.0
+2026-05-01,KSPCB_Bengaluru_Lakes_2026-05.pdf,1,9,3597,Hesaraghatta Lake,May,13.143235,77.486649,D,6,6.0,64,64.0,4.6,4.6,7,7.0,1.5,1.5,33,33.0,383,383.0
+2026-05-01,KSPCB_Bengaluru_Lakes_2026-05.pdf,1,10,3598,Herohalli Tank,May,12.989261,77.492374,D,5,5.0,56,56.0,5.8,5.8,6.9,6.9,2.82,2.82,33,33.0,735,735.0
+2026-05-01,KSPCB_Bengaluru_Lakes_2026-05.pdf,1,11,3599,Anchepalya Lake,May,13.052523,77.481882,D,6,6.0,72,72.0,4.2,4.2,7.5,7.5,5,5.0,35,35.0,1297,1297.0
+2026-05-01,KSPCB_Bengaluru_Lakes_2026-05.pdf,1,12,3600,Shivapura Tank,May,13.026112,77.504431,D,6,6.0,60,60.0,5.1,5.1,7,7.0,4.01,4.01,32,32.0,1044,1044.0
+2026-05-01,KSPCB_Bengaluru_Lakes_2026-05.pdf,1,13,3601,Karihobanahalli Lake,May,13.02092,77.495848,E,6,6.0,76,76.0,5,5.0,7.4,7.4,12.28,12.28,32,32.0,3200,3200.0
+2026-05-01,KSPCB_Bengaluru_Lakes_2026-05.pdf,1,14,3602,Bellandur Lake,May,12.935903,77.670072,D,5,5.0,52,52.0,5.5,5.5,7.8,7.8,5.9,5.9,30,30.0,1528,1528.0
+2026-05-01,KSPCB_Bengaluru_Lakes_2026-05.pdf,1,15,3603,Vengaiyyanakere( Kr Puram Lake ),May,13.014692,77.699247,D,7,7.0,69,69.0,5.5,5.5,6.5,6.5,4.9,4.9,26,26.0,1278,1278.0
+2026-05-01,KSPCB_Bengaluru_Lakes_2026-05.pdf,1,16,3604,Doddanekkundi Lake,May,12.971789,77.686788,E,31,31.0,212,212.0,0.8,0.8,7.3,7.3,2.2,2.2,27,27.0,623,623.0
+2026-05-01,KSPCB_Bengaluru_Lakes_2026-05.pdf,1,17,3605,Yelemallappa Shetty Lake,May,13.024035,77.732746,E,19,19.0,177,177.0,2.8,2.8,6.5,6.5,4.6,4.6,28,28.0,1192,1192.0
+2026-05-01,KSPCB_Bengaluru_Lakes_2026-05.pdf,1,18,3606,Dasarahalli Tank,May,13.040072,77.512103,E,30,30.0,160,160.0,1.8,1.8,6.6,6.6,4.6,4.6,34,34.0,1191,1191.0
+2026-05-01,KSPCB_Bengaluru_Lakes_2026-05.pdf,1,19,3607,Kalkere Tank,May,13.046684,77.660034,D,4,4.0,48,48.0,5.7,5.7,6.5,6.5,5.9,5.9,24,24.0,1530,1530.0
+2026-05-01,KSPCB_Bengaluru_Lakes_2026-05.pdf,1,20,3608,Varthur Lake,May,12.945136,77.746339,E,19,19.0,164,164.0,1.5,1.5,6.5,6.5,4.5,4.5,25,25.0,1187,1187.0
+2026-05-01,KSPCB_Bengaluru_Lakes_2026-05.pdf,1,21,3609,Ibbalur Lake,May,12.922487,77.667833,D,5,5.0,47,47.0,4.4,4.4,7.9,7.9,3.6,3.6,29,29.0,946,946.0
+2026-05-01,KSPCB_Bengaluru_Lakes_2026-05.pdf,1,22,3610,Tubarahalli Tank,May,12.958628,77.724734,D,7,7.0,68,68.0,4.7,4.7,8.2,8.2,6.6,6.6,25,25.0,1647,1647.0
+2026-05-01,KSPCB_Bengaluru_Lakes_2026-05.pdf,1,23,3611,Kaikondanahalli Lake,May,12.912366,77.673722,E,14,14.0,156,156.0,1.3,1.3,8.2,8.2,3.3,3.3,31,31.0,862,862.0
+2026-05-01,KSPCB_Bengaluru_Lakes_2026-05.pdf,1,24,3612,Agaram Lake,May,12.921688,77.643863,D,6,6.0,61,61.0,5.2,5.2,8,8.0,3.6,3.6,28,28.0,950,950.0
+2026-05-01,KSPCB_Bengaluru_Lakes_2026-05.pdf,1,25,3613,Gottigere Lake,May,12.851789,77.59079,D,7,7.0,72,72.0,4.2,4.2,7.3,7.3,1.7,1.7,31,31.0,460,460.0
+2026-05-01,KSPCB_Bengaluru_Lakes_2026-05.pdf,1,26,3614,Puttenahalli Lake,May,12.889557,77.587179,D,6,6.0,64,64.0,5.7,5.7,7.5,7.5,3.1,3.1,30,30.0,762,762.0
+2026-05-01,KSPCB_Bengaluru_Lakes_2026-05.pdf,1,27,3616,Kalena Agrahara Lake,May,12.865578,77.590275,D,4,4.0,40,40.0,6,6.0,7,7.0,1.6,1.6,30,30.0,452,452.0
+2026-05-01,KSPCB_Bengaluru_Lakes_2026-05.pdf,1,28,3618,Singasandra Lake,May,12.881982,77.644816,D,4,4.0,56,56.0,6,6.0,7,7.0,3.2,3.2,31,31.0,796,796.0
+2026-05-01,KSPCB_Bengaluru_Lakes_2026-05.pdf,1,29,3619,Begur Tank,May,12.877734,77.629061,E,26,26.0,128,128.0,1.9,1.9,7.3,7.3,3,3.0,31,31.0,732,732.0
+2026-05-01,KSPCB_Bengaluru_Lakes_2026-05.pdf,1,30,3620,Parappana Agrahara Lake,May,12.879105,77.662235,E,7,7.0,72,72.0,3,3.0,7.4,7.4,3.46,3.46,31,31.0,901,901.0
+2026-05-01,KSPCB_Bengaluru_Lakes_2026-05.pdf,1,31,3621,Haralur Lake,May,12.89517,77.662593,E,23,23.0,192,192.0,1.1,1.1,8.4,8.4,3.3,3.3,31,31.0,854,854.0
+2026-05-01,KSPCB_Bengaluru_Lakes_2026-05.pdf,1,32,3622,Somasundrapalya Lake,May,12.899249,77.647505,E,11,11.0,108,108.0,1.2,1.2,7.5,7.5,2.76,2.76,31,31.0,718,718.0
+2026-05-01,KSPCB_Bengaluru_Lakes_2026-05.pdf,1,33,3623,Anekal Doddakere Tank,May,12.713112,77.685162,E,55,55.0,184,184.0,1.8,1.8,7.3,7.3,6.8,6.8,31,31.0,1758,1758.0
+2026-05-01,KSPCB_Bengaluru_Lakes_2026-05.pdf,1,34,3624,Puttenahalli Lake,May,13.111748,77.576109,E,9,9.0,85,85.0,3,3.0,7,7.0,5,5.0,30,30.0,1297,1297.0
+2026-05-01,KSPCB_Bengaluru_Lakes_2026-05.pdf,1,35,3627,Jakkur Lake,May,13.089447,77.610713,D,5,5.0,44,44.0,4,4.0,7,7.0,5,5.0,30,30.0,1296,1296.0
+2026-05-01,KSPCB_Bengaluru_Lakes_2026-05.pdf,1,36,3628,Amruthahalli Lake,May,13.061563,77.597823,D,4,4.0,48,48.0,5.6,5.6,6.7,6.7,3,3.0,30,30.0,787,787.0
+2026-05-01,KSPCB_Bengaluru_Lakes_2026-05.pdf,1,37,3629,Allalasandra Lake,May,13.090595,77.585206,D,5,5.0,45,45.0,4,4.0,7,7.0,5,5.0,30,30.0,1289,1289.0
+2026-05-01,KSPCB_Bengaluru_Lakes_2026-05.pdf,1,38,3630,Yelahanka Tank,May,13.110944,77.596232,D,5,5.0,49,49.0,4.2,4.2,7.1,7.1,4.9,4.9,30,30.0,1284,1284.0
+2026-05-01,KSPCB_Bengaluru_Lakes_2026-05.pdf,1,39,3633,Subramanyapura Tank,May,12.896412,77.542849,D,6,6.0,56,56.0,5.2,5.2,7.3,7.3,3,3.0,28.7,28.7,752,752.0
+2026-05-01,KSPCB_Bengaluru_Lakes_2026-05.pdf,1,40,3634,Devarakere Tank,May,12.897833,77.55502,D,7,7.0,68,68.0,5.6,5.6,6.7,6.7,2.1,2.1,28.3,28.3,486,486.0
+2026-05-01,KSPCB_Bengaluru_Lakes_2026-05.pdf,1,41,3635,Malathahalli Lake,May,12.965149,77.495334,D,4,4.0,48,48.0,6,6.0,7,7.0,3.4,3.4,27.9,27.9,859,859.0
+2026-05-01,KSPCB_Bengaluru_Lakes_2026-05.pdf,1,42,3636,Hoskere Lake,May,12.937598,77.435837,E,75,75.0,248,248.0,1.7,1.7,6.5,6.5,3.7,3.7,26.9,26.9,908,908.0
+2026-05-01,KSPCB_Bengaluru_Lakes_2026-05.pdf,1,43,3638,Yelachenahalli Lake,May,12.900395,77.565308,D,5,5.0,56,56.0,5.2,5.2,7.3,7.3,3.93,3.93,31,31.0,1023,1023.0
+2026-05-01,KSPCB_Bengaluru_Lakes_2026-05.pdf,1,44,3639,Kengeri Tank,May,12.916694,77.486671,D,8,8.0,80,80.0,4.6,4.6,7.2,7.2,3.6,3.6,29.4,29.4,891,891.0
+2026-05-01,KSPCB_Bengaluru_Lakes_2026-05.pdf,1,45,3640,Uttarahalli Doraikere,May,12.90751,77.541164,E,13,13.0,144,144.0,1.3,1.3,6.5,6.5,3.5,3.5,25.7,25.7,912,912.0
+2026-05-01,KSPCB_Bengaluru_Lakes_2026-05.pdf,1,46,3641,Dhorekere Tank,May,12.901895,77.550029,E,22,22.0,168,168.0,1.8,1.8,6.6,6.6,1.8,1.8,28.9,28.9,457,457.0
+2026-05-01,KSPCB_Bengaluru_Lakes_2026-05.pdf,1,47,3642,Jigani Tank,May,12.793052,77.635403,E,58,58.0,192,192.0,1.5,1.5,7.3,7.3,6.8,6.8,33,33.0,1756,1756.0
+2026-05-01,KSPCB_Bengaluru_Lakes_2026-05.pdf,1,48,3643,Benniganahalli Lake,May,12.996955,77.667953,D,6,6.0,58,58.0,5.5,5.5,6.8,6.8,2.1,2.1,27,27.0,536,536.0
+2026-05-01,KSPCB_Bengaluru_Lakes_2026-05.pdf,1,49,4094,Gangondanahalli Lake,May,13.016906,77.475409,E,42,42.0,232,232.0,2,2.0,7.3,7.3,7,7.0,27,27.0,2020,2020.0
+2026-05-01,KSPCB_Bengaluru_Lakes_2026-05.pdf,1,50,4095,Chikkabanavara Lake,May,13.082452,77.506749,D,7,7.0,80,80.0,4,4.0,6.9,6.9,2.7,2.7,33,33.0,700,700.0
+2026-05-01,KSPCB_Bengaluru_Lakes_2026-05.pdf,1,51,4097,Kachohalli Lake,May,13.00012,77.465986,E,45,45.0,244,244.0,0.8,0.8,6.9,6.9,5.5,5.5,27,27.0,1583,1583.0
+2026-05-01,KSPCB_Bengaluru_Lakes_2026-05.pdf,1,52,4504,Sarakki Lake,May,12.899542,77.579895,D,6,6.0,60,60.0,4.3,4.3,7.7,7.7,2.94,2.94,31,31.0,766,766.0
+2026-05-01,KSPCB_Bengaluru_Lakes_2026-05.pdf,1,53,4505,Nelamangala Lake,May,13.081006,77.399543,E,27,27.0,176,176.0,2.5,2.5,7.2,7.2,7.8,7.8,29,29.0,2120,2120.0
+2026-05-01,KSPCB_Bengaluru_Lakes_2026-05.pdf,1,54,4506,Abbigere Lake,May,13.079588,77.528603,E,33,33.0,216,216.0,0.9,0.9,7,7.0,5.2,5.2,33,33.0,1362,1362.0
+2026-05-01,KSPCB_Bengaluru_Lakes_2026-05.pdf,1,55,4507,Chelekere Lake,May,13.026463,77.6453,D,4,4.0,46,46.0,5.6,5.6,7,7.0,3.6,3.6,28,28.0,945,945.0
+2026-05-01,KSPCB_Bengaluru_Lakes_2026-05.pdf,1,56,4508,Singapura Lake,May,13.084724,77.538512,D,4,4.0,48,48.0,5.5,5.5,6.9,6.9,2.4,2.4,30,30.0,637,637.0
+2026-05-01,KSPCB_Bengaluru_Lakes_2026-05.pdf,1,57,4509,Narasipura Lake,May,13.072139,77.558333,E,9,9.0,100,100.0,3,3.0,7,7.0,2.7,2.7,30,30.0,702,702.0
+2026-05-01,KSPCB_Bengaluru_Lakes_2026-05.pdf,1,58,4510,Rachenahalli Lake,May,13.06242,77.614212,E,9,9.0,95,95.0,3.2,3.2,6.9,6.9,5,5.0,30,30.0,1295,1295.0
+2026-05-01,KSPCB_Bengaluru_Lakes_2026-05.pdf,1,59,4511,Kogilu Kere,May,13.108177,77.618517,D,5,5.0,52,52.0,6,6.0,7.2,7.2,5.1,5.1,30,30.0,1320,1320.0
+2026-05-01,KSPCB_Bengaluru_Lakes_2026-05.pdf,1,60,4512,Viswaneedam Lake,May,12.874936,77.336064,E,17,17.0,112,112.0,2.1,2.1,6.9,6.9,3.94,3.94,33,33.0,1026,1026.0
+2026-05-01,KSPCB_Bengaluru_Lakes_2026-05.pdf,1,61,4513,Ramammana Kere,May,12.661463,77.193771,E,53,53.0,244,244.0,0.7,0.7,6.8,6.8,6.1,6.1,34,34.0,1575,1575.0
+2026-05-01,KSPCB_Bengaluru_Lakes_2026-05.pdf,1,62,4514,Sadaramangala Lake,May,12.999495,77.728367,E,52,52.0,272,272.0,2.5,2.5,6.5,6.5,3.1,3.1,26,26.0,764,764.0
+2026-05-01,KSPCB_Bengaluru_Lakes_2026-05.pdf,1,63,4515,Bhattarahalli Lake,May,13.024513,77.708911,D,7,7.0,65,65.0,5,5.0,6.7,6.7,3.4,3.4,27,27.0,897,897.0
+2026-05-01,KSPCB_Bengaluru_Lakes_2026-05.pdf,1,64,4516,Kundalahalli Lake,May,12.969471,77.720501,D,8,8.0,88,88.0,5.1,5.1,8.5,8.5,5.9,5.9,26,26.0,1521,1521.0
+2026-05-01,KSPCB_Bengaluru_Lakes_2026-05.pdf,1,65,4517,Kowdhenahalli Tank,May,13.012553,77.684723,D,5,5.0,56,56.0,5.2,5.2,7,7.0,3.7,3.7,26,26.0,968,968.0
+2026-05-01,KSPCB_Bengaluru_Lakes_2026-05.pdf,1,66,4518,Garudacharpalya Tank,May,12.990298,77.696344,D,7,7.0,72,72.0,4.6,4.6,7.2,7.2,2.3,2.3,27,27.0,568,568.0
+2026-05-01,KSPCB_Bengaluru_Lakes_2026-05.pdf,1,67,4519,Rampura Lake,May,13.045,77.690556,E,17,17.0,124,124.0,2.4,2.4,7.1,7.1,6.5,6.5,25,25.0,1715,1715.0
+2026-05-01,KSPCB_Bengaluru_Lakes_2026-05.pdf,1,68,4520,Chinnappanahalli Lake,May,12.96589,77.706923,D,8,8.0,84,84.0,5.2,5.2,8.5,8.5,3.6,3.6,27,27.0,964,964.0
+2026-05-01,KSPCB_Bengaluru_Lakes_2026-05.pdf,1,69,4521,Devarabeesanahalli Lake,May,12.923262,77.686892,E,8,8.0,81,81.0,3.2,3.2,7.6,7.6,3.6,3.6,30,30.0,947,947.0
+2026-05-01,KSPCB_Bengaluru_Lakes_2026-05.pdf,2,2,4522,Vibhuthipura Lake,May,12.967863,77.675603,E,116,116.0,400,400.0,BDL,,7.5,7.5,5,5.0,25,25.0,1308,1308.0
+2026-05-01,KSPCB_Bengaluru_Lakes_2026-05.pdf,2,3,4523,Nallurahalli Lake,May,12.974353,77.735542,E,32,32.0,244,244.0,2,2.0,6.5,6.5,4.5,4.5,26,26.0,1187,1187.0
+2026-05-01,KSPCB_Bengaluru_Lakes_2026-05.pdf,2,4,4524,Pattandur Agrahara Lake,May,12.980196,77.738402,E,39,39.0,268,268.0,2.4,2.4,6.7,6.7,8.7,8.7,26,26.0,2150,2150.0
+2026-05-01,KSPCB_Bengaluru_Lakes_2026-05.pdf,2,5,4525,Seetharampalya Lake,May,12.982262,77.713189,E,41,41.0,280,280.0,2.6,2.6,7.5,7.5,5.4,5.4,26,26.0,1331,1331.0
+2026-05-01,KSPCB_Bengaluru_Lakes_2026-05.pdf,2,6,4526,Devasandra Lake,May,13.002584,77.704595,D,6,6.0,54,54.0,5.6,5.6,6.9,6.9,3.5,3.5,28,28.0,902,902.0
+2026-05-01,KSPCB_Bengaluru_Lakes_2026-05.pdf,2,7,4527,Sheelavanta-Whitefield Lake,May,12.964,77.741667,D,7,7.0,76,76.0,4.1,4.1,7.2,7.2,8.3,8.3,25,25.0,2150,2150.0
+2026-05-01,KSPCB_Bengaluru_Lakes_2026-05.pdf,2,8,4528,Doddakannehalli Lake,May,12.912238,77.693333,E,8,8.0,84,84.0,3,3.0,7.3,7.3,1.8,1.8,20,20.0,472,472.0
+2026-05-01,KSPCB_Bengaluru_Lakes_2026-05.pdf,2,9,4529,Kasavanahalli Lake,May,12.903816,77.667176,D,5,5.0,52,52.0,4.8,4.8,7.8,7.8,3.6,3.6,31,31.0,950,950.0
+2026-05-01,KSPCB_Bengaluru_Lakes_2026-05.pdf,2,10,4531,Rayasandra Lake,May,12.870364,77.677283,E,66,66.0,216,216.0,1.8,1.8,7.5,7.5,8.1,8.1,20,20.0,2120,2120.0
+2026-05-01,KSPCB_Bengaluru_Lakes_2026-05.pdf,2,11,4532,Chandapura Lake,May,12.805571,77.704791,E,34,34.0,168,168.0,2.6,2.6,7.3,7.3,8.2,8.2,24,24.0,2080,2080.0
+2026-05-01,KSPCB_Bengaluru_Lakes_2026-05.pdf,2,12,4533,Ullalu Lake,May,12.960692,77.48058,E,34,34.0,168,168.0,2.8,2.8,6.5,6.5,1.9,1.9,26.5,26.5,480,480.0
+2026-05-01,KSPCB_Bengaluru_Lakes_2026-05.pdf,2,13,4536,Hosakerehalli Lake,May,12.925621,77.534005,E,28,28.0,152,152.0,1.8,1.8,6.5,6.5,2.9,2.9,26.7,26.7,754,754.0
+2026-05-01,KSPCB_Bengaluru_Lakes_2026-05.pdf,2,14,4537,Chinnakurchi Kere,May,12.819102,77.465121,E,32,32.0,248,248.0,0.7,0.7,6.9,6.9,3,3.0,30.3,30.3,742,742.0
+2026-05-01,KSPCB_Bengaluru_Lakes_2026-05.pdf,2,15,4538,Machohalli Lake,May,13.012473,77.454819,E,56,56.0,260,260.0,1.3,1.3,7.4,7.4,7.5,7.5,27,27.0,2140,2140.0
+2026-05-01,KSPCB_Bengaluru_Lakes_2026-05.pdf,2,16,4542,Basavanapura Lake,May,12.844669,77.588939,E,14,14.0,152,152.0,1.3,1.3,7.7,7.7,3.5,3.5,31,31.0,911,911.0
+2026-05-01,KSPCB_Bengaluru_Lakes_2026-05.pdf,2,17,4543,Kodi Singasandra Lake,May,12.877959,77.641832,D,8,8.0,80,80.0,5.8,5.8,7.3,7.3,2.7,2.7,30,30.0,711,711.0
+2026-05-01,KSPCB_Bengaluru_Lakes_2026-05.pdf,2,18,4544,Kothanuru Lake,May,12.873691,77.579472,D,6,6.0,56,56.0,5,5.0,7.6,7.6,3.2,3.2,30,30.0,792,792.0
+2026-05-01,KSPCB_Bengaluru_Lakes_2026-05.pdf,2,19,4547,Mangamanapalya Lake(Swarana Kunte),May,12.902831,77.638852,E,7,7.0,76,76.0,3.5,3.5,7.5,7.5,3.53,3.53,31,31.0,920,920.0
+2026-05-01,KSPCB_Bengaluru_Lakes_2026-05.pdf,2,20,5558,"Kannahalli Lake Kannahalli, Bengaluru",May,12.96873,77.46087,E,23,23.0,156,156.0,2.2,2.2,8.1,8.1,9.6,9.6,33,33.0,2502,2502.0
+2026-05-01,KSPCB_Bengaluru_Lakes_2026-05.pdf,2,21,5560,"Hoodi (Rajapalya Lake) Itpl Main Road, Near Hoodi,Bengaluru",May,12.9867,77.7227,E,54,54.0,284,284.0,2.4,2.4,6.7,6.7,3.56,3.56,26,26.0,884,884.0
+2026-05-01,KSPCB_Bengaluru_Lakes_2026-05.pdf,2,22,5561,"Munekolalu Lake ,Marathahalli, East Taluka ,Bengaluru",May,12.9609,77.7083,E,124,124.0,456,456.0,BDL,,7.2,7.2,2.7,2.7,25,25.0,754,754.0
+2026-05-01,KSPCB_Bengaluru_Lakes_2026-05.pdf,2,23,5562,"Mahadevpuraâ Lake, K. R. Puram , Bangalore East Taluka",May,12.9874,77.6917,D,5,5.0,56,56.0,5.5,5.5,8.5,8.5,1.6,1.6,27,27.0,441,441.0
+2026-05-01,KSPCB_Bengaluru_Lakes_2026-05.pdf,2,24,5563,"Segehalli Lake Baavanapura Road Battarahalli , Bangalore East",May,13.0167,77.7129,E,29,29.0,201,201.0,2.4,2.4,6.5,6.5,4.8,4.8,28,28.0,1238,1238.0
+2026-05-01,KSPCB_Bengaluru_Lakes_2026-05.pdf,2,25,5564,"Kannamangala Lake Hoskote Main Road , Bengalore",May,13.0279,77.7742,E,19,19.0,180,180.0,2,2.0,6.8,6.8,10.5,10.5,26,26.0,2730,2730.0
+2026-05-01,KSPCB_Bengaluru_Lakes_2026-05.pdf,2,26,5565,Kannur Lake Near By Hennur Road Bengalore,May,13.1012,77.6532,E,109,109.0,384,384.0,BDL,,8.5,8.5,46,46.0,26,26.0,12043,12043.0
+2026-05-01,KSPCB_Bengaluru_Lakes_2026-05.pdf,2,27,5566,"Basavanapura Lake Ayyappa Nagr Main Road , K. R. Puram , Bengaluru",May,13.0097,77.71278,D,8,8.0,94,94.0,5.2,5.2,8.3,8.3,1.7,1.7,28,28.0,455,455.0
+2026-05-01,KSPCB_Bengaluru_Lakes_2026-05.pdf,2,28,5567,"Doddakallasandra Lake,Bengaluru",May,12.881283,77.56179,D,8,8.0,76,76.0,4.9,4.9,7.7,7.7,3.6,3.6,30,30.0,902,902.0
+2026-05-01,KSPCB_Bengaluru_Lakes_2026-05.pdf,2,29,5569,"Byrasandra Upper Lake,Bengaluru",May,12.554835,77.354549,E,12,12.0,116,116.0,3.1,3.1,6.7,6.7,3.37,3.37,30,30.0,878,878.0
+2026-05-01,KSPCB_Bengaluru_Lakes_2026-05.pdf,2,30,5570,"Soulkere, Kaikondrahalli Vill,Bengaluru",May,12.917471,77.67881,D,6,6.0,68,68.0,4,4.0,7.9,7.9,7,7.0,31,31.0,1833,1833.0
+2026-05-01,KSPCB_Bengaluru_Lakes_2026-05.pdf,2,31,5571,"Kudlu Doddakere, Kudlu Vill,Bengaluru",May,12.886024,77.66597,E,17,17.0,164,164.0,1.5,1.5,8.4,8.4,3.3,3.3,31,31.0,850,850.0
+2026-05-01,KSPCB_Bengaluru_Lakes_2026-05.pdf,2,32,5572,"Kudlu Chikkakere, Bgp Layout Kudlu Vill ,Bengaluru",May,12.893066,77.655959,E,19,19.0,168,168.0,1.4,1.4,8,8.0,3.2,3.2,31,31.0,829,829.0
+2026-05-01,KSPCB_Bengaluru_Lakes_2026-05.pdf,2,33,5573,"Doddathogur Lake , Doddathoguru Vill,Bengaluru",May,12.850254,77.645186,E,18,18.0,120,120.0,2.9,2.9,7.3,7.3,2.7,2.7,31,31.0,690,690.0
+2026-05-01,KSPCB_Bengaluru_Lakes_2026-05.pdf,2,34,5574,"Anjanapura Lake ( Avala Halli Lake) Anjanapura,Bengaluru",May,12.866965,77.565735,D,8,8.0,80,80.0,4.8,4.8,7.3,7.3,2.6,2.6,31,31.0,649,649.0
+2026-05-01,KSPCB_Bengaluru_Lakes_2026-05.pdf,2,35,5820,"Chunchaghatta Lake, Chunchaghatta Phase 7, J P Nagar, Bengaluru",May,"""12.88 6957""","""77.57 537""",D,6,6.0,56,56.0,5.5,5.5,7.2,7.2,2.7,2.7,30,30.0,661,661.0
+2026-05-01,KSPCB_Bengaluru_Lakes_2026-05.pdf,2,36,5822,"Doddakammanahalli Lake, Doddakammanahalli Phase2, Tejaswini Nagar",May,"""12.85 471""","""77.60 3625""",D,6,6.0,72,72.0,5.9,5.9,7.8,7.8,3.4,3.4,30,30.0,890,890.0
+2026-05-01,KSPCB_Bengaluru_Lakes_2026-05.pdf,2,37,5823,"Basspura Lake, Aishwarya Crystal Layout, Begur, Bengaluru",May,"""12.86 9068""","""77.64 4611""",E,16,16.0,104,104.0,3,3.0,8,8.0,3.4,3.4,31,31.0,901,901.0
+2026-05-01,KSPCB_Bengaluru_Lakes_2026-05.pdf,2,38,5825,"Lower Amblipura Lake, Pwd",May,"""12.91 6873""","""77.66 5277""",E,13,13.0,148,148.0,1.8,1.8,8.2,8.2,6.6,6.6,31,31.0,1725,1725.0
+2026-05-01,KSPCB_Bengaluru_Lakes_2026-05.pdf,2,39,5826,"QBhuoargtaenrsh,a1lSlit LSaekceto, rB, hHosgr aLnahyaolluit,, Bengaluru",May,"""12.92 429""","""77.69 9344""",E,11,11.0,128,128.0,3.3,3.3,7.9,7.9,7,7.0,31,31.0,1830,1830.0
+2026-05-01,KSPCB_Bengaluru_Lakes_2026-05.pdf,2,40,5828,"Parappana Agrahara Chikka Kere, Near Central Jail, Sai Sree Layout Parappana Agrahara,",May,"""12.87 8062""","""77.66 8637""",D,6,6.0,76,76.0,4.2,4.2,7.3,7.3,3.27,3.27,31,31.0,852,852.0
+2026-05-01,KSPCB_Bengaluru_Lakes_2026-05.pdf,2,41,5829,"Vittasandra Lake, Vittasandra,",May,"""12.85 4362""","""77.63 3857""",D,6,6.0,72,72.0,5.8,5.8,7,7.0,2.5,2.5,31,31.0,610,610.0
+2026-05-01,KSPCB_Bengaluru_Lakes_2026-05.pdf,2,42,5830,"Akshyanagara Lake, Akshyanagara West, Bengaluru",May,"""12.87 1633""","""77.61 4944""",E,30,30.0,152,152.0,1.5,1.5,7.5,7.5,3,3.0,31,31.0,760,760.0
+2026-05-01,KSPCB_Bengaluru_Lakes_2026-05.pdf,2,43,5831,"Yallenahalli Lake, Begur-Koppa Rd, Akshayanagara, Bengaluru",May,"""12.86 6293""","""77.61 4589""",D,5,5.0,64,64.0,5.9,5.9,6.9,6.9,2.3,2.3,31,31.0,564,564.0
+2026-05-01,KSPCB_Bengaluru_Lakes_2026-05.pdf,2,44,5833,Doddagubbi Lake,May,"""13.07 4598""","""77.67 2604""",E,35,35.0,176,176.0,2,2.0,8.5,8.5,16,16.0,25,25.0,4223,4223.0
+2026-05-01,KSPCB_Bengaluru_Lakes_2026-05.pdf,2,45,5834,Chikkagubi Lake,May,"""13.08 7485""","""77.66 5332""",E,280,280.0,952,952.0,BDL,,8.5,8.5,49,49.0,25,25.0,12764,12764.0
+2026-05-01,KSPCB_Bengaluru_Lakes_2026-05.pdf,2,46,5835,Vijanapura Lake,May,"""13.00 9167""","""77.67 6764""",E,11,11.0,112,112.0,1.2,1.2,8,8.0,5.14,5.14,26,26.0,1338,1338.0
+2026-05-01,KSPCB_Bengaluru_Lakes_2026-05.pdf,2,47,5836,Cheemasandra,May,"""13.04 4000""","""77.74 0272""",E,12,12.0,120,120.0,1.3,1.3,7.5,7.5,10.44,10.44,25,25.0,2720,2720.0
+2026-05-01,KSPCB_Bengaluru_Lakes_2026-05.pdf,2,48,5837,Leghumenahalli Lake,May,"""13.07 31""","""77.75 573""",D,6,6.0,60,60.0,5.2,5.2,7,7.0,4.5,4.5,27,27.0,1160,1160.0
+2026-05-01,KSPCB_Bengaluru_Lakes_2026-05.pdf,2,49,5838,Varanasi Lake,May,"""13.02 7121""","""77.68 6976""",E,12,12.0,116,116.0,1.6,1.6,6.8,6.8,2.76,2.76,27,27.0,720,720.0
+2026-05-01,KSPCB_Bengaluru_Lakes_2026-05.pdf,2,50,5839,Gangashetty Lake,May,"""13.00 502""","""77.69 3716""",E,11,11.0,108,108.0,1.5,1.5,7.7,7.7,4.98,4.98,27,27.0,1297,1297.0
+2026-05-01,KSPCB_Bengaluru_Lakes_2026-05.pdf,2,51,5840,Panathur Lake,May,"""12.93 252""","""77.70 6813""",E,23,23.0,184,184.0,1.3,1.3,6.7,6.7,3.4,3.4,25,25.0,885,885.0
+2026-05-01,KSPCB_Bengaluru_Lakes_2026-05.pdf,2,52,5841,Garudacharpalya Lake-2,May,"""12.98 6692""","""77.69 7785""",E,32,32.0,232,232.0,2.5,2.5,6.7,6.7,2.4,2.4,27,27.0,588,588.0
+2026-05-01,KSPCB_Bengaluru_Lakes_2026-05.pdf,2,53,5842,Mahadevapura Lake-2,May,"""12.97 5948""","""77.68 9396""",E,38,38.0,256,256.0,2.1,2.1,6.5,6.5,1.6,1.6,25,25.0,466,466.0
+2026-05-01,KSPCB_Bengaluru_Lakes_2026-05.pdf,2,54,5843,B- Narayannapura Lake-2,May,"""12.99 6322""","""77.68 2721""",E,26,26.0,196,196.0,2.3,2.3,6.8,6.8,4.6,4.6,26,26.0,1136,1136.0
+2026-05-01,KSPCB_Bengaluru_Lakes_2026-05.pdf,2,55,5844,Halnayakanahalli Lake,May,"""12.89 9842""","""77.69 1732""",E,20,20.0,208,208.0,1.1,1.1,7.1,7.1,4.6,4.6,25,25.0,1198,1198.0
+2026-06-01,KSPCB_Bengaluru_Lakes_2026-06.pdf,1,2,,Madiwala Tank,Jun-2026,12.908501,77.615365,D,9,9.0,92,92.0,4.8,4.8,7.8,7.8,1.8,1.8,28,28.0,466,466.0
+2026-06-01,KSPCB_Bengaluru_Lakes_2026-06.pdf,1,3,,Lalbagh Tank,Jun-2026,12.946154,77.581861,D,4,4.0,40,40.0,6,6.0,8.2,8.2,0.84,0.84,31,31.0,522,522.0
+2026-06-01,KSPCB_Bengaluru_Lakes_2026-06.pdf,1,4,,Kempambudhi Tank,Jun-2026,12.951514,77.560386,D,6,6.0,84,84.0,4.3,4.3,6.5,6.5,1.81,1.81,31,31.0,472,472.0
+2026-06-01,KSPCB_Bengaluru_Lakes_2026-06.pdf,1,5,,Yediyur Tank,Jun-2026,12.933697,77.577689,D,5,5.0,48,48.0,5.1,5.1,6.5,6.5,1.12,1.12,31,31.0,293,293.0
+2026-06-01,KSPCB_Bengaluru_Lakes_2026-06.pdf,1,6,,Sankey Tank,Jun-2026,13.008775,77.574124,D,6,6.0,62,62.0,4,4.0,7.8,7.8,2.2,2.2,27,27.0,572,572.0
+2026-06-01,KSPCB_Bengaluru_Lakes_2026-06.pdf,1,7,,Byrasandra Tank,Jun-2026,12.930292,77.59508,D,8,8.0,96,96.0,4.5,4.5,7.3,7.3,4.5,4.5,30,30.0,1286,1286.0
+2026-06-01,KSPCB_Bengaluru_Lakes_2026-06.pdf,1,8,,Nayandanahalli Tank,Jun-2026,12.939988,77.521078,D,5,5.0,48,48.0,5.2,5.2,7,7.0,3.2,3.2,29.8,29.8,830,830.0
+2026-06-01,KSPCB_Bengaluru_Lakes_2026-06.pdf,1,9,,Hesaraghatta Lake,Jun-2026,13.143235,77.486649,D,5,5.0,52,52.0,6.8,6.8,7.3,7.3,1.4,1.4,30,30.0,418,418.0
+2026-06-01,KSPCB_Bengaluru_Lakes_2026-06.pdf,1,10,,Herohalli Tank,Jun-2026,12.989261,77.492374,D,7,7.0,68,68.0,5.2,5.2,7.5,7.5,3.7,3.7,30,30.0,1062,1062.0
+2026-06-01,KSPCB_Bengaluru_Lakes_2026-06.pdf,1,11,,Anchepalya Lake,Jun-2026,13.052523,77.481882,D,7,7.0,80,80.0,4.9,4.9,7.4,7.4,3.9,3.9,29,29.0,1075,1075.0
+2026-06-01,KSPCB_Bengaluru_Lakes_2026-06.pdf,1,12,,Shivapura Tank,Jun-2026,13.026112,77.504431,D,7,7.0,88,88.0,4.7,4.7,6.5,6.5,2.6,2.6,29,29.0,752,752.0
+2026-06-01,KSPCB_Bengaluru_Lakes_2026-06.pdf,1,13,,Karihobanahalli Lake,Jun-2026,13.02092,77.495848,D,8,8.0,92,92.0,4.8,4.8,6.7,6.7,6.2,6.2,29,29.0,1783,1783.0
+2026-06-01,KSPCB_Bengaluru_Lakes_2026-06.pdf,1,14,,Bellandur Lake,Jun-2026,12.935903,77.670072,E,32,32.0,160,160.0,2.6,2.6,8.5,8.5,3.4,3.4,28,28.0,924,924.0
+2026-06-01,KSPCB_Bengaluru_Lakes_2026-06.pdf,1,15,,Vengaiyyanakere( Kr Puram Lake ),Jun-2026,13.014692,77.699247,E,16,16.0,164,164.0,1.8,1.8,7.2,7.2,3.5,3.5,26,26.0,903,903.0
+2026-06-01,KSPCB_Bengaluru_Lakes_2026-06.pdf,1,16,,Doddanekkundi Lake,Jun-2026,12.971789,77.686788,D,6,6.0,64,64.0,4.1,4.1,7.2,7.2,2.4,2.4,26,26.0,595,595.0
+2026-06-01,KSPCB_Bengaluru_Lakes_2026-06.pdf,1,17,,Yelemallappa Shetty Lake,Jun-2026,13.024035,77.732746,E,16,16.0,160,160.0,2,2.0,6.5,6.5,1.6,1.6,28,28.0,428,428.0
+2026-06-01,KSPCB_Bengaluru_Lakes_2026-06.pdf,1,18,,Dasarahalli Tank,Jun-2026,13.040072,77.512103,E,25,25.0,192,192.0,2.5,2.5,6.5,6.5,1.8,1.8,29,29.0,512,512.0
+2026-06-01,KSPCB_Bengaluru_Lakes_2026-06.pdf,1,19,,Kalkere Tank,Jun-2026,13.046684,77.660034,E,90,90.0,304,304.0,0.8,0.8,8.5,8.5,19.4,19.4,25,25.0,5400,5400.0
+2026-06-01,KSPCB_Bengaluru_Lakes_2026-06.pdf,1,20,,Varthur Lake,Jun-2026,12.945136,77.746339,D,4,4.0,48,48.0,6,6.0,7.2,7.2,3.5,3.5,26,26.0,906,906.0
+2026-06-01,KSPCB_Bengaluru_Lakes_2026-06.pdf,1,21,,Ibbalur Lake,Jun-2026,12.922487,77.667833,D,5,5.0,64,64.0,5,5.0,8,8.0,3.8,3.8,28,28.0,965,965.0
+2026-06-01,KSPCB_Bengaluru_Lakes_2026-06.pdf,1,22,,Tubarahalli Tank,Jun-2026,12.958628,77.724734,E,11,11.0,116,116.0,2.7,2.7,6.9,6.9,2.3,2.3,25,25.0,616,616.0
+2026-06-01,KSPCB_Bengaluru_Lakes_2026-06.pdf,1,23,,Kaikondanahalli Lake,Jun-2026,12.912366,77.673722,D,6,6.0,68,68.0,5.4,5.4,8,8.0,4.3,4.3,28,28.0,1165,1165.0
+2026-06-01,KSPCB_Bengaluru_Lakes_2026-06.pdf,1,24,,Agaram Lake,Jun-2026,12.921688,77.643863,D,4,4.0,56,56.0,5.2,5.2,8.2,8.2,3.8,3.8,28,28.0,967,967.0
+2026-06-01,KSPCB_Bengaluru_Lakes_2026-06.pdf,1,25,,Gottigere Lake,Jun-2026,12.851789,77.59079,D,9,9.0,96,96.0,4.9,4.9,7.5,7.5,2.5,2.5,28,28.0,632,632.0
+2026-06-01,KSPCB_Bengaluru_Lakes_2026-06.pdf,1,26,,Puttenahalli Lake,Jun-2026,12.889557,77.587179,D,9,9.0,100,100.0,4.7,4.7,7.7,7.7,1.8,1.8,28,28.0,469,469.0
+2026-06-01,KSPCB_Bengaluru_Lakes_2026-06.pdf,1,27,,Kalena Agrahara Lake,Jun-2026,12.865578,77.590275,D,8,8.0,84,84.0,4.9,4.9,7.8,7.8,1.8,1.8,27,27.0,464,464.0
+2026-06-01,KSPCB_Bengaluru_Lakes_2026-06.pdf,1,28,,Hulimavu Lake,Jun-2026,12.870088,77.603031,E,6,6.0,68,68.0,5.8,5.8,7,7.0,11.5,11.5,28,28.0,3030,3030.0
+2026-06-01,KSPCB_Bengaluru_Lakes_2026-06.pdf,1,29,,Singasandra Lake,Jun-2026,12.881982,77.644816,D,6,6.0,68,68.0,5.3,5.3,8.2,8.2,3.8,3.8,28,28.0,1047,1047.0
+2026-06-01,KSPCB_Bengaluru_Lakes_2026-06.pdf,1,30,,Begur Tank,Jun-2026,12.877734,77.629061,D,6,6.0,56,56.0,5.4,5.4,7.8,7.8,6.2,6.2,28,28.0,1545,1545.0
+2026-06-01,KSPCB_Bengaluru_Lakes_2026-06.pdf,1,31,,Parappana Agrahara Lake,Jun-2026,12.879105,77.662235,D,6,6.0,68,68.0,5.2,5.2,8.1,8.1,3.8,3.8,28,28.0,1042,1042.0
+2026-06-01,KSPCB_Bengaluru_Lakes_2026-06.pdf,1,32,,Haralur Lake,Jun-2026,12.89517,77.662593,D,5,5.0,56,56.0,5.5,5.5,7.7,7.7,4.3,4.3,28,28.0,1128,1128.0
+2026-06-01,KSPCB_Bengaluru_Lakes_2026-06.pdf,1,33,,Somasundrapalya Lake,Jun-2026,12.899249,77.647505,D,6,6.0,64,64.0,5,5.0,7.9,7.9,3.7,3.7,28,28.0,914,914.0
+2026-06-01,KSPCB_Bengaluru_Lakes_2026-06.pdf,1,34,,Anekal Doddakere Tank,Jun-2026,12.713112,77.685162,D,6,6.0,64,64.0,5.4,5.4,7.7,7.7,5.7,5.7,29,29.0,1423,1423.0
+2026-06-01,KSPCB_Bengaluru_Lakes_2026-06.pdf,1,35,,Puttenahalli Lake,Jun-2026,13.111748,77.576109,E,8,8.0,84,84.0,2.4,2.4,7.2,7.2,5,5.0,30,30.0,1306,1306.0
+2026-06-01,KSPCB_Bengaluru_Lakes_2026-06.pdf,1,36,,Jakkur Lake,Jun-2026,13.089447,77.610713,E,8,8.0,79,79.0,2,2.0,7.9,7.9,4.8,4.8,30,30.0,1240,1240.0
+2026-06-01,KSPCB_Bengaluru_Lakes_2026-06.pdf,1,37,,Amruthahalli Lake,Jun-2026,13.061563,77.597823,E,12,12.0,127,127.0,1.7,1.7,7.7,7.7,2.7,2.7,27,27.0,674,674.0
+2026-06-01,KSPCB_Bengaluru_Lakes_2026-06.pdf,1,38,,Allalasandra Lake,Jun-2026,13.090595,77.585206,E,9,9.0,87,87.0,3,3.0,7.6,7.6,2.5,2.5,30,30.0,643,643.0
+2026-06-01,KSPCB_Bengaluru_Lakes_2026-06.pdf,1,39,,Yelahanka Tank,Jun-2026,13.110944,77.596232,E,12,12.0,121,121.0,2.8,2.8,8,8.0,3.6,3.6,30,30.0,941,941.0
+2026-06-01,KSPCB_Bengaluru_Lakes_2026-06.pdf,1,40,,Subramanyapura Tank,Jun-2026,12.896412,77.542849,D,8,8.0,92,92.0,4.2,4.2,6.7,6.7,2.3,2.3,30.9,30.9,666,666.0
+2026-06-01,KSPCB_Bengaluru_Lakes_2026-06.pdf,1,41,,Devarakere Tank,Jun-2026,12.897833,77.55502,E,29,29.0,192,192.0,2.6,2.6,7.3,7.3,1.5,1.5,30.7,30.7,438,438.0
+2026-06-01,KSPCB_Bengaluru_Lakes_2026-06.pdf,1,42,,Malathahalli Lake,Jun-2026,12.965149,77.495334,D,6,6.0,68,68.0,4.2,4.2,7.7,7.7,3.1,3.1,28.7,28.7,799,799.0
+2026-06-01,KSPCB_Bengaluru_Lakes_2026-06.pdf,1,43,,Hoskere Lake,Jun-2026,12.937598,77.435837,E,17,17.0,168,168.0,1,1.0,6.6,6.6,2.2,2.2,29.8,29.8,575,575.0
+2026-06-01,KSPCB_Bengaluru_Lakes_2026-06.pdf,1,44,,Yelachenahalli Lake,Jun-2026,12.900395,77.565308,D,5,5.0,56,56.0,5.3,5.3,6.8,6.8,1.45,1.45,31,31.0,378,378.0
+2026-06-01,KSPCB_Bengaluru_Lakes_2026-06.pdf,1,45,,Kengeri Tank,Jun-2026,12.916694,77.486671,E,16,16.0,164,164.0,1.2,1.2,7.1,7.1,3.6,3.6,26.9,26.9,931,931.0
+2026-06-01,KSPCB_Bengaluru_Lakes_2026-06.pdf,1,46,,Uttarahalli Doraikere,Jun-2026,12.90751,77.541164,E,90,90.0,304,304.0,0.4,0.4,6.7,6.7,1.7,1.7,28.9,28.9,497,497.0
+2026-06-01,KSPCB_Bengaluru_Lakes_2026-06.pdf,1,47,,Dhorekere Tank,Jun-2026,12.901895,77.550029,D,5,5.0,60,60.0,5.7,5.7,8.2,8.2,1.1,1.1,29.7,29.7,424,424.0
+2026-06-01,KSPCB_Bengaluru_Lakes_2026-06.pdf,1,48,,Jigani Tank,Jun-2026,12.793052,77.635403,D,6,6.0,56,56.0,5.5,5.5,7.6,7.6,5.8,5.8,21,21.0,1426,1426.0
+2026-06-01,KSPCB_Bengaluru_Lakes_2026-06.pdf,1,49,,Benniganahalli Lake,Jun-2026,12.996955,77.667953,E,13,13.0,144,144.0,1.9,1.9,7.1,7.1,1.8,1.8,27,27.0,472,472.0
+2026-06-01,KSPCB_Bengaluru_Lakes_2026-06.pdf,1,50,,Mathikere Tank,Jun-2026,13.034957,77.550552,D,5,5.0,48,48.0,4.2,4.2,7.8,7.8,3.2,3.2,27,27.0,828,828.0
+2026-06-01,KSPCB_Bengaluru_Lakes_2026-06.pdf,1,51,,Gangondanahalli Lake,Jun-2026,13.016906,77.475409,E,90,90.0,304,304.0,0.7,0.7,6.5,6.5,4,4.0,30,30.0,1135,1135.0
+2026-06-01,KSPCB_Bengaluru_Lakes_2026-06.pdf,1,52,,Chikkabanavara Lake,Jun-2026,13.082452,77.506749,D,6,6.0,68,68.0,5,5.0,6.7,6.7,1.6,1.6,30,30.0,440,440.0
+2026-06-01,KSPCB_Bengaluru_Lakes_2026-06.pdf,1,53,,Andhrahalli Lake,Jun-2026,13.011089,77.48633,E,20,20.0,144,144.0,3.2,3.2,6.5,6.5,4.5,4.5,29,29.0,1247,1247.0
+2026-06-01,KSPCB_Bengaluru_Lakes_2026-06.pdf,1,54,,Kachohalli Lake,Jun-2026,13.00012,77.465986,E,39,39.0,280,280.0,0.6,0.6,6.5,6.5,5.1,5.1,33,33.0,1275,1275.0
+2026-06-01,KSPCB_Bengaluru_Lakes_2026-06.pdf,1,55,,Sarakki Lake,Jun-2026,12.899542,77.579895,D,6,6.0,64,64.0,4.2,4.2,7.1,7.1,2.92,2.92,31,31.0,760,760.0
+2026-06-01,KSPCB_Bengaluru_Lakes_2026-06.pdf,1,56,,Nelamangala Lake,Jun-2026,13.081006,77.399543,D,5,5.0,44,44.0,5.5,5.5,7.7,7.7,9,9.0,28,28.0,2160,2160.0
+2026-06-01,KSPCB_Bengaluru_Lakes_2026-06.pdf,1,57,,Abbigere Lake,Jun-2026,13.079588,77.528603,D,7,7.0,72,72.0,4.4,4.4,6.6,6.6,1.8,1.8,30,30.0,438,438.0
+2026-06-01,KSPCB_Bengaluru_Lakes_2026-06.pdf,1,58,,Chelekere Lake,Jun-2026,13.026463,77.6453,E,7,7.0,74,74.0,2.6,2.6,7.8,7.8,2.6,2.6,27,27.0,686,686.0
+2026-06-01,KSPCB_Bengaluru_Lakes_2026-06.pdf,1,59,,Singapura Lake,Jun-2026,13.084724,77.538512,E,5,5.0,54,54.0,3.6,3.6,8,8.0,2.8,2.8,30,30.0,732,732.0
+2026-06-01,KSPCB_Bengaluru_Lakes_2026-06.pdf,1,60,,Narasipura Lake,Jun-2026,13.072139,77.558333,D,4,4.0,48,48.0,5.9,5.9,7.4,7.4,1.8,1.8,30,30.0,472,472.0
+2026-06-01,KSPCB_Bengaluru_Lakes_2026-06.pdf,1,61,,Rachenahalli Lake,Jun-2026,13.06242,77.614212,E,8,8.0,84,84.0,2,2.0,8.1,8.1,4.8,4.8,28,28.0,1238,1238.0
+2026-06-01,KSPCB_Bengaluru_Lakes_2026-06.pdf,1,62,,Kogilu Kere,Jun-2026,13.108177,77.618517,E,9,9.0,90,90.0,2,2.0,7.2,7.2,2.7,2.7,28,28.0,693,693.0
+2026-06-01,KSPCB_Bengaluru_Lakes_2026-06.pdf,1,63,,Viswaneedam Lake,Jun-2026,12.874936,77.336064,E,36,36.0,268,268.0,0.6,0.6,6.5,6.5,2.7,2.7,32,32.0,657,657.0
+2026-06-01,KSPCB_Bengaluru_Lakes_2026-06.pdf,1,64,,Arashinakunte Kere,Jun-2026,12.661463,77.193771,E,56,56.0,260,260.0,0.8,0.8,6.5,6.5,4.1,4.1,29,29.0,1144,1144.0
+2026-06-01,KSPCB_Bengaluru_Lakes_2026-06.pdf,1,65,,Sadaramangala Lake,Jun-2026,12.999495,77.728367,E,27,27.0,220,220.0,2.6,2.6,6.5,6.5,2.5,2.5,26,26.0,612,612.0
+2026-06-01,KSPCB_Bengaluru_Lakes_2026-06.pdf,1,66,,Bhattarahalli Lake,Jun-2026,13.024513,77.708911,E,17,17.0,168,168.0,1.6,1.6,7.3,7.3,3,3.0,27,27.0,780,780.0
+2026-06-01,KSPCB_Bengaluru_Lakes_2026-06.pdf,1,67,,Kundalahalli Lake,Jun-2026,12.969471,77.720501,D,5,5.0,64,64.0,5.9,5.9,6.5,6.5,3.3,3.3,25,25.0,909,909.0
+2026-06-01,KSPCB_Bengaluru_Lakes_2026-06.pdf,1,68,,Kowdhenahalli Tank,Jun-2026,13.012553,77.684723,E,18,18.0,172,172.0,1.7,1.7,7.4,7.4,2.2,2.2,26,26.0,571,571.0
+2026-06-01,KSPCB_Bengaluru_Lakes_2026-06.pdf,1,69,,Garudacharpalya Tank,Jun-2026,12.990298,77.696344,E,42,42.0,232,232.0,1.8,1.8,6.5,6.5,1.7,1.7,27,27.0,502,502.0
+2026-06-01,KSPCB_Bengaluru_Lakes_2026-06.pdf,1,70,,Rampura Lake,Jun-2026,13.045,77.690556,E,15,15.0,140,140.0,2.8,2.8,8.2,8.2,6,6.0,25,25.0,1520,1520.0
+2026-06-01,KSPCB_Bengaluru_Lakes_2026-06.pdf,1,71,,Chinnappanahalli Lake,Jun-2026,12.96589,77.706923,E,13,13.0,124,124.0,3,3.0,7.1,7.1,4.8,4.8,27,27.0,1276,1276.0
+2026-06-01,KSPCB_Bengaluru_Lakes_2026-06.pdf,1,72,,Devarabeesanahalli Lake,Jun-2026,12.923262,77.686892,E,30,30.0,152,152.0,1.7,1.7,8.5,8.5,3.5,3.5,28,28.0,923,923.0
+2026-06-01,KSPCB_Bengaluru_Lakes_2026-06.pdf,1,73,,Vibhuthipura Lake,Jun-2026,12.967863,77.675603,E,21,21.0,160,160.0,2.8,2.8,7.5,7.5,3.9,3.9,25,25.0,973,973.0
+2026-06-01,KSPCB_Bengaluru_Lakes_2026-06.pdf,1,74,,Nallurahalli Lake,Jun-2026,12.974353,77.735542,D,6,6.0,56,56.0,5.6,5.6,6.6,6.6,2.9,2.9,26,26.0,821,821.0
+2026-06-01,KSPCB_Bengaluru_Lakes_2026-06.pdf,1,75,,Pattandur Agrahara Lake,Jun-2026,12.980196,77.738402,D,7,7.0,68,68.0,5.1,5.1,6.9,6.9,5.8,5.8,26,26.0,1609,1609.0
+2026-06-01,KSPCB_Bengaluru_Lakes_2026-06.pdf,1,76,,Seetharampalya Lake,Jun-2026,12.982262,77.713189,E,56,56.0,260,260.0,1.2,1.2,7.3,7.3,3.8,3.8,27,27.0,1109,1109.0
+2026-06-01,KSPCB_Bengaluru_Lakes_2026-06.pdf,1,77,,Devasandra Lake,Jun-2026,13.002584,77.704595,E,12,12.0,140,140.0,2.2,2.2,7.6,7.6,1.6,1.6,28,28.0,429,429.0
+2026-06-01,KSPCB_Bengaluru_Lakes_2026-06.pdf,1,78,,Sheelavanta-Whitefield Lake,Jun-2026,12.964,77.741667,E,12,12.0,120,120.0,2.5,2.5,6.9,6.9,2.3,2.3,28,28.0,618,618.0
+2026-06-01,KSPCB_Bengaluru_Lakes_2026-06.pdf,1,79,,Doddakannehalli Lake,Jun-2026,12.912238,77.693333,D,5,5.0,56,56.0,5.6,5.6,8,8.0,3.8,3.8,28,28.0,1039,1039.0
+2026-06-01,KSPCB_Bengaluru_Lakes_2026-06.pdf,1,80,,Kasavanahalli Lake,Jun-2026,12.903816,77.667176,D,5,5.0,52,52.0,5.6,5.6,7.6,7.6,4.3,4.3,28,28.0,1130,1130.0
+2026-06-01,KSPCB_Bengaluru_Lakes_2026-06.pdf,1,81,,Rayasandra Lake,Jun-2026,12.870364,77.677283,E,31,31.0,208,208.0,2.8,2.8,6.8,6.8,8.14,8.14,20,20.0,2120,2120.0
+2026-06-01,KSPCB_Bengaluru_Lakes_2026-06.pdf,1,82,,Chandapura Lake,Jun-2026,12.805571,77.704791,E,28,28.0,192,192.0,3.5,3.5,7,7.0,9.44,9.44,24,24.0,2460,2460.0
+2026-06-01,KSPCB_Bengaluru_Lakes_2026-06.pdf,2,2,,Ullalu Lake,Jun-2026,12.960692,77.48058,E,16,16.0,160,160.0,1.3,1.3,6.7,6.7,1.4,1.4,29.4,29.4,370,370.0
+2026-06-01,KSPCB_Bengaluru_Lakes_2026-06.pdf,2,3,,Sompura Lake,Jun-2026,12.874737,77.498511,D,5,5.0,56,56.0,5.1,5.1,7.8,7.8,4.58,4.58,26.5,26.5,1192,1192.0
+2026-06-01,KSPCB_Bengaluru_Lakes_2026-06.pdf,2,4,,Gubbalal Lake,Jun-2026,12.880667,77.539722,E,56,56.0,260,260.0,1,1.0,6.5,6.5,1.6,1.6,28.4,28.4,459,459.0
+2026-06-01,KSPCB_Bengaluru_Lakes_2026-06.pdf,2,5,,Hosakerehalli Lake,Jun-2026,12.925621,77.534005,E,27,27.0,208,208.0,1,1.0,6.5,6.5,1.9,1.9,27.6,27.6,567,567.0
+2026-06-01,KSPCB_Bengaluru_Lakes_2026-06.pdf,2,6,,Chinnakurchi Kere,Jun-2026,12.819102,77.465121,E,11,11.0,112,112.0,2.5,2.5,6.5,6.5,0.78,0.78,28.7,28.7,202,202.0
+2026-06-01,KSPCB_Bengaluru_Lakes_2026-06.pdf,2,7,,Machohalli Lake,Jun-2026,13.012473,77.454819,E,44,44.0,300,300.0,0.6,0.6,6.6,6.6,7.7,7.7,33,33.0,1898,1898.0
+2026-06-01,KSPCB_Bengaluru_Lakes_2026-06.pdf,2,8,,Doddabidarakallu Lake,Jun-2026,13.043337,77.495637,E,42,42.0,232,232.0,0.9,0.9,6.5,6.5,2,2.0,30,30.0,528,528.0
+2026-06-01,KSPCB_Bengaluru_Lakes_2026-06.pdf,2,9,,Kammagondanahalli Lake,Jun-2026,13.068814,77.525008,D,5,5.0,56,56.0,5.5,5.5,6.5,6.5,1.6,1.6,30,30.0,435,435.0
+2026-06-01,KSPCB_Bengaluru_Lakes_2026-06.pdf,2,10,,Basavanapura Lake,Jun-2026,12.844669,77.588939,D,4,4.0,48,48.0,5.4,5.4,7.6,7.6,0.84,0.84,28,28.0,456,456.0
+2026-06-01,KSPCB_Bengaluru_Lakes_2026-06.pdf,2,11,,Kodi Singasandra Lake,Jun-2026,12.877959,77.641832,D,4,4.0,40,40.0,6.1,6.1,7.6,7.6,2.1,2.1,28,28.0,518,518.0
+2026-06-01,KSPCB_Bengaluru_Lakes_2026-06.pdf,2,12,,Kothanuru Lake,Jun-2026,12.873691,77.579472,D,9,9.0,92,92.0,4.9,4.9,7.8,7.8,2.2,2.2,28,28.0,631,631.0
+2026-06-01,KSPCB_Bengaluru_Lakes_2026-06.pdf,2,13,,Mangamanapalya Lake (Swarana Kunte),Jun-2026,12.902831,77.638852,D,9,9.0,88,88.0,4.7,4.7,8,8.0,3.7,3.7,28,28.0,910,910.0
+2026-06-01,KSPCB_Bengaluru_Lakes_2026-06.pdf,2,14,,"Kannahalli Lake Kannahalli, Bengaluru",Jun-2026,12.96873,77.46087,E,35,35.0,256,256.0,0.5,0.5,6.7,6.7,7.6,7.6,32,32.0,1872,1872.0
+2026-06-01,KSPCB_Bengaluru_Lakes_2026-06.pdf,2,15,,"Hoodi (Rajapalya Lake) Itpl Main Road, Near Hoodi,Bengaluru",Jun-2026,12.9867,77.7227,D,7,7.0,72,72.0,5.3,5.3,7.4,7.4,2.9,2.9,26,26.0,812,812.0
+2026-06-01,KSPCB_Bengaluru_Lakes_2026-06.pdf,2,16,,"Munekolalu Lake ,Marathahalli, East Taluka ,Bengaluru",Jun-2026,12.9609,77.7083,E,40,40.0,144,144.0,1.2,1.2,7.2,7.2,4.9,4.9,25,25.0,1290,1290.0
+2026-06-01,KSPCB_Bengaluru_Lakes_2026-06.pdf,2,17,,"Mahadevpuraâ Lake, K. R. Puram , Bangalore East Taluka",Jun-2026,12.9874,77.6917,E,30,30.0,220,220.0,1.4,1.4,8.2,8.2,1.9,1.9,25,25.0,531,531.0
+2026-06-01,KSPCB_Bengaluru_Lakes_2026-06.pdf,2,18,,"Segehalli Lake Baavanapura Road Battarahalli , Bangalore East",Jun-2026,13.0167,77.7129,E,19,19.0,200,200.0,1.1,1.1,6.9,6.9,4,4.0,28,28.0,1043,1043.0
+2026-06-01,KSPCB_Bengaluru_Lakes_2026-06.pdf,2,19,,"Kannamangala Lake Hoskote Main Road , Bengalore",Jun-2026,13.0279,77.7742,D,5,5.0,56,56.0,5.7,5.7,7.3,7.3,3.4,3.4,26,26.0,904,904.0
+2026-06-01,KSPCB_Bengaluru_Lakes_2026-06.pdf,2,20,,Kannur Lake Near By Hennur Road Bengalore,Jun-2026,13.1012,77.6532,E,59,59.0,356,356.0,1.2,1.2,8,8.0,50.06,50.06,25,25.0,13040,13040.0
+2026-06-01,KSPCB_Bengaluru_Lakes_2026-06.pdf,2,21,,"Basavanapura Lake Ayyappa Nagr Main Road , K. R. Puram , Bengaluru",Jun-2026,13.0097,77.71278,E,11,11.0,136,136.0,3.2,3.2,7.5,7.5,1.7,1.7,28,28.0,430,430.0
+2026-06-01,KSPCB_Bengaluru_Lakes_2026-06.pdf,2,22,,"Doddakallasandra Lake,Bengaluru",Jun-2026,12.881283,77.56179,D,8,8.0,88,88.0,4.8,4.8,7.6,7.6,2.5,2.5,28,28.0,635,635.0
+2026-06-01,KSPCB_Bengaluru_Lakes_2026-06.pdf,2,23,,"Byrasandra Upper Lake,Bengaluru",Jun-2026,12.554835,77.354549,E,20,20.0,144,144.0,2.8,2.8,7,7.0,2.1,2.1,31,31.0,603,603.0
+2026-06-01,KSPCB_Bengaluru_Lakes_2026-06.pdf,2,24,,"Soulkere, Kaikondrahalli Vill,Bengaluru",Jun-2026,12.917471,77.67881,D,5,5.0,52,52.0,5.6,5.6,7.7,7.7,4.3,4.3,28,28.0,1144,1144.0
+2026-06-01,KSPCB_Bengaluru_Lakes_2026-06.pdf,2,25,,"Kudlu Doddakere, Kudlu Vill,Bengaluru",Jun-2026,12.886024,77.66597,D,6,6.0,64,64.0,5.4,5.4,8.2,8.2,4,4.0,28,28.0,1120,1120.0
+2026-06-01,KSPCB_Bengaluru_Lakes_2026-06.pdf,2,26,,"Kudlu Chikkakere, Bgp Layout Kudlu Vill ,Bengaluru",Jun-2026,12.893066,77.655959,D,6,6.0,68,68.0,5.3,5.3,8.2,8.2,4.3,4.3,28,28.0,1133,1133.0
+2026-06-01,KSPCB_Bengaluru_Lakes_2026-06.pdf,2,27,,"Doddathogur Lake , Doddathoguru Vill,Bengaluru",Jun-2026,12.850254,77.645186,D,4,4.0,44,44.0,6,6.0,7.5,7.5,2,2.0,28,28.0,504,504.0
+2026-06-01,KSPCB_Bengaluru_Lakes_2026-06.pdf,2,28,,"Anjanapura Lake ( Avala Halli Lake) Anjanapura,Bengaluru",Jun-2026,12.866965,77.565735,D,6,6.0,68,68.0,5.3,5.3,7.4,7.4,2.2,2.2,28,28.0,628,628.0
+2026-06-01,KSPCB_Bengaluru_Lakes_2026-06.pdf,2,29,,"Chunchaghatta Lake, Chunchaghatta Phase 7, J P Nagar, Bengaluru",Jun-2026,"""12.88 6957""","""77.57 537""",D,7,7.0,76,76.0,5,5.0,7.2,7.2,2,2.0,28,28.0,504,504.0
+2026-06-01,KSPCB_Bengaluru_Lakes_2026-06.pdf,2,30,,"Kembhatahali Lake-66, Kothannur, 1St Phase , Bengaluru",Jun-2026,"""12.85 7679""","""77.57 6915""",D,7,7.0,72,72.0,5,5.0,6.9,6.9,1.8,1.8,28,28.0,477,477.0
+2026-06-01,KSPCB_Bengaluru_Lakes_2026-06.pdf,2,31,,"Doddakammanahalli Lake, Doddakammanahalli Phase2, Tejaswini Nagar",Jun-2026,"""12.85 471""","""77.60 3625""",D,6,6.0,64,64.0,5.5,5.5,8.1,8.1,1.8,1.8,28,28.0,451,451.0
+2026-06-01,KSPCB_Bengaluru_Lakes_2026-06.pdf,2,32,,"Basspura Lake, Aishwarya Crystal Layout, Begur, Bengaluru",Jun-2026,"""12.86 9068""","""77.64 4611""",D,4,4.0,40,40.0,6.1,6.1,7.3,7.3,2.4,2.4,28,28.0,589,589.0
+2026-06-01,KSPCB_Bengaluru_Lakes_2026-06.pdf,2,33,,"Lower Amblipura Lake, Pwd Quarters,1St Sector, Hsr Layout Bengaluru",Jun-2026,"""12.91 6873""","""77.66 5277""",E,25,25.0,180,180.0,1.2,1.2,7.7,7.7,3.7,3.7,28,28.0,920,920.0
+2026-06-01,KSPCB_Bengaluru_Lakes_2026-06.pdf,2,34,,"Bhoganhalli Lake, Bhoganhalli,, Bengaluru",Jun-2026,"""12.92 429""","""77.69 9344""",E,19,19.0,136,136.0,2,2.0,8,8.0,5.1,5.1,28,28.0,1262,1262.0
+2026-06-01,KSPCB_Bengaluru_Lakes_2026-06.pdf,2,35,,"Parappana Agrahara Chikka Kere, Near Central Jail, Sai Sree Layout Parappana Agrahara,",Jun-2026,"""12.87 8062""","""77.66 8637""",D,6,6.0,68,68.0,5.3,5.3,8.1,8.1,4,4.0,28,28.0,1040,1040.0
+2026-06-01,KSPCB_Bengaluru_Lakes_2026-06.pdf,2,36,,"Vittasandra Lake, Vittasandra,",Jun-2026,"""12.85 4362""","""77.63 3857""",D,6,6.0,60,60.0,5.5,5.5,7.4,7.4,7.2,7.2,28,28.0,1793,1793.0
+2026-06-01,KSPCB_Bengaluru_Lakes_2026-06.pdf,2,37,,"Akshyanagara Lake, Akshyanagara West, Bengaluru",Jun-2026,"""12.87 1633""","""77.61 4944""",D,5,5.0,48,48.0,4.9,4.9,7.2,7.2,2.4,2.4,28,28.0,589,589.0
+2026-06-01,KSPCB_Bengaluru_Lakes_2026-06.pdf,2,38,,"Yallenahalli Lake, Begur-Koppa Rd, Akshayanagara, Bengaluru",Jun-2026,"""12.86 6293""","""77.61 4589""",D,4,4.0,44,44.0,6,6.0,7.6,7.6,2,2.0,28,28.0,509,509.0
+2026-06-01,KSPCB_Bengaluru_Lakes_2026-06.pdf,2,39,,Doddagubbi Lake,Jun-2026,"""13.07 4598""","""77.67 2604""",E,34,34.0,180,180.0,1.8,1.8,8,8.0,21,21.0,25,25.0,5500,5500.0
+2026-06-01,KSPCB_Bengaluru_Lakes_2026-06.pdf,2,40,,Chikkagubi Lake,Jun-2026,"""13.08 7485""","""77.66 5332""",E,57,57.0,392,392.0,1.3,1.3,8.2,8.2,42.11,42.11,25,25.0,10970,10970.0
+2026-06-01,KSPCB_Bengaluru_Lakes_2026-06.pdf,2,41,,Vijanapura Lake,Jun-2026,"""13.00 9167""","""77.67 6764""",E,11,11.0,140,140.0,2.3,2.3,8.2,8.2,1.6,1.6,26,26.0,432,432.0
+2026-06-01,KSPCB_Bengaluru_Lakes_2026-06.pdf,2,42,,Cheemasandra,Jun-2026,"""13.04 4000""","""77.74 0272""",E,16,16.0,152,152.0,3,3.0,6.5,6.5,8.48,8.48,25,25.0,2210,2210.0
+2026-06-01,KSPCB_Bengaluru_Lakes_2026-06.pdf,2,43,,Leghumenahalli Lake,Jun-2026,"""13.07 31""","""77.75 573""",D,6,6.0,64,64.0,5.1,5.1,7.2,7.2,3.5,3.5,26,26.0,905,905.0
+2026-06-01,KSPCB_Bengaluru_Lakes_2026-06.pdf,2,44,,Varanasi Lake,Jun-2026,"""13.02 7121""","""77.68 6976""",E,12,12.0,104,104.0,3.5,3.5,6.5,6.5,1.87,1.87,27,27.0,486,486.0
+2026-06-01,KSPCB_Bengaluru_Lakes_2026-06.pdf,2,45,,Gangashetty Lake,Jun-2026,"""13.00 502""","""77.69 3716""",E,12,12.0,108,108.0,3.6,3.6,6.9,6.9,4.32,4.32,27,27.0,1125,1125.0
+2026-06-01,KSPCB_Bengaluru_Lakes_2026-06.pdf,2,46,,Panathur Lake,Jun-2026,"""12.93 252""","""77.70 6813""",E,10,10.0,108,108.0,3.4,3.4,7.1,7.1,4.6,4.6,25,25.0,1272,1272.0
+2026-06-01,KSPCB_Bengaluru_Lakes_2026-06.pdf,2,47,,Garudacharpalya Lake-2,Jun-2026,"""12.98 6692""","""77.69 7785""",D,6,6.0,52,52.0,5.4,5.4,8.2,8.2,1.9,1.9,27,27.0,535,535.0
+2026-06-01,KSPCB_Bengaluru_Lakes_2026-06.pdf,2,48,,Mahadevapura Lake-2,Jun-2026,"""12.97 5948""","""77.68 9396""",E,28,28.0,212,212.0,2,2.0,6.5,6.5,1.7,1.7,25,25.0,398,398.0
+2026-06-01,KSPCB_Bengaluru_Lakes_2026-06.pdf,2,49,,B- Narayannapura Lake-2,Jun-2026,"""12.99 6322""","""77.68 2721""",D,7,7.0,80,80.0,5,5.0,6.8,6.8,1.6,1.6,25,25.0,392,392.0
+2026-06-01,KSPCB_Bengaluru_Lakes_2026-06.pdf,2,50,,Halnayakanahalli Lake,Jun-2026,"""12.89 9842""","""77.69 1732""",D,10,10.0,92,92.0,4.6,4.6,7,7.0,6.1,6.1,25,25.0,1594,1594.0

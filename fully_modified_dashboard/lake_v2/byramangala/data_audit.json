@@ -1,0 +1,25 @@
+{
+  "station": "BYRAMANGALA TANK",
+  "reported_coordinates": [
+    12.803496,
+    77.398553
+  ],
+  "sample_records": 46,
+  "measured_bod_records": 44,
+  "missing_bod_records": 2,
+  "first_sample": "2018-01-11 08:30:00",
+  "last_sample": "2021-12-14 08:30:00",
+  "measured_bod_with_do": 44,
+  "measured_bod_with_ph": 44,
+  "measured_bod_with_conductivity": 44,
+  "measured_bod_with_cod": 0,
+  "chart_estimates": 57,
+  "chart_missing_months": 3,
+  "overlap_comparable_months": 20,
+  "overlap_abs_difference_gt_2_mgl": 1,
+  "notes": [
+    "No station identity claim between CPCB tank point and dam outlet chart; not merged.",
+    "The chart is approximate; excluded from training until source table and matching station are verified.",
+    "Academic measurements are reference evidence only, not dated monthly series."
+  ]
+}

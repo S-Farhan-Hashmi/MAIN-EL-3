@@ -1,0 +1,11 @@
+{
+  "retrieved_on": "2026-11-29",
+  "bounds_lon_lat": [77.02, 12.4, 77.88, 13.25],
+  "files": {
+    "regional_chirps_monthly.csv": {"source": "https://data.chc.ucsb.edu/products/CHIRPS/v3.0/monthly/global/cogs/", "period": "2005-01 to 2026-10", "months": 262, "pixel_months": 75718, "sha256_as_generated": "f49773091ca9e7d5899869500de646e43b1f6f0ccaedb37cec776e79d684e3cf"},
+    "dem_n12.tif": {"source": "https://copernicus-dem-30m.s3.amazonaws.com/Copernicus_DSM_COG_10_N12_00_E077_00_DEM/Copernicus_DSM_COG_10_N12_00_E077_00_DEM.tif", "sha256": "81116d717f4da3a47c0020698ea953f0b309acb41a138975e2e43914d6c73d40"},
+    "dem_n13.tif": {"source": "https://copernicus-dem-30m.s3.amazonaws.com/Copernicus_DSM_COG_10_N13_00_E077_00_DEM/Copernicus_DSM_COG_10_N13_00_E077_00_DEM.tif", "sha256": "761ed8aa22648f0ea943784c755760cf352d6d8bb589c754016096d39561c3e5"},
+    "worldcover_2021.tif": {"source": "https://esa-worldcover.s3.eu-central-1.amazonaws.com/v200/2021/map/ESA_WorldCover_10m_2021_v200_N12E075_Map.tif", "sha256": "a17802056b226fc67fa0bfd6d92fb6fd42550e135d87115be23eca96deb8a9a9"}
+  },
+  "unavailable": {"SoilGrids clay and sand 5-15 cm": "Official WCS service returned HTTP 400, including server-side GDAL ZIPDecode error; no soil feature used."}
+}

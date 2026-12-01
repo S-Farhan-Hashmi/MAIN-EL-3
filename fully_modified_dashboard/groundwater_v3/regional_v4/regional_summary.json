@@ -1,0 +1,1345 @@
+{
+  "as_of": "2026-11-29",
+  "rainfall_through": "2026-10-31",
+  "training_bounds": {
+    "lat_min": 12.4,
+    "lat_max": 13.25,
+    "lon_min": 77.02,
+    "lon_max": 77.88
+  },
+  "training_districts": [
+    "Bangalore Rural",
+    "Bangalore Urban",
+    "Bengaluru Rural",
+    "Bengaluru Urban",
+    "Ramanagara"
+  ],
+  "region_selection": "Nearby Bengaluru Urban/Rural and Ramanagara districts approximating comparable regional hard-rock settings; not site-level aquifer equivalence. No outside predictions exposed.",
+  "model": "forest",
+  "promoted": true,
+  "regional_label_rows": 14586,
+  "regional_stations": 250,
+  "local_label_rows": 1020,
+  "all_label_rows": 15606,
+  "station_series": 280,
+  "training_features": [
+    "lat",
+    "lon",
+    "sin_month",
+    "cos_month",
+    "rain1_mm",
+    "rain1_ratio",
+    "rain3_mm",
+    "rain3_ratio",
+    "rain6_mm",
+    "rain6_ratio",
+    "rain12_mm",
+    "rain12_ratio",
+    "elevation_m",
+    "terrain_relief_m",
+    "terrain_sd_m",
+    "built_fraction",
+    "crop_fraction",
+    "tree_fraction",
+    "water_fraction",
+    "vegetation_fraction"
+  ],
+  "development": {
+    "logistic": {
+      "n": 257,
+      "accuracy": 0.7392996108949417,
+      "macro_f1": 0.37984481681164145,
+      "balanced_accuracy": 0.375830908930618,
+      "confusion_matrix": [
+        [
+          183,
+          9,
+          7
+        ],
+        [
+          15,
+          1,
+          4
+        ],
+        [
+          25,
+          7,
+          6
+        ]
+      ]
+    },
+    "forest": {
+      "n": 257,
+      "accuracy": 0.7821011673151751,
+      "macro_f1": 0.44261347741478346,
+      "balanced_accuracy": 0.42344177025478275,
+      "confusion_matrix": [
+        [
+          191,
+          6,
+          2
+        ],
+        [
+          14,
+          2,
+          4
+        ],
+        [
+          29,
+          1,
+          8
+        ]
+      ]
+    },
+    "extra_trees": {
+      "n": 257,
+      "accuracy": 0.7704280155642024,
+      "macro_f1": 0.4339284769392296,
+      "balanced_accuracy": 0.41841664462664196,
+      "confusion_matrix": [
+        [
+          188,
+          6,
+          5
+        ],
+        [
+          15,
+          2,
+          3
+        ],
+        [
+          27,
+          3,
+          8
+        ]
+      ]
+    },
+    "gradient_boost": {
+      "n": 257,
+      "accuracy": 0.7626459143968871,
+      "macro_f1": 0.3838242169237962,
+      "balanced_accuracy": 0.37878427223838496,
+      "confusion_matrix": [
+        [
+          190,
+          8,
+          1
+        ],
+        [
+          17,
+          1,
+          2
+        ],
+        [
+          31,
+          2,
+          5
+        ]
+      ]
+    },
+    "depth_index_regression": {
+      "n": 257,
+      "accuracy": 0.7392996108949417,
+      "macro_f1": 0.376466390115527,
+      "balanced_accuracy": 0.42319932998324955,
+      "confusion_matrix": [
+        [
+          183,
+          16,
+          0
+        ],
+        [
+          13,
+          7,
+          0
+        ],
+        [
+          28,
+          10,
+          0
+        ]
+      ]
+    }
+  },
+  "matched_test": {
+    "n": 285,
+    "accuracy": 0.47368421052631576,
+    "macro_f1": 0.37655997136028585,
+    "balanced_accuracy": 0.43404109118394835,
+    "confusion_matrix": [
+      [
+        100,
+        24,
+        72
+      ],
+      [
+        12,
+        7,
+        26
+      ],
+      [
+        13,
+        3,
+        28
+      ]
+    ]
+  },
+  "previous_matched_test": {
+    "n": 285,
+    "accuracy": 0.3298245614035088,
+    "macro_f1": 0.2911428440840205,
+    "balanced_accuracy": 0.3498694427265856,
+    "confusion_matrix": [
+      [
+        61,
+        80,
+        55
+      ],
+      [
+        12,
+        23,
+        10
+      ],
+      [
+        17,
+        17,
+        10
+      ]
+    ]
+  },
+  "majority_baseline": {
+    "n": 285,
+    "accuracy": 0.6877192982456141,
+    "macro_f1": 0.27165627165627165,
+    "balanced_accuracy": 0.3333333333333333,
+    "confusion_matrix": [
+      [
+        196,
+        0,
+        0
+      ],
+      [
+        45,
+        0,
+        0
+      ],
+      [
+        44,
+        0,
+        0
+      ]
+    ]
+  },
+  "matched_test_rows": 285,
+  "original_test_rows": 285,
+  "test_watersheds": 13,
+  "source_audit": [
+    {
+      "file": "kgwa_1971_2020.csv",
+      "raw_rows": 404758,
+      "regional_filtered_rows": 11099,
+      "regional_stations": 58
+    },
+    {
+      "file": "kgwa_2021_2025.csv",
+      "raw_rows": 124384,
+      "regional_filtered_rows": 7842,
+      "regional_stations": 165
+    },
+    {
+      "file": "cgwb_1991_2020.csv",
+      "raw_rows": 104781,
+      "regional_filtered_rows": 4428,
+      "regional_stations": 118
+    },
+    {
+      "file": "cgwb_2021_2025.csv",
+      "raw_rows": 18851,
+      "regional_filtered_rows": 742,
+      "regional_stations": 94
+    }
+  ],
+  "sources": {
+    "rainfall": "CHIRPS v3 monthly COG, regional exact grid windows 2005\u20132026",
+    "land_cover": "ESA WorldCover 2021 v200, 1 km neighbourhood fractions",
+    "terrain": "Copernicus DEM GLO-30, 1 km neighbourhood elevation/relief",
+    "soil": null,
+    "groundwater": "NWDP CGWB quarterly and KGWA monthly pre-2026 archives; no newly fabricated stress labels."
+  },
+  "zones": {
+    "05-ARK-VV-01": {
+      "class": "elevated",
+      "basis": "local_model_nowcast",
+      "model": "persistence",
+      "local_forecast": {
+        "sensor": "Rajarajeshwari Nagara Pattanagere",
+        "watershed_id": "05-ARK-VV-01",
+        "source": "new_standardized_temporal_extension",
+        "model": "persistence",
+        "origin_date": "2026-10-30",
+        "target_date": "2026-11-29",
+        "q50_m": 17.77,
+        "q10_m": 16.3892,
+        "q90_m": 19.1508,
+        "p75_m": 16.0435,
+        "p90_m": 17.4578,
+        "threshold_rule": "same_month_prior_daily_depth",
+        "class": "elevated",
+        "interval_crosses_class": true,
+        "challenger_model": "ridge_rain",
+        "challenger_depth_m": 18.081416807191903,
+        "challenger_class": "elevated",
+        "lat": 12.92,
+        "lon": 77.52
+      },
+      "local_forecasts": [
+        {
+          "sensor": "010316",
+          "watershed_id": "05-ARK-VV-01",
+          "source": "existing_refined_hybrid",
+          "model": "persistence",
+          "origin_date": "2026-10-30",
+          "target_date": "2026-11-29",
+          "q50_m": 17.77,
+          "q10_m": 15.901,
+          "q90_m": 19.639,
+          "p75_m": 17.743125,
+          "p90_m": 17.82945,
+          "threshold_rule": "limited_station_history_fallback",
+          "class": "watch",
+          "interval_crosses_class": true,
+          "challenger_model": "hgb_rain",
+          "challenger_depth_m": 17.564161955901834,
+          "challenger_class": "normal",
+          "lat": 12.92915,
+          "lon": 77.51733
+        },
+        {
+          "sensor": "Rajarajeshwari Nagara Pattanagere",
+          "watershed_id": "05-ARK-VV-01",
+          "source": "new_standardized_temporal_extension",
+          "model": "persistence",
+          "origin_date": "2026-10-30",
+          "target_date": "2026-11-29",
+          "q50_m": 17.77,
+          "q10_m": 16.3892,
+          "q90_m": 19.1508,
+          "p75_m": 16.0435,
+          "p90_m": 17.4578,
+          "threshold_rule": "same_month_prior_daily_depth",
+          "class": "elevated",
+          "interval_crosses_class": true,
+          "challenger_model": "ridge_rain",
+          "challenger_depth_m": 18.081416807191903,
+          "challenger_class": "elevated",
+          "lat": 12.92,
+          "lon": 77.52
+        }
+      ],
+      "spatial_class": "elevated",
+      "spatial_scores": {
+        "elevated": 0.4467158585574036,
+        "normal": 0.23148077321913096,
+        "watch": 0.32180336822346584
+      },
+      "official_stress": "unknown",
+      "observed_signal": "elevated",
+      "features": {
+        "lat": 12.947588153641544,
+        "lon": 77.53970436548563,
+        "sin_month": -0.5000000000000004,
+        "cos_month": 0.8660254037844384,
+        "ahp_recharge": 66.7,
+        "ahp_risk": 81.7,
+        "rain1_ratio": 0.8016252111683768,
+        "rain3_ratio": 0.8726676149572735,
+        "rain6_ratio": 0.758712413830944
+      },
+      "confidence": "provisional local model",
+      "predicted_depth_index": null,
+      "regional_features": {
+        "lat": 12.947588153641544,
+        "lon": 77.53970436548563,
+        "sin_month": -0.5000000000000004,
+        "cos_month": 0.8660254037844384,
+        "rain1_mm": 143.87730407714844,
+        "rain1_ratio": 0.8106244438808626,
+        "rain3_mm": 460.05178833007807,
+        "rain3_ratio": 0.8875448622966893,
+        "rain6_mm": 727.350715637207,
+        "rain6_ratio": 0.7624675918346951,
+        "rain12_mm": 812.15184738487,
+        "rain12_ratio": 0.7185837577170031,
+        "elevation_m": 843.83447265625,
+        "terrain_relief_m": 81.6082763671875,
+        "terrain_sd_m": 14.993106842041016,
+        "built_fraction": 0.85335219478738,
+        "crop_fraction": 0.024155521262002745,
+        "tree_fraction": 0.09128515089163237,
+        "water_fraction": 0.0011145404663923182,
+        "vegetation_fraction": 0.11556927297668039
+      },
+      "previous_spatial_class": "elevated"
+    },
+    "05-ARK-VV-02": {
+      "class": "elevated",
+      "basis": "regional_spatial_model",
+      "model": "forest",
+      "local_forecast": null,
+      "local_forecasts": [],
+      "spatial_class": "elevated",
+      "spatial_scores": {
+        "elevated": 0.40301556681597617,
+        "normal": 0.25206605042225044,
+        "watch": 0.34491838276177406
+      },
+      "official_stress": "unknown",
+      "observed_signal": "unknown",
+      "features": {
+        "lat": 12.898792464896491,
+        "lon": 77.5390843899626,
+        "sin_month": -0.5000000000000004,
+        "cos_month": 0.8660254037844384,
+        "ahp_recharge": 80.2,
+        "ahp_risk": 82.4,
+        "rain1_ratio": 0.7865773104728607,
+        "rain3_ratio": 0.8328301212143085,
+        "rain6_ratio": 0.7517402833461228
+      },
+      "confidence": "regional research estimate; not verified",
+      "predicted_depth_index": null,
+      "regional_features": {
+        "lat": 12.898792464896491,
+        "lon": 77.5390843899626,
+        "sin_month": -0.5000000000000004,
+        "cos_month": 0.8660254037844384,
+        "rain1_mm": 145.44398498535156,
+        "rain1_ratio": 0.8075765384514041,
+        "rain3_mm": 440.1502838134764,
+        "rain3_ratio": 0.8391770018686331,
+        "rain6_mm": 719.1290950775146,
+        "rain6_ratio": 0.7495282730611335,
+        "rain12_mm": 801.802072763443,
+        "rain12_ratio": 0.7166183775643575,
+        "elevation_m": 841.1040649414062,
+        "terrain_relief_m": 76.1163330078125,
+        "terrain_sd_m": 12.384044647216797,
+        "built_fraction": 0.6160622427983539,
+        "crop_fraction": 0.09664351851851852,
+        "tree_fraction": 0.17448988340192043,
+        "water_fraction": 0.0020147462277091905,
+        "vegetation_fraction": 0.2762345679012346
+      },
+      "previous_spatial_class": "elevated"
+    },
+    "05-ARK-VV-03": {
+      "class": "elevated",
+      "basis": "regional_spatial_model",
+      "model": "forest",
+      "local_forecast": null,
+      "local_forecasts": [],
+      "spatial_class": "elevated",
+      "spatial_scores": {
+        "elevated": 0.4634680540993219,
+        "normal": 0.22661431303902257,
+        "watch": 0.309917632861656
+      },
+      "official_stress": "unknown",
+      "observed_signal": "unknown",
+      "features": {
+        "lat": 12.917202564964443,
+        "lon": 77.48691091917544,
+        "sin_month": -0.5000000000000004,
+        "cos_month": 0.8660254037844384,
+        "ahp_recharge": 65.3,
+        "ahp_risk": 80.9,
+        "rain1_ratio": 0.7620754342366518,
+        "rain3_ratio": 0.7970854905617101,
+        "rain6_ratio": 0.7485057792382046
+      },
+      "confidence": "regional research estimate; not verified",
+      "predicted_depth_index": null,
+      "regional_features": {
+        "lat": 12.917202564964443,
+        "lon": 77.48691091917544,
+        "sin_month": -0.5000000000000004,
+        "cos_month": 0.8660254037844384,
+        "rain1_mm": 146.8289794921875,
+        "rain1_ratio": 0.7511747028582563,
+        "rain3_mm": 422.99404144287104,
+        "rain3_ratio": 0.8021413101376755,
+        "rain6_mm": 689.6583042144775,
+        "rain6_ratio": 0.7462103354418158,
+        "rain12_mm": 764.0944411754608,
+        "rain12_ratio": 0.682703163754822,
+        "elevation_m": 790.5831909179688,
+        "terrain_relief_m": 43.31414794921875,
+        "terrain_sd_m": 9.191375732421875,
+        "built_fraction": 0.659122085048011,
+        "crop_fraction": 0.04822530864197531,
+        "tree_fraction": 0.2472565157750343,
+        "water_fraction": 0.005294067215363511,
+        "vegetation_fraction": 0.2835433813443073
+      },
+      "previous_spatial_class": "elevated"
+    },
+    "05-ARK-VV-04": {
+      "class": "elevated",
+      "basis": "regional_spatial_model",
+      "model": "forest",
+      "local_forecast": null,
+      "local_forecasts": [],
+      "spatial_class": "elevated",
+      "spatial_scores": {
+        "elevated": 0.3900584622338632,
+        "normal": 0.2749927754641226,
+        "watch": 0.33494876230201415
+      },
+      "official_stress": "unknown",
+      "observed_signal": "unknown",
+      "features": {
+        "lat": 12.942053564168404,
+        "lon": 77.46044943191609,
+        "sin_month": -0.5000000000000004,
+        "cos_month": 0.8660254037844384,
+        "ahp_recharge": 51.3,
+        "ahp_risk": 58.4,
+        "rain1_ratio": 0.7620754342366518,
+        "rain3_ratio": 0.7970854905617101,
+        "rain6_ratio": 0.7485057792382046
+      },
+      "confidence": "regional research estimate; not verified",
+      "predicted_depth_index": null,
+      "regional_features": {
+        "lat": 12.942053564168404,
+        "lon": 77.46044943191609,
+        "sin_month": -0.5000000000000004,
+        "cos_month": 0.8660254037844384,
+        "rain1_mm": 146.8289794921875,
+        "rain1_ratio": 0.7511747028582563,
+        "rain3_mm": 422.99404144287104,
+        "rain3_ratio": 0.8021413101376755,
+        "rain6_mm": 689.6583042144775,
+        "rain6_ratio": 0.7462103354418158,
+        "rain12_mm": 764.0944411754608,
+        "rain12_ratio": 0.682703163754822,
+        "elevation_m": 809.3096313476562,
+        "terrain_relief_m": 49.6143798828125,
+        "terrain_sd_m": 9.821420669555664,
+        "built_fraction": 0.1902434842249657,
+        "crop_fraction": 0.272355109739369,
+        "tree_fraction": 0.16765260631001372,
+        "water_fraction": 0.056884430727023316,
+        "vegetation_fraction": 0.47642318244170095
+      },
+      "previous_spatial_class": "elevated"
+    },
+    "05-ARK-VV-05": {
+      "class": "elevated",
+      "basis": "regional_spatial_model",
+      "model": "forest",
+      "local_forecast": null,
+      "local_forecasts": [],
+      "spatial_class": "elevated",
+      "spatial_scores": {
+        "elevated": 0.47370410400181984,
+        "normal": 0.22795712145019137,
+        "watch": 0.29833877454798824
+      },
+      "official_stress": "unknown",
+      "observed_signal": "unknown",
+      "features": {
+        "lat": 12.833952803624017,
+        "lon": 77.54077333481968,
+        "sin_month": -0.5000000000000004,
+        "cos_month": 0.8660254037844384,
+        "ahp_recharge": 55.1,
+        "ahp_risk": 58.5,
+        "rain1_ratio": 0.7767445047698959,
+        "rain3_ratio": 0.807587712500456,
+        "rain6_ratio": 0.7453270418293824
+      },
+      "confidence": "regional research estimate; not verified",
+      "predicted_depth_index": null,
+      "regional_features": {
+        "lat": 12.833952803624017,
+        "lon": 77.54077333481968,
+        "sin_month": -0.5000000000000004,
+        "cos_month": 0.8660254037844384,
+        "rain1_mm": 149.52398681640625,
+        "rain1_ratio": 0.7830470917226398,
+        "rain3_mm": 425.50337982177734,
+        "rain3_ratio": 0.8199856499957782,
+        "rain6_mm": 701.9466361999512,
+        "rain6_ratio": 0.7407320387079028,
+        "rain12_mm": 786.3443870544434,
+        "rain12_ratio": 0.7177987092158032,
+        "elevation_m": 851.5435180664062,
+        "terrain_relief_m": 120.41070556640625,
+        "terrain_sd_m": 25.53504753112793,
+        "built_fraction": 0.022355109739368998,
+        "crop_fraction": 0.018368484224965707,
+        "tree_fraction": 0.4872256515775034,
+        "water_fraction": 0.06535065157750343,
+        "vegetation_fraction": 0.8938614540466392
+      },
+      "previous_spatial_class": "watch"
+    },
+    "05-ARK-VV-06": {
+      "class": "elevated",
+      "basis": "local_model_nowcast",
+      "model": "persistence",
+      "local_forecast": {
+        "sensor": "Tavarekere_1",
+        "watershed_id": "05-ARK-VV-06",
+        "source": "new_standardized_temporal_extension",
+        "model": "persistence",
+        "origin_date": "2026-10-30",
+        "target_date": "2026-11-29",
+        "q50_m": 22.1565,
+        "q10_m": 19.900199999999998,
+        "q90_m": 24.412800000000004,
+        "p75_m": 18.237125,
+        "p90_m": 20.43285,
+        "threshold_rule": "same_month_prior_daily_depth",
+        "class": "elevated",
+        "interval_crosses_class": true,
+        "challenger_model": "ridge_rain",
+        "challenger_depth_m": 24.45875392827658,
+        "challenger_class": "elevated",
+        "lat": 12.96,
+        "lon": 77.41
+      },
+      "local_forecasts": [
+        {
+          "sensor": "Tavarekere_1",
+          "watershed_id": "05-ARK-VV-06",
+          "source": "new_standardized_temporal_extension",
+          "model": "persistence",
+          "origin_date": "2026-10-30",
+          "target_date": "2026-11-29",
+          "q50_m": 22.1565,
+          "q10_m": 19.900199999999998,
+          "q90_m": 24.412800000000004,
+          "p75_m": 18.237125,
+          "p90_m": 20.43285,
+          "threshold_rule": "same_month_prior_daily_depth",
+          "class": "elevated",
+          "interval_crosses_class": true,
+          "challenger_model": "ridge_rain",
+          "challenger_depth_m": 24.45875392827658,
+          "challenger_class": "elevated",
+          "lat": 12.96,
+          "lon": 77.41
+        }
+      ],
+      "spatial_class": "elevated",
+      "spatial_scores": {
+        "elevated": 0.4499583191458691,
+        "normal": 0.2354693402195369,
+        "watch": 0.31457234063459355
+      },
+      "official_stress": "unknown",
+      "observed_signal": "elevated",
+      "features": {
+        "lat": 12.93540602505955,
+        "lon": 77.4276213738048,
+        "sin_month": -0.5000000000000004,
+        "cos_month": 0.8660254037844384,
+        "ahp_recharge": 42.2,
+        "ahp_risk": 39.0,
+        "rain1_ratio": 0.7638108596078884,
+        "rain3_ratio": 0.7891927372003996,
+        "rain6_ratio": 0.7255137882931992
+      },
+      "confidence": "provisional local model",
+      "predicted_depth_index": null,
+      "regional_features": {
+        "lat": 12.93540602505955,
+        "lon": 77.4276213738048,
+        "sin_month": -0.5000000000000004,
+        "cos_month": 0.8660254037844384,
+        "rain1_mm": 145.02597045898438,
+        "rain1_ratio": 0.7663910823906406,
+        "rain3_mm": 406.57960510253906,
+        "rain3_ratio": 0.8436879537629534,
+        "rain6_mm": 655.5451011657715,
+        "rain6_ratio": 0.711527681355508,
+        "rain12_mm": 718.1547796279192,
+        "rain12_ratio": 0.685612898705617,
+        "elevation_m": 809.9456176757812,
+        "terrain_relief_m": 52.2371826171875,
+        "terrain_sd_m": 9.87503719329834,
+        "built_fraction": 0.0720164609053498,
+        "crop_fraction": 0.30021862139917693,
+        "tree_fraction": 0.1982596021947874,
+        "water_fraction": 0.0486539780521262,
+        "vegetation_fraction": 0.5711376886145405
+      },
+      "previous_spatial_class": "watch"
+    },
+    "05-ARK-VV-07": {
+      "class": "elevated",
+      "basis": "regional_spatial_model",
+      "model": "forest",
+      "local_forecast": null,
+      "local_forecasts": [],
+      "spatial_class": "elevated",
+      "spatial_scores": {
+        "elevated": 0.4798691183361889,
+        "normal": 0.2185798087517497,
+        "watch": 0.3015510729120615
+      },
+      "official_stress": "unknown",
+      "observed_signal": "unknown",
+      "features": {
+        "lat": 12.881141060813704,
+        "lon": 77.4484501342836,
+        "sin_month": -0.5000000000000004,
+        "cos_month": 0.8660254037844384,
+        "ahp_recharge": 21.2,
+        "ahp_risk": 18.4,
+        "rain1_ratio": 0.8190669221079768,
+        "rain3_ratio": 0.7911562767846135,
+        "rain6_ratio": 0.7308184637856022
+      },
+      "confidence": "regional research estimate; not verified",
+      "predicted_depth_index": null,
+      "regional_features": {
+        "lat": 12.881141060813704,
+        "lon": 77.4484501342836,
+        "sin_month": -0.5000000000000004,
+        "cos_month": 0.8660254037844384,
+        "rain1_mm": 154.1819305419922,
+        "rain1_ratio": 0.8042388208289819,
+        "rain3_mm": 407.65289306640625,
+        "rain3_ratio": 0.8158280276094707,
+        "rain6_mm": 658.8654880523682,
+        "rain6_ratio": 0.7249202570500363,
+        "rain12_mm": 729.2665313184261,
+        "rain12_ratio": 0.700841774788218,
+        "elevation_m": 762.36328125,
+        "terrain_relief_m": 51.38153076171875,
+        "terrain_sd_m": 9.884136199951172,
+        "built_fraction": 0.41448045267489714,
+        "crop_fraction": 0.23184585048010975,
+        "tree_fraction": 0.1426397462277092,
+        "water_fraction": 4.286694101508916e-05,
+        "vegetation_fraction": 0.3398062414266118
+      },
+      "previous_spatial_class": "watch"
+    },
+    "05-ARK-VV-08": {
+      "class": "elevated",
+      "basis": "regional_spatial_model",
+      "model": "forest",
+      "local_forecast": null,
+      "local_forecasts": [],
+      "spatial_class": "elevated",
+      "spatial_scores": {
+        "elevated": 0.48609415104620946,
+        "normal": 0.20836609056832267,
+        "watch": 0.30553975838546715
+      },
+      "official_stress": "unknown",
+      "observed_signal": "unknown",
+      "features": {
+        "lat": 12.83724584693201,
+        "lon": 77.47494097137356,
+        "sin_month": -0.5000000000000004,
+        "cos_month": 0.8660254037844384,
+        "ahp_recharge": 42.1,
+        "ahp_risk": 33.4,
+        "rain1_ratio": 0.8084407317620593,
+        "rain3_ratio": 0.8223385110681026,
+        "rain6_ratio": 0.7469589143045869
+      },
+      "confidence": "regional research estimate; not verified",
+      "predicted_depth_index": null,
+      "regional_features": {
+        "lat": 12.83724584693201,
+        "lon": 77.47494097137356,
+        "sin_month": -0.5000000000000004,
+        "cos_month": 0.8660254037844384,
+        "rain1_mm": 153.1726531982422,
+        "rain1_ratio": 0.7432250457152358,
+        "rain3_mm": 420.71117401123047,
+        "rain3_ratio": 0.7890216815697142,
+        "rain6_mm": 691.0438842773438,
+        "rain6_ratio": 0.7410744737902245,
+        "rain12_mm": 774.1190824508667,
+        "rain12_ratio": 0.7314020760770363,
+        "elevation_m": 744.9373779296875,
+        "terrain_relief_m": 65.2501220703125,
+        "terrain_sd_m": 11.459441184997559,
+        "built_fraction": 0.05051868998628258,
+        "crop_fraction": 0.3154149519890261,
+        "tree_fraction": 0.22933813443072704,
+        "water_fraction": 0.0,
+        "vegetation_fraction": 0.6320730452674898
+      },
+      "previous_spatial_class": "watch"
+    },
+    "05-ARK-VV-09": {
+      "class": "elevated",
+      "basis": "regional_spatial_model",
+      "model": "forest",
+      "local_forecast": null,
+      "local_forecasts": [],
+      "spatial_class": "elevated",
+      "spatial_scores": {
+        "elevated": 0.4595973539143386,
+        "normal": 0.23062650514189606,
+        "watch": 0.3097761409437648
+      },
+      "official_stress": "unknown",
+      "observed_signal": "unknown",
+      "features": {
+        "lat": 12.764876850329456,
+        "lon": 77.55086246168652,
+        "sin_month": -0.5000000000000004,
+        "cos_month": 0.8660254037844384,
+        "ahp_recharge": 38.5,
+        "ahp_risk": 27.9,
+        "rain1_ratio": 0.7351966413382692,
+        "rain3_ratio": 0.7902480271432092,
+        "rain6_ratio": 0.71502228848762
+      },
+      "confidence": "regional research estimate; not verified",
+      "predicted_depth_index": null,
+      "regional_features": {
+        "lat": 12.764876850329456,
+        "lon": 77.55086246168652,
+        "sin_month": -0.5000000000000004,
+        "cos_month": 0.8660254037844384,
+        "rain1_mm": 120.07494354248048,
+        "rain1_ratio": 0.7720523410383245,
+        "rain3_mm": 366.4166259765625,
+        "rain3_ratio": 0.7933430292606501,
+        "rain6_mm": 594.4343490600586,
+        "rain6_ratio": 0.6905664678864435,
+        "rain12_mm": 674.3641408234835,
+        "rain12_ratio": 0.68845991923311,
+        "elevation_m": 784.2921752929688,
+        "terrain_relief_m": 124.3604736328125,
+        "terrain_sd_m": 26.128910064697266,
+        "built_fraction": 0.0,
+        "crop_fraction": 0.14448302469135801,
+        "tree_fraction": 0.44107938957475995,
+        "water_fraction": 6.430041152263375e-05,
+        "vegetation_fraction": 0.8546167695473251
+      },
+      "previous_spatial_class": "watch"
+    },
+    "05-ARK-VV-10": {
+      "class": "elevated",
+      "basis": "regional_spatial_model",
+      "model": "forest",
+      "local_forecast": null,
+      "local_forecasts": [],
+      "spatial_class": "elevated",
+      "spatial_scores": {
+        "elevated": 0.3848740766209893,
+        "normal": 0.2607742111372838,
+        "watch": 0.3543517122417271
+      },
+      "official_stress": "unknown",
+      "observed_signal": "unknown",
+      "features": {
+        "lat": 12.86366054553282,
+        "lon": 77.42239127189131,
+        "sin_month": -0.5000000000000004,
+        "cos_month": 0.8660254037844384,
+        "ahp_recharge": 40.7,
+        "ahp_risk": 33.3,
+        "rain1_ratio": 0.8190669221079768,
+        "rain3_ratio": 0.7911562767846135,
+        "rain6_ratio": 0.7308184637856022
+      },
+      "confidence": "regional research estimate; not verified",
+      "predicted_depth_index": null,
+      "regional_features": {
+        "lat": 12.86366054553282,
+        "lon": 77.42239127189131,
+        "sin_month": -0.5000000000000004,
+        "cos_month": 0.8660254037844384,
+        "rain1_mm": 154.1819305419922,
+        "rain1_ratio": 0.8042388208289819,
+        "rain3_mm": 407.65289306640625,
+        "rain3_ratio": 0.8158280276094707,
+        "rain6_mm": 658.8654880523682,
+        "rain6_ratio": 0.7249202570500363,
+        "rain12_mm": 729.2665313184261,
+        "rain12_ratio": 0.700841774788218,
+        "elevation_m": 784.6681518554688,
+        "terrain_relief_m": 67.360595703125,
+        "terrain_sd_m": 12.762580871582031,
+        "built_fraction": 0.18743569958847736,
+        "crop_fraction": 0.47584447873799723,
+        "tree_fraction": 0.04080932784636488,
+        "water_fraction": 0.003129286694101509,
+        "vegetation_fraction": 0.32711762688614543
+      },
+      "previous_spatial_class": "watch"
+    },
+    "05-ARK-OUT-01": {
+      "class": "elevated",
+      "basis": "regional_spatial_model",
+      "model": "forest",
+      "local_forecast": null,
+      "local_forecasts": [],
+      "spatial_class": "elevated",
+      "spatial_scores": {
+        "elevated": 0.45159312991282485,
+        "normal": 0.2252901262685113,
+        "watch": 0.3231167438186634
+      },
+      "official_stress": "unknown",
+      "observed_signal": "unknown",
+      "features": {
+        "lat": 12.940513219013997,
+        "lon": 77.33504682627631,
+        "sin_month": -0.5000000000000004,
+        "cos_month": 0.8660254037844384,
+        "ahp_recharge": 32.8,
+        "ahp_risk": 24.8,
+        "rain1_ratio": 0.7589980010904823,
+        "rain3_ratio": 0.7391220937709513,
+        "rain6_ratio": 0.6950728054667789
+      },
+      "confidence": "regional research estimate; not verified",
+      "predicted_depth_index": null,
+      "regional_features": {
+        "lat": 12.940513219013997,
+        "lon": 77.33504682627631,
+        "sin_month": -0.5000000000000004,
+        "cos_month": 0.8660254037844384,
+        "rain1_mm": 137.88504028320312,
+        "rain1_ratio": 0.8016565708862005,
+        "rain3_mm": 379.5949935913086,
+        "rain3_ratio": 0.8005991764787018,
+        "rain6_mm": 554.4389514923096,
+        "rain6_ratio": 0.7084673760131778,
+        "rain12_mm": 604.5662367995828,
+        "rain12_ratio": 0.6748009510623277,
+        "elevation_m": 750.9281616210938,
+        "terrain_relief_m": 140.794677734375,
+        "terrain_sd_m": 24.394630432128906,
+        "built_fraction": 0.01103823731138546,
+        "crop_fraction": 0.25550840192043894,
+        "tree_fraction": 0.10607424554183814,
+        "water_fraction": 0.0,
+        "vegetation_fraction": 0.7320816186556928
+      },
+      "previous_spatial_class": "watch"
+    },
+    "05-ARK-VV-11": {
+      "class": "elevated",
+      "basis": "regional_spatial_model",
+      "model": "forest",
+      "local_forecast": null,
+      "local_forecasts": [],
+      "spatial_class": "elevated",
+      "spatial_scores": {
+        "elevated": 0.4503642424585193,
+        "normal": 0.22148071654008103,
+        "watch": 0.3281550410013996
+      },
+      "official_stress": "unknown",
+      "observed_signal": "unknown",
+      "features": {
+        "lat": 12.745089939285904,
+        "lon": 77.48727443726621,
+        "sin_month": -0.5000000000000004,
+        "cos_month": 0.8660254037844384,
+        "ahp_recharge": 37.3,
+        "ahp_risk": 25.0,
+        "rain1_ratio": 0.7166878535422403,
+        "rain3_ratio": 0.7742848990394443,
+        "rain6_ratio": 0.7043296544495091
+      },
+      "confidence": "regional research estimate; not verified",
+      "predicted_depth_index": null,
+      "regional_features": {
+        "lat": 12.745089939285904,
+        "lon": 77.48727443726621,
+        "sin_month": -0.5000000000000004,
+        "cos_month": 0.8660254037844384,
+        "rain1_mm": 129.28053283691406,
+        "rain1_ratio": 0.7429251799521285,
+        "rain3_mm": 351.8273620605469,
+        "rain3_ratio": 0.7612994857205817,
+        "rain6_mm": 553.6313762664795,
+        "rain6_ratio": 0.7002299547088484,
+        "rain12_mm": 630.7488960921764,
+        "rain12_ratio": 0.6686130769157079,
+        "elevation_m": 707.4612426757812,
+        "terrain_relief_m": 43.5596923828125,
+        "terrain_sd_m": 8.051830291748047,
+        "built_fraction": 0.09760802469135803,
+        "crop_fraction": 0.2167781207133059,
+        "tree_fraction": 0.4388931755829904,
+        "water_fraction": 0.0,
+        "vegetation_fraction": 0.680491255144033
+      },
+      "previous_spatial_class": "watch"
+    },
+    "05-ARK-OUT-02": {
+      "class": "elevated",
+      "basis": "regional_spatial_model",
+      "model": "forest",
+      "local_forecast": null,
+      "local_forecasts": [],
+      "spatial_class": "elevated",
+      "spatial_scores": {
+        "elevated": 0.4411150527903399,
+        "normal": 0.24044671496925227,
+        "watch": 0.31843823224040724
+      },
+      "official_stress": "unknown",
+      "observed_signal": "unknown",
+      "features": {
+        "lat": 12.944152826643434,
+        "lon": 77.29306243059887,
+        "sin_month": -0.5000000000000004,
+        "cos_month": 0.8660254037844384,
+        "ahp_recharge": 27.5,
+        "ahp_risk": 21.9,
+        "rain1_ratio": 0.7249080827297707,
+        "rain3_ratio": 0.7014767440806415,
+        "rain6_ratio": 0.6602353782120727
+      },
+      "confidence": "regional research estimate; not verified",
+      "predicted_depth_index": null,
+      "regional_features": {
+        "lat": 12.944152826643434,
+        "lon": 77.29306243059887,
+        "sin_month": -0.5000000000000004,
+        "cos_month": 0.8660254037844384,
+        "rain1_mm": 143.62515258789062,
+        "rain1_ratio": 0.7520509660847443,
+        "rain3_mm": 360.43378829956055,
+        "rain3_ratio": 0.7790377022680752,
+        "rain6_mm": 524.9953880310059,
+        "rain6_ratio": 0.7019308296321035,
+        "rain12_mm": 579.3012759387493,
+        "rain12_ratio": 0.6699458771719027,
+        "elevation_m": 750.7967529296875,
+        "terrain_relief_m": 181.5443115234375,
+        "terrain_sd_m": 30.652555465698242,
+        "built_fraction": 0.00051440329218107,
+        "crop_fraction": 0.13871742112482854,
+        "tree_fraction": 0.3815372085048011,
+        "water_fraction": 0.0,
+        "vegetation_fraction": 0.8599108367626886
+      },
+      "previous_spatial_class": "watch"
+    },
+    "05-ARK-VV-12": {
+      "class": "normal",
+      "basis": "local_model_nowcast",
+      "model": "persistence",
+      "local_forecast": {
+        "sensor": "011116",
+        "watershed_id": "05-ARK-VV-12",
+        "source": "existing_refined_hybrid",
+        "model": "persistence",
+        "origin_date": "2026-10-30",
+        "target_date": "2026-11-29",
+        "q50_m": 8.786,
+        "q10_m": 5.661,
+        "q90_m": 11.911,
+        "p75_m": 15.29275,
+        "p90_m": 16.78565,
+        "threshold_rule": "limited_station_history_fallback",
+        "class": "normal",
+        "interval_crosses_class": false,
+        "challenger_model": "ridge_rain",
+        "challenger_depth_m": 7.0498237291964045,
+        "challenger_class": "normal",
+        "lat": 12.80546,
+        "lon": 77.40537
+      },
+      "local_forecasts": [
+        {
+          "sensor": "011116",
+          "watershed_id": "05-ARK-VV-12",
+          "source": "existing_refined_hybrid",
+          "model": "persistence",
+          "origin_date": "2026-10-30",
+          "target_date": "2026-11-29",
+          "q50_m": 8.786,
+          "q10_m": 5.661,
+          "q90_m": 11.911,
+          "p75_m": 15.29275,
+          "p90_m": 16.78565,
+          "threshold_rule": "limited_station_history_fallback",
+          "class": "normal",
+          "interval_crosses_class": false,
+          "challenger_model": "ridge_rain",
+          "challenger_depth_m": 7.0498237291964045,
+          "challenger_class": "normal",
+          "lat": 12.80546,
+          "lon": 77.40537
+        }
+      ],
+      "spatial_class": "elevated",
+      "spatial_scores": {
+        "elevated": 0.4493551098999952,
+        "normal": 0.28750271715595055,
+        "watch": 0.26314217294405456
+      },
+      "official_stress": "unknown",
+      "observed_signal": "unknown",
+      "features": {
+        "lat": 12.838972333707382,
+        "lon": 77.37969042715623,
+        "sin_month": -0.5000000000000004,
+        "cos_month": 0.8660254037844384,
+        "ahp_recharge": 38.5,
+        "ahp_risk": 27.9,
+        "rain1_ratio": 0.722807994467839,
+        "rain3_ratio": 0.7311244582272791,
+        "rain6_ratio": 0.7155207457833037
+      },
+      "confidence": "provisional local model",
+      "predicted_depth_index": null,
+      "regional_features": {
+        "lat": 12.838972333707382,
+        "lon": 77.37969042715623,
+        "sin_month": -0.5000000000000004,
+        "cos_month": 0.8660254037844384,
+        "rain1_mm": 138.52655029296875,
+        "rain1_ratio": 0.7236068130888015,
+        "rain3_mm": 388.0691452026367,
+        "rain3_ratio": 0.7800974252980977,
+        "rain6_mm": 628.532527923584,
+        "rain6_ratio": 0.7242243882910266,
+        "rain12_mm": 701.2065407950431,
+        "rain12_ratio": 0.7038169572752005,
+        "elevation_m": 745.1678466796875,
+        "terrain_relief_m": 49.95361328125,
+        "terrain_sd_m": 9.575626373291016,
+        "built_fraction": 0.01436042524005487,
+        "crop_fraction": 0.5615354938271605,
+        "tree_fraction": 0.09471450617283951,
+        "water_fraction": 0.002507716049382716,
+        "vegetation_fraction": 0.41441615226337447
+      },
+      "previous_spatial_class": "watch"
+    },
+    "05-ARK-AGR-01": {
+      "class": "elevated",
+      "basis": "regional_spatial_model",
+      "model": "forest",
+      "local_forecast": null,
+      "local_forecasts": [],
+      "spatial_class": "elevated",
+      "spatial_scores": {
+        "elevated": 0.45674495435942575,
+        "normal": 0.25683527175626436,
+        "watch": 0.2864197738843092
+      },
+      "official_stress": "unknown",
+      "observed_signal": "unknown",
+      "features": {
+        "lat": 12.776218304964846,
+        "lon": 77.43731253806902,
+        "sin_month": -0.5000000000000004,
+        "cos_month": 0.8660254037844384,
+        "ahp_recharge": 41.3,
+        "ahp_risk": 29.5,
+        "rain1_ratio": 0.6767392080454321,
+        "rain3_ratio": 0.7500014954139845,
+        "rain6_ratio": 0.7088413700217208
+      },
+      "confidence": "regional research estimate; not verified",
+      "predicted_depth_index": null,
+      "regional_features": {
+        "lat": 12.776218304964846,
+        "lon": 77.43731253806902,
+        "sin_month": -0.5000000000000004,
+        "cos_month": 0.8660254037844384,
+        "rain1_mm": 122.81240844726562,
+        "rain1_ratio": 0.6830055750351256,
+        "rain3_mm": 342.94141387939453,
+        "rain3_ratio": 0.7593602732520167,
+        "rain6_mm": 564.6739044189453,
+        "rain6_ratio": 0.711335527926005,
+        "rain12_mm": 638.2084970474243,
+        "rain12_ratio": 0.6837440085459557,
+        "elevation_m": 731.0254516601562,
+        "terrain_relief_m": 60.8724365234375,
+        "terrain_sd_m": 12.521661758422852,
+        "built_fraction": 0.02539866255144033,
+        "crop_fraction": 0.19761659807956103,
+        "tree_fraction": 0.49286265432098764,
+        "water_fraction": 0.016353737997256517,
+        "vegetation_fraction": 0.7603952331961591
+      },
+      "previous_spatial_class": "watch"
+    },
+    "05-ARK-AGR-02": {
+      "class": "elevated",
+      "basis": "regional_spatial_model",
+      "model": "forest",
+      "local_forecast": null,
+      "local_forecasts": [],
+      "spatial_class": "elevated",
+      "spatial_scores": {
+        "elevated": 0.4193340779001127,
+        "normal": 0.30137450787206804,
+        "watch": 0.27929141422781917
+      },
+      "official_stress": "unknown",
+      "observed_signal": "unknown",
+      "features": {
+        "lat": 12.729017214196576,
+        "lon": 77.40838217684464,
+        "sin_month": -0.5000000000000004,
+        "cos_month": 0.8660254037844384,
+        "ahp_recharge": 34.6,
+        "ahp_risk": 25.8,
+        "rain1_ratio": 0.6166488478955019,
+        "rain3_ratio": 0.7282940069901468,
+        "rain6_ratio": 0.6961563741903678
+      },
+      "confidence": "regional research estimate; not verified",
+      "predicted_depth_index": null,
+      "regional_features": {
+        "lat": 12.729017214196576,
+        "lon": 77.40838217684464,
+        "sin_month": -0.5000000000000004,
+        "cos_month": 0.8660254037844384,
+        "rain1_mm": 120.61228942871094,
+        "rain1_ratio": 0.6742344004041766,
+        "rain3_mm": 338.44124603271484,
+        "rain3_ratio": 0.7376439666036141,
+        "rain6_mm": 544.196943283081,
+        "rain6_ratio": 0.7097027456217218,
+        "rain12_mm": 624.9478280544281,
+        "rain12_ratio": 0.7013544296044741,
+        "elevation_m": 676.8887329101562,
+        "terrain_relief_m": 37.10028076171875,
+        "terrain_sd_m": 5.937832355499268,
+        "built_fraction": 0.03688700274348423,
+        "crop_fraction": 0.031400034293552814,
+        "tree_fraction": 0.7902734910836763,
+        "water_fraction": 0.011338305898491084,
+        "vegetation_fraction": 0.9201603223593965
+      },
+      "previous_spatial_class": "watch"
+    },
+    "05-ARK-AGR-03": {
+      "class": "elevated",
+      "basis": "regional_spatial_model",
+      "model": "forest",
+      "local_forecast": null,
+      "local_forecasts": [],
+      "spatial_class": "elevated",
+      "spatial_scores": {
+        "elevated": 0.4563808078443239,
+        "normal": 0.2460284782080592,
+        "watch": 0.29759071394761655
+      },
+      "official_stress": "unknown",
+      "observed_signal": "unknown",
+      "features": {
+        "lat": 12.827293473604325,
+        "lon": 77.31214115681145,
+        "sin_month": -0.5000000000000004,
+        "cos_month": 0.8660254037844384,
+        "ahp_recharge": 44.5,
+        "ahp_risk": 29.0,
+        "rain1_ratio": 0.689865263474578,
+        "rain3_ratio": 0.7332424064017881,
+        "rain6_ratio": 0.6837962805389517
+      },
+      "confidence": "regional research estimate; not verified",
+      "predicted_depth_index": null,
+      "regional_features": {
+        "lat": 12.827293473604325,
+        "lon": 77.31214115681145,
+        "sin_month": -0.5000000000000004,
+        "cos_month": 0.8660254037844384,
+        "rain1_mm": 129.39056396484375,
+        "rain1_ratio": 0.6845336503811549,
+        "rain3_mm": 375.22304534912115,
+        "rain3_ratio": 0.7680940524572576,
+        "rain6_mm": 581.7285957336426,
+        "rain6_ratio": 0.7006888349373731,
+        "rain12_mm": 645.3182256221771,
+        "rain12_ratio": 0.6715140571899615,
+        "elevation_m": 792.1964721679688,
+        "terrain_relief_m": 180.70172119140625,
+        "terrain_sd_m": 29.55377769470215,
+        "built_fraction": 0.005165466392318244,
+        "crop_fraction": 0.1890860768175583,
+        "tree_fraction": 0.118269890260631,
+        "water_fraction": 0.0,
+        "vegetation_fraction": 0.803883744855967
+      },
+      "previous_spatial_class": "watch"
+    },
+    "05-ARK-AGR-04": {
+      "class": "elevated",
+      "basis": "regional_spatial_model",
+      "model": "forest",
+      "local_forecast": null,
+      "local_forecasts": [],
+      "spatial_class": "elevated",
+      "spatial_scores": {
+        "elevated": 0.4691183214396459,
+        "normal": 0.20643957071226524,
+        "watch": 0.32444210784808847
+      },
+      "official_stress": "unknown",
+      "observed_signal": "unknown",
+      "features": {
+        "lat": 12.751212713826778,
+        "lon": 77.3235680897639,
+        "sin_month": -0.5000000000000004,
+        "cos_month": 0.8660254037844384,
+        "ahp_recharge": 39.7,
+        "ahp_risk": 28.6,
+        "rain1_ratio": 0.6602477177151737,
+        "rain3_ratio": 0.7404694313503646,
+        "rain6_ratio": 0.6995560567228638
+      },
+      "confidence": "regional research estimate; not verified",
+      "predicted_depth_index": null,
+      "regional_features": {
+        "lat": 12.751212713826778,
+        "lon": 77.3235680897639,
+        "sin_month": -0.5000000000000004,
+        "cos_month": 0.8660254037844384,
+        "rain1_mm": 120.41252136230467,
+        "rain1_ratio": 0.6630646340881393,
+        "rain3_mm": 359.43836212158203,
+        "rain3_ratio": 0.7775344725017617,
+        "rain6_mm": 578.4479732513428,
+        "rain6_ratio": 0.7153009699730296,
+        "rain12_mm": 645.6841926574707,
+        "rain12_ratio": 0.6684293276455251,
+        "elevation_m": 726.3277587890625,
+        "terrain_relief_m": 65.350341796875,
+        "terrain_sd_m": 11.354056358337402,
+        "built_fraction": 0.08007544581618656,
+        "crop_fraction": 0.2560442386831276,
+        "tree_fraction": 0.40483539094650206,
+        "water_fraction": 0.0,
+        "vegetation_fraction": 0.6522205075445816
+      },
+      "previous_spatial_class": "watch"
+    }
+  },
+  "counts": {
+    "watersheds": 18,
+    "local_based": 3,
+    "spatial_based": 15,
+    "normal": 1,
+    "watch": 0,
+    "elevated": 17
+  },
+  "limitations": "Dated demonstration of relative groundwater stress, not official groundwater resource stress. Class scores uncalibrated. Regional hydrogeologic similarity approximated by proximity and district selection, not independently mapped at well scale. 2021 land cover is a static spatial feature, not historical land use. Holdout uses earlier time and excluded watershed; previously viewed V3 test is retrospective, not a new independent prospective validation."
+}

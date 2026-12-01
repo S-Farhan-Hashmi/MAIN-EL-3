@@ -1,0 +1,14 @@
+{
+  "n_total": 47,
+  "legacy_known": 21,
+  "extended_known": 46,
+  "new_labels": 25,
+  "legacy_critical": 8,
+  "extended_critical": 8,
+  "new_critical": 0,
+  "notes": [
+    "Frozen pre-2013 estimates retained where supported; pre-2021 calibration-period history extends only unsupported groups. Known V2 labels and pre-hysteresis decisions preserved exactly.",
+    "Fallback labels use limited evidence and are not official groundwater stress categories.",
+    "Raw vs hysteresis was compared after observing the old test; validate prospectively before deployment."
+  ]
+}

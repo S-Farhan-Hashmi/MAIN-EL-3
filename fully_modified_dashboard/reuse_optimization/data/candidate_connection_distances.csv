@@ -1,0 +1,9 @@
+stp_id,watershed_id,distance_km,route_status,verified_delivery
+BWSSB-VV-DOD-20,05-ARK-AGR-01,13.41608,unverified straight-line to cropland-weighted reference (not a farm or pipeline),False
+BWSSB-VV-DOD-20,05-ARK-AGR-02,20.290571,unverified straight-line to cropland-weighted reference (not a farm or pipeline),False
+BWSSB-VV-DOD-20,05-ARK-AGR-03,19.926376,unverified straight-line to cropland-weighted reference (not a farm or pipeline),False
+BWSSB-VV-DOD-20,05-ARK-AGR-04,22.909302,unverified straight-line to cropland-weighted reference (not a farm or pipeline),False
+BWSSB-VV-DOD-40,05-ARK-AGR-01,13.398016,unverified straight-line to cropland-weighted reference (not a farm or pipeline),False
+BWSSB-VV-DOD-40,05-ARK-AGR-02,20.274225,unverified straight-line to cropland-weighted reference (not a farm or pipeline),False
+BWSSB-VV-DOD-40,05-ARK-AGR-03,19.921932,unverified straight-line to cropland-weighted reference (not a farm or pipeline),False
+BWSSB-VV-DOD-40,05-ARK-AGR-04,22.898473,unverified straight-line to cropland-weighted reference (not a farm or pipeline),False

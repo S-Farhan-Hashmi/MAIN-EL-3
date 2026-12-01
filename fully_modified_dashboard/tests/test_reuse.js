@@ -1,0 +1,9 @@
+/* Compare the offline browser solver to the independent SciPy two-stage LP oracle. */
+const fs=require('node:fs'),path=require('node:path'),vm=require('node:vm'),assert=require('node:assert/strict');
+const ROOT = path.resolve(__dirname, "..");
+const read=f=>fs.readFileSync(path.join(ROOT,f),'utf8'),window={};const context=vm.createContext({window,console,Intl,Math,Number,Date});
+vm.runInContext(read('reuse_snapshot.js'),context);vm.runInContext(read('reuse_solver.js'),context);
+const d=window.REUSE_DATA,s=window.REUSE_SOLVER;assert.equal(d.land.length,4);assert.equal(d.climate.length,240);assert.equal(d.edges.length,8);assert(d.land.every(x=>x.cropland_ha>0&&x.valid_coverage_pct>99));
+const lines=read('reuse_optimization/data/scenario_reference_results.csv').trim().split(/\r?\n/),heads=lines.shift().split(',');let n=0;for(const line of lines){const row=Object.fromEntries(line.split(',').map((v,i)=>[heads[i],v]));const out=s.solve(d,{month:+row.month,weather:row.weather,mode:row.mode});assert.equal(out.historical_weather_month,row.historical_weather_month);for(const k of ['total_demand_m3_day','total_allocated_m3_day','unmet_m3_day','distance_proxy_m3_km_day'])assert(Math.abs(out[k]-Number(row[k]))<1e-3,`${k} differs for ${row.month}/${row.weather}/${row.mode}: ${out[k]} != ${row[k]}`);assert.equal(out.verified_allocation_m3_day,0);if(row.mode==='verified')assert.equal(out.total_allocated_m3_day,0);n++}
+assert.equal(n,72);assert.equal(s.solve(d,{mode:'conditional',max_distance_km:0}).total_allocated_m3_day,0);assert.equal(s.solve(d,{mode:'conditional',diversion_fraction:0}).total_allocated_m3_day,0);assert.equal(s.solve(d,{mode:'conditional',irrigated_share:0}).total_demand_m3_day,0);assert.throws(()=>s.solve(d,{efficiency:0}));
+console.log('PASS: 72 browser optimization cases agree with the independent linear-program oracle; verified supply remains unallocated; boundary constraints hold.');

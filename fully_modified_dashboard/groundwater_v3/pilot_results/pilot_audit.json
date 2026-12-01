@@ -1,0 +1,17 @@
+{
+  "train": 671,
+  "selection": 130,
+  "calibration": 156,
+  "test": 252,
+  "test_stations": 14,
+  "selected_regression": "hgb_residual",
+  "selected_stress": "persistence",
+  "interval": {
+    "calibration_n": 156,
+    "nominal_coverage": 0.8,
+    "test_coverage": 0.8849206349206349,
+    "mean_width_m": 19.114047526043088,
+    "radius_m": 9.647322703638363
+  },
+  "note": "New state manual monthly network; different stations/cadence from original V2. Not a direct V2 accuracy improvement claim. No rainfall yet; project-defined stress labels from origin-only station history."
+}

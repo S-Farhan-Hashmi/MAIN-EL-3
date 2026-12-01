@@ -1,0 +1,19 @@
+task,model,n,rmse_log10,mae_log10,r2,mae_mgl,note,accuracy,f1_polluted,auc
+forecast next-month log BOD,baseline: global mean,618,0.344,0.296,-0.005,9.312,,,,
+forecast next-month log BOD,baseline: persistence (last month),618,0.376,0.28,-0.199,11.172,,,,
+forecast next-month log BOD,baseline: lake mean (train),618,0.333,0.257,0.06,8.818,,,,
+forecast next-month log BOD,ML: ridge,618,0.313,0.25,0.172,8.245,,,,
+forecast next-month log BOD,ML: gradient boosting,618,0.311,0.25,0.179,8.189,,,,
+forecast next-month polluted (BOD>=10),baseline: always 'not polluted',618,,,,,,0.639,0.0,
+forecast next-month polluted (BOD>=10),baseline: persistence (last month),618,,,,,,0.697,0.564,0.664
+forecast next-month polluted (BOD>=10),baseline: lake share >= 0.5 (train),618,,,,,,0.684,0.584,0.708
+forecast next-month polluted (BOD>=10),ML: logistic,618,,,,,,0.696,0.434,0.691
+forecast next-month polluted (BOD>=10),ML: gradient boosting,618,,,,,,0.704,0.47,0.729
+unseen lakes: log BOD from population+STP+rainfall+location+season,baseline: global mean,2329,0.34,0.28,-0.007,9.229,,,,
+unseen lakes: log BOD from population+STP+rainfall+location+season,ML: ridge,2329,0.346,0.279,-0.042,9.24,,,,
+unseen lakes: log BOD from population+STP+rainfall+location+season,ML: gradient boosting,2329,0.343,0.273,-0.025,9.171,,,,
+FINAL TEST July 2026: log BOD,baseline: global mean (train),131,0.383,0.317,-0.062,12.221,,,,
+FINAL TEST July 2026: log BOD,baseline: lake mean (train),131,0.357,0.279,0.078,11.367,128 of 131 lakes seen in training,,,
+FINAL TEST July 2026: log BOD,ML: gradient boosting (drivers: pop+STP+rain+lat/lon),131,0.366,0.29,0.03,11.667,,,,
+FINAL TEST July 2026: polluted (BOD>=10),baseline: always 'not polluted',131,,,,,,0.45,0.0,
+FINAL TEST July 2026: polluted (BOD>=10),baseline: lake share >= 0.5 (train),131,,,,,,0.595,0.539,0.702

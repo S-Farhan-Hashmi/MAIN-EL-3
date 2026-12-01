@@ -1,0 +1,5 @@
+sensor,watershed_id,source,model,origin_date,target_date,q50_m,q10_m,q90_m,p75_m,p90_m,threshold_rule,class,interval_crosses_class,challenger_model,challenger_depth_m,challenger_class,lat,lon
+010316,05-ARK-VV-01,existing_refined_hybrid,persistence,2026-10-30,2026-11-29,17.77,15.901,19.639,17.743125,17.82945,limited_station_history_fallback,watch,True,hgb_rain,17.564161955901834,normal,12.92915,77.51733
+011116,05-ARK-VV-12,existing_refined_hybrid,persistence,2026-10-30,2026-11-29,8.786,5.661,11.911,15.29275,16.78565,limited_station_history_fallback,normal,False,ridge_rain,7.0498237291964045,normal,12.80546,77.40537
+Rajarajeshwari Nagara Pattanagere,05-ARK-VV-01,new_standardized_temporal_extension,persistence,2026-10-30,2026-11-29,17.77,16.3892,19.1508,16.0435,17.4578,same_month_prior_daily_depth,elevated,True,ridge_rain,18.081416807191903,elevated,12.92,77.52
+Tavarekere_1,05-ARK-VV-06,new_standardized_temporal_extension,persistence,2026-10-30,2026-11-29,22.1565,19.900199999999998,24.412800000000004,18.237125,20.43285,same_month_prior_daily_depth,elevated,True,ridge_rain,24.45875392827658,elevated,12.96,77.41

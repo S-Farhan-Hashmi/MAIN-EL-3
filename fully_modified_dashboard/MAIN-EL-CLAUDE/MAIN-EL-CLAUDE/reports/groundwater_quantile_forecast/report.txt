@@ -1,0 +1,220 @@
+SEASONAL GROUNDWATER FORECAST — V2 BASELINE PACKAGE
+========================================================================
+
+SCOPE AND HONESTY NOTE
+This is a station-level seasonal prototype. It forecasts the next available
+seasonal observation, not a weekly groundwater level. No verified watershed
+boundary or station-to-micro-watershed mapping exists; watershed_id in the
+handoff is intentionally null. Stress labels are project-defined index rules,
+not official CGWB categories.
+
+HEADLINE VERDICT (held-out test period, all rows)
+  Model MAE minus persistence MAE: -0.194 m (model better).
+  Best simple baseline on these rows: drift_global_depth_m (MAE 2.696 m).
+  Model MAE minus best-baseline MAE: -0.191 m (model better).
+  Paired row bootstrap 95% CI for (model - best baseline) MAE: [-0.568, +0.160] m; P(model better)=0.847.
+  Station-cluster bootstrap 95% CI: [-0.841, +0.160] m; P(model better)=0.811.
+  VERDICT: the point estimate favours the model, but the bootstrap interval
+  includes zero; the improvement is not statistically clear.
+
+PRIMARY EVALUATION: transitions with horizon <= 365 days
+  n=44 | model MAE/RMSE=1.950/2.622 m
+  persistence MAE/RMSE=2.070/2.926 m
+  best simple baseline: drift_global_depth_m (MAE 2.065 m)
+  Model MAE minus persistence MAE: -0.120 m (model better).
+  Best simple baseline on these rows: drift_global_depth_m (MAE 2.065 m).
+  Model MAE minus best-baseline MAE: -0.115 m (model better).
+  Paired row bootstrap 95% CI for (model - best baseline) MAE: [-0.464, +0.228] m; P(model better)=0.740.
+  Station-cluster bootstrap 95% CI: [-0.538, +0.216] m; P(model better)=0.682.
+  VERDICT: the point estimate favours the model, but the bootstrap interval
+  includes zero; the improvement is not statistically clear.
+
+ALL SIMPLE BASELINES (held-out test rows)
+                    forecast  n mae_m rmse_m mae_rank
+                   model_q50 47 2.505  4.382    1.000
+        drift_global_depth_m 47 2.696  4.999    2.000
+         persistence_depth_m 47 2.699  4.997    3.000
+drift_nominal_season_depth_m 47 2.765  4.806    4.000
+       drift_station_depth_m 47 4.164  7.070    5.000
+      seasonal_naive_depth_m 47 4.466  6.287    6.000
+         climatology_depth_m 47 4.876  6.523    7.000
+
+SIMPLE BASELINES ON THE PRIMARY <= 365-DAY SUBSET
+                    forecast  n mae_m rmse_m mae_rank
+                   model_q50 44 1.950  2.622    1.000
+        drift_global_depth_m 44 2.065  2.922    2.000
+         persistence_depth_m 44 2.070  2.926    3.000
+drift_nominal_season_depth_m 44 2.117  2.886    4.000
+       drift_station_depth_m 44 3.565  5.795    5.000
+      seasonal_naive_depth_m 44 3.835  5.173    6.000
+         climatology_depth_m 44 4.524  5.960    7.000
+
+CANDIDATE SELECTION (training-only temporal + station-holdout CV; test not used)
+  Selected: hgb_direct (kind=hgb, offset=none)
+  Selection score = mean of expanding-window MAE and leave-one-station-out MAE.
+                              candidate  n_folds  n_validation cv_mae_m cv_rmse_m cv_persistence_mae_m cv_drift_mae_m loso_mae_m loso_worst_station_mae_m robust_mae_m  robust_rank
+                             hgb_direct       17           210    2.112     3.046                2.359          2.359      2.911                    8.503        2.511            1
+            hgb_nominal_season_residual       17           210    2.115     3.021                2.359          2.147      2.925                    8.731        2.520            2
+                   hgb_station_residual       17           210    2.152     3.285                2.359          2.247      2.941                    8.475        2.546            3
+                 linear_quantile_direct       17           210    2.319     3.598                2.359          2.359      6.562                   18.419        4.440            4
+linear_quantile_nominal_season_residual       17           210    2.315     3.595                2.359          2.147      6.606                   18.586        4.461            5
+
+DATA QUALITY (measured from current files)
+  gw_tidy rows: 440 | stations: 8 | dates: 1987-05-25 to 2024-08-25
+  gw_seasonal rows: 431 | stations: 8 | season counts: {'Nov': 120, 'Jan': 110, 'May': 101, 'Aug': 100}
+  seasonal rows formed by aggregating >1 tidy reading: 9 (1996 duplicate groups; retained, not deleted)
+  rainfall rows: 4224 | stations: 8 | years: 1981-2024 | missing values: 0 | invalid flags: 0
+  identical rainfall series pairs: [{'station_a': '124510077304001', 'station_b': '124510077305001', 'max_abs_difference': 0.0}]
+  seasonal transitions: 423 | qualified origin/rainfall rows: 415
+  consecutive seasonal changes >10 m: 10 (flagged, NOT removed)
+
+CHRONOLOGICAL SPLIT (target dates; no random split, no random k-fold)
+  train_rows: 272
+  calibration_rows: 96
+  test_rows: 47
+  train_stations: 8
+  calibration_stations: 8
+  test_stations: 6
+  train_target_min: 1987-11-25
+  train_target_max: 2012-11-05
+  calibration_target_min: 2013-01-05
+  calibration_target_max: 2020-11-30
+  test_target_min: 2021-01-10
+  test_target_max: 2024-08-25
+  gap_train_to_calibration_days: 61
+  gap_calibration_to_test_days: 41
+
+MODEL
+  Selected candidate: hgb_direct
+  Quantiles=(0.1, 0.5, 0.9); max_iter=200, learning_rate=0.05, max_leaf_nodes=8, min_samples_leaf=10, l2=1.0, random_state=42
+  Target: target_change_m = future_depth_m - current_depth_m
+  Reconstruction: predicted_depth_m = current_depth_m + predicted_change_m
+  Rainfall cutoff: complete calendar months strictly before the origin month
+  Causal history features use only observations/transitions strictly before origin
+
+INTERVAL CALIBRATION (split conformal; calibration period not used to fit model)
+  n_calibration: 96
+  nominal_coverage: 0.8
+  calibration_raw_coverage: 0.6875
+  calibration_raw_width_m: 6.683213159306753
+  calibration_conformal_coverage: 0.8541666666666666
+  calibration_conformal_width_m: 10.69543176236139
+  test_conformal_coverage: 0.851063829787234
+  test_conformal_width_m: 8.667005504002349
+  alpha: 0.2
+  tail_alpha: 0.1
+  tail_conformal_level: 0.9166666666666666
+  adjustment_low_m: 1.2836709641854815
+  adjustment_high_m: 2.7285476388691547
+
+HELD-OUT TEST METRICS (median forecast q50, all rows)
+  n=47 observations | stations=6
+  MAE: 2.505 m | RMSE: 4.382 m | MASE: 1.158
+  Persistence MAE: 2.699 m | persistence RMSE: 4.997 m
+  Skill vs persistence (1 - RMSE_model/RMSE_persistence): 0.123
+  q10–q90 empirical coverage: 0.851 (Wilson 95% CI 0.723–0.926) | mean width: 8.667 m
+  Pinball losses: q10=0.745, q50=1.252, q90=0.603
+  Seasonal climatology available on 47 rows; MAE=4.876, RMSE=6.523
+
+SUBSET SENSITIVITY (not replacements for the primary test metrics)
+  all_test_rows: n=47 | MAE=2.505 | RMSE=4.382 | persistence RMSE=4.997 | best baseline=drift_global_depth_m (2.696) | skill vs persistence=0.123
+  primary_horizon_<=_limit: n=44 | MAE=1.950 | RMSE=2.622 | persistence RMSE=2.926 | best baseline=drift_global_depth_m (2.065) | skill vs persistence=0.104
+  long_gaps_>_primary_limit: n=3 | MAE=10.639 | RMSE=14.142 | persistence RMSE=16.299 | best baseline=climatology_depth_m (10.043) | skill vs persistence=0.132
+  stations_seen_in_training: n=47 | MAE=2.505 | RMSE=4.382 | persistence RMSE=4.997 | best baseline=drift_global_depth_m (2.696) | skill vs persistence=0.123
+  excluding_suspect_>10m_jumps: n=46 | MAE=2.042 | RMSE=2.705 | persistence RMSE=3.011 | best baseline=drift_global_depth_m (2.156) | skill vs persistence=0.102
+  excluding_long_gaps_and_unseen_station: n=44 | MAE=1.950 | RMSE=2.622 | persistence RMSE=2.926 | best baseline=drift_global_depth_m (2.065) | skill vs persistence=0.104
+
+PER-STATION TEST METRICS
+     station_name  n  mae_m rmse_m persistence_mae_m persistence_rmse_m skill_vs_persistence   nse interval_coverage interval_mean_width_m
+  Bang Uni Ars Ls 11  3.153  3.788             3.243              4.010                0.055 0.066             0.727                 9.318
+  Bang Uni Ars Us  1  4.748  4.748             5.890              5.890                0.194   n/a             1.000                13.925
+           Bidadi 11  2.501  3.162             3.280              3.922                0.194 0.339             0.909                 9.736
+    Jnanabharathi  1 23.792 23.792            27.510             27.510                0.135   n/a             0.000                16.628
+    Suggaunahalli 10  1.374  1.618             0.970              1.353               -0.196 0.129             0.900                 6.597
+Thalaghattapurapz 13  1.019  1.238             0.922              1.172               -0.057 0.038             0.923                 7.787
+
+PER-TARGET-SEASON TEST METRICS
+target_season  n mae_m rmse_m persistence_rmse_m skill_vs_persistence interval_coverage interval_mean_width_m
+          Aug 13 2.463  3.316              3.260               -0.017             0.769                 8.563
+          Jan 14 1.937  2.526              3.085                0.181             0.929                 7.742
+          May  8 3.709  8.455              9.820                0.139             0.875                10.313
+          Nov 12 2.409  2.862              3.303                0.134             0.833                 8.761
+
+LARGEST CHRONOLOGICAL ERRORS
+     station_name origin_date target_date horizon_days target_depth_m    q50 signed_error_m persistence_absolute_error_m
+    Jnanabharathi  2013-08-25  2023-05-25     3560.000         11.390 35.182         23.792                       27.510
+  Bang Uni Ars Ls  2023-05-25  2023-08-25       92.000         19.200 11.399         -7.801                        7.810
+           Bidadi  2022-05-25  2022-08-25       92.000          3.570 10.325          6.755                        7.010
+           Bidadi  2021-08-31  2021-11-30       91.000          9.220 14.752          5.532                        6.600
+  Bang Uni Ars Ls  2023-08-25  2024-01-05      133.000         22.420 17.117         -5.303                        3.220
+  Bang Uni Ars Us  2014-11-05  2023-11-05     3287.000         20.650 25.398          4.748                        5.890
+  Bang Uni Ars Ls  2022-11-05  2023-01-05       61.000          8.550 12.956          4.406                        3.040
+  Bang Uni Ars Ls  2021-08-31  2021-11-30       91.000         14.650 18.661          4.011                        4.620
+  Bang Uni Ars Ls  2020-11-30  2021-01-10       41.000         18.510 14.668         -3.842                        7.380
+           Bidadi  2022-11-05  2023-01-05       61.000         13.150  9.492         -3.658                        5.080
+    Suggaunahalli  2019-11-23  2021-08-31      647.000          5.100  8.477          3.377                        2.340
+  Bang Uni Ars Ls  2022-08-25  2022-11-05       72.000         11.590 14.603          3.013                        2.410
+           Bidadi  2023-05-25  2023-08-25       92.000         14.910 12.105         -2.805                        3.360
+Thalaghattapurapz  2021-08-31  2021-11-30       91.000          3.670  6.322          2.652                        1.910
+  Bang Uni Ars Ls  2022-05-25  2022-08-25       92.000         14.000 16.137          2.137                        2.120
+
+TRAINING-ONLY EXPANDING-WINDOW CV (not the held-out test)
+ validation_year  n_train  n_validation mae_m rmse_m persistence_rmse_m drift_rmse_m skill_vs_persistence skill_vs_drift
+            2010      233            19 1.434  2.022              2.161        2.043                0.064          0.010
+            2011      252            11 1.959  2.966              2.011        2.556               -0.475         -0.160
+            2012      263             9 4.541  6.327              7.057        6.589                0.103          0.040
+
+PROJECT-DEFINED STRESS CLASSIFIER
+  Threshold groups (station-season, training only): 16
+  Known actual labels: 21 | unknown actual labels: 26 | critical prevalence: 0.381
+  Brier score for critical probability: 0.172
+  Forecast raw critical precision/recall: 0.750 / 0.750
+  Forecast hysteresis critical precision/recall: 0.545 / 0.750
+  Persistence critical precision/recall: 0.800 / 0.500
+  Always-safe baseline recall: 0.000
+  Share of actual critical caught as watch/critical: forecast=1.000, persistence=0.750
+  Lead-time (days) for caught critical events: {'n': 8, 'min': 41.0, 'median': 66.5, 'max': 140.0}
+
+CLASSIFIER THRESHOLD SENSITIVITY (actual labels recomputed per setting)
+watch_percentile critical_percentile  n_threshold_groups  n_actual_critical forecast_precision forecast_recall forecast_caught_share persistence_precision persistence_recall
+          70.000              85.000                  16                  8              0.750           0.750                 1.000                 0.714              0.625
+          75.000              90.000                  16                  8              0.750           0.750                 1.000                 0.800              0.500
+          80.000              95.000                  16                  6              0.600           0.500                 1.000                 0.800              0.667
+
+PER-STATION CLASSIFIER RESULTS
+     station_name  n_known_actual  n_actual_critical forecast_precision forecast_recall forecast_caught_share persistence_precision persistence_recall
+  Bang Uni Ars Ls               0                  0                n/a             n/a                   n/a                   n/a                n/a
+  Bang Uni Ars Us               0                  0                n/a             n/a                   n/a                   n/a                n/a
+           Bidadi              11                  3              0.429           1.000                 1.000                 0.500              0.333
+    Jnanabharathi               0                  0                n/a             n/a                   n/a                   n/a                n/a
+    Suggaunahalli              10                  5              0.750           0.600                 1.000                 1.000              0.600
+Thalaghattapurapz               0                  0                n/a             n/a                   n/a                   n/a                n/a
+
+PER-SEASON CLASSIFIER RESULTS
+season  n_known_actual  n_actual_critical forecast_precision forecast_recall forecast_caught_share persistence_precision persistence_recall
+   Aug               6                  1              0.250           1.000                 1.000                 1.000              1.000
+   Jan               6                  4              1.000           0.750                 1.000                 1.000              0.250
+   May               3                  1              0.000           0.000                 1.000                   n/a              0.000
+   Nov               6                  2              0.667           1.000                 1.000                 0.667              1.000
+
+LATEST-ORIGIN OPERATIONAL INFERENCE
+  as_of: 2024-08-25 | rows: 8 | target date basis: nominal (no target observation exists)
+  files: forecast_latest.csv, forecast_handoff_latest.csv
+  stale origins (>400 days): 3
+  forecast_status counts: current=1, stale_origin=3, target_date_in_past=4
+  usable as current forecasts: 1 of 8
+  WARNING: rows not marked 'current' must not be presented as live forecasts; check origin_age_days and target_date_basis in the handoff.
+
+KNOWN LIMITATIONS / VERIFICATION REQUIRED BEFORE OPERATIONAL USE
+  1. Only eight monitoring stations and 431 seasonal observations (415 usable transitions).
+  2. Groundwater source provenance, units and definitions still require verification.
+  3. Rainfall is monthly CHIRPS v2, not observed weekly rainfall; no weekly model is claimed.
+  4. No verified watershed boundary polygon or complete station-to-micro-watershed mapping.
+  5. The current bounding box is not a watershed boundary.
+  6. The two Bang Uni rainfall series are identical and may share a raster cell.
+  7. 10 consecutive seasonal changes exceed 10 m; they are flagged, not deleted.
+  8. Coverage uses a small, temporally dependent test set; the Wilson interval is wide.
+  9. Groundwater extraction is not metered; no extraction/borewell/irrigation values were invented.
+ 10. Future rainfall is unavailable; historical rainfall features are not a rainfall forecast.
+ 11. Latest-origin target dates are nominal, not observed; they are labelled as such in the handoff.
+ 12. The model is a research prototype, not a validated operational warning system.

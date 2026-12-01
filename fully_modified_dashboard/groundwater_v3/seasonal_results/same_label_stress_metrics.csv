@@ -1,0 +1,9 @@
+scope,model,threshold,n,coverage,critical_n,f1,precision,recall,brier
+fixed_V2_known_21,v2_raw,0.5,21,1.0,8,0.75,0.75,0.75,
+fixed_V2_known_21,v2_hysteresis,0.5,21,1.0,8,0.631578947368421,0.5454545454545454,0.75,
+fixed_V2_known_21,persistence,0.5,21,1.0,8,0.6153846153846154,0.8,0.5,
+fixed_V2_known_21,v3_selected,0.5,21,1.0,8,0.631578947368421,0.5454545454545454,0.75,0.3333333333333333
+fixed_V2_known_nominal_aligned,v2_raw,0.5,17,1.0,8,0.8,0.8571428571428571,0.75,
+fixed_V2_known_nominal_aligned,v2_hysteresis,0.5,17,1.0,8,0.75,0.75,0.75,
+fixed_V2_known_nominal_aligned,persistence,0.5,17,1.0,8,0.6153846153846154,0.8,0.5,
+fixed_V2_known_nominal_aligned,v3_selected,0.5,17,1.0,8,0.7058823529411765,0.6666666666666666,0.75,0.29411764705882354

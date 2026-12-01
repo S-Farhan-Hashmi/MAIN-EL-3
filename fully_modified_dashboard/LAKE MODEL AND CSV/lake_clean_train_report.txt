@@ -1,0 +1,26 @@
+loaded 2795 rows, 158 lakes from out/lake_training.csv
+WARNING: columns blank for an entire monthly file:
+  LAKE APR 24.pdf: completely blank -> nitrate_n, nitrite_n, fecal_coliform, total_coliform, turbidity_ntu, cod_mgl, tkn, ammonia_n, chloride, tds, total_phosphate, ortho_phosphate
+  LAKE FEB 24.pdf: completely blank -> nitrate_n, nitrite_n, fecal_coliform, total_coliform, turbidity_ntu, cod_mgl, tkn, ammonia_n, chloride, tds, total_phosphate, ortho_phosphate
+  LAKE JAN 24.pdf: completely blank -> temperature_c, nitrite_n, fecal_coliform, total_coliform, tkn
+  LAKE JUL 24.pdf: completely blank -> temperature_c
+  LAKE JULY 2023.pdf: completely blank -> temperature_c, nitrite_n, tkn, tss, total_phosphate, ortho_phosphate
+  LAKE JUN 24.pdf: completely blank -> temperature_c
+  LAKE MAR 24.pdf: completely blank -> bod_mgl, nitrate_n, nitrite_n, fecal_coliform, total_coliform, turbidity_ntu, cod_mgl, tkn, ammonia_n, chloride, tds, total_phosphate, ortho_phosphate
+  LAKE MAY 24.pdf: completely blank -> nitrite_n
+  LAKE MAY 25.pdf: completely blank -> conductivity
+  LAKE OCT 24.pdf: completely blank -> ammonia_n, tss
+  LAKE SEPT 25.pdf: completely blank -> temperature_c, do_mgl, conductivity, turbidity_ntu, tkn, ammonia_n, chloride, tds, ortho_phosphate
+dropped river stations: 29, ambiguous-name rows: 44, junk ids: 1
+set 2 impossible temperature_c value(s) to blank (outside 15-40)
+set 1 impossible fecal_coliform value(s) to blank (outside 0-100000000.0)
+set 1 impossible total_coliform value(s) to blank (outside 0-100000000.0)
+dropped 102 duplicate lake/month rows
+rows after basic cleaning: 2619 (from 2795)
+excluded July 2023 (88 rows): not continuous with the rest and it lacks temperature, nitrite, TKN, TSS and both phosphates
+dropped 202 rows with no coordinates/population (24 lakes)
+parameter missing % after cleaning: temperature_c 17%, do_mgl 11%, ph 0%, conductivity 11%, bod_mgl 4%, nitrate_n 9%, nitrite_n 52%, fecal_coliform 11%, total_coliform 11%, turbidity_ntu 14%, cod_mgl 8%, tkn 55%, ammonia_n 18%, chloride 13%, tds 13%, tss 25%, total_phosphate 36%, ortho_phosphate 24%
+dropped columns (> 30% blank): nitrite_n (52%), tkn (55%), total_phosphate (36%)
+wrote out/lake_clean_train.csv: 2329 rows x 46 columns, 128 lakes
+months: 2024-01, 2024-02, 2024-04, 2024-05, 2024-06, 2024-07, 2024-08, 2024-09, 2024-10, 2024-11, 2024-12, 2025-01, 2025-02, 2025-03, 2025-04, 2025-05, 2025-06, 2025-07, 2025-08, 2025-09, 2025-10, 2025-11
+columns: date, lake_id, year, month, lat, lon, month_sin, month_cos, log_pop_1km, log_pop_2km, stp_nearest_dist_km, stp_nearest_capacity_mld, log_stp_capacity_3km, log_stp_capacity_5km, stp_count_5km, log_rainfall_mm, is_dry_month, temperature_c_was_missing, temperature_c, do_mgl_was_missing, do_mgl, ph, conductivity_was_missing, log_conductivity, bod_mgl, nitrate_n_was_missing, log_nitrate_n, fecal_coliform_was_missing, log_fecal_coliform, total_coliform_was_missing, log_total_coliform, turbidity_ntu_was_missing, log_turbidity_ntu, cod_mgl_was_missing, log_cod_mgl, ammonia_n_was_missing, log_ammonia_n, chloride_was_missing, log_chloride, tds_was_missing, log_tds, tss_was_missing, log_tss, ortho_phosphate_was_missing, log_ortho_phosphate, log_bod_mgl

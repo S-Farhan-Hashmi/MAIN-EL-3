@@ -1,0 +1,67 @@
+{
+  "model_type": "LinearRidgeRegression",
+  "description": "Standardized Linear Ridge Regression (alpha=1.0) with calibrated 98.0% overflow threshold",
+  "alpha": 1.0,
+  "overflow_threshold_ratio": 0.98,
+  "feature_names": [
+    "stp_is_40mld",
+    "rainfall_mm",
+    "rain_3d_sum_mm",
+    "prev_day_util_ratio",
+    "is_monsoon",
+    "is_weekend",
+    "sin_doy",
+    "cos_doy",
+    "power_failure_flag",
+    "maintenance_flag"
+  ],
+  "scaler_mean": [
+    0.5613559322033899,
+    3.7435932203389806,
+    11.18257627118645,
+    0.8555366949152551,
+    0.46576271186440676,
+    0.2847457627118644,
+    0.08518936671130262,
+    -0.016029275521531237,
+    0.0013559322033898306,
+    0.0
+  ],
+  "scaler_std": [
+    0.4962211700274947,
+    6.771081427581362,
+    15.984227866289695,
+    0.2147387274297399,
+    0.49882643083653117,
+    0.4512932675428517,
+    0.6908721010261624,
+    0.7177615022758453,
+    0.03679801151216686,
+    1.0
+  ],
+  "weights": [
+    0.8560457118644083,
+    -0.00037326105018858707,
+    0.00039843063863005234,
+    0.002698693769279068,
+    0.18583014590838678,
+    -0.005916920770467908,
+    -1.2086402222278293e-05,
+    -0.010569870468071093,
+    -0.0013627880177608182,
+    -0.00014731698274302792,
+    0.0
+  ],
+  "stp_registry": {
+    "BWSSB-VV-DOD-20": {
+      "stp_name": "20 MLD STP Doddabele",
+      "design_capacity_mld": 20.0,
+      "stp_is_40mld": 0.0
+    },
+    "BWSSB-VV-DOD-40": {
+      "stp_name": "40 MLD STP Doddabele",
+      "design_capacity_mld": 40.0,
+      "stp_is_40mld": 1.0
+    }
+  }
+}

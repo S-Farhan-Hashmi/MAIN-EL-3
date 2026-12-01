@@ -1,0 +1,27 @@
+# Expanded regional groundwater stress model (V4)
+
+**Prediction domain:** the original 18 Vrishabhavathi corridor watersheds only. Training region: 12.40–13.25 N, 77.02–77.88 E, selected Bengaluru Urban/Rural (including legacy Bangalore spelling) and Ramanagara districts; outside-corridor wells are training inputs only. District/proximity selection approximates similar regional hard-rock conditions; individual aquifers are not independently matched. [CGWB Bengaluru city aquifer mapping 2025](https://cgwb.gov.in/cgwbpnm/publication-detail/1957) and [Ramanagara taluk aquifer mapping](https://cgwb.gov.in/cgwbpnm/publication-detail/583) provide regional context, not per-well numerical geological features.
+
+## Data and methods
+
+- Retained original NWDP CGWB quarterly and KGWA manual statewide files. Extracted nearby historical records from the four existing files (`cgwb_1991_2020.csv`, `cgwb_2021_2025.csv`, `kgwa_1971_2020.csv`, `kgwa_2021_2025.csv`), removed invalid depths, conflicting duplicate station/date readings, and all post-2025 outcomes. Stable source + station + coordinate identities, no invented levels. Original corridor supervised labels reconstructed with previous method and date keys intact. Earlier same-season historical station depth P75/P90 define normal/watch/elevated; continuous normalized depth index is also evaluated as a regression target. Requires five earlier valid observations in at least two years. Label rows are not independent trials.
+- [CHIRPS v3](https://www.chc.ucsb.edu/data/chirps3): all 262 complete monthly regional grid windows Jan 2005–Oct 2026, 75,718 pixel-month records. Antecedent 1-, 3-, 6- and 12-month totals and ratios relative to 2006–2020 same-month climatology. No future target-month rainfall used. The saved aggregate CSV and `rain_fetch_audit.csv` reproduce all features without fetching remote data again.
+- [Copernicus DEM GLO-30](https://dataspace.copernicus.eu/explore-data/data-collections/copernicus-contributing-missions/collections-description/COP-DEM): regional 30 m digital surface model subsets (`dem_n12.tif`, `dem_n13.tif`) used for elevation, neighborhood relief and standard deviation. Produced using Copernicus WorldDEM-30 © DLR e.V. 2010–2014 and © Airbus Defence and Space GmbH 2014–2018, provided under COPERNICUS by the European Union and ESA; all rights reserved.
+- [ESA WorldCover 2021 v200](https://esa-worldcover.org/en/data-access): clipped 10 m land cover used for local built, crop, tree, water and vegetation fractions within ~1 km square half-width. Static 2021 land cover is a location descriptor, not a historical time series. AHP scores are retained in V3/AHP views, but not used as V4 training features because equivalent scores are unavailable for external watersheds.
+- [SoilGrids WCS](https://docs.isric.org/globaldata/soilgrids/wcs.html): requested clay/sand 5–15 cm regional coverage; service returned HTTP 400 raster decoding errors. Not used; soil pixels and aquifer values were not fabricated.
+
+Training: 15,606 qualified labels across 280 station series (14,586 labels from 250 external series; 1,020 from 30 retained corridor series with complete features). Candidate library logistic, random forest, extra trees, gradient boosting, and normalized-depth index regression. Model selected on 2021–2023 development folds from trainings through 2020. All candidates use station balancing and class balancing as appropriate; 2021 land cover is a static retrospective descriptor. The selected random forest is refit on pre-2026 observations. No holdout outcome is a predictor.
+
+## Validation and deployment
+
+Matched original corridor holdout exactly: 285 rows from 13 watersheds in 2024–25. Each target watershed is omitted from fits through 2023; ~5 km buffer outside its polygon excludes nearby regional training sites. Old V3 predictions compared on identical keys. Current holdout has previously been viewed; retrospective comparison is not an independent prospective assessment.
+
+| Model | Accuracy | Macro F1 | Balanced accuracy |
+|---|---:|---:|---:|
+| Corridor V3 | 33.0% | 0.291 | 0.350 |
+| Regional V4 | 47.4% | 0.377 | 0.434 |
+| Majority baseline | 68.8% | 0.272 | 0.333 |
+
+V4 selected because macro F1 and balanced accuracy improved, not because majority accuracy was beaten. Performance remains weak. Uncalibrated class scores are not probabilities of actual stress. 15 spatial classifications are extrapolations; three watershed classifications retain four pre-existing local temporal forecasts. Snapshot 29 November 2026: 17 elevated, one normal, zero watch; all 18 have predicted research labels. Many top scores have narrow margins and do not establish actual critical conditions. Official stress unknown for every watershed.
+
+Rebuild after `pip install -r groundwater_v3/requirements-regional-v4.txt`, using `python groundwater_v3/build_regional_model.py`; `python build_user_portal.py` embeds the recommended model plus alternate V3. `python groundwater_v3/test_regional_model.py`, `node test_user_portal.js` verify reconstructed labels and full corridor domain. `regional_summary.json`, `training_labels.csv`, `matched_corridor_holdout.csv`, `corridor_regional_predictions.csv`, `regional_spatial_model.joblib` retain full audit. The raw regional observation data are retained in already-present original NWDP archives; new raster subsets and aggregate rainfall are included. The cache of identical per-month CSVs is local only; the aggregate suffices to rebuild.

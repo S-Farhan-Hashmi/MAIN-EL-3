@@ -1,0 +1,9 @@
+{
+  "source": "https://data.source.coop/krishnaglodha/ksrsac-gis/main/Taluk.parquet",
+  "publisher": "Source Cooperative mirror of Karnataka GIS taluk geometry; not an official direct delivery",
+  "statewide_sha256": "40c7eba96cd4f6df65dff5e25389831a58eef8c1430487b339ddca67fcb2b608",
+  "source_crs": "EPSG:32643",
+  "output_crs": "EPSG:4326",
+  "clipping": "WorldCover raster bounds; original geometry not simplified",
+  "retrieved": "2026-11-28"
+}

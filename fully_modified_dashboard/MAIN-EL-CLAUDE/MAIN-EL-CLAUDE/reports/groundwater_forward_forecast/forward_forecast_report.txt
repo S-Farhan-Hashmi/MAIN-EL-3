@@ -1,0 +1,28 @@
+
+FORWARD-LOOKING SEASONAL GROUNDWATER FORECAST
+================================================
+Target: next observed seasonal groundwater depth (metres)
+Training target years: before 2021
+Test target years: 2021 onward
+Rainfall cutoff: one month before the previous groundwater
+                 observation's month
+Usable rows: 169
+Training rows: 122
+Test rows: 47
+Test wells: 6
+
+Ridge regression:
+  MAE:  2.766 m
+  RMSE: 4.490 m
+
+Persistence baseline (previous measured depth):
+  MAE:  2.699 m
+  RMSE: 4.997 m
+
+Caveats:
+- Rainfall history currently starts in 2010.
+- Test sample and per-well coverage may be small.
+- Results are preliminary chronological holdout estimates.
+- The watershed polygon has not yet been verified.
+- This predicts a future groundwater observation using historical
+  rainfall; it does not forecast future rainfall.

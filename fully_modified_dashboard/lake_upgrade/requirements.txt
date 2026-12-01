@@ -1,0 +1,2 @@
+-r ../groundwater_v3/requirements-regional-v4.txt
+pdfplumber==0.11.9

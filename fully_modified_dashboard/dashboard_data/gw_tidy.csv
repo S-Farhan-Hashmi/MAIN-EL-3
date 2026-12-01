@@ -1,0 +1,441 @@
+station_id,station_name,lat,lon,well_type,date,depth_to_water_m,source,is_imputed
+124510077304001,Bang Uni Ars Ls,12.7528,77.5111,Bore Well,2006-11-05,11.8,India-WRIS/CGWB; provenance to be verified,False
+124510077304001,Bang Uni Ars Ls,12.7528,77.5111,Bore Well,2007-08-25,28.8,India-WRIS/CGWB; provenance to be verified,False
+124510077304001,Bang Uni Ars Ls,12.7528,77.5111,Bore Well,2008-05-15,28.6,India-WRIS/CGWB; provenance to be verified,False
+124510077304001,Bang Uni Ars Ls,12.7528,77.5111,Bore Well,2009-05-15,28.7,India-WRIS/CGWB; provenance to be verified,False
+124510077304001,Bang Uni Ars Ls,12.7528,77.5111,Bore Well,2009-08-25,28.81,India-WRIS/CGWB; provenance to be verified,False
+124510077304001,Bang Uni Ars Ls,12.7528,77.5111,Bore Well,2009-11-05,10.71,India-WRIS/CGWB; provenance to be verified,False
+124510077304001,Bang Uni Ars Ls,12.7528,77.5111,Bore Well,2012-11-05,29.35,India-WRIS/CGWB; provenance to be verified,False
+124510077304001,Bang Uni Ars Ls,12.7528,77.5111,Bore Well,2013-05-15,32.5,India-WRIS/CGWB; provenance to be verified,False
+124510077304001,Bang Uni Ars Ls,12.7528,77.5111,Bore Well,2014-01-05,25.53,India-WRIS/CGWB; provenance to be verified,False
+124510077304001,Bang Uni Ars Ls,12.7528,77.5111,Bore Well,2014-05-15,31.76,India-WRIS/CGWB; provenance to be verified,False
+124510077304001,Bang Uni Ars Ls,12.7528,77.5111,Bore Well,2014-08-25,32.17,India-WRIS/CGWB; provenance to be verified,False
+124510077304001,Bang Uni Ars Ls,12.7528,77.5111,Bore Well,2014-11-05,26.54,India-WRIS/CGWB; provenance to be verified,False
+124510077304001,Bang Uni Ars Ls,12.7528,77.5111,Bore Well,2015-01-05,24.52,India-WRIS/CGWB; provenance to be verified,False
+124510077304001,Bang Uni Ars Ls,12.7528,77.5111,Bore Well,2015-05-15,26.51,India-WRIS/CGWB; provenance to be verified,False
+124510077304001,Bang Uni Ars Ls,12.7528,77.5111,Bore Well,2015-08-25,24.27,India-WRIS/CGWB; provenance to be verified,False
+124510077304001,Bang Uni Ars Ls,12.7528,77.5111,Bore Well,2015-11-05,22.84,India-WRIS/CGWB; provenance to be verified,False
+124510077304001,Bang Uni Ars Ls,12.7528,77.5111,Bore Well,2016-05-15,26.34,India-WRIS/CGWB; provenance to be verified,False
+124510077304001,Bang Uni Ars Ls,12.7528,77.5111,Bore Well,2016-08-25,27.3,India-WRIS/CGWB; provenance to be verified,False
+124510077304001,Bang Uni Ars Ls,12.7528,77.5111,Bore Well,2016-11-05,24.56,India-WRIS/CGWB; provenance to be verified,False
+124510077304001,Bang Uni Ars Ls,12.7528,77.5111,Bore Well,2017-01-05,26.37,India-WRIS/CGWB; provenance to be verified,False
+124510077304001,Bang Uni Ars Ls,12.7528,77.5111,Bore Well,2017-05-15,35.1,India-WRIS/CGWB; provenance to be verified,False
+124510077304001,Bang Uni Ars Ls,12.7528,77.5111,Bore Well,2017-08-25,12.23,India-WRIS/CGWB; provenance to be verified,False
+124510077304001,Bang Uni Ars Ls,12.7528,77.5111,Bore Well,2017-11-05,18.99,India-WRIS/CGWB; provenance to be verified,False
+124510077304001,Bang Uni Ars Ls,12.7528,77.5111,Bore Well,2018-01-05,18.48,India-WRIS/CGWB; provenance to be verified,False
+124510077304001,Bang Uni Ars Ls,12.7528,77.5111,Bore Well,2018-05-25,20.2,India-WRIS/CGWB; provenance to be verified,False
+124510077304001,Bang Uni Ars Ls,12.7528,77.5111,Bore Well,2018-08-20,20.83,India-WRIS/CGWB; provenance to be verified,False
+124510077304001,Bang Uni Ars Ls,12.7528,77.5111,Bore Well,2018-11-05,20.1,India-WRIS/CGWB; provenance to be verified,False
+124510077304001,Bang Uni Ars Ls,12.7528,77.5111,Bore Well,2019-01-03,20.63,India-WRIS/CGWB; provenance to be verified,False
+124510077304001,Bang Uni Ars Ls,12.7528,77.5111,Bore Well,2019-05-27,29.3,India-WRIS/CGWB; provenance to be verified,False
+124510077304001,Bang Uni Ars Ls,12.7528,77.5111,Bore Well,2019-08-07,31.07,India-WRIS/CGWB; provenance to be verified,False
+124510077304001,Bang Uni Ars Ls,12.7528,77.5111,Bore Well,2019-11-23,25.21,India-WRIS/CGWB; provenance to be verified,False
+124510077304001,Bang Uni Ars Ls,12.7528,77.5111,Bore Well,2020-01-10,27.1,India-WRIS/CGWB; provenance to be verified,False
+124510077304001,Bang Uni Ars Ls,12.7528,77.5111,Bore Well,2020-08-25,25.91,India-WRIS/CGWB; provenance to be verified,False
+124510077304001,Bang Uni Ars Ls,12.7528,77.5111,Bore Well,2020-11-30,11.13,India-WRIS/CGWB; provenance to be verified,False
+124510077304001,Bang Uni Ars Ls,12.7528,77.5111,Bore Well,2021-01-10,18.51,India-WRIS/CGWB; provenance to be verified,False
+124510077304001,Bang Uni Ars Ls,12.7528,77.5111,Bore Well,2021-08-31,19.27,India-WRIS/CGWB; provenance to be verified,False
+124510077304001,Bang Uni Ars Ls,12.7528,77.5111,Bore Well,2021-11-30,14.65,India-WRIS/CGWB; provenance to be verified,False
+124510077304001,Bang Uni Ars Ls,12.7528,77.5111,Bore Well,2022-01-30,14.9,India-WRIS/CGWB; provenance to be verified,False
+124510077304001,Bang Uni Ars Ls,12.7528,77.5111,Bore Well,2022-05-25,16.12,India-WRIS/CGWB; provenance to be verified,False
+124510077304001,Bang Uni Ars Ls,12.7528,77.5111,Bore Well,2022-08-25,14.0,India-WRIS/CGWB; provenance to be verified,False
+124510077304001,Bang Uni Ars Ls,12.7528,77.5111,Bore Well,2022-11-05,11.59,India-WRIS/CGWB; provenance to be verified,False
+124510077304001,Bang Uni Ars Ls,12.7528,77.5111,Bore Well,2023-01-05,8.55,India-WRIS/CGWB; provenance to be verified,False
+124510077304001,Bang Uni Ars Ls,12.7528,77.5111,Bore Well,2023-05-25,11.39,India-WRIS/CGWB; provenance to be verified,False
+124510077304001,Bang Uni Ars Ls,12.7528,77.5111,Bore Well,2023-08-25,19.2,India-WRIS/CGWB; provenance to be verified,False
+124510077304001,Bang Uni Ars Ls,12.7528,77.5111,Bore Well,2024-01-05,22.42,India-WRIS/CGWB; provenance to be verified,False
+124510077305001,Bang Uni Ars Us,12.7528,77.5139,Bore Well,2006-11-05,16.44,India-WRIS/CGWB; provenance to be verified,False
+124510077305001,Bang Uni Ars Us,12.7528,77.5139,Bore Well,2007-11-05,6.54,India-WRIS/CGWB; provenance to be verified,False
+124510077305001,Bang Uni Ars Us,12.7528,77.5139,Bore Well,2008-01-05,8.17,India-WRIS/CGWB; provenance to be verified,False
+124510077305001,Bang Uni Ars Us,12.7528,77.5139,Bore Well,2014-11-05,26.54,India-WRIS/CGWB; provenance to be verified,False
+124510077305001,Bang Uni Ars Us,12.7528,77.5139,Bore Well,2023-11-05,20.65,India-WRIS/CGWB; provenance to be verified,False
+124800077192001,Suggaunahalli,12.8,77.3222,Dug Well,1987-08-25,7.81,India-WRIS/CGWB; provenance to be verified,False
+124800077192001,Suggaunahalli,12.8,77.3222,Dug Well,1987-11-25,8.09,India-WRIS/CGWB; provenance to be verified,False
+124800077192001,Suggaunahalli,12.8,77.3222,Dug Well,1988-01-25,3.08,India-WRIS/CGWB; provenance to be verified,False
+124800077192001,Suggaunahalli,12.8,77.3222,Dug Well,1988-05-25,8.58,India-WRIS/CGWB; provenance to be verified,False
+124800077192001,Suggaunahalli,12.8,77.3222,Dug Well,1988-08-25,7.65,India-WRIS/CGWB; provenance to be verified,False
+124800077192001,Suggaunahalli,12.8,77.3222,Dug Well,1988-11-25,6.0,India-WRIS/CGWB; provenance to be verified,False
+124800077192001,Suggaunahalli,12.8,77.3222,Dug Well,1989-01-25,8.28,India-WRIS/CGWB; provenance to be verified,False
+124800077192001,Suggaunahalli,12.8,77.3222,Dug Well,1989-05-25,4.64,India-WRIS/CGWB; provenance to be verified,False
+124800077192001,Suggaunahalli,12.8,77.3222,Dug Well,1989-08-25,7.95,India-WRIS/CGWB; provenance to be verified,False
+124800077192001,Suggaunahalli,12.8,77.3222,Dug Well,1989-11-25,7.1,India-WRIS/CGWB; provenance to be verified,False
+124800077192001,Suggaunahalli,12.8,77.3222,Dug Well,1990-01-25,7.61,India-WRIS/CGWB; provenance to be verified,False
+124800077192001,Suggaunahalli,12.8,77.3222,Dug Well,1990-05-25,9.5,India-WRIS/CGWB; provenance to be verified,False
+124800077192001,Suggaunahalli,12.8,77.3222,Dug Well,1990-11-25,8.42,India-WRIS/CGWB; provenance to be verified,False
+124800077192001,Suggaunahalli,12.8,77.3222,Dug Well,1991-01-25,8.75,India-WRIS/CGWB; provenance to be verified,False
+124800077192001,Suggaunahalli,12.8,77.3222,Dug Well,1991-05-25,9.3,India-WRIS/CGWB; provenance to be verified,False
+124800077192001,Suggaunahalli,12.8,77.3222,Dug Well,1991-11-25,5.76,India-WRIS/CGWB; provenance to be verified,False
+124800077192001,Suggaunahalli,12.8,77.3222,Dug Well,1992-05-25,7.24,India-WRIS/CGWB; provenance to be verified,False
+124800077192001,Suggaunahalli,12.8,77.3222,Dug Well,1992-11-25,6.26,India-WRIS/CGWB; provenance to be verified,False
+124800077192001,Suggaunahalli,12.8,77.3222,Dug Well,1993-05-25,7.6,India-WRIS/CGWB; provenance to be verified,False
+124800077192001,Suggaunahalli,12.8,77.3222,Dug Well,1993-11-25,6.55,India-WRIS/CGWB; provenance to be verified,False
+124800077192001,Suggaunahalli,12.8,77.3222,Dug Well,1994-08-25,6.71,India-WRIS/CGWB; provenance to be verified,False
+124800077192001,Suggaunahalli,12.8,77.3222,Dug Well,1994-11-25,5.95,India-WRIS/CGWB; provenance to be verified,False
+124800077192001,Suggaunahalli,12.8,77.3222,Dug Well,1995-01-25,6.72,India-WRIS/CGWB; provenance to be verified,False
+124800077192001,Suggaunahalli,12.8,77.3222,Dug Well,1995-05-25,6.64,India-WRIS/CGWB; provenance to be verified,False
+124800077192001,Suggaunahalli,12.8,77.3222,Dug Well,1995-08-25,7.16,India-WRIS/CGWB; provenance to be verified,False
+124800077192001,Suggaunahalli,12.8,77.3222,Dug Well,1995-11-25,6.2,India-WRIS/CGWB; provenance to be verified,False
+124800077192001,Suggaunahalli,12.8,77.3222,Dug Well,1996-01-05,6.61,India-WRIS/CGWB; provenance to be verified,False
+124800077192001,Suggaunahalli,12.8,77.3222,Dug Well,1996-01-25,6.61,India-WRIS/CGWB; provenance to be verified,False
+124800077192001,Suggaunahalli,12.8,77.3222,Dug Well,1996-05-15,7.63,India-WRIS/CGWB; provenance to be verified,False
+124800077192001,Suggaunahalli,12.8,77.3222,Dug Well,1996-05-25,7.63,India-WRIS/CGWB; provenance to be verified,False
+124800077192001,Suggaunahalli,12.8,77.3222,Dug Well,1996-08-25,7.83,India-WRIS/CGWB; provenance to be verified,False
+124800077192001,Suggaunahalli,12.8,77.3222,Dug Well,1996-11-05,5.58,India-WRIS/CGWB; provenance to be verified,False
+124800077192001,Suggaunahalli,12.8,77.3222,Dug Well,1996-11-25,5.58,India-WRIS/CGWB; provenance to be verified,False
+124800077192001,Suggaunahalli,12.8,77.3222,Dug Well,1997-01-05,6.47,India-WRIS/CGWB; provenance to be verified,False
+124800077192001,Suggaunahalli,12.8,77.3222,Dug Well,1997-05-15,6.39,India-WRIS/CGWB; provenance to be verified,False
+124800077192001,Suggaunahalli,12.8,77.3222,Dug Well,1997-08-25,5.55,India-WRIS/CGWB; provenance to be verified,False
+124800077192001,Suggaunahalli,12.8,77.3222,Dug Well,1997-11-05,2.68,India-WRIS/CGWB; provenance to be verified,False
+124800077192001,Suggaunahalli,12.8,77.3222,Dug Well,1998-01-05,3.62,India-WRIS/CGWB; provenance to be verified,False
+124800077192001,Suggaunahalli,12.8,77.3222,Dug Well,1998-05-15,4.26,India-WRIS/CGWB; provenance to be verified,False
+124800077192001,Suggaunahalli,12.8,77.3222,Dug Well,1998-08-25,2.9,India-WRIS/CGWB; provenance to be verified,False
+124800077192001,Suggaunahalli,12.8,77.3222,Dug Well,1998-11-05,3.45,India-WRIS/CGWB; provenance to be verified,False
+124800077192001,Suggaunahalli,12.8,77.3222,Dug Well,1999-01-05,6.37,India-WRIS/CGWB; provenance to be verified,False
+124800077192001,Suggaunahalli,12.8,77.3222,Dug Well,1999-05-15,3.62,India-WRIS/CGWB; provenance to be verified,False
+124800077192001,Suggaunahalli,12.8,77.3222,Dug Well,1999-08-25,5.88,India-WRIS/CGWB; provenance to be verified,False
+124800077192001,Suggaunahalli,12.8,77.3222,Dug Well,1999-11-05,2.22,India-WRIS/CGWB; provenance to be verified,False
+124800077192001,Suggaunahalli,12.8,77.3222,Dug Well,2000-01-05,3.1,India-WRIS/CGWB; provenance to be verified,False
+124800077192001,Suggaunahalli,12.8,77.3222,Dug Well,2000-05-15,4.03,India-WRIS/CGWB; provenance to be verified,False
+124800077192001,Suggaunahalli,12.8,77.3222,Dug Well,2000-08-25,2.76,India-WRIS/CGWB; provenance to be verified,False
+124800077192001,Suggaunahalli,12.8,77.3222,Dug Well,2000-11-05,1.84,India-WRIS/CGWB; provenance to be verified,False
+124800077192001,Suggaunahalli,12.8,77.3222,Dug Well,2001-01-05,2.79,India-WRIS/CGWB; provenance to be verified,False
+124800077192001,Suggaunahalli,12.8,77.3222,Dug Well,2001-05-15,5.36,India-WRIS/CGWB; provenance to be verified,False
+124800077192001,Suggaunahalli,12.8,77.3222,Dug Well,2001-11-05,3.42,India-WRIS/CGWB; provenance to be verified,False
+124800077192001,Suggaunahalli,12.8,77.3222,Dug Well,2002-01-05,5.34,India-WRIS/CGWB; provenance to be verified,False
+124800077192001,Suggaunahalli,12.8,77.3222,Dug Well,2002-05-15,5.39,India-WRIS/CGWB; provenance to be verified,False
+124800077192001,Suggaunahalli,12.8,77.3222,Dug Well,2002-08-25,5.96,India-WRIS/CGWB; provenance to be verified,False
+124800077192001,Suggaunahalli,12.8,77.3222,Dug Well,2002-11-05,7.04,India-WRIS/CGWB; provenance to be verified,False
+124800077192001,Suggaunahalli,12.8,77.3222,Dug Well,2003-01-05,6.46,India-WRIS/CGWB; provenance to be verified,False
+124800077192001,Suggaunahalli,12.8,77.3222,Dug Well,2003-05-15,6.54,India-WRIS/CGWB; provenance to be verified,False
+124800077192001,Suggaunahalli,12.8,77.3222,Dug Well,2003-08-25,7.09,India-WRIS/CGWB; provenance to be verified,False
+124800077192001,Suggaunahalli,12.8,77.3222,Dug Well,2003-11-05,5.22,India-WRIS/CGWB; provenance to be verified,False
+124800077192001,Suggaunahalli,12.8,77.3222,Dug Well,2004-01-05,7.58,India-WRIS/CGWB; provenance to be verified,False
+124800077192001,Suggaunahalli,12.8,77.3222,Dug Well,2004-05-15,7.94,India-WRIS/CGWB; provenance to be verified,False
+124800077192001,Suggaunahalli,12.8,77.3222,Dug Well,2004-08-25,5.89,India-WRIS/CGWB; provenance to be verified,False
+124800077192001,Suggaunahalli,12.8,77.3222,Dug Well,2004-11-05,5.6,India-WRIS/CGWB; provenance to be verified,False
+124800077192001,Suggaunahalli,12.8,77.3222,Dug Well,2005-01-05,6.04,India-WRIS/CGWB; provenance to be verified,False
+124800077192001,Suggaunahalli,12.8,77.3222,Dug Well,2005-05-15,6.61,India-WRIS/CGWB; provenance to be verified,False
+124800077192001,Suggaunahalli,12.8,77.3222,Dug Well,2005-08-25,7.24,India-WRIS/CGWB; provenance to be verified,False
+124800077192001,Suggaunahalli,12.8,77.3222,Dug Well,2005-11-05,3.54,India-WRIS/CGWB; provenance to be verified,False
+124800077192001,Suggaunahalli,12.8,77.3222,Dug Well,2006-01-05,3.9,India-WRIS/CGWB; provenance to be verified,False
+124800077192001,Suggaunahalli,12.8,77.3222,Dug Well,2006-05-15,4.94,India-WRIS/CGWB; provenance to be verified,False
+124800077192001,Suggaunahalli,12.8,77.3222,Dug Well,2007-08-25,7.24,India-WRIS/CGWB; provenance to be verified,False
+124800077192001,Suggaunahalli,12.8,77.3222,Dug Well,2008-05-15,7.08,India-WRIS/CGWB; provenance to be verified,False
+124800077192001,Suggaunahalli,12.8,77.3222,Dug Well,2008-08-25,6.76,India-WRIS/CGWB; provenance to be verified,False
+124800077192001,Suggaunahalli,12.8,77.3222,Dug Well,2008-11-05,5.72,India-WRIS/CGWB; provenance to be verified,False
+124800077192001,Suggaunahalli,12.8,77.3222,Dug Well,2009-01-05,6.18,India-WRIS/CGWB; provenance to be verified,False
+124800077192001,Suggaunahalli,12.8,77.3222,Dug Well,2009-05-15,6.44,India-WRIS/CGWB; provenance to be verified,False
+124800077192001,Suggaunahalli,12.8,77.3222,Dug Well,2009-08-25,5.63,India-WRIS/CGWB; provenance to be verified,False
+124800077192001,Suggaunahalli,12.8,77.3222,Dug Well,2009-11-05,6.76,India-WRIS/CGWB; provenance to be verified,False
+124800077192001,Suggaunahalli,12.8,77.3222,Dug Well,2010-01-05,6.14,India-WRIS/CGWB; provenance to be verified,False
+124800077192001,Suggaunahalli,12.8,77.3222,Dug Well,2010-05-15,6.11,India-WRIS/CGWB; provenance to be verified,False
+124800077192001,Suggaunahalli,12.8,77.3222,Dug Well,2010-08-25,5.65,India-WRIS/CGWB; provenance to be verified,False
+124800077192001,Suggaunahalli,12.8,77.3222,Dug Well,2010-11-05,5.14,India-WRIS/CGWB; provenance to be verified,False
+124800077192001,Suggaunahalli,12.8,77.3222,Dug Well,2011-01-05,5.69,India-WRIS/CGWB; provenance to be verified,False
+124800077192001,Suggaunahalli,12.8,77.3222,Dug Well,2013-05-15,9.84,India-WRIS/CGWB; provenance to be verified,False
+124800077192001,Suggaunahalli,12.8,77.3222,Dug Well,2013-08-25,11.24,India-WRIS/CGWB; provenance to be verified,False
+124800077192001,Suggaunahalli,12.8,77.3222,Dug Well,2013-11-05,7.24,India-WRIS/CGWB; provenance to be verified,False
+124800077192001,Suggaunahalli,12.8,77.3222,Dug Well,2014-01-05,11.24,India-WRIS/CGWB; provenance to be verified,False
+124800077192001,Suggaunahalli,12.8,77.3222,Dug Well,2014-05-15,11.24,India-WRIS/CGWB; provenance to be verified,False
+124800077192001,Suggaunahalli,12.8,77.3222,Dug Well,2014-11-05,11.24,India-WRIS/CGWB; provenance to be verified,False
+124800077192001,Suggaunahalli,12.8,77.3222,Dug Well,2015-01-05,11.24,India-WRIS/CGWB; provenance to be verified,False
+124800077192001,Suggaunahalli,12.8,77.3222,Dug Well,2015-05-15,11.24,India-WRIS/CGWB; provenance to be verified,False
+124800077192001,Suggaunahalli,12.8,77.3222,Dug Well,2015-11-05,11.24,India-WRIS/CGWB; provenance to be verified,False
+124800077192001,Suggaunahalli,12.8,77.3222,Dug Well,2017-05-15,11.24,India-WRIS/CGWB; provenance to be verified,False
+124800077192001,Suggaunahalli,12.8,77.3222,Dug Well,2017-08-25,11.24,India-WRIS/CGWB; provenance to be verified,False
+124800077192001,Suggaunahalli,12.8,77.3222,Dug Well,2018-05-25,11.24,India-WRIS/CGWB; provenance to be verified,False
+124800077192001,Suggaunahalli,12.8,77.3222,Dug Well,2018-11-05,11.24,India-WRIS/CGWB; provenance to be verified,False
+124800077192001,Suggaunahalli,12.8,77.3222,Dug Well,2019-08-07,11.05,India-WRIS/CGWB; provenance to be verified,False
+124800077192001,Suggaunahalli,12.8,77.3222,Dug Well,2019-11-23,7.44,India-WRIS/CGWB; provenance to be verified,False
+124800077192001,Suggaunahalli,12.8,77.3222,Dug Well,2021-08-31,5.1,India-WRIS/CGWB; provenance to be verified,False
+124800077192001,Suggaunahalli,12.8,77.3222,Dug Well,2021-11-30,6.04,India-WRIS/CGWB; provenance to be verified,False
+124800077192001,Suggaunahalli,12.8,77.3222,Dug Well,2022-01-30,6.46,India-WRIS/CGWB; provenance to be verified,False
+124800077192001,Suggaunahalli,12.8,77.3222,Dug Well,2022-08-25,5.34,India-WRIS/CGWB; provenance to be verified,False
+124800077192001,Suggaunahalli,12.8,77.3222,Dug Well,2022-11-05,4.89,India-WRIS/CGWB; provenance to be verified,False
+124800077192001,Suggaunahalli,12.8,77.3222,Dug Well,2023-01-05,7.97,India-WRIS/CGWB; provenance to be verified,False
+124800077192001,Suggaunahalli,12.8,77.3222,Dug Well,2023-05-25,8.62,India-WRIS/CGWB; provenance to be verified,False
+124800077192001,Suggaunahalli,12.8,77.3222,Dug Well,2023-08-25,9.26,India-WRIS/CGWB; provenance to be verified,False
+124800077192001,Suggaunahalli,12.8,77.3222,Dug Well,2023-11-05,9.23,India-WRIS/CGWB; provenance to be verified,False
+124800077192001,Suggaunahalli,12.8,77.3222,Dug Well,2024-01-05,9.2,India-WRIS/CGWB; provenance to be verified,False
+124800077261501,Bidadi,12.8,77.4375,Bore Well,1999-08-25,12.22,India-WRIS/CGWB; provenance to be verified,False
+124800077261501,Bidadi,12.8,77.4375,Bore Well,2000-01-05,8.37,India-WRIS/CGWB; provenance to be verified,False
+124800077261501,Bidadi,12.8,77.4375,Bore Well,2000-05-15,11.78,India-WRIS/CGWB; provenance to be verified,False
+124800077261501,Bidadi,12.8,77.4375,Bore Well,2000-08-25,8.58,India-WRIS/CGWB; provenance to be verified,False
+124800077261501,Bidadi,12.8,77.4375,Bore Well,2000-11-05,3.22,India-WRIS/CGWB; provenance to be verified,False
+124800077261501,Bidadi,12.8,77.4375,Bore Well,2001-01-05,7.72,India-WRIS/CGWB; provenance to be verified,False
+124800077261501,Bidadi,12.8,77.4375,Bore Well,2001-05-15,9.72,India-WRIS/CGWB; provenance to be verified,False
+124800077261501,Bidadi,12.8,77.4375,Bore Well,2001-11-05,4.82,India-WRIS/CGWB; provenance to be verified,False
+124800077261501,Bidadi,12.8,77.4375,Bore Well,2002-05-15,9.47,India-WRIS/CGWB; provenance to be verified,False
+124800077261501,Bidadi,12.8,77.4375,Bore Well,2002-08-25,10.65,India-WRIS/CGWB; provenance to be verified,False
+124800077261501,Bidadi,12.8,77.4375,Bore Well,2002-11-05,10.88,India-WRIS/CGWB; provenance to be verified,False
+124800077261501,Bidadi,12.8,77.4375,Bore Well,2003-01-05,12.64,India-WRIS/CGWB; provenance to be verified,False
+124800077261501,Bidadi,12.8,77.4375,Bore Well,2004-01-05,15.96,India-WRIS/CGWB; provenance to be verified,False
+124800077261501,Bidadi,12.8,77.4375,Bore Well,2004-05-15,13.62,India-WRIS/CGWB; provenance to be verified,False
+124800077261501,Bidadi,12.8,77.4375,Bore Well,2004-11-05,5.22,India-WRIS/CGWB; provenance to be verified,False
+124800077261501,Bidadi,12.8,77.4375,Bore Well,2005-01-05,9.53,India-WRIS/CGWB; provenance to be verified,False
+124800077261501,Bidadi,12.8,77.4375,Bore Well,2005-05-15,7.32,India-WRIS/CGWB; provenance to be verified,False
+124800077261501,Bidadi,12.8,77.4375,Bore Well,2005-08-25,11.23,India-WRIS/CGWB; provenance to be verified,False
+124800077261501,Bidadi,12.8,77.4375,Bore Well,2005-11-05,2.42,India-WRIS/CGWB; provenance to be verified,False
+124800077261501,Bidadi,12.8,77.4375,Bore Well,2006-01-05,5.96,India-WRIS/CGWB; provenance to be verified,False
+124800077261501,Bidadi,12.8,77.4375,Bore Well,2006-05-15,9.89,India-WRIS/CGWB; provenance to be verified,False
+124800077261501,Bidadi,12.8,77.4375,Bore Well,2006-08-25,10.45,India-WRIS/CGWB; provenance to be verified,False
+124800077261501,Bidadi,12.8,77.4375,Bore Well,2006-11-05,11.4,India-WRIS/CGWB; provenance to be verified,False
+124800077261501,Bidadi,12.8,77.4375,Bore Well,2007-01-05,14.12,India-WRIS/CGWB; provenance to be verified,False
+124800077261501,Bidadi,12.8,77.4375,Bore Well,2007-08-25,20.12,India-WRIS/CGWB; provenance to be verified,False
+124800077261501,Bidadi,12.8,77.4375,Bore Well,2007-11-05,10.38,India-WRIS/CGWB; provenance to be verified,False
+124800077261501,Bidadi,12.8,77.4375,Bore Well,2008-01-05,14.95,India-WRIS/CGWB; provenance to be verified,False
+124800077261501,Bidadi,12.8,77.4375,Bore Well,2008-05-15,15.15,India-WRIS/CGWB; provenance to be verified,False
+124800077261501,Bidadi,12.8,77.4375,Bore Well,2008-08-25,18.23,India-WRIS/CGWB; provenance to be verified,False
+124800077261501,Bidadi,12.8,77.4375,Bore Well,2008-11-05,9.12,India-WRIS/CGWB; provenance to be verified,False
+124800077261501,Bidadi,12.8,77.4375,Bore Well,2009-01-05,14.92,India-WRIS/CGWB; provenance to be verified,False
+124800077261501,Bidadi,12.8,77.4375,Bore Well,2009-05-15,9.92,India-WRIS/CGWB; provenance to be verified,False
+124800077261501,Bidadi,12.8,77.4375,Bore Well,2010-01-05,9.67,India-WRIS/CGWB; provenance to be verified,False
+124800077261501,Bidadi,12.8,77.4375,Bore Well,2010-05-15,10.48,India-WRIS/CGWB; provenance to be verified,False
+124800077261501,Bidadi,12.8,77.4375,Bore Well,2010-08-25,8.02,India-WRIS/CGWB; provenance to be verified,False
+124800077261501,Bidadi,12.8,77.4375,Bore Well,2010-11-05,6.6,India-WRIS/CGWB; provenance to be verified,False
+124800077261501,Bidadi,12.8,77.4375,Bore Well,2011-01-05,8.48,India-WRIS/CGWB; provenance to be verified,False
+124800077261501,Bidadi,12.8,77.4375,Bore Well,2011-05-15,10.45,India-WRIS/CGWB; provenance to be verified,False
+124800077261501,Bidadi,12.8,77.4375,Bore Well,2011-08-25,9.91,India-WRIS/CGWB; provenance to be verified,False
+124800077261501,Bidadi,12.8,77.4375,Bore Well,2011-11-05,9.25,India-WRIS/CGWB; provenance to be verified,False
+124800077261501,Bidadi,12.8,77.4375,Bore Well,2012-01-05,13.42,India-WRIS/CGWB; provenance to be verified,False
+124800077261501,Bidadi,12.8,77.4375,Bore Well,2012-05-15,8.94,India-WRIS/CGWB; provenance to be verified,False
+124800077261501,Bidadi,12.8,77.4375,Bore Well,2013-05-15,27.12,India-WRIS/CGWB; provenance to be verified,False
+124800077261501,Bidadi,12.8,77.4375,Bore Well,2013-08-25,18.24,India-WRIS/CGWB; provenance to be verified,False
+124800077261501,Bidadi,12.8,77.4375,Bore Well,2013-11-05,24.22,India-WRIS/CGWB; provenance to be verified,False
+124800077261501,Bidadi,12.8,77.4375,Bore Well,2014-01-05,21.02,India-WRIS/CGWB; provenance to be verified,False
+124800077261501,Bidadi,12.8,77.4375,Bore Well,2014-05-15,28.72,India-WRIS/CGWB; provenance to be verified,False
+124800077261501,Bidadi,12.8,77.4375,Bore Well,2014-08-25,20.07,India-WRIS/CGWB; provenance to be verified,False
+124800077261501,Bidadi,12.8,77.4375,Bore Well,2014-11-05,18.81,India-WRIS/CGWB; provenance to be verified,False
+124800077261501,Bidadi,12.8,77.4375,Bore Well,2015-01-05,18.19,India-WRIS/CGWB; provenance to be verified,False
+124800077261501,Bidadi,12.8,77.4375,Bore Well,2015-05-15,21.89,India-WRIS/CGWB; provenance to be verified,False
+124800077261501,Bidadi,12.8,77.4375,Bore Well,2015-08-25,17.53,India-WRIS/CGWB; provenance to be verified,False
+124800077261501,Bidadi,12.8,77.4375,Bore Well,2016-08-25,14.92,India-WRIS/CGWB; provenance to be verified,False
+124800077261501,Bidadi,12.8,77.4375,Bore Well,2017-01-05,24.5,India-WRIS/CGWB; provenance to be verified,False
+124800077261501,Bidadi,12.8,77.4375,Bore Well,2017-11-05,7.22,India-WRIS/CGWB; provenance to be verified,False
+124800077261501,Bidadi,12.8,77.4375,Bore Well,2018-01-05,10.23,India-WRIS/CGWB; provenance to be verified,False
+124800077261501,Bidadi,12.8,77.4375,Bore Well,2018-05-25,13.62,India-WRIS/CGWB; provenance to be verified,False
+124800077261501,Bidadi,12.8,77.4375,Bore Well,2018-08-20,11.1,India-WRIS/CGWB; provenance to be verified,False
+124800077261501,Bidadi,12.8,77.4375,Bore Well,2018-11-05,12.62,India-WRIS/CGWB; provenance to be verified,False
+124800077261501,Bidadi,12.8,77.4375,Bore Well,2019-01-12,13.6,India-WRIS/CGWB; provenance to be verified,False
+124800077261501,Bidadi,12.8,77.4375,Bore Well,2019-05-27,17.64,India-WRIS/CGWB; provenance to be verified,False
+124800077261501,Bidadi,12.8,77.4375,Bore Well,2019-08-07,17.42,India-WRIS/CGWB; provenance to be verified,False
+124800077261501,Bidadi,12.8,77.4375,Bore Well,2019-11-23,16.4,India-WRIS/CGWB; provenance to be verified,False
+124800077261501,Bidadi,12.8,77.4375,Bore Well,2020-08-25,16.19,India-WRIS/CGWB; provenance to be verified,False
+124800077261501,Bidadi,12.8,77.4375,Bore Well,2020-11-30,13.72,India-WRIS/CGWB; provenance to be verified,False
+124800077261501,Bidadi,12.8,77.4375,Bore Well,2021-01-10,16.95,India-WRIS/CGWB; provenance to be verified,False
+124800077261501,Bidadi,12.8,77.4375,Bore Well,2021-08-31,15.82,India-WRIS/CGWB; provenance to be verified,False
+124800077261501,Bidadi,12.8,77.4375,Bore Well,2021-11-30,9.22,India-WRIS/CGWB; provenance to be verified,False
+124800077261501,Bidadi,12.8,77.4375,Bore Well,2022-05-25,10.58,India-WRIS/CGWB; provenance to be verified,False
+124800077261501,Bidadi,12.8,77.4375,Bore Well,2022-08-25,3.57,India-WRIS/CGWB; provenance to be verified,False
+124800077261501,Bidadi,12.8,77.4375,Bore Well,2022-11-05,8.07,India-WRIS/CGWB; provenance to be verified,False
+124800077261501,Bidadi,12.8,77.4375,Bore Well,2023-01-05,13.15,India-WRIS/CGWB; provenance to be verified,False
+124800077261501,Bidadi,12.8,77.4375,Bore Well,2023-05-25,11.55,India-WRIS/CGWB; provenance to be verified,False
+124800077261501,Bidadi,12.8,77.4375,Bore Well,2023-08-25,14.91,India-WRIS/CGWB; provenance to be verified,False
+124800077261501,Bidadi,12.8,77.4375,Bore Well,2023-11-05,14.35,India-WRIS/CGWB; provenance to be verified,False
+124800077261501,Bidadi,12.8,77.4375,Bore Well,2024-01-05,16.0,India-WRIS/CGWB; provenance to be verified,False
+125100077250001,Hejjala,12.85,77.4167,Dug Well,1987-05-25,8.6,India-WRIS/CGWB; provenance to be verified,False
+125100077250001,Hejjala,12.85,77.4167,Dug Well,1987-08-25,8.8,India-WRIS/CGWB; provenance to be verified,False
+125100077250001,Hejjala,12.85,77.4167,Dug Well,1987-11-25,12.2,India-WRIS/CGWB; provenance to be verified,False
+125100077250001,Hejjala,12.85,77.4167,Dug Well,1988-01-25,5.61,India-WRIS/CGWB; provenance to be verified,False
+125100077250001,Hejjala,12.85,77.4167,Dug Well,1988-05-25,7.54,India-WRIS/CGWB; provenance to be verified,False
+125100077250001,Hejjala,12.85,77.4167,Dug Well,1988-08-25,4.69,India-WRIS/CGWB; provenance to be verified,False
+125100077250001,Hejjala,12.85,77.4167,Dug Well,1988-11-25,4.02,India-WRIS/CGWB; provenance to be verified,False
+125100077250001,Hejjala,12.85,77.4167,Dug Well,1989-01-25,6.46,India-WRIS/CGWB; provenance to be verified,False
+125100077250001,Hejjala,12.85,77.4167,Dug Well,1989-05-25,8.02,India-WRIS/CGWB; provenance to be verified,False
+125100077250001,Hejjala,12.85,77.4167,Dug Well,1989-08-25,7.8,India-WRIS/CGWB; provenance to be verified,False
+125100077250001,Hejjala,12.85,77.4167,Dug Well,1989-11-25,4.62,India-WRIS/CGWB; provenance to be verified,False
+125100077250001,Hejjala,12.85,77.4167,Dug Well,1990-01-25,6.38,India-WRIS/CGWB; provenance to be verified,False
+125100077250001,Hejjala,12.85,77.4167,Dug Well,1990-05-25,8.4,India-WRIS/CGWB; provenance to be verified,False
+125100077250001,Hejjala,12.85,77.4167,Dug Well,1990-11-25,8.76,India-WRIS/CGWB; provenance to be verified,False
+125100077250001,Hejjala,12.85,77.4167,Dug Well,1991-01-25,9.8,India-WRIS/CGWB; provenance to be verified,False
+125100077250001,Hejjala,12.85,77.4167,Dug Well,1991-05-25,10.16,India-WRIS/CGWB; provenance to be verified,False
+125100077250001,Hejjala,12.85,77.4167,Dug Well,1991-08-25,7.9,India-WRIS/CGWB; provenance to be verified,False
+125100077250001,Hejjala,12.85,77.4167,Dug Well,1991-11-25,1.81,India-WRIS/CGWB; provenance to be verified,False
+125100077250001,Hejjala,12.85,77.4167,Dug Well,1992-05-25,7.26,India-WRIS/CGWB; provenance to be verified,False
+125100077250001,Hejjala,12.85,77.4167,Dug Well,1992-11-25,4.86,India-WRIS/CGWB; provenance to be verified,False
+125100077250001,Hejjala,12.85,77.4167,Dug Well,1993-01-25,6.46,India-WRIS/CGWB; provenance to be verified,False
+125100077250001,Hejjala,12.85,77.4167,Dug Well,1993-05-25,8.5,India-WRIS/CGWB; provenance to be verified,False
+125100077250001,Hejjala,12.85,77.4167,Dug Well,1993-08-25,8.51,India-WRIS/CGWB; provenance to be verified,False
+125100077250001,Hejjala,12.85,77.4167,Dug Well,1993-11-25,5.15,India-WRIS/CGWB; provenance to be verified,False
+125100077250001,Hejjala,12.85,77.4167,Dug Well,1994-01-25,5.27,India-WRIS/CGWB; provenance to be verified,False
+125100077250001,Hejjala,12.85,77.4167,Dug Well,1994-08-25,8.62,India-WRIS/CGWB; provenance to be verified,False
+125100077250001,Hejjala,12.85,77.4167,Dug Well,1994-11-25,8.1,India-WRIS/CGWB; provenance to be verified,False
+125100077250001,Hejjala,12.85,77.4167,Dug Well,1995-01-25,9.18,India-WRIS/CGWB; provenance to be verified,False
+125100077250001,Hejjala,12.85,77.4167,Dug Well,1995-05-25,10.73,India-WRIS/CGWB; provenance to be verified,False
+125100077250001,Hejjala,12.85,77.4167,Dug Well,1995-08-25,9.41,India-WRIS/CGWB; provenance to be verified,False
+125100077250001,Hejjala,12.85,77.4167,Dug Well,1995-11-25,8.19,India-WRIS/CGWB; provenance to be verified,False
+125100077250001,Hejjala,12.85,77.4167,Dug Well,1996-01-05,9.59,India-WRIS/CGWB; provenance to be verified,False
+125100077250001,Hejjala,12.85,77.4167,Dug Well,1996-01-25,9.59,India-WRIS/CGWB; provenance to be verified,False
+125100077250001,Hejjala,12.85,77.4167,Dug Well,1996-05-15,11.23,India-WRIS/CGWB; provenance to be verified,False
+125100077250001,Hejjala,12.85,77.4167,Dug Well,1996-05-25,11.23,India-WRIS/CGWB; provenance to be verified,False
+125100077250001,Hejjala,12.85,77.4167,Dug Well,1996-08-25,9.98,India-WRIS/CGWB; provenance to be verified,False
+125100077250001,Hejjala,12.85,77.4167,Dug Well,1996-11-05,5.08,India-WRIS/CGWB; provenance to be verified,False
+125100077250001,Hejjala,12.85,77.4167,Dug Well,1996-11-25,5.08,India-WRIS/CGWB; provenance to be verified,False
+125100077250001,Hejjala,12.85,77.4167,Dug Well,1997-01-05,7.71,India-WRIS/CGWB; provenance to be verified,False
+125100077250001,Hejjala,12.85,77.4167,Dug Well,1997-05-15,11.62,India-WRIS/CGWB; provenance to be verified,False
+125100077250001,Hejjala,12.85,77.4167,Dug Well,1997-08-25,10.41,India-WRIS/CGWB; provenance to be verified,False
+125100077250001,Hejjala,12.85,77.4167,Dug Well,1997-11-05,7.48,India-WRIS/CGWB; provenance to be verified,False
+125100077250001,Hejjala,12.85,77.4167,Dug Well,1998-01-05,7.22,India-WRIS/CGWB; provenance to be verified,False
+125100077250001,Hejjala,12.85,77.4167,Dug Well,1998-05-15,11.67,India-WRIS/CGWB; provenance to be verified,False
+125100077250001,Hejjala,12.85,77.4167,Dug Well,1998-08-25,6.91,India-WRIS/CGWB; provenance to be verified,False
+125100077250001,Hejjala,12.85,77.4167,Dug Well,1998-11-05,3.45,India-WRIS/CGWB; provenance to be verified,False
+125100077250001,Hejjala,12.85,77.4167,Dug Well,1999-01-05,6.3,India-WRIS/CGWB; provenance to be verified,False
+125100077250001,Hejjala,12.85,77.4167,Dug Well,1999-05-15,8.7,India-WRIS/CGWB; provenance to be verified,False
+125100077250001,Hejjala,12.85,77.4167,Dug Well,1999-08-25,9.26,India-WRIS/CGWB; provenance to be verified,False
+125100077250001,Hejjala,12.85,77.4167,Dug Well,1999-11-05,3.81,India-WRIS/CGWB; provenance to be verified,False
+125100077250001,Hejjala,12.85,77.4167,Dug Well,2000-01-05,5.84,India-WRIS/CGWB; provenance to be verified,False
+125100077250001,Hejjala,12.85,77.4167,Dug Well,2000-05-15,10.45,India-WRIS/CGWB; provenance to be verified,False
+125100077250001,Hejjala,12.85,77.4167,Dug Well,2000-08-25,6.98,India-WRIS/CGWB; provenance to be verified,False
+125100077250001,Hejjala,12.85,77.4167,Dug Well,2000-11-05,2.23,India-WRIS/CGWB; provenance to be verified,False
+125100077250001,Hejjala,12.85,77.4167,Dug Well,2001-01-05,6.53,India-WRIS/CGWB; provenance to be verified,False
+125100077250001,Hejjala,12.85,77.4167,Dug Well,2001-05-15,10.22,India-WRIS/CGWB; provenance to be verified,False
+125100077250001,Hejjala,12.85,77.4167,Dug Well,2001-08-25,9.54,India-WRIS/CGWB; provenance to be verified,False
+125100077250001,Hejjala,12.85,77.4167,Dug Well,2001-11-05,6.38,India-WRIS/CGWB; provenance to be verified,False
+125100077250001,Hejjala,12.85,77.4167,Dug Well,2002-01-05,8.74,India-WRIS/CGWB; provenance to be verified,False
+125100077250001,Hejjala,12.85,77.4167,Dug Well,2002-05-15,11.24,India-WRIS/CGWB; provenance to be verified,False
+125100077250001,Hejjala,12.85,77.4167,Dug Well,2002-08-25,10.26,India-WRIS/CGWB; provenance to be verified,False
+125100077250001,Hejjala,12.85,77.4167,Dug Well,2002-11-05,10.84,India-WRIS/CGWB; provenance to be verified,False
+125100077250001,Hejjala,12.85,77.4167,Dug Well,2003-11-05,11.54,India-WRIS/CGWB; provenance to be verified,False
+125100077250001,Hejjala,12.85,77.4167,Dug Well,2004-11-05,7.34,India-WRIS/CGWB; provenance to be verified,False
+125100077250001,Hejjala,12.85,77.4167,Dug Well,2005-01-05,10.21,India-WRIS/CGWB; provenance to be verified,False
+125100077250001,Hejjala,12.85,77.4167,Dug Well,2005-11-05,2.64,India-WRIS/CGWB; provenance to be verified,False
+125100077250001,Hejjala,12.85,77.4167,Dug Well,2006-01-05,4.87,India-WRIS/CGWB; provenance to be verified,False
+125100077250001,Hejjala,12.85,77.4167,Dug Well,2006-05-15,9.54,India-WRIS/CGWB; provenance to be verified,False
+125100077250001,Hejjala,12.85,77.4167,Dug Well,2007-08-25,11.84,India-WRIS/CGWB; provenance to be verified,False
+125100077250001,Hejjala,12.85,77.4167,Dug Well,2007-11-05,10.3,India-WRIS/CGWB; provenance to be verified,False
+125100077250001,Hejjala,12.85,77.4167,Dug Well,2008-01-05,11.84,India-WRIS/CGWB; provenance to be verified,False
+125100077250001,Hejjala,12.85,77.4167,Dug Well,2008-05-15,11.84,India-WRIS/CGWB; provenance to be verified,False
+125100077250001,Hejjala,12.85,77.4167,Dug Well,2008-08-25,10.84,India-WRIS/CGWB; provenance to be verified,False
+125100077250001,Hejjala,12.85,77.4167,Dug Well,2009-01-05,11.84,India-WRIS/CGWB; provenance to be verified,False
+125100077250001,Hejjala,12.85,77.4167,Dug Well,2009-05-15,11.84,India-WRIS/CGWB; provenance to be verified,False
+125100077250001,Hejjala,12.85,77.4167,Dug Well,2009-08-25,11.84,India-WRIS/CGWB; provenance to be verified,False
+125100077250001,Hejjala,12.85,77.4167,Dug Well,2009-11-05,11.84,India-WRIS/CGWB; provenance to be verified,False
+125100077250001,Hejjala,12.85,77.4167,Dug Well,2010-01-05,11.84,India-WRIS/CGWB; provenance to be verified,False
+125100077250001,Hejjala,12.85,77.4167,Dug Well,2010-05-15,11.84,India-WRIS/CGWB; provenance to be verified,False
+125100077250001,Hejjala,12.85,77.4167,Dug Well,2010-11-05,11.84,India-WRIS/CGWB; provenance to be verified,False
+125100077250001,Hejjala,12.85,77.4167,Dug Well,2011-01-05,11.84,India-WRIS/CGWB; provenance to be verified,False
+125100077250001,Hejjala,12.85,77.4167,Dug Well,2013-01-05,11.84,India-WRIS/CGWB; provenance to be verified,False
+125100077250001,Hejjala,12.85,77.4167,Dug Well,2013-05-15,11.84,India-WRIS/CGWB; provenance to be verified,False
+125100077250001,Hejjala,12.85,77.4167,Dug Well,2016-05-15,3.99,India-WRIS/CGWB; provenance to be verified,False
+125210077322001,Thalaghattapurapz,12.8694,77.5389,Bore Well,2007-01-05,9.8,India-WRIS/CGWB; provenance to be verified,False
+125210077322001,Thalaghattapurapz,12.8694,77.5389,Bore Well,2007-08-25,12.4,India-WRIS/CGWB; provenance to be verified,False
+125210077322001,Thalaghattapurapz,12.8694,77.5389,Bore Well,2007-11-05,6.71,India-WRIS/CGWB; provenance to be verified,False
+125210077322001,Thalaghattapurapz,12.8694,77.5389,Bore Well,2008-01-05,7.63,India-WRIS/CGWB; provenance to be verified,False
+125210077322001,Thalaghattapurapz,12.8694,77.5389,Bore Well,2008-05-15,15.0,India-WRIS/CGWB; provenance to be verified,False
+125210077322001,Thalaghattapurapz,12.8694,77.5389,Bore Well,2008-08-25,11.45,India-WRIS/CGWB; provenance to be verified,False
+125210077322001,Thalaghattapurapz,12.8694,77.5389,Bore Well,2008-11-05,7.56,India-WRIS/CGWB; provenance to be verified,False
+125210077322001,Thalaghattapurapz,12.8694,77.5389,Bore Well,2009-01-05,9.52,India-WRIS/CGWB; provenance to be verified,False
+125210077322001,Thalaghattapurapz,12.8694,77.5389,Bore Well,2009-05-15,10.78,India-WRIS/CGWB; provenance to be verified,False
+125210077322001,Thalaghattapurapz,12.8694,77.5389,Bore Well,2009-08-25,8.9,India-WRIS/CGWB; provenance to be verified,False
+125210077322001,Thalaghattapurapz,12.8694,77.5389,Bore Well,2009-11-05,6.99,India-WRIS/CGWB; provenance to be verified,False
+125210077322001,Thalaghattapurapz,12.8694,77.5389,Bore Well,2010-01-05,7.18,India-WRIS/CGWB; provenance to be verified,False
+125210077322001,Thalaghattapurapz,12.8694,77.5389,Bore Well,2010-05-15,14.4,India-WRIS/CGWB; provenance to be verified,False
+125210077322001,Thalaghattapurapz,12.8694,77.5389,Bore Well,2010-08-25,9.64,India-WRIS/CGWB; provenance to be verified,False
+125210077322001,Thalaghattapurapz,12.8694,77.5389,Bore Well,2010-11-05,8.55,India-WRIS/CGWB; provenance to be verified,False
+125210077322001,Thalaghattapurapz,12.8694,77.5389,Bore Well,2011-01-05,8.85,India-WRIS/CGWB; provenance to be verified,False
+125210077322001,Thalaghattapurapz,12.8694,77.5389,Bore Well,2011-08-25,6.95,India-WRIS/CGWB; provenance to be verified,False
+125210077322001,Thalaghattapurapz,12.8694,77.5389,Bore Well,2011-11-05,6.49,India-WRIS/CGWB; provenance to be verified,False
+125210077322001,Thalaghattapurapz,12.8694,77.5389,Bore Well,2012-01-05,8.2,India-WRIS/CGWB; provenance to be verified,False
+125210077322001,Thalaghattapurapz,12.8694,77.5389,Bore Well,2012-05-15,11.53,India-WRIS/CGWB; provenance to be verified,False
+125210077322001,Thalaghattapurapz,12.8694,77.5389,Bore Well,2012-11-05,14.76,India-WRIS/CGWB; provenance to be verified,False
+125210077322001,Thalaghattapurapz,12.8694,77.5389,Bore Well,2013-01-05,15.48,India-WRIS/CGWB; provenance to be verified,False
+125210077322001,Thalaghattapurapz,12.8694,77.5389,Bore Well,2013-05-15,17.38,India-WRIS/CGWB; provenance to be verified,False
+125210077322001,Thalaghattapurapz,12.8694,77.5389,Bore Well,2013-08-25,16.74,India-WRIS/CGWB; provenance to be verified,False
+125210077322001,Thalaghattapurapz,12.8694,77.5389,Bore Well,2013-11-05,13.79,India-WRIS/CGWB; provenance to be verified,False
+125210077322001,Thalaghattapurapz,12.8694,77.5389,Bore Well,2014-01-05,16.17,India-WRIS/CGWB; provenance to be verified,False
+125210077322001,Thalaghattapurapz,12.8694,77.5389,Bore Well,2014-05-15,18.65,India-WRIS/CGWB; provenance to be verified,False
+125210077322001,Thalaghattapurapz,12.8694,77.5389,Bore Well,2014-08-25,17.52,India-WRIS/CGWB; provenance to be verified,False
+125210077322001,Thalaghattapurapz,12.8694,77.5389,Bore Well,2014-11-05,17.41,India-WRIS/CGWB; provenance to be verified,False
+125210077322001,Thalaghattapurapz,12.8694,77.5389,Bore Well,2015-01-05,19.38,India-WRIS/CGWB; provenance to be verified,False
+125210077322001,Thalaghattapurapz,12.8694,77.5389,Bore Well,2016-11-05,13.53,India-WRIS/CGWB; provenance to be verified,False
+125210077322001,Thalaghattapurapz,12.8694,77.5389,Bore Well,2017-08-25,16.76,India-WRIS/CGWB; provenance to be verified,False
+125210077322001,Thalaghattapurapz,12.8694,77.5389,Bore Well,2017-11-05,4.15,India-WRIS/CGWB; provenance to be verified,False
+125210077322001,Thalaghattapurapz,12.8694,77.5389,Bore Well,2018-01-05,5.46,India-WRIS/CGWB; provenance to be verified,False
+125210077322001,Thalaghattapurapz,12.8694,77.5389,Bore Well,2018-05-25,7.7,India-WRIS/CGWB; provenance to be verified,False
+125210077322001,Thalaghattapurapz,12.8694,77.5389,Bore Well,2018-08-20,6.75,India-WRIS/CGWB; provenance to be verified,False
+125210077322001,Thalaghattapurapz,12.8694,77.5389,Bore Well,2018-11-05,6.36,India-WRIS/CGWB; provenance to be verified,False
+125210077322001,Thalaghattapurapz,12.8694,77.5389,Bore Well,2019-01-03,6.9,India-WRIS/CGWB; provenance to be verified,False
+125210077322001,Thalaghattapurapz,12.8694,77.5389,Bore Well,2019-05-27,9.25,India-WRIS/CGWB; provenance to be verified,False
+125210077322001,Thalaghattapurapz,12.8694,77.5389,Bore Well,2019-08-07,8.0,India-WRIS/CGWB; provenance to be verified,False
+125210077322001,Thalaghattapurapz,12.8694,77.5389,Bore Well,2019-11-23,6.4,India-WRIS/CGWB; provenance to be verified,False
+125210077322001,Thalaghattapurapz,12.8694,77.5389,Bore Well,2020-01-10,8.04,India-WRIS/CGWB; provenance to be verified,False
+125210077322001,Thalaghattapurapz,12.8694,77.5389,Bore Well,2020-08-25,5.82,India-WRIS/CGWB; provenance to be verified,False
+125210077322001,Thalaghattapurapz,12.8694,77.5389,Bore Well,2020-11-30,4.6,India-WRIS/CGWB; provenance to be verified,False
+125210077322001,Thalaghattapurapz,12.8694,77.5389,Bore Well,2021-01-10,5.86,India-WRIS/CGWB; provenance to be verified,False
+125210077322001,Thalaghattapurapz,12.8694,77.5389,Bore Well,2021-08-31,5.58,India-WRIS/CGWB; provenance to be verified,False
+125210077322001,Thalaghattapurapz,12.8694,77.5389,Bore Well,2021-11-30,3.67,India-WRIS/CGWB; provenance to be verified,False
+125210077322001,Thalaghattapurapz,12.8694,77.5389,Bore Well,2022-01-30,5.15,India-WRIS/CGWB; provenance to be verified,False
+125210077322001,Thalaghattapurapz,12.8694,77.5389,Bore Well,2022-05-25,5.56,India-WRIS/CGWB; provenance to be verified,False
+125210077322001,Thalaghattapurapz,12.8694,77.5389,Bore Well,2022-08-25,3.96,India-WRIS/CGWB; provenance to be verified,False
+125210077322001,Thalaghattapurapz,12.8694,77.5389,Bore Well,2022-11-05,3.99,India-WRIS/CGWB; provenance to be verified,False
+125210077322001,Thalaghattapurapz,12.8694,77.5389,Bore Well,2023-01-05,6.48,India-WRIS/CGWB; provenance to be verified,False
+125210077322001,Thalaghattapurapz,12.8694,77.5389,Bore Well,2023-05-25,6.7,India-WRIS/CGWB; provenance to be verified,False
+125210077322001,Thalaghattapurapz,12.8694,77.5389,Bore Well,2023-08-25,7.29,India-WRIS/CGWB; provenance to be verified,False
+125210077322001,Thalaghattapurapz,12.8694,77.5389,Bore Well,2023-11-05,6.8,India-WRIS/CGWB; provenance to be verified,False
+125210077322001,Thalaghattapurapz,12.8694,77.5389,Bore Well,2024-01-05,7.53,India-WRIS/CGWB; provenance to be verified,False
+125210077322001,Thalaghattapurapz,12.8694,77.5389,Bore Well,2024-08-25,7.03,India-WRIS/CGWB; provenance to be verified,False
+125430077290001,Kengeri1,12.9083,77.4833,Dug Well,1993-01-25,2.9,India-WRIS/CGWB; provenance to be verified,False
+125430077290001,Kengeri1,12.9083,77.4833,Dug Well,1993-05-25,4.06,India-WRIS/CGWB; provenance to be verified,False
+125430077290001,Kengeri1,12.9083,77.4833,Dug Well,1993-08-25,3.5,India-WRIS/CGWB; provenance to be verified,False
+125430077290001,Kengeri1,12.9083,77.4833,Dug Well,1993-11-25,2.05,India-WRIS/CGWB; provenance to be verified,False
+125430077290001,Kengeri1,12.9083,77.4833,Dug Well,1994-01-25,2.13,India-WRIS/CGWB; provenance to be verified,False
+125430077290001,Kengeri1,12.9083,77.4833,Dug Well,1994-08-25,4.44,India-WRIS/CGWB; provenance to be verified,False
+125430077290001,Kengeri1,12.9083,77.4833,Dug Well,1994-11-25,2.65,India-WRIS/CGWB; provenance to be verified,False
+125430077290001,Kengeri1,12.9083,77.4833,Dug Well,1995-01-25,3.81,India-WRIS/CGWB; provenance to be verified,False
+125430077290001,Kengeri1,12.9083,77.4833,Dug Well,1995-05-25,5.62,India-WRIS/CGWB; provenance to be verified,False
+125430077290001,Kengeri1,12.9083,77.4833,Dug Well,1995-08-25,3.41,India-WRIS/CGWB; provenance to be verified,False
+125430077290001,Kengeri1,12.9083,77.4833,Dug Well,1995-11-25,2.75,India-WRIS/CGWB; provenance to be verified,False
+125430077290001,Kengeri1,12.9083,77.4833,Dug Well,1996-01-05,4.6,India-WRIS/CGWB; provenance to be verified,False
+125430077290001,Kengeri1,12.9083,77.4833,Dug Well,1996-01-25,4.6,India-WRIS/CGWB; provenance to be verified,False
+125430077290001,Kengeri1,12.9083,77.4833,Dug Well,1996-05-15,5.03,India-WRIS/CGWB; provenance to be verified,False
+125430077290001,Kengeri1,12.9083,77.4833,Dug Well,1996-05-25,5.03,India-WRIS/CGWB; provenance to be verified,False
+125430077290001,Kengeri1,12.9083,77.4833,Dug Well,1996-08-25,2.5,India-WRIS/CGWB; provenance to be verified,False
+125430077290001,Kengeri1,12.9083,77.4833,Dug Well,1996-11-05,1.9,India-WRIS/CGWB; provenance to be verified,False
+125430077290001,Kengeri1,12.9083,77.4833,Dug Well,1996-11-25,1.9,India-WRIS/CGWB; provenance to be verified,False
+125430077290001,Kengeri1,12.9083,77.4833,Dug Well,1997-01-05,3.1,India-WRIS/CGWB; provenance to be verified,False
+125430077290001,Kengeri1,12.9083,77.4833,Dug Well,1997-05-15,4.02,India-WRIS/CGWB; provenance to be verified,False
+125430077290001,Kengeri1,12.9083,77.4833,Dug Well,1997-08-25,4.12,India-WRIS/CGWB; provenance to be verified,False
+125430077290001,Kengeri1,12.9083,77.4833,Dug Well,1997-11-05,2.16,India-WRIS/CGWB; provenance to be verified,False
+125430077290001,Kengeri1,12.9083,77.4833,Dug Well,1998-01-05,2.22,India-WRIS/CGWB; provenance to be verified,False
+125430077290001,Kengeri1,12.9083,77.4833,Dug Well,1998-05-15,4.4,India-WRIS/CGWB; provenance to be verified,False
+125430077290001,Kengeri1,12.9083,77.4833,Dug Well,1998-08-25,0.89,India-WRIS/CGWB; provenance to be verified,False
+125430077290001,Kengeri1,12.9083,77.4833,Dug Well,1998-11-05,1.7,India-WRIS/CGWB; provenance to be verified,False
+125430077290001,Kengeri1,12.9083,77.4833,Dug Well,1999-05-15,1.95,India-WRIS/CGWB; provenance to be verified,False
+125430077290001,Kengeri1,12.9083,77.4833,Dug Well,1999-11-05,1.65,India-WRIS/CGWB; provenance to be verified,False
+125430077290001,Kengeri1,12.9083,77.4833,Dug Well,2000-01-05,2.4,India-WRIS/CGWB; provenance to be verified,False
+125430077290001,Kengeri1,12.9083,77.4833,Dug Well,2000-08-25,2.42,India-WRIS/CGWB; provenance to be verified,False
+125430077290001,Kengeri1,12.9083,77.4833,Dug Well,2000-11-05,1.4,India-WRIS/CGWB; provenance to be verified,False
+125430077290001,Kengeri1,12.9083,77.4833,Dug Well,2001-01-05,2.25,India-WRIS/CGWB; provenance to be verified,False
+125430077290001,Kengeri1,12.9083,77.4833,Dug Well,2001-05-15,3.47,India-WRIS/CGWB; provenance to be verified,False
+125430077290001,Kengeri1,12.9083,77.4833,Dug Well,2001-08-25,2.3,India-WRIS/CGWB; provenance to be verified,False
+125430077290001,Kengeri1,12.9083,77.4833,Dug Well,2001-11-05,1.84,India-WRIS/CGWB; provenance to be verified,False
+125430077290001,Kengeri1,12.9083,77.4833,Dug Well,2002-01-05,5.43,India-WRIS/CGWB; provenance to be verified,False
+125430077290001,Kengeri1,12.9083,77.4833,Dug Well,2002-05-15,3.2,India-WRIS/CGWB; provenance to be verified,False
+125430077290001,Kengeri1,12.9083,77.4833,Dug Well,2002-08-25,4.45,India-WRIS/CGWB; provenance to be verified,False
+125430077290001,Kengeri1,12.9083,77.4833,Dug Well,2002-11-05,3.75,India-WRIS/CGWB; provenance to be verified,False
+125430077290001,Kengeri1,12.9083,77.4833,Dug Well,2003-01-05,4.98,India-WRIS/CGWB; provenance to be verified,False
+125430077290001,Kengeri1,12.9083,77.4833,Dug Well,2013-01-05,7.95,India-WRIS/CGWB; provenance to be verified,False
+125610077304001,Jnanabharathi,12.9361,77.5111,Bore Well,2006-11-05,27.72,India-WRIS/CGWB; provenance to be verified,False
+125610077304001,Jnanabharathi,12.9361,77.5111,Bore Well,2007-01-05,28.97,India-WRIS/CGWB; provenance to be verified,False
+125610077304001,Jnanabharathi,12.9361,77.5111,Bore Well,2007-11-05,25.17,India-WRIS/CGWB; provenance to be verified,False
+125610077304001,Jnanabharathi,12.9361,77.5111,Bore Well,2008-01-05,28.21,India-WRIS/CGWB; provenance to be verified,False
+125610077304001,Jnanabharathi,12.9361,77.5111,Bore Well,2008-05-15,29.91,India-WRIS/CGWB; provenance to be verified,False
+125610077304001,Jnanabharathi,12.9361,77.5111,Bore Well,2008-08-25,20.1,India-WRIS/CGWB; provenance to be verified,False
+125610077304001,Jnanabharathi,12.9361,77.5111,Bore Well,2008-11-05,25.53,India-WRIS/CGWB; provenance to be verified,False
+125610077304001,Jnanabharathi,12.9361,77.5111,Bore Well,2009-01-05,26.52,India-WRIS/CGWB; provenance to be verified,False
+125610077304001,Jnanabharathi,12.9361,77.5111,Bore Well,2009-05-15,28.7,India-WRIS/CGWB; provenance to be verified,False
+125610077304001,Jnanabharathi,12.9361,77.5111,Bore Well,2009-08-25,28.81,India-WRIS/CGWB; provenance to be verified,False
+125610077304001,Jnanabharathi,12.9361,77.5111,Bore Well,2009-11-05,25.69,India-WRIS/CGWB; provenance to be verified,False
+125610077304001,Jnanabharathi,12.9361,77.5111,Bore Well,2010-01-05,27.4,India-WRIS/CGWB; provenance to be verified,False
+125610077304001,Jnanabharathi,12.9361,77.5111,Bore Well,2010-05-15,27.38,India-WRIS/CGWB; provenance to be verified,False
+125610077304001,Jnanabharathi,12.9361,77.5111,Bore Well,2010-08-25,27.3,India-WRIS/CGWB; provenance to be verified,False
+125610077304001,Jnanabharathi,12.9361,77.5111,Bore Well,2010-11-05,27.65,India-WRIS/CGWB; provenance to be verified,False
+125610077304001,Jnanabharathi,12.9361,77.5111,Bore Well,2011-01-05,26.2,India-WRIS/CGWB; provenance to be verified,False
+125610077304001,Jnanabharathi,12.9361,77.5111,Bore Well,2011-11-05,20.72,India-WRIS/CGWB; provenance to be verified,False
+125610077304001,Jnanabharathi,12.9361,77.5111,Bore Well,2012-01-05,22.86,India-WRIS/CGWB; provenance to be verified,False
+125610077304001,Jnanabharathi,12.9361,77.5111,Bore Well,2012-05-15,28.56,India-WRIS/CGWB; provenance to be verified,False
+125610077304001,Jnanabharathi,12.9361,77.5111,Bore Well,2012-11-05,29.88,India-WRIS/CGWB; provenance to be verified,False
+125610077304001,Jnanabharathi,12.9361,77.5111,Bore Well,2013-01-05,31.2,India-WRIS/CGWB; provenance to be verified,False
+125610077304001,Jnanabharathi,12.9361,77.5111,Bore Well,2013-05-15,32.5,India-WRIS/CGWB; provenance to be verified,False
+125610077304001,Jnanabharathi,12.9361,77.5111,Bore Well,2013-08-25,38.9,India-WRIS/CGWB; provenance to be verified,False
+125610077304001,Jnanabharathi,12.9361,77.5111,Bore Well,2023-05-25,11.39,India-WRIS/CGWB; provenance to be verified,False

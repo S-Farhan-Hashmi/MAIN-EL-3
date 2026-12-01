@@ -1,0 +1,384 @@
+{
+  "as_of": "2026-11-29",
+  "data": {
+    "initial_rows": 4248,
+    "initial_stations": 102,
+    "added_rows": 1309,
+    "added_known_station_rows": 238,
+    "added_regional_station_rows": 1071,
+    "added_regional_stations": 33,
+    "total_rows": 5557,
+    "total_station_series": 135,
+    "latest_measurement": "2026-07-01",
+    "added_by_source": {
+      "CPCB_measured_historical": 736,
+      "KSPCB_measured_pdf": 573
+    },
+    "new_report_rows_extracted": 497,
+    "new_report_months": 5
+  },
+  "forecast_pairs": 4865,
+  "temporal_features": [
+    "lag_log_bod",
+    "lag2_log_bod",
+    "lag3_log_bod",
+    "recent3_med",
+    "recent6_med",
+    "recent12_med",
+    "history_med",
+    "history_mean",
+    "history_std",
+    "history_n",
+    "recent_n",
+    "history_share",
+    "recent3_share",
+    "recent6_share",
+    "season_med",
+    "season_n",
+    "lag_change",
+    "target_sin",
+    "target_cos",
+    "lat",
+    "lon",
+    "corridor_flag",
+    "origin_cpcb",
+    "lag_do_mgl",
+    "lag_ph",
+    "lag_log_cod_mgl",
+    "lag_log_conductivity",
+    "lag_log_nitrate_n",
+    "lag_temperature_c",
+    "rain1_mm",
+    "rain1_ratio",
+    "rain3_mm",
+    "rain3_ratio",
+    "rain6_mm",
+    "rain6_ratio",
+    "rain12_mm",
+    "rain12_ratio",
+    "elevation_m",
+    "terrain_relief_m",
+    "terrain_sd_m",
+    "built_fraction",
+    "crop_fraction",
+    "tree_fraction",
+    "water_fraction",
+    "vegetation_fraction"
+  ],
+  "temporal": [
+    {
+      "scope": "corridor",
+      "development": {
+        "previous_bod": {
+          "n": 68,
+          "mae_mgl": 12.200360433980558,
+          "rmse_mgl": 20.336599088951974
+        },
+        "candidate_bod": {
+          "n": 68,
+          "mae_mgl": 12.544532924973458,
+          "rmse_mgl": 21.08581824830406
+        },
+        "previous_pollution": {
+          "n": 68,
+          "threshold": 0.45,
+          "f1": 0.7605633802816901,
+          "accuracy": 0.75,
+          "precision": 0.75,
+          "recall": 0.7714285714285715,
+          "brier": 0.15789648653160698
+        },
+        "candidate_pollution": {
+          "n": 68,
+          "threshold": 0.45,
+          "f1": 0.7532467532467533,
+          "accuracy": 0.7205882352941176,
+          "precision": 0.6904761904761905,
+          "recall": 0.8285714285714286,
+          "brier": 0.16029593570932318
+        }
+      },
+      "july": {
+        "previous_bod": {
+          "n": 11,
+          "mae_mgl": 17.784958736350664,
+          "rmse_mgl": 23.530093179354807
+        },
+        "candidate_bod": {
+          "n": 11,
+          "mae_mgl": 18.565816298485128,
+          "rmse_mgl": 23.455737767212362
+        },
+        "previous_pollution": {
+          "n": 11,
+          "threshold": 0.45,
+          "f1": 0.8235294117647058,
+          "accuracy": 0.7272727272727273,
+          "precision": 1.0,
+          "recall": 0.7,
+          "brier": 0.22866257356799705
+        },
+        "candidate_pollution": {
+          "n": 11,
+          "threshold": 0.45,
+          "f1": 0.8235294117647058,
+          "accuracy": 0.7272727272727273,
+          "precision": 1.0,
+          "recall": 0.7,
+          "brier": 0.20330500688803174
+        }
+      },
+      "routing": {
+        "reg_name": "hgb_raw",
+        "cls_name": "extra",
+        "threshold": 0.45,
+        "promote_bod": false,
+        "promote_pollution": false
+      }
+    },
+    {
+      "scope": "noncorridor",
+      "development": {
+        "previous_bod": {
+          "n": 577,
+          "mae_mgl": 9.422730820046555,
+          "rmse_mgl": 16.347184417092233
+        },
+        "candidate_bod": {
+          "n": 577,
+          "mae_mgl": 9.438726472492444,
+          "rmse_mgl": 15.685477372588316
+        },
+        "previous_pollution": {
+          "n": 577,
+          "threshold": 0.45,
+          "f1": 0.678082191780822,
+          "accuracy": 0.6741767764298093,
+          "precision": 0.5673352435530086,
+          "recall": 0.8425531914893617,
+          "brier": 0.2162855255416798
+        },
+        "candidate_pollution": {
+          "n": 577,
+          "threshold": 0.3,
+          "f1": 0.6597222222222222,
+          "accuracy": 0.6603119584055459,
+          "precision": 0.5571847507331378,
+          "recall": 0.8085106382978723,
+          "brier": 0.21920662430194496
+        }
+      },
+      "july": {
+        "previous_bod": {
+          "n": 87,
+          "mae_mgl": 11.139001849256479,
+          "rmse_mgl": 23.031873638569635
+        },
+        "candidate_bod": {
+          "n": 87,
+          "mae_mgl": 11.416364181544255,
+          "rmse_mgl": 23.04839255505687
+        },
+        "previous_pollution": {
+          "n": 87,
+          "threshold": 0.45,
+          "f1": 0.6444444444444445,
+          "accuracy": 0.632183908045977,
+          "precision": 0.6590909090909091,
+          "recall": 0.6304347826086957,
+          "brier": 0.22201338443886448
+        },
+        "candidate_pollution": {
+          "n": 87,
+          "threshold": 0.3,
+          "f1": 0.6601941747572816,
+          "accuracy": 0.5977011494252874,
+          "precision": 0.5964912280701754,
+          "recall": 0.7391304347826086,
+          "brier": 0.24606960408684544
+        }
+      },
+      "routing": {
+        "reg_name": "extra_log",
+        "cls_name": "recent_share",
+        "threshold": 0.3,
+        "promote_bod": false,
+        "promote_pollution": false
+      }
+    }
+  ],
+  "policies": {
+    "corridor": {
+      "reg_name": "hgb_raw",
+      "cls_name": "extra",
+      "threshold": 0.45,
+      "promote_bod": false,
+      "promote_pollution": false
+    },
+    "noncorridor": {
+      "reg_name": "extra_log",
+      "cls_name": "recent_share",
+      "threshold": 0.3,
+      "promote_bod": false,
+      "promote_pollution": false
+    }
+  },
+  "spatial": {
+    "selected": "neighbor_seasonal_extended",
+    "promoted": true,
+    "development": {
+      "neighbor_seasonal_extended": {
+        "corridor": {
+          "n": 129,
+          "mae_mgl": 11.116389813235394,
+          "rmse_mgl": 21.596088262102267
+        },
+        "all": {
+          "n": 1162,
+          "mae_mgl": 8.883913992487127,
+          "rmse_mgl": 16.575676259164563
+        }
+      },
+      "weighted_median_neighbor": {
+        "corridor": {
+          "n": 129,
+          "mae_mgl": 11.331395348837209,
+          "rmse_mgl": 21.498810585452098
+        },
+        "all": {
+          "n": 1162,
+          "mae_mgl": 9.106275817555938,
+          "rmse_mgl": 16.77443818220236
+        }
+      },
+      "ridge_log": {
+        "corridor": {
+          "n": 129,
+          "mae_mgl": 12.95362010805091,
+          "rmse_mgl": 23.369223384367427
+        },
+        "all": {
+          "n": 1162,
+          "mae_mgl": 9.65583145483537,
+          "rmse_mgl": 16.91634298880174
+        }
+      },
+      "hgb_raw": {
+        "corridor": {
+          "n": 129,
+          "mae_mgl": 12.520456065022742,
+          "rmse_mgl": 22.563195609034192
+        },
+        "all": {
+          "n": 1162,
+          "mae_mgl": 9.349200292630176,
+          "rmse_mgl": 16.71553271226308
+        }
+      },
+      "extra_log": {
+        "corridor": {
+          "n": 129,
+          "mae_mgl": 12.150501375121948,
+          "rmse_mgl": 22.63917114439072
+        },
+        "all": {
+          "n": 1162,
+          "mae_mgl": 9.093924698496005,
+          "rmse_mgl": 16.7426370306988
+        }
+      },
+      "neighbor_recent_median": {
+        "corridor": {
+          "n": 129,
+          "mae_mgl": 11.75968992248062,
+          "rmse_mgl": 23.05386345398616
+        },
+        "all": {
+          "n": 1162,
+          "mae_mgl": 9.137865748709123,
+          "rmse_mgl": 17.116779218326972
+        }
+      },
+      "neighbor_recent_blend": {
+        "corridor": {
+          "n": 129,
+          "mae_mgl": 11.181372080058367,
+          "rmse_mgl": 22.106805289469847
+        },
+        "all": {
+          "n": 1162,
+          "mae_mgl": 8.7958375875387,
+          "rmse_mgl": 16.658730321269786
+        }
+      },
+      "neighbor_anomaly": {
+        "corridor": {
+          "n": 129,
+          "mae_mgl": 12.04871720587569,
+          "rmse_mgl": 23.011763163175754
+        },
+        "all": {
+          "n": 1162,
+          "mae_mgl": 9.25150999361678,
+          "rmse_mgl": 16.98081022042409
+        }
+      }
+    },
+    "holdout": {
+      "corridor": {
+        "previous": {
+          "n": 60,
+          "mae_mgl": 20.04236776015813,
+          "rmse_mgl": 28.98693107278891
+        },
+        "candidate": {
+          "n": 60,
+          "mae_mgl": 19.869646939085154,
+          "rmse_mgl": 28.56086512294788
+        }
+      },
+      "all": {
+        "previous": {
+          "n": 567,
+          "mae_mgl": 11.931234931225864,
+          "rmse_mgl": 20.268110822285767
+        },
+        "candidate": {
+          "n": 567,
+          "mae_mgl": 11.895744507194786,
+          "rmse_mgl": 20.205722340478513
+        }
+      }
+    },
+    "holdout_lakes": 101,
+    "mapped_estimates": 21,
+    "unseen_estimates": 2,
+    "as_of": "2026-11-29",
+    "target_month": "2026-11",
+    "features": [
+      "lat",
+      "lon",
+      "target_sin",
+      "target_cos",
+      "rain1_mm",
+      "rain1_ratio",
+      "rain3_mm",
+      "rain3_ratio",
+      "rain6_mm",
+      "rain6_ratio",
+      "rain12_mm",
+      "rain12_ratio",
+      "elevation_m",
+      "terrain_relief_m",
+      "terrain_sd_m",
+      "built_fraction",
+      "crop_fraction",
+      "tree_fraction",
+      "water_fraction",
+      "vegetation_fraction"
+    ]
+  },
+  "source_note": "KSPCB archive newest verified July 2026; CPCB 2026 resource returned 0 rows. No new August\u2013November 2026 measurements accepted. Spatial estimates are dated model-only, not current measured BOD.",
+  "limitations": "July 2026 temporal benchmark was previously viewed in earlier model selection; new comparison is retrospective. Spatial test holds out lakes and later months. No legal or irrigation safety claim. Lake BOD >=10 mg/L is project pollution criterion only.",
+  "spatial_note": "The additional prior-month neighbor candidates were preselected on 2025 development data; 2026 comparison is retrospective after the first benchmark. Dynamic neighbor estimates may only use non-held-out measurements through the preceding month, and fall back to historical seasonal context when fewer than three nearby stations have recent data. November has no August\u2013October observations."
+}
